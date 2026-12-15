@@ -3250,9 +3250,673 @@ function Bot.toggleAutoLightenStar()
     runLightenStarStep(state)
 end
 
-
 -- ============================================================
--- Auto Mộ Thần Binh (XZYY / 神兵地穴, module ePracticeBloodyDemonDomain)
+-- Auto Chuyển Sinh (Chọn tướng trong đội -> Quét nguyên liệu -> Ghép -> Kích hoạt -> Dừng ở bước tăng bậc)
+-- ============================================================
+Bot.rebirthBusy = false
+Bot.rebirthState = nil
+
+local function getHeroDisplayName(hero)
+    if not hero then return "Tướng" end
+    local hm = HeroModel and HeroModel.items and HeroModel.items[hero.HeroModelId]
+    local rawName = hm and (hm.name or hm.Name or hm.heroName)
+    if rawName and tostring(rawName) ~= "" then
+        return tostring(rawName)
+    end
+    return "ID " .. tostring(hero.HeroModelId or hero.Id)
+end
+
+local function formatRebornTierLabel(rbId)
+    local tier = math.floor((tonumber(rbId) or 13000) % 1000)
+    return "Bậc " .. tostring(tier)
+end
+
+local function resolveExpectedRebornClass(hm)
+    if not hm then return 13 end
+    local rc = tonumber(hm.rebornClassID) or 0
+    if rc > 0 then return rc end
+    local mid = tonumber(hm.ID) or 0
+    if tonumber(hm.specialType) == 255 or tonumber(hm.stepUpClassID) == 255 or mid == 12010018 or mid == 12010019 then
+        return 255
+    end
+    if (tonumber(hm.quality) or 0) >= 18 or (tonumber(hm.valueLv) or 0) >= 16 then
+        return 16
+    end
+    if (tonumber(hm.quality) or 0) >= 15 or (tonumber(hm.valueLv) or 0) >= 15 then
+        return 15
+    end
+    return 13
+end
+
+local function normalizeHeroRebornId(hero)
+    local heroModel = HeroModel and HeroModel.items and HeroModel.items[hero.HeroModelId]
+    local expectedCls = resolveExpectedRebornClass(heroModel)
+    local curRebornId = tonumber(hero.RebornId) or 0
+    if curRebornId >= 13000 and curRebornId < 14000 and expectedCls > 13 then
+        local migratedId = expectedCls * 1000 + (curRebornId % 1000)
+        if RebornLvModel and RebornLvModel.items and RebornLvModel.items[migratedId] then
+            curRebornId = migratedId
+        end
+    end
+    if not (RebornLvModel and RebornLvModel.items and RebornLvModel.items[curRebornId]) then
+        if RebornLvModel and RebornLvModel.items and RebornLvModel.items[expectedCls * 1000] then
+            curRebornId = expectedCls * 1000
+        else
+            curRebornId = 13000
+        end
+    end
+    return curRebornId, heroModel
+end
+
+local function getRebornDropNodes(modelId)
+    local dropNodeIdList = {}
+    local dropNodeList = {}
+    for _, node in ipairs((NightmareNodeDropModel and NightmareNodeDropModel.items) or {}) do
+        if tonumber(node.modelID) == tonumber(modelId) then
+            dropNodeIdList[node.nodeModelID] = true
+        end
+    end
+    for nodeId, _ in pairs(dropNodeIdList) do
+        local cfg = NightmareNodeModel and NightmareNodeModel.items and NightmareNodeModel.items[nodeId]
+        if cfg then
+            dropNodeList[#dropNodeList + 1] = cfg
+        end
+    end
+    table.sort(dropNodeList, function(a, b)
+        return (tonumber(a.ID) or 0) < (tonumber(b.ID) or 0)
+    end)
+    return dropNodeList
+end
+
+local function findMissingRebornMaterial(modelId, needCount)
+    local haveCount = 0
+    pcall(function()
+        haveCount = tonumber(NetworkResData:getRebornCountByModelId(modelId)) or 0
+    end)
+    if haveCount >= needCount then
+        return nil
+    end
+
+    local stillNeed = needCount - haveCount
+    local goodsModel = RebornGoodsModel and RebornGoodsModel.items and RebornGoodsModel.items[modelId]
+    if not goodsModel then
+        return nil
+    end
+
+    local compoundList = {}
+    if type(AnalysisStrResList) == "function" then
+        local ok, list = pcall(AnalysisStrResList, goodsModel.compoundUse or "")
+        if ok and type(list) == "table" then compoundList = list end
+    end
+
+    if #compoundList > 0 then
+        for _, sub in ipairs(compoundList) do
+            local missingSub = findMissingRebornMaterial(sub.modelId, (tonumber(sub.count) or 1) * stillNeed)
+            if missingSub then
+                return missingSub
+            end
+        end
+        return { modelId = modelId, count = stillNeed, canCompose = true }
+    end
+
+    return { modelId = modelId, count = stillNeed, canCompose = false }
+end
+
+local function updateRebirthButtonLabel()
+    if Bot.rebirthBtn and not tolua.isnull(Bot.rebirthBtn) then
+        if Bot.rebirthBusy and Bot.rebirthState then
+            local name = Bot.rebirthState.currentHeroName
+            if name and name ~= "" then
+                Bot.rebirthBtn:setTitleText("Dừng CS (" .. name .. ")")
+            else
+                Bot.rebirthBtn:setTitleText("Dừng Chuyển Sinh")
+            end
+            Bot.rebirthBtn:setTitleColor(cc.c3b(255, 145, 145))
+        else
+            Bot.rebirthBtn:setTitleText("Auto Chuyển Sinh")
+            Bot.rebirthBtn:setTitleColor(cc.c3b(120, 255, 120))
+        end
+    end
+end
+
+local function finishRebirthAuto(state, reason)
+    if Bot.rebirthState ~= state then return end
+    Bot.rebirthState = nil
+    Bot.rebirthBusy = false
+    if state then state.active = false end
+    pcall(Bot.refreshPanelButtons)
+    pcall(updateRebirthButtonLabel)
+
+    local heroTag = (state and state.currentHeroName and state.currentHeroName ~= "")
+        and ("[" .. state.currentHeroName .. "] ") or ""
+    Bot.log("Auto Chuyển Sinh: dừng - %s%s (đã quét %d lượt)",
+        heroTag,
+        tostring(reason or "hoàn tất"),
+        tonumber(state and state.sweepsDone) or 0)
+
+    local scene = runningScene()
+    if scene and state then
+        pcall(function()
+            local message = require("Common.MessageBoxLayer").new({
+                bgImage = "c_43.png",
+                title = "Auto Chuyển Sinh",
+                content = string.format("%sĐã quét nguyên liệu: %d lượt.\nTrạng thái dừng: %s",
+                    heroTag, state.sweepsDone or 0, tostring(reason)),
+                middleBtnTitle = "Đóng",
+            })
+            scene:addChild(message, 1000)
+        end)
+    end
+end
+
+function Bot.stopAutoRebirth(reason)
+    if not Bot.rebirthState and not Bot.rebirthBusy then return end
+    finishRebirthAuto(Bot.rebirthState, reason or "người dùng yêu cầu dừng")
+end
+
+local function waitForRebirthRequest(state, reqId, label)
+    state.pendingReqId = reqId
+    Bot.delay(30, function()
+        if Bot.rebirthState == state and state.active and state.pendingReqId == reqId then
+            finishRebirthAuto(state, "quá thời gian chờ " .. label)
+        end
+    end)
+end
+
+-- Lấy danh sách tướng đang ra trận (lọc theo targetHeroId nếu chỉ chọn 1 tướng)
+local function getFormationHeroesForRebirth(targetHeroId)
+    local list = {}
+    local ok, formation = pcall(function()
+        return NetworkResData:getFormationInfo(true)
+    end)
+    if ok and type(formation) == "table" and type(formation.SlotInfos) == "table" then
+        for _, slot in ipairs(formation.SlotInfos) do
+            if slot.HeroId and slot.HeroId ~= 0 and slot.HeroId ~= "" then
+                if not targetHeroId or tostring(slot.HeroId) == tostring(targetHeroId) then
+                    local hero = NetworkResData:getHero(slot.HeroId)
+                    if hero then
+                        list[#list + 1] = hero
+                    end
+                end
+            end
+        end
+    end
+    return list
+end
+
+local function runRebirthStep(state)
+    if Bot.rebirthState ~= state or not state.active then return end
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() then
+        finishRebirthAuto(state, "HttpRequest chưa sẵn sàng hoặc chưa đăng nhập")
+        return
+    end
+    if Bot.inGuide() then
+        Bot.delay(1.0, function() runRebirthStep(state) end)
+        return
+    end
+
+    local heroes = getFormationHeroesForRebirth(state.targetHeroId)
+    if #heroes == 0 then
+        finishRebirthAuto(state, "không tìm thấy nhân vật mục tiêu trong đội hình")
+        return
+    end
+
+    local cacheOk, cache = pcall(require, "Adventure.NightmareDataCache")
+    if not cacheOk or type(cache) ~= "table" then
+        finishRebirthAuto(state, "không tải được NightmareDataCache")
+        return
+    end
+
+    local targetHero, missingMat, canOneKey, readyToBreakthrough
+    local lastSkipReason = "các nhân vật đã đạt giới hạn hoặc đã sẵn sàng tăng bậc"
+
+    for _, h in ipairs(heroes) do
+        local hName = getHeroDisplayName(h)
+        local rbId = normalizeHeroRebornId(h)
+        local rbModel = RebornLvModel.items[rbId]
+        local nextRbModel = RebornLvModel.items[rbId + 1]
+        local slotModel = RebornSlotRelation and RebornSlotRelation.items and RebornSlotRelation.items[rbId]
+
+        if rbModel and nextRbModel and slotModel then
+            local stepInfos = h.RebornStepInfo
+            if type(stepInfos) ~= "table" or #stepInfos == 0 then
+                stepInfos = {
+                    { Num = 1, Status = 0 },
+                    { Num = 2, Status = 0 },
+                    { Num = 3, Status = 0 },
+                    { Num = 4, Status = 0 },
+                }
+            end
+
+            local foundMissing = nil
+            local unactivated = false
+            for _, s in ipairs(stepInfos) do
+                if s.Status ~= 1 and slotModel[s.Num] then
+                    unactivated = true
+                    local reqId = slotModel[s.Num].useModelID
+                    local miss = findMissingRebornMaterial(reqId, 1)
+                    if miss then
+                        foundMissing = miss
+                        break
+                    end
+                end
+            end
+
+            if foundMissing then
+                targetHero = h
+                missingMat = foundMissing
+                break
+            elseif unactivated then
+                targetHero = h
+                canOneKey = true
+                break
+            else
+                -- Đã kích hoạt đủ 4 ô -> Tới lúc tăng bậc thì dừng lại!
+                targetHero = h
+                readyToBreakthrough = true
+                break
+            end
+        else
+            lastSkipReason = string.format("[%s] đã đạt bậc chuyển sinh tối đa", hName)
+        end
+    end
+
+    if not targetHero then
+        finishRebirthAuto(state, lastSkipReason)
+        return
+    end
+
+    local heroName = getHeroDisplayName(targetHero)
+    if state.currentHeroName ~= heroName then
+        state.currentHeroName = heroName
+        pcall(updateRebirthButtonLabel)
+        Bot.log("Auto Chuyển Sinh: đang xử lý cho nhân vật [%s] (%s)",
+            heroName, formatRebornTierLabel(targetHero.RebornId))
+    end
+
+    -- Dừng lại ngay khi tới lúc tăng bậc (đột phá)
+    if readyToBreakthrough then
+        finishRebirthAuto(state, string.format("đã kích hoạt đủ 4 ô cho [%s] — tới lúc tăng bậc, dừng lại để bạn tự đột phá!", heroName))
+        return
+    end
+
+    -- 1. Ghép vật phẩm nếu đã đủ nguyên liệu con
+    if missingMat and missingMat.canCompose then
+        state.requestSerial = (state.requestSerial or 0) + 1
+        local reqId = state.requestSerial
+        waitForRebirthRequest(state, reqId, "ghép nguyên liệu")
+        local ok, err = pcall(HttpRequest, "RebornInfo", "RebornGoodsCompose", { missingMat.modelId }, function(res)
+            if Bot.rebirthState ~= state or not state.active or state.pendingReqId ~= reqId then return end
+            state.pendingReqId = nil
+            if res and res.Status == 0 then
+                Bot.log("Chuyển Sinh [%s]: đã ghép nguyên liệu ID %d", heroName, missingMat.modelId)
+                Bot.delay(0.2, function() runRebirthStep(state) end)
+            else
+                finishRebirthAuto(state, string.format("[%s] ghép nguyên liệu thất bại (Status=%s)", heroName, tostring(res and res.Status)))
+            end
+        end)
+        if not ok then finishRebirthAuto(state, "gửi yêu cầu ghép lỗi: " .. tostring(err)) end
+        return
+    end
+
+    -- 2. Quét ải Ác Mộng kiếm nguyên liệu gốc (tốn thể lực)
+    if missingMat and not missingMat.canCompose then
+        local player = Bot.playerInfo()
+        local perVitCost = tonumber(NightmareConfig and NightmareConfig.items and NightmareConfig.items[1] and NightmareConfig.items[1].perUseNum) or 12
+        local currentVit = tonumber(player and player.VIT) or 0
+        local maxVitFights = math.floor(currentVit / perVitCost)
+
+        if maxVitFights <= 0 then
+            finishRebirthAuto(state, string.format("[%s] hết thể lực để quét (cần %d, có %d)", heroName, perVitCost, currentVit))
+            return
+        end
+        if type(checkBagSpace) == "function" and checkBagSpace() == false then
+            finishRebirthAuto(state, "túi đồ đã đầy")
+            return
+        end
+
+        local battleInfo = cache:readBattleInfo()
+        local dropNodes = getRebornDropNodes(missingMat.modelId)
+        local validNodes = {}
+        for _, node in ipairs(dropNodes) do
+            if battleInfo and (tonumber(battleInfo.MaxNodeId) or 0) >= (tonumber(node.ID) or 0) then
+                validNodes[#validNodes + 1] = node
+            end
+        end
+
+        if #validNodes == 0 then
+            finishRebirthAuto(state, string.format("[%s] chưa mở khóa ải Ác Mộng rơi vật phẩm ID %s", heroName, tostring(missingMat.modelId)))
+            return
+        end
+
+        local function tryNode(idx)
+            if Bot.rebirthState ~= state or not state.active then return end
+            local nodeCfg = validNodes[idx]
+            if not nodeCfg then
+                finishRebirthAuto(state, string.format("[%s] đã hết lượt quét tất cả ải rơi vật phẩm ID %s", heroName, tostring(missingMat.modelId)))
+                return
+            end
+
+            local function onNodeListReady(nodeList)
+                local nodeInfo = nil
+                for _, v in pairs(nodeList or {}) do
+                    if tonumber(v.NodeModelId) == tonumber(nodeCfg.ID) then
+                        nodeInfo = v
+                        break
+                    end
+                end
+
+                local battleCfg = BattleNodeModel and BattleNodeModel.items and BattleNodeModel.items[nodeCfg.ID]
+                local maxFight = (battleCfg and tonumber(battleCfg.fightNumMax)) or 0
+                local usedFight = (nodeInfo and tonumber(nodeInfo.FightCount)) or 0
+                local remainTimes = maxFight - usedFight
+
+                if nodeInfo and (tonumber(nodeInfo.StarCount) or 0) >= 6 and remainTimes > 0 then
+                    local fightCount = math.min(missingMat.count, remainTimes, maxVitFights, tonumber(nodeCfg.conFightNumMax) or 10)
+                    fightCount = math.max(1, fightCount)
+
+                    state.requestSerial = (state.requestSerial or 0) + 1
+                    local reqId = state.requestSerial
+                    waitForRebirthRequest(state, reqId, "quét ải Ác Mộng")
+                    local sent, sendErr = pcall(HttpRequest, "Nightmare", "ConFight",
+                        { nodeCfg.chapterModelID, nodeCfg.ID, fightCount }, function(res)
+                            if Bot.rebirthState ~= state or not state.active or state.pendingReqId ~= reqId then return end
+                            state.pendingReqId = nil
+                            if res and res.Status == 0 then
+                                nodeInfo.FightCount = usedFight + fightCount
+                                if type(cache.udpateNodeFightCount) == "function" then
+                                    pcall(function() cache:udpateNodeFightCount(nodeInfo.NodeModelId, nodeInfo.FightCount) end)
+                                end
+                                state.sweepsDone = (state.sweepsDone or 0) + fightCount
+                                Bot.log("Chuyển Sinh [%s]: quét ải %d (%d lượt, tốn %d VIT) tìm đồ ID %d",
+                                    heroName, nodeCfg.ID, fightCount, fightCount * perVitCost, missingMat.modelId)
+                                Bot.delay(0.25, function() runRebirthStep(state) end)
+                            else
+                                finishRebirthAuto(state, string.format("[%s] quét ải Ác Mộng thất bại (Status=%s)", heroName, tostring(res and res.Status)))
+                            end
+                        end)
+                    if not sent then
+                        finishRebirthAuto(state, "gửi yêu cầu quét ải lỗi: " .. tostring(sendErr))
+                    end
+                else
+                    tryNode(idx + 1)
+                end
+            end
+
+            local ret, cachedNodes = cache:readBattleNodes(nodeCfg.chapterModelID)
+            if ret and cachedNodes then
+                onNodeListReady(cachedNodes)
+            else
+                state.requestSerial = (state.requestSerial or 0) + 1
+                local reqId = state.requestSerial
+                waitForRebirthRequest(state, reqId, "tải danh sách ải Ác Mộng")
+                local sent, sendErr = pcall(HttpRequest, "Nightmare", "GetNodeList", { nodeCfg.chapterModelID }, function(res)
+                    if Bot.rebirthState ~= state or not state.active or state.pendingReqId ~= reqId then return end
+                    state.pendingReqId = nil
+                    if res and res.Status == 0 and type(res.Value) == "table" then
+                        cache:writeBattleNodes(nodeCfg.chapterModelID, res.Value)
+                        onNodeListReady(res.Value)
+                    else
+                        tryNode(idx + 1)
+                    end
+                end)
+                if not sent then
+                    tryNode(idx + 1)
+                end
+            end
+        end
+
+        tryNode(1)
+        return
+    end
+
+    -- 3. Kích hoạt nhanh 4 ô khi đã đủ nguyên liệu (sau đó sẽ tự dừng ở vòng kế tiếp vì đã tới lúc tăng bậc)
+    if canOneKey then
+        state.requestSerial = (state.requestSerial or 0) + 1
+        local reqId = state.requestSerial
+        waitForRebirthRequest(state, reqId, "kích hoạt nguyên liệu")
+        local ok, err = pcall(HttpRequest, "RebornInfo", "ComposeAndActivateForOneKey", { targetHero.Id }, function(event)
+            if Bot.rebirthState ~= state or not state.active or state.pendingReqId ~= reqId then return end
+            state.pendingReqId = nil
+            if event and event.Status == 0 and type(event.Value) == "table" then
+                targetHero.RebornId = event.Value.RebornId or targetHero.RebornId
+                targetHero.RebornStepInfo = event.Value.RebornStepInfo or targetHero.RebornStepInfo
+                pcall(function() NetworkResData:modifyHeroItem(targetHero) end)
+                Bot.log("Chuyển Sinh [%s]: đã kích hoạt đủ 4 ô nguyên liệu!", heroName)
+                Bot.delay(0.2, function() runRebirthStep(state) end)
+            else
+                finishRebirthAuto(state, string.format("[%s] kích hoạt nguyên liệu thất bại (Status=%s)", heroName, tostring(event and event.Status)))
+            end
+        end)
+        if not ok then finishRebirthAuto(state, "gửi yêu cầu kích hoạt lỗi: " .. tostring(err)) end
+        return
+    end
+end
+
+function Bot.startAutoRebirthForHero(targetHeroId)
+    if Bot.rebirthBusy or Bot.rebirthState then
+        Bot.stopAutoRebirth("người dùng yêu cầu dừng")
+        return
+    end
+    if Bot.dailyBusy or Bot.rewardBusy or Bot.arenaBusy or Bot.xzyyAuto
+        or Bot.fragmentSweepBusy or Bot.normalSweepBusy or Bot.battleBusy
+        or Bot.exploreBusy or Bot.lightenStarBusy then
+        Bot.log("Đang có tác vụ khác, không thể bắt đầu Auto Chuyển Sinh")
+        return
+    end
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() or Bot.inGuide() then
+        Bot.log("Auto Chuyển Sinh: HttpRequest chưa sẵn sàng hoặc chưa đăng nhập")
+        return
+    end
+
+    local cfgOk, cfgErr = pcall(function()
+        require("Config.RebornLvModel")
+        require("Config.RebornSlotRelation")
+        require("Config.RebornGoodsModel")
+        require("Config.NightmareConfig")
+        require("Config.NightmareNodeModel")
+        require("Config.NightmareNodeDropModel")
+        require("Config.BattleNodeModel")
+        require("Config.HeroModel")
+    end)
+    if not cfgOk then
+        Bot.log("Auto Chuyển Sinh: tải cấu hình thất bại (%s)", tostring(cfgErr))
+        return
+    end
+
+    local cacheOk, cache = pcall(require, "Adventure.NightmareDataCache")
+    if not cacheOk or type(cache) ~= "table" then
+        Bot.log("Auto Chuyển Sinh: không tải được NightmareDataCache")
+        return
+    end
+
+    local initialName = ""
+    if targetHeroId then
+        local h = NetworkResData:getHero(targetHeroId)
+        if h then initialName = getHeroDisplayName(h) end
+    end
+
+    local state = {
+        active = true,
+        targetHeroId = targetHeroId, -- nil = chạy lần lượt cả đội, có ID = chỉ chạy nhân vật đó
+        currentHeroName = initialName,
+        sweepsDone = 0,
+        requestSerial = 0,
+    }
+    Bot.rebirthState = state
+    Bot.rebirthBusy = true
+    pcall(Bot.refreshPanelButtons)
+    pcall(updateRebirthButtonLabel)
+
+    if initialName ~= "" then
+        Bot.log("Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [%s] (sẽ dừng khi tới lúc tăng bậc)...", initialName)
+    else
+        Bot.log("Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho đội hình (sẽ dừng khi tới lúc tăng bậc)...")
+    end
+
+    local inited = cache:init()
+    if inited and cache:readChapterList() then
+        runRebirthStep(state)
+        return
+    end
+
+    state.requestSerial = 1
+    waitForRebirthRequest(state, 1, "tải dữ liệu Phó bản Ác Mộng")
+    local ok, err = pcall(HttpRequest, "Nightmare", "GetNightmareInfo", { 1, 1 }, function(result)
+        if Bot.rebirthState ~= state or not state.active or state.pendingReqId ~= 1 then return end
+        state.pendingReqId = nil
+        if result and result.Status == 0 and type(result.Value) == "table" then
+            cache:writeBattleInfo(result.Value.NightmareInfo)
+            cache:writeChapterList(result.Value.ChapterList)
+            runRebirthStep(state)
+        else
+            finishRebirthAuto(state, "lỗi tải dữ liệu Phó bản Ác Mộng (Status=" .. tostring(result and result.Status) .. ")")
+        end
+    end)
+    if not ok then
+        finishRebirthAuto(state, "gửi GetNightmareInfo lỗi: " .. tostring(err))
+    end
+end
+
+-- Bảng chọn nhân vật trong đội hình để Auto Chuyển Sinh
+function Bot.openRebirthHeroSelector()
+    if Bot.rebirthBusy or Bot.rebirthState then
+        Bot.stopAutoRebirth("người dùng yêu cầu dừng")
+        return
+    end
+
+    pcall(function() require("Config.HeroModel") end)
+    local heroes = getFormationHeroesForRebirth(nil)
+    if #heroes == 0 then
+        Bot.log("Auto Chuyển Sinh: không tìm thấy nhân vật nào trong đội hình")
+        return
+    end
+
+    Bot.ensureRoot()
+    if not Bot.root or tolua.isnull(Bot.root) then
+        Bot.startAutoRebirthForHero(nil)
+        return
+    end
+    if Bot.confirmDim and not tolua.isnull(Bot.confirmDim) then
+        pcall(function() Bot.confirmDim:removeFromParent() end)
+    end
+
+    local W = 540
+    local rowH = 54
+    local H = math.max(320, 175 + (#heroes + 1) * rowH)
+
+    local dim = cc.LayerColor:create(cc.c4b(0, 0, 0, 175))
+    dim:setAnchorPoint(0, 0)
+    dim:setPosition(0, 0)
+    pcall(function() dim:setContentSize(cc.Director:getInstance():getWinSize()) end)
+    dim:setTouchEnabled(true)
+    pcall(function() dim:registerScriptTouchHandler(function() return true end) end)
+    Bot.root:addChild(dim, 250)
+    Bot.confirmDim = dim
+
+    local function closeSelector()
+        if Bot.confirmDim and not tolua.isnull(Bot.confirmDim) then
+            pcall(function() Bot.confirmDim:removeFromParent() end)
+        end
+        Bot.confirmDim = nil
+    end
+
+    local bg = ccui.Layout:create()
+    bg:setAnchorPoint(0, 0)
+    bg:setContentSize(cc.size(W, H))
+    bg:setPosition((display.width - W) / 2, (display.height - H) / 2)
+    pcall(function()
+        bg:setBackGroundImage("c_43.png", ccui.TextureResType.localType)
+        bg:setBackGroundImageScale9Enabled(true)
+        if needScale9List and needScale9List["c_43.png"] then
+            bg:setBackGroundImageCapInsets(needScale9List["c_43.png"].capRect)
+        end
+    end)
+    dim:addChild(bg, 1)
+
+    local titleLabel = ui.newLabel({
+        text = "Chọn Nhân Vật Auto Chuyển Sinh",
+        font = _FONT_TITLE or _FONT_DEFAULT,
+        size = 26,
+        color = ColorList and ColorList.ccGold or cc.c3b(0, 0, 0),
+        needOutLine = true,
+        x = W / 2,
+        y = H - 38,
+    })
+    if titleLabel then bg:addChild(titleLabel, 2) end
+
+    local subLabel = ui.newLabel({
+        text = "Quét nguyên liệu tốn VIT & tự dừng khi đủ 4 ô tăng bậc",
+        font = "Arial",
+        size = 17,
+        color = cc.c3b(40, 40, 40),
+        x = W / 2,
+        y = H - 68,
+    })
+    if subLabel then bg:addChild(subLabel, 2) end
+
+    local startY = H - 112
+    -- Nút chạy cho từng nhân vật trong đội
+    for idx, hero in ipairs(heroes) do
+        local hName = getHeroDisplayName(hero)
+        local tierStr = formatRebornTierLabel(hero.RebornId)
+        local btnText = string.format("%d. %s (%s)", idx, hName, tierStr)
+        local heroIdCopy = hero.Id
+
+        local hBtn = ui.newButton({
+            normalImage = "c_7.png",
+            text = btnText,
+            fontSize = 20,
+            needOutLine = true,
+            position = cc.p(W / 2, startY - (idx - 1) * rowH),
+            scale = 0.78,
+            clickAction = function()
+                closeSelector()
+                Bot.startAutoRebirthForHero(heroIdCopy)
+            end,
+        })
+        if hBtn then
+            hBtn:setTitleColor(cc.c3b(255, 240, 170))
+            bg:addChild(hBtn, 2)
+        end
+    end
+
+    -- Nút chạy tất cả tướng trong đội
+    local allBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Chạy lần lượt cả đội hình",
+        fontSize = 20,
+        needOutLine = true,
+        position = cc.p(W / 2, startY - #heroes * rowH),
+        scale = 0.78,
+        clickAction = function()
+            closeSelector()
+            Bot.startAutoRebirthForHero(nil)
+        end,
+    })
+    if allBtn then
+        allBtn:setTitleColor(cc.c3b(120, 255, 120))
+        bg:addChild(allBtn, 2)
+    end
+
+    -- Nút đóng
+    local closeBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Đóng",
+        fontSize = 20,
+        needOutLine = true,
+        position = cc.p(W / 2, 42),
+        scale = 0.72,
+        clickAction = function()
+            closeSelector()
+        end,
+    })
+    if closeBtn then
+        closeBtn:setTitleColor(cc.c3b(255, 150, 150))
+        bg:addChild(closeBtn, 2)
+    end
+end
+
 -- ============================================================
 -- Danh sách 21 gói từ ShopVipGiftModel (VIP 0 -> VIP 20)
 Bot.VIP_GIFT_LIST = {
@@ -3304,7 +3968,8 @@ function Bot.testBuySelectedVipGift()
     end)
 end
 local XZYY_INFO_PARAM = { 1, 1, 1, 1 }
-
+-- ============================================================
+-- Auto Mộ Thần Binh (XZYY / 神兵地穴, module ePracticeBloodyDemonDomain)
 local function xzyyTargetStars()
     local t = tonumber(Bot.config and Bot.config.xzyyStars) or 3
     if t ~= 6 and t ~= 9 then t = 3 end
@@ -3505,33 +4170,7 @@ function Bot.updateXzyyUi()
         end
     end
 end
-function Bot.forceCallBddReset()
-    if type(HttpRequest) ~= "function" then
-        Bot.log("[FORCE-RESET] HttpRequest chưa sẵn sàng")
-        return
-    end
 
-    local player = Bot.playerInfo()
-    local beforeKc = tonumber(player and player.Diamond) or -1
-    Bot.log("[FORCE-RESET] Gọi thẳng HttpRequest('BddInfo', 'Reset', {}) | KC trước: %d", beforeKc)
-
-    pcall(HttpRequest, "BddInfo", "Reset", {}, function(res)
-        local status = res and res.Status
-        local afterPlayer = Bot.playerInfo()
-        local afterKc = tonumber(afterPlayer and afterPlayer.Diamond) or -1
-        local info = res and res.Value and res.Value.Info
-
-        Bot.log("[FORCE-RESET] Phản hồi -> Status=%s | ResetCount=%s | KC sau=%d | Value=%s",
-            tostring(status),
-            tostring(info and info.ResetCount),
-            afterKc,
-            encodeJson(res and res.Value) or tostring(res and res.Value))
-
-        if status == 0 and res.Value and res.Value.NodeInfo then
-            pcall(Bot.setXzyyStatus, res.Value.NodeInfo)
-        end
-    end)
-end
 function Bot.xzyyStep()
     if not Bot.xzyyAuto then return end
     if Bot.xzyyBusy then return end
@@ -4547,6 +5186,30 @@ local function getPanelPages()
                     Bot.refreshPanelButtons()
                 end,
             },
+           {
+           
+                bind = function(btn)
+                    Bot.rebirthBtn = btn
+                    if Bot.rebirthBusy and Bot.rebirthState then
+                        local name = Bot.rebirthState.currentHeroName
+                        btn:setTitleText((name and name ~= "") and ("Dừng CS (" .. name .. ")") or "Dừng Chuyển Sinh")
+                        btn:setTitleColor(cc.c3b(255, 145, 145))
+                    else
+                        btn:setTitleText("Auto Chuyển Sinh")
+                        btn:setTitleColor(cc.c3b(120, 255, 120))
+                    end
+                end,
+                onClick = function()
+                    if Bot.rebirthBusy then
+                        Bot.stopAutoRebirth("người dùng yêu cầu dừng")
+                        return
+                    end
+                    Bot.openRebirthHeroSelector()
+                end,
+          
+           
+         
+        },
         },
         {
             {

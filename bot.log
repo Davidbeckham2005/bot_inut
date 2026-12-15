@@ -4393,3 +4393,221 @@ stack traceback:
 [00:19:23] Mở bảng điều khiển
 [00:19:27] Mở bảng điều khiển
 [00:19:34] Mở bảng điều khiển
+[00:20:40] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 390 KC
+[00:20:41] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 260 KC
+[00:21:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[00:21:11] Auto đấu giá dừng: đã tắt theo yêu cầu
+[00:21:22] Mở bảng điều khiển
+[00:21:25] Auto đấu giá: BẬT
+[00:21:33] Debug HTTP: BẬT (chi tiết ghi vào bot.log)
+[00:21:42] [HTTP#1] -> Battle.GetBattleInfo [1,1]
+[00:21:42] [HTTP#1] <- Battle.GetBattleInfo Status=0 Value={"ChapterList":[{"IfDrawBoxB":false,"StarCount":5,"IfPass":true,"ChapterModelId":11,"IfDrawBoxA":true,"CanDrawRoadBoxB":0,"CanDrawRoadBoxA":2,"IfDrawBoxC":false,"CanDrawRoadBoxC":0},{"IfDrawBoxB":true,"StarCount":7,"IfPass":true,"ChapterMod...(16663)
+[00:21:42] [HTTP#2] -> Battle.GetNodeList [110]
+[00:21:42] [HTTP#3] -> Battle.GetNodeList [110]
+[00:21:42] [HTTP#3] <- Battle.GetNodeList Status=0 Value=[{"NodeModelId":11011,"StarCount":0,"FightTime":0,"FightCount":0,"Flag":1,"ResetFightCount":0,"ResetFightTime":0}]
+[00:21:42] [HTTP#2] <- Battle.GetNodeList Status=0 Value=[{"NodeModelId":11011,"StarCount":0,"FightTime":0,"FightCount":0,"Flag":1,"ResetFightCount":0,"ResetFightTime":0}]
+[00:21:46] [HTTP#4] -> Battle.GetNodeList [109]
+[00:21:47] [HTTP#4] <- Battle.GetNodeList Status=0 Value=[{"NodeModelId":10911,"StarCount":3,"FightTime":0,"FightCount":3,"Flag":2,"ResetFightCount":0,"ResetFightTime":0},{"NodeModelId":10912,"StarCount":3,"FightTime":0,"FightCount":3,"Flag":2,"ResetFightCount":0,"ResetFightTime":0},{"NodeModelId...(1131)
+[00:21:50] [HTTP#5] -> Enemy.GetEnemyList {}
+[00:21:50] [HTTP#5] <- Enemy.GetEnemyList Status=0 Value={}
+[00:22:01] [HTTP#6] -> RebornInfo.RebornMax ["10995421"]
+[00:22:01] [HTTP#6] <- RebornInfo.RebornMax Status=0 Value={"Reason":"no_reborn_goods","NeedLv":0,"RebornId":255022,"ConsumedHeroIds":{},"ActivatedSlots":0,"RebornStepInfo":[{"Status":0,"Num":1},{"Status":1,"Num":2},{"Status":0,"Num":3},{"Status":0,"Num":4}],"HeroId":"10995421","StepsDone":0}
+[00:22:54] [HTTP#7] -> Player.AvatarInfo {}
+[00:22:55] [HTTP#7] <- Player.AvatarInfo Status=0 Value={"STA":20,"HeroEXP":4676685,"PlayerName":"Davidbeckham","IfCharge":0,"IsNewPlayer":0,"SvipState":0,"VITMaxNum":200,"MarqueeInterval":60,"UpRedStep":0,"PVPInterLv":0,"IsDefaultName":0,"XYCurCount":648,"GuildId":"guild-default-s1","AppErrorLe...(1602)
+[00:23:00] Mở bảng điều khiển
+[00:23:01] Debug HTTP: TẮT (chi tiết ghi vào bot.log)
+[00:24:57] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[00:24:57] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:348: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[00:28:06] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[00:28:06] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:348: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[00:29:15] Quét quà miễn phí: bắt đầu (auto)
+[00:29:16] Quét quà miễn phí: hoàn tất
+[00:30:27] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[00:30:50] Mở bảng điều khiển
+[00:30:52] Auto Ngộ đạo: bắt đầu chạy đến khi hết sao...
+[00:30:52] Ngộ đạo lượt 1 (LightenStar): còn 56 sao
+[00:30:53] Ngộ đạo lượt 2 (LightenStar): còn 53 sao
+[00:30:53] Ngộ đạo lượt 3 (LightenStar): còn 50 sao
+[00:30:53] Ngộ đạo lượt 4 (LightenStar): còn 47 sao
+[00:30:54] Ngộ đạo lượt 5 (LightenStar): còn 44 sao
+[00:30:54] Ngộ đạo lượt 6 (LightenStar): còn 41 sao
+[00:30:54] Ngộ đạo lượt 7 (LightenStar): còn 38 sao
+[00:30:55] Ngộ đạo lượt 8 (LightenStar): còn 35 sao
+[00:30:55] Ngộ đạo lượt 9 (LightenStar): còn 32 sao
+[00:30:56] Ngộ đạo lượt 10 (LightenStar): còn 29 sao
+[00:30:56] Ngộ đạo lượt 11 (LightenStar): còn 26 sao
+[00:30:56] Ngộ đạo lượt 12 (LightenStar): còn 23 sao
+[00:30:57] Ngộ đạo lượt 13 (LightenStar): còn 20 sao
+[00:30:57] Ngộ đạo lượt 14 (LightenStar): còn 17 sao
+[00:30:58] Ngộ đạo lượt 15 (LightenStar): còn 14 sao
+[00:30:58] Mở bảng điều khiển
+[00:30:58] Ngộ đạo lượt 16 (LightenStar): còn 11 sao
+[00:30:59] Ngộ đạo lượt 17 (LightenStar): còn 8 sao
+[00:30:59] Ngộ đạo lượt 18 (LightenStar): còn 5 sao
+[00:30:59] Ngộ đạo lượt 19 (LightenStar): còn 2 sao
+[00:31:00] Auto Ngộ đạo: dừng - không đủ sao cho lượt kế (còn 2, cần 3) (đã chạy 19 lượt)
+[00:39:15] Quét quà miễn phí: bắt đầu (auto)
+[00:39:17] Quét quà miễn phí: hoàn tất
+[00:49:15] Quét quà miễn phí: bắt đầu (auto)
+[00:49:16] Quét quà miễn phí: hoàn tất
+[00:59:15] Quét quà miễn phí: bắt đầu (auto)
+[00:59:15] Quà online: nhận thành công
+[00:59:16] Quét quà miễn phí: hoàn tất
+[01:07:52] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[01:08:06] Mở bảng điều khiển
+[01:08:15] Auto Chuyển Sinh: bắt đầu quét nguyên liệu (tốn thể lực) & nâng cấp đội hình...
+[01:08:15] Chuyển Sinh: quét ải 1214 (1 lượt, tốn 10 VIT) tìm đồ ID 27010103
+[01:08:16] Chuyển Sinh: đã ghép nguyên liệu ID 27010301
+[01:08:16] Chuyển Sinh: quét ải 1214 (1 lượt, tốn 10 VIT) tìm đồ ID 27010103
+[01:08:16] Chuyển Sinh: quét ải 1314 (1 lượt, tốn 10 VIT) tìm đồ ID 27010104
+[01:08:17] Chuyển Sinh: đã ghép nguyên liệu ID 27010302
+[01:08:17] Chuyển Sinh: quét ải 1216 (1 lượt, tốn 10 VIT) tìm đồ ID 27010101
+[01:08:17] Chuyển Sinh: đã ghép nguyên liệu ID 27010601
+[01:08:18] Chuyển Sinh: quét ải 1314 (4 lượt, tốn 40 VIT) tìm đồ ID 27010104
+[01:08:18] Chuyển Sinh: quét ải 1216 (2 lượt, tốn 20 VIT) tìm đồ ID 27010101
+[01:08:18] Chuyển Sinh: đã ghép nguyên liệu ID 27010304
+[01:08:19] Chuyển Sinh: đã ghép nguyên liệu ID 27010304
+[01:08:19] Chuyển Sinh: quét ải 1214 (5 lượt, tốn 50 VIT) tìm đồ ID 27010103
+[01:08:19] Chuyển Sinh: quét ải 1312 (5 lượt, tốn 50 VIT) tìm đồ ID 27010103
+[01:08:20] Chuyển Sinh: quét ải 1314 (1 lượt, tốn 10 VIT) tìm đồ ID 27010104
+[01:08:20] Chuyển Sinh: quét ải 1413 (8 lượt, tốn 80 VIT) tìm đồ ID 27010104
+[01:08:20] Chuyển Sinh: quét ải 1419 (1 lượt, tốn 10 VIT) tìm đồ ID 27010104
+[01:08:21] Chuyển Sinh: đã ghép nguyên liệu ID 27010603
+[01:08:21] Chuyển Sinh: đã ghép nguyên liệu ID 27010603
+[01:08:21] Chuyển Sinh: quét ải 1419 (3 lượt, tốn 30 VIT) tìm đồ ID 27010104
+[01:08:22] Chuyển Sinh: quét ải 1519 (7 lượt, tốn 70 VIT) tìm đồ ID 27010104
+[01:08:22] Chuyển Sinh: quét ải 1216 (5 lượt, tốn 50 VIT) tìm đồ ID 27010101
+[01:08:22] Chuyển Sinh: đã ghép nguyên liệu ID 27010304
+[01:08:23] Chuyển Sinh: đã ghép nguyên liệu ID 27010304
+[01:08:23] Chuyển Sinh: đã ghép nguyên liệu ID 27010304
+[01:08:23] Chuyển Sinh: đã ghép nguyên liệu ID 27010304
+[01:08:23] Chuyển Sinh: đã ghép nguyên liệu ID 27010304
+[01:08:24] Chuyển Sinh: quét ải 1312 (4 lượt, tốn 40 VIT) tìm đồ ID 27010103
+[01:08:24] Chuyển Sinh: quét ải 1418 (6 lượt, tốn 60 VIT) tìm đồ ID 27010103
+[01:08:24] Chuyển Sinh: đã ghép nguyên liệu ID 27011003
+[01:08:25] Chuyển Sinh: quét ải 1519 (2 lượt, tốn 20 VIT) tìm đồ ID 27010104
+[01:08:25] Chuyển Sinh: quét ải 1216 (1 lượt, tốn 10 VIT) tìm đồ ID 27010101
+[01:08:26] Chuyển Sinh: đã ghép nguyên liệu ID 27010304
+[01:08:26] Chuyển Sinh: quét ải 1416 (2 lượt, tốn 20 VIT) tìm đồ ID 27010101
+[01:08:26] Auto Chuyển Sinh: dừng - quét ải Ác Mộng thất bại (Status=-1) (đã quét 60 lượt, chuyển sinh +0 bậc)
+[01:09:15] Quét quà miễn phí: bắt đầu (auto)
+[01:09:16] Quét quà miễn phí: hoàn tất
+[01:09:26] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[01:11:47] Mở bảng điều khiển
+[01:11:51] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: BẬT
+[01:18:01] Mở bảng điều khiển
+[01:18:04] Auto Chuyển Sinh: bắt đầu quét nguyên liệu (tốn thể lực) & nâng cấp đội hình...
+[01:18:04] Chuyển Sinh: quét ải 2513 (1 lượt, tốn 10 VIT) tìm đồ ID 27010103
+[01:18:05] Chuyển Sinh: đã ghép nguyên liệu ID 27010301
+[01:18:05] Chuyển Sinh: quét ải 1619 (5 lượt, tốn 50 VIT) tìm đồ ID 27010104
+[01:18:05] Chuyển Sinh: quét ải 1416 (5 lượt, tốn 50 VIT) tìm đồ ID 27010101
+[01:18:06] Chuyển Sinh: đã ghép nguyên liệu ID 27010604
+[01:18:06] Chuyển Sinh: kích hoạt đủ ô nguyên liệu cho tướng
+[01:18:06] Chuyển Sinh: đột phá thành công (+1 bậc)!
+[01:18:07] Chuyển Sinh: quét ải 1416 (2 lượt, tốn 20 VIT) tìm đồ ID 27010101
+[01:18:07] Chuyển Sinh: quét ải 2513 (1 lượt, tốn 10 VIT) tìm đồ ID 27010103
+[01:18:07] Chuyển Sinh: đã ghép nguyên liệu ID 27010301
+[01:18:08] Chuyển Sinh: quét ải 2513 (1 lượt, tốn 10 VIT) tìm đồ ID 27010103
+[01:18:08] Chuyển Sinh: quét ải 1619 (1 lượt, tốn 10 VIT) tìm đồ ID 27010104
+[01:18:08] Chuyển Sinh: đã ghép nguyên liệu ID 27010302
+[01:18:09] Chuyển Sinh: quét ải 1513 (5 lượt, tốn 50 VIT) tìm đồ ID 27010101
+[01:18:09] Mở bảng điều khiển
+[01:18:09] Chuyển Sinh: đã ghép nguyên liệu ID 27010601
+[01:18:10] Chuyển Sinh: quét ải 2513 (1 lượt, tốn 10 VIT) tìm đồ ID 27010103
+[01:18:10] Chuyển Sinh: quét ải 1619 (1 lượt, tốn 10 VIT) tìm đồ ID 27010104
+[01:18:11] Chuyển Sinh: đã ghép nguyên liệu ID 27010302
+[01:18:11] Chuyển Sinh: quét ải 1212 (5 lượt, tốn 50 VIT) tìm đồ ID 27010102
+[01:18:11] Chuyển Sinh: quét ải 2513 (5 lượt, tốn 50 VIT) tìm đồ ID 27010103
+[01:18:12] Chuyển Sinh: đã ghép nguyên liệu ID 27010602
+[01:18:12] Chuyển Sinh: quét ải 1619 (2 lượt, tốn 20 VIT) tìm đồ ID 27010104
+[01:18:12] Auto Chuyển Sinh: dừng - quét ải Ác Mộng thất bại (Status=-1) (đã quét 35 lượt, chuyển sinh +1 bậc)
+[01:19:15] Quét quà miễn phí: bắt đầu (auto)
+[01:19:16] Quét quà miễn phí: hoàn tất
+[01:19:17] Mở bảng điều khiển
+[01:19:22] Auto Ngộ đạo: bắt đầu chạy đến khi hết sao...
+[01:19:22] Ngộ đạo lượt 1 (LightenStar): còn 74 sao
+[01:19:23] Ngộ đạo lượt 2 (LightenStar): còn 71 sao
+[01:19:23] Ngộ đạo lượt 3 (LightenStar): còn 68 sao
+[01:19:24] Ngộ đạo lượt 4 (LightenStar): còn 65 sao
+[01:19:24] Ngộ đạo lượt 5 (LightenStar): còn 62 sao
+[01:19:24] Ngộ đạo lượt 6 (LightenStar): còn 59 sao
+[01:19:25] Ngộ đạo lượt 7 (LightenStar): còn 56 sao
+[01:19:25] Ngộ đạo lượt 8 (LightenStar): còn 53 sao
+[01:19:25] Ngộ đạo lượt 9 (LightenStar): còn 50 sao
+[01:19:26] Ngộ đạo lượt 10 (LightenStar): còn 47 sao
+[01:19:26] Ngộ đạo lượt 11 (LightenStar): còn 44 sao
+[01:19:27] Ngộ đạo lượt 12 (LightenStar): còn 41 sao
+[01:19:27] Ngộ đạo lượt 13 (LightenStar): còn 38 sao
+[01:19:27] Ngộ đạo lượt 14 (LightenStar): còn 35 sao
+[01:19:28] Ngộ đạo lượt 15 (LightenStar): còn 32 sao
+[01:19:28] Ngộ đạo lượt 16 (LightenStar): còn 29 sao
+[01:19:28] Ngộ đạo lượt 17 (LightenStar): còn 26 sao
+[01:19:29] Ngộ đạo lượt 18 (LightenStar): còn 23 sao
+[01:19:29] Ngộ đạo lượt 19 (LightenStar): còn 20 sao
+[01:19:29] Ngộ đạo lượt 20 (LightenStar): còn 17 sao
+[01:19:30] Ngộ đạo lượt 21 (LightenStar): còn 14 sao
+[01:19:30] Ngộ đạo lượt 22 (LightenStar): còn 11 sao
+[01:19:31] Ngộ đạo lượt 23 (LightenStar): còn 8 sao
+[01:19:31] Ngộ đạo lượt 24 (LightenStar): còn 5 sao
+[01:19:31] Ngộ đạo lượt 25 (LightenStar): còn 2 sao
+[01:19:32] Auto Ngộ đạo: dừng - không đủ sao cho lượt kế (còn 2, cần 3) (đã chạy 25 lượt)
+[01:20:40] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 360 KC
+[01:20:41] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 240 KC
+[01:21:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[01:22:09] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[01:24:50] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[01:25:17] Mở bảng điều khiển
+[01:25:53] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[01:25:59] Mở bảng điều khiển
+[01:26:12] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Inu Kimi] (sẽ dừng khi tới lúc tăng bậc)...
+[01:26:12] Auto Chuyển Sinh: dừng - [Inu Kimi] đã kích hoạt đủ 4 ô cho [Inu Kimi] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[01:26:51] Mở bảng điều khiển
+[01:26:54] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Naraku] (sẽ dừng khi tới lúc tăng bậc)...
+[01:26:55] Chuyển Sinh [Naraku]: quét ải 1212 (2 lượt, tốn 20 VIT) tìm đồ ID 27010102
+[01:26:55] Chuyển Sinh [Naraku]: quét ải 2616 (1 lượt, tốn 10 VIT) tìm đồ ID 27010103
+[01:26:56] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010302
+[01:26:56] Chuyển Sinh [Naraku]: quét ải 1619 (1 lượt, tốn 10 VIT) tìm đồ ID 27010104
+[01:26:57] Chuyển Sinh [Naraku]: quét ải 1719 (1 lượt, tốn 10 VIT) tìm đồ ID 27010104
+[01:26:57] Chuyển Sinh [Naraku]: quét ải 1513 (1 lượt, tốn 10 VIT) tìm đồ ID 27010101
+[01:26:58] Chuyển Sinh [Naraku]: quét ải 1212 (1 lượt, tốn 10 VIT) tìm đồ ID 27010102
+[01:26:58] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010304
+[01:26:58] Chuyển Sinh [Naraku]: quét ải 2616 (4 lượt, tốn 40 VIT) tìm đồ ID 27010103
+[01:26:59] Chuyển Sinh [Naraku]: quét ải 1719 (5 lượt, tốn 50 VIT) tìm đồ ID 27010104
+[01:26:59] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010603
+[01:26:59] Chuyển Sinh [Naraku]: đã kích hoạt đủ 4 ô nguyên liệu!
+[01:27:00] Auto Chuyển Sinh: dừng - [Naraku] đã kích hoạt đủ 4 ô cho [Naraku] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 16 lượt)
+[01:27:20] Mở bảng điều khiển
+[01:27:28] Mở bảng điều khiển
+[01:27:41] Mở bảng điều khiển
+[01:28:26] Mở bảng điều khiển
+[01:28:30] Debug HTTP: BẬT (chi tiết ghi vào bot.log)
+[01:28:32] [HTTP#1] -> Enemy.GetEnemyList {}
+[01:28:32] [HTTP#1] <- Enemy.GetEnemyList Status=0 Value={}
+[01:28:36] [HTTP#2] -> Enemy.GetEnemyList {}
+[01:28:36] [HTTP#2] <- Enemy.GetEnemyList Status=0 Value={}
+[01:28:36] [HTTP#3] -> Gddh.SignupInfo {}
+[01:28:36] [HTTP#3] <- Gddh.SignupInfo Status=0 Value={"EndRewardDate":1797532117,"SeasonId":1,"IsFirst":0,"State":1,"IsSignUp":1,"IsJoin":1,"EndDate":1797445717,"EndTime":1797964117,"Rank":1,"Signup":1,"BeginDate":1797355717,"StartTime":1797359317,"InitBeginDate":1797352117}
+[01:28:37] [HTTP#4] -> TreasureLootProtect.GetTreasureLootProtectInfo {}
+[01:28:37] [HTTP#4] <- TreasureLootProtect.GetTreasureLootProtectInfo Status=0 Value={"EndTime":0}
+[01:28:42] [HTTP#5] -> TreasureLoot.TreasureLootForOneKey [14020501]
+[01:28:42] [HTTP#5] <- TreasureLoot.TreasureLootForOneKey Status=0 Value={"LastTreasureModelId":15040103,"BaseGameResource":[{"PlayerAttr":[{"Num":20000,"ResourceTypeSub":1112},{"Num":1200,"ResourceTypeSub":1101}]}],"TotalLootCount":6,"LootInfo":{"4":15040102,"6":15040103,"2":15040101},"ChoiceGameResource":[{"Nu...(444)

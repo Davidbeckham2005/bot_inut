@@ -1,1 +1,1 @@
-{"battleSpeed":3,"uiIconScale":0.85,"gfxCustom":false,"pushEnabled":true,"battleAuto":true,"showDamageNum":true,"effectVolume":80,"screenScale":"90","musicVolume":60,"musicEnabled":false,"dayNightMode":"auto","effectEnabled":false,"displayRes":"0.75","vfxMode":"off"}
+{"battleAuto":true,"showDamageNum":true,"screenScale":"90","musicEnabled":false,"uiIconScale":0.85,"displayRes":"0.75","dayNightMode":"auto","musicVolume":60,"effectVolume":80,"gfxCustom":false,"pushEnabled":true,"vfxMode":"off","battleSpeed":3,"effectEnabled":false}
