@@ -222,32 +222,101 @@ local function patchWinPayload(modName, metName, payload)
     return modified
 end
 
+-- ============================================================
+-- DEBUG: ghi log request/response + lỗi Lua vào bot.log
+-- ============================================================
+Bot.debugHttp = false
+Bot.httpCount = 0
+Bot.httpHistory = {}
+Bot.lastErrors = {}
+
+local function shortJson(v, limit)
+    limit = limit or 240
+    local s
+    if type(v) == "table" then
+        s = encodeJson(v) or tostring(v)
+    else
+        s = tostring(v)
+    end
+    s = tostring(s)
+    if #s > limit then s = s:sub(1, limit) .. "...(" .. #s .. ")" end
+    return s
+end
+
+local function packArgs(...)
+    return { n = select("#", ...), ... }
+end
+
+-- Tách (module, method, payload, vị trí callback) từ lời gọi HttpRequest
+local function parseRequest(...)
+    local a1, a2, a3, a4 = ...
+    if type(a1) == "table" and a1 ~= _G then
+        return tostring(a2), tostring(a3), a4, 5
+    end
+    return tostring(a1), tostring(a2), a3, 4
+end
+
 function Bot.hookHttpRequest()
     if Bot._httpHooked then return end
 
     local function wrapSender(origFn, tag)
         return function(...)
-            -- Khi ForceWin tắt: chuyển nguyên vẹn mọi tham số (kể cả callback) cho game,
-            -- tuyệt đối không bọc/cắt callback để không làm hỏng Kho, Trang bị, v.v.
-            if Bot.globalForceWin then
-                pcall(function(...)
-                    local a1, a2, a3 = ...
-                    local offset = (type(a1) == "table" and a1 ~= _G) and 1 or 0
-                    local modStr, metStr, payload
-                    if offset == 1 then
-                        modStr, metStr, payload = tostring(a2), tostring(select(3, ...)), select(4, ...)
-                    else
-                        modStr, metStr, payload = tostring(a1), tostring(a2), a3
-                    end
+            local dbg = Bot.debugHttp
+            local force = Bot.globalForceWin
+            -- Cả hai tắt: chuyển nguyên vẹn mọi tham số cho game (không đụng vào callback)
+            if not (dbg or force) then return origFn(...) end
+
+            local ok, modStr, metStr, payload, cbIndex = pcall(parseRequest, ...)
+            if not ok then return origFn(...) end
+
+            if force then
+                pcall(function()
                     local isFightPacket = FIGHT_END_METHODS[metStr]
                         or metStr:find("Fight")
                         or metStr:find("Battle")
                     if isFightPacket and type(payload) == "table" then
                         patchWinPayload(modStr, metStr, payload)
                     end
-                end, ...)
+                end)
             end
-            return origFn(...)
+
+            if not dbg then return origFn(...) end
+
+            -- ===== chế độ debug =====
+            Bot.httpCount = Bot.httpCount + 1
+            local id = Bot.httpCount
+            pcall(function()
+                table.insert(Bot.httpHistory, string.format("#%d %s.%s", id, modStr, metStr))
+                if #Bot.httpHistory > 20 then table.remove(Bot.httpHistory, 1) end
+                Bot.log("[HTTP#%d] -> %s.%s %s", id, modStr, metStr, shortJson(payload))
+            end)
+
+            local n = select("#", ...)
+            local args = { ... }
+            local cb = args[cbIndex]
+            if cbIndex <= n and type(cb) == "function" then
+                args[cbIndex] = function(...)
+                    local packed = packArgs(...)
+                    pcall(function()
+                        local res = packed[1]
+                        local isTbl = type(res) == "table"
+                        Bot.log("[HTTP#%d] <- %s.%s Status=%s Value=%s", id, modStr, metStr,
+                            tostring(isTbl and res.Status or res),
+                            shortJson(isTbl and res.Value or nil))
+                    end)
+                    local rets = packArgs(xpcall(function()
+                        return cb(unpack(packed, 1, packed.n))
+                    end, function(err)
+                        local tb = tostring(err)
+                        if debug and debug.traceback then tb = debug.traceback(tb, 2) end
+                        pcall(Bot.log, "[HTTP#%d] LỖI trong callback %s.%s: %s", id, modStr, metStr, tb:sub(1, 700))
+                        return err
+                    end))
+                    if not rets[1] then error(rets[2], 0) end
+                    return unpack(rets, 2, rets.n)
+                end
+            end
+            return origFn(unpack(args, 1, n))
         end
     end
 
@@ -255,6 +324,129 @@ function Bot.hookHttpRequest()
         _G.HttpRequest = wrapSender(_G.HttpRequest, "G")
         Bot._httpHooked = true
         Bot._globalForceWinHooked = true
+    end
+end
+
+-- Bắt mọi lỗi Lua (nếu game dùng __G__TRACKBACK__) và ghi vào bot.log
+function Bot.hookTraceback()
+    if Bot._tbHooked or type(_G.__G__TRACKBACK__) ~= "function" then return end
+    local orig = _G.__G__TRACKBACK__
+    _G.__G__TRACKBACK__ = function(msg, ...)
+        pcall(function()
+            local line = tostring(msg)
+            table.insert(Bot.lastErrors, os.date("[%H:%M:%S] ") .. line:sub(1, 300))
+            if #Bot.lastErrors > 10 then table.remove(Bot.lastErrors, 1) end
+            Bot.log("[LUA-ERR] %s", line:sub(1, 500))
+            if debug and debug.traceback then
+                Bot.log("[TRACE] %s", debug.traceback("", 2):sub(1, 700))
+            end
+        end)
+        return orig(msg, ...)
+    end
+    Bot._tbHooked = true
+end
+
+function Bot.toggleDebugHttp()
+    Bot.debugHttp = not Bot.debugHttp
+    Bot.log("Debug HTTP: %s (chi tiết ghi vào bot.log)", Bot.debugHttp and "BẬT" or "TẮT")
+    pcall(Bot.refreshPanelButtons)
+end
+
+-- ============================================================
+-- API SPY: Dò API khi thao tác trong game
+-- ============================================================
+-- ============================================================
+-- API SPY: Dò API khi click và ghi chi tiết vào bot.log
+-- ============================================================
+Bot.apiSpy = false
+Bot.spyLastTouchTime = 0
+Bot.spyLastTouchPos = nil
+
+local function spySerialize(v)
+    if type(v) == "table" then
+        return encodeJson(v) or tostring(v)
+    end
+    return tostring(v)
+end
+
+function Bot.recordSpyApi(modStr, metStr, payload, res)
+    if not Bot.apiSpy then return end
+    local dt = os.clock() - (Bot.spyLastTouchTime or 0)
+    local posStr = Bot.spyLastTouchPos
+        and string.format("(%d,%d)", Bot.spyLastTouchPos.x, Bot.spyLastTouchPos.y)
+        or "(-,-)"
+    local tag = dt <= 2.5
+        and string.format("CLICK+%.2fs %s", dt, posStr)
+        or "AUTO/BG"
+
+    if res == nil then
+        Bot.log("[SPY-REQ] [%s] %s.%s | Payload = %s",
+            tag, modStr, metStr, spySerialize(payload))
+    else
+        local isTbl = type(res) == "table"
+        local st = tostring(isTbl and res.Status or res)
+        local val = isTbl and spySerialize(res.Value) or "nil"
+        Bot.log("[SPY-RES] [%s] %s.%s | Status = %s | Value = %s",
+            tag, modStr, metStr, st, val)
+    end
+end
+
+function Bot.installSpyTouch()
+    if Bot._spyTouchHooked then return end
+    pcall(function()
+        local listener = cc.EventListenerTouchOneByOne:create()
+        listener:setSwallowTouches(false)
+        listener:registerScriptHandler(function(touch)
+            if Bot.apiSpy then
+                local loc = touch:getLocation()
+                Bot.spyLastTouchTime = os.clock()
+                Bot.spyLastTouchPos = { x = math.floor(loc.x), y = math.floor(loc.y) }
+            end
+            return false
+        end, cc.Handler.EVENT_TOUCH_BEGAN)
+        cc.Director:getInstance():getEventDispatcher():addEventListenerWithFixedPriority(listener, -9999)
+        Bot._spyTouchHooked = true
+    end)
+end
+
+function Bot.toggleApiSpy()
+    Bot.apiSpy = not Bot.apiSpy
+    if Bot.apiSpy then
+        Bot.installSpyTouch()
+        Bot.log("=== BẮT ĐẦU DÒ API VÀO bot.log ===")
+    else
+        Bot.log("=== DỪNG DÒ API ===")
+    end
+    pcall(Bot.refreshPanelButtons)
+end
+
+function Bot.dumpDebug()
+    Bot.log("=== DEBUG v%s ===", Bot.VERSION)
+    Bot.log("HttpRequest=%s hooked=%s traceHook=%s forceWin=%s debugHttp=%s reqCount=%d",
+        type(_G.HttpRequest), tostring(Bot._httpHooked), tostring(Bot._tbHooked),
+        tostring(Bot.globalForceWin), tostring(Bot.debugHttp), Bot.httpCount)
+    local pi = Bot.playerInfo()
+    Bot.log("PlayerId=%s guide=%s", tostring(pi and pi.PlayerId), tostring(Bot.inGuide()))
+    local names = {}
+    for _, k in ipairs({ "NetworkResData", "GuideMng", "LocalData", "BattleData", "game", "display", "ui", "cjson", "json" }) do
+        names[#names + 1] = k .. "=" .. type(_G[k])
+    end
+    Bot.log("Globals: %s", table.concat(names, " "))
+    pcall(function()
+        local scene = cc.Director:getInstance():getRunningScene()
+        Bot.log("Scene: %s (%s)", tostring(scene and (scene.__cname or scene.name)), tostring(scene))
+    end)
+    pcall(function()
+        Bot.log("Config: autoDaily=%s autoRewards=%s autoArena=%s autoAuction=%s speed=%s",
+            tostring(Bot.config.autoDaily), tostring(Bot.config.autoRewards),
+            tostring(Bot.config.autoArena), tostring(Bot.config.autoAuction),
+            tostring(Bot.config.battleSpeed))
+    end)
+    Bot.log("Request gần nhất: %s", #Bot.httpHistory > 0 and table.concat(Bot.httpHistory, ", ", math.max(1, #Bot.httpHistory - 7)) or "(chưa ghi - hãy bật Debug HTTP)")
+    if #Bot.lastErrors > 0 then
+        Bot.log("Lỗi Lua gần nhất: %s", Bot.lastErrors[#Bot.lastErrors])
+    else
+        Bot.log("Chưa bắt được lỗi Lua nào")
     end
 end
 
@@ -3562,10 +3754,18 @@ function Bot.refreshPanelButtons()
         Bot.globalWinBtn:setTitleText(enabled and "Ép Thắng: BẬT" or "Ép Thắng: TẮT")
         Bot.globalWinBtn:setTitleColor(enabled and cc.c3b(120, 255, 120) or cc.c3b(255, 150, 150))
     end
+    if Bot.apiSpyBtn and not tolua.isnull(Bot.apiSpyBtn) then
+    Bot.apiSpyBtn:setTitleText(Bot.apiSpy and "Dò API: BẬT" or "Dò API: TẮT")
+    Bot.apiSpyBtn:setTitleColor(Bot.apiSpy and cc.c3b(120, 255, 120) or cc.c3b(255, 150, 150))
+    end
     end
     
     
 
+    if Bot.debugBtn and not tolua.isnull(Bot.debugBtn) then
+        Bot.debugBtn:setTitleText(Bot.debugHttp and "Debug HTTP: BẬT" or "Debug HTTP: TẮT")
+        Bot.debugBtn:setTitleColor(Bot.debugHttp and cc.c3b(120, 255, 120) or cc.c3b(255, 150, 150))
+    end
     if Bot.exploreBtn and not tolua.isnull(Bot.exploreBtn) then
     local running = Bot.exploreBusy == true
     Bot.exploreBtn:setTitleText(running and "Dừng tầm ngọc" or "Tầm ngọc nhanh")
@@ -4132,9 +4332,11 @@ end)
         function() Bot.startQuickExplore() end
     )
 end)
+    -- Bot.debugBtn = addButtonAt("", function() Bot.toggleDebugHttp() end, 124, PANEL_W * 0.27, 0.8)
+    -- addButtonAt("Dump debug", function() Bot.dumpDebug() end, 124, PANEL_W * 0.73, 0.8)
     -- Log area on its own dark backdrop so the light text stays readable even
     -- when the panel background (c_43.png) is light/white.
-    local logBoxX, logBoxY = 14, 14
+    local logBoxX, logBoxY = 14, 6
     local logBoxW, logBoxH = PANEL_W - 28, 88
     local logBox = ccui.Layout:create()
     logBox:setAnchorPoint(0, 0)
@@ -4177,6 +4379,7 @@ end
 function Bot.onTick()
     pcall(Bot.ensureRoot)
     pcall(Bot.hookHttpRequest)
+    pcall(Bot.hookTraceback)
     pcall(Bot.installGlobalForceWinHook)
     local now = Bot.now()
     if Bot.config.autoRewards and not Bot.dailyBusy and not Bot.rewardBusy
@@ -4214,6 +4417,7 @@ function Bot.start()
     Bot._started = true
     Bot.loadConfig()
     pcall(Bot.hookHttpRequest)
+    pcall(Bot.hookTraceback)
     pcall(Bot.installGlobalForceWinHook)
     if Bot.config.autoAuction then
         Bot.config.autoAuction = false

@@ -1888,3 +1888,2298 @@
 [19:19:10] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: BẬT
 [19:20:12] Mở bảng điều khiển
 [19:20:16] Mở bảng điều khiển
+[19:28:32] Mở bảng điều khiển
+[19:28:33] Auto đấu giá: BẬT
+[19:28:39] Auto đấu giá dừng: đã tắt theo yêu cầu
+[19:33:13] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[19:34:15] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[19:36:45] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[19:39:07] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[19:39:22] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:4234: module 'Equipment.EquipmentCommon' not found:
+	no field package.preload['Equipment.EquipmentCommon']
+	no file 'C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/src_override/Equipment\EquipmentCommon.lua'
+	no file 'C:/Users/dinhh/AppData/Local/InuYasha/src_override/Equipment\EquipmentCommon.lua'
+	no file 'C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/Equipment\EquipmentCommon.lua'
+	no file 'src_override/Equipmen
+[19:39:22] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'prevReq'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:4234: in function 'orgRequire'
+	(...tail calls...)
+	src/Bag/BagScene.lua:10: in main chunk
+	[C]: in upvalue 'prevReq'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:4234: in function 'orgRequire'
+	(...tail calls...)
+	src/Home/HomeScene.lua:2056: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[19:41:42] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[19:42:51] Mở bảng điều khiển
+[19:45:52] Mở bảng điều khiển
+[20:09:07] Mở bảng điều khiển
+[20:09:10] Auto đấu giá: BẬT
+[20:09:13] Auto đấu giá dừng: đã tắt theo yêu cầu
+[20:13:46] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[20:13:56] Mở bảng điều khiển
+[20:15:10] Mở bảng điều khiển
+[20:16:47] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[20:17:02] Mở bảng điều khiển
+[20:19:20] Auto đấu giá: BẬT
+[20:19:22] Mức bid đấu giá: X2
+[20:19:29] Tự chốt cuối phiên: trong 20 giây cuối
+[20:20:40] Đã ra giá Thuốc Thể Lực (tranh đấu X2): 0 Xu + 390 KC
+[20:20:41] Đã ra giá Thuốc Hoạt Lực (tranh đấu X2): 0 Xu + 260 KC
+[20:21:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[20:21:16] Auto đấu giá dừng: đã tắt theo yêu cầu
+[20:21:50] Mở bảng điều khiển
+[20:21:52] Tầm ngọc nhanh: bắt đầu kiểm tra thông tin...
+[20:21:54] Tầm ngọc nhanh: đã chạy 5 lượt...
+[20:21:56] Tầm ngọc nhanh: đã chạy 10 lượt...
+[20:21:58] Tầm ngọc nhanh: đã chạy 15 lượt...
+[20:22:00] Tầm ngọc nhanh: đã chạy 20 lượt...
+[20:22:00] Tầm ngọc nhanh: dừng - hết lượt hoặc hết Hoạt Lực (Status=-1) (đã tầm ngọc 21 lượt)
+[20:30:44] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[20:35:36] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[20:36:59] Mở bảng điều khiển
+[20:39:48] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[20:39:48] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:39:51] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[20:39:51] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[20:39:53] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[20:39:53] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[20:39:54] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[20:39:54] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[20:39:55] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[20:39:55] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[20:39:55] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[20:39:55] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[20:39:57] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[20:39:57] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[20:41:06] Mở bảng điều khiển
+[20:41:08] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 266)
+[20:41:11] Quét mảnh: dừng - không có ải rơi mảnh đủ điều kiện (đã quét 0 lượt)
+[20:41:11] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:11] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:15] Mở bảng điều khiển
+[20:41:18] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 266)
+[20:41:18] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:18] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:41:20] Quét mảnh: dừng - không có ải rơi mảnh đủ điều kiện (đã quét 0 lượt)
+[20:41:21] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:21] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:24] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:24] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:27] Mở bảng điều khiển
+[20:41:29] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 266)
+[20:41:29] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:29] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:41:31] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:31] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:760: in function 'Common.SliderTableView.setSelectItemIndex'
+	src/Adventure/BattleLayer.
+[20:41:31] Quét mảnh: dừng - không có ải rơi mảnh đủ điều kiện (đã quét 0 lượt)
+[20:41:32] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:32] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:35] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:35] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:38] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:38] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:40] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:40] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:41] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:41] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:41] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:41] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:43] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:43] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:43] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:43] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:44] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:44] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:47] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:47] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:47] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:47] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:47] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:47] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:47] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:47] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:47] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:47] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:48] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:48] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:49] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:49] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:50] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:50] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:50] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:50] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:41:51] Mở bảng điều khiển
+[20:41:53] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:53] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:54] Tầm ngọc nhanh: bắt đầu kiểm tra thông tin...
+[20:41:55] Tầm ngọc nhanh: dừng - hết lượt hoặc hết Hoạt Lực (Status=-1) (đã tầm ngọc 0 lượt)
+[20:41:56] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:56] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:41:59] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:41:59] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:42:02] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:42:02] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:42:03] Mở bảng điều khiển
+[20:42:04] Quét quà miễn phí: bắt đầu (quét thủ công)
+[20:42:05] Quét quà miễn phí: hoàn tất
+[20:42:05] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:42:05] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:42:08] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:42:08] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:42:09] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:42:09] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:42:09] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:42:09] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:42:11] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:42:11] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:176: in function 'Adventure.BattleLayer.onEnterTransitionFinish'
+	src/Adventure/BattleLayer.lua:83: in function <src/Adventure/BattleLayer.lua:77>
+[20:42:11] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:42:11] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:42:11] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:42:11] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:666: in field 'onCloseCallback'
+	src/Formation/PlayerFormationLayer.lua:57: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:42:31] [LUA-ERR] src/Formation/MyFormationLayer.lua:389: attempt to index a nil value (field 'mFormationInfo')
+[20:42:31] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Formation/MyFormationLayer.lua:389: in field '_returnCallback'
+	src/Equipment/EquipmentScene.lua:110: in function 'Equipment.EquipmentScene.onClose'
+	src/Common/Ctrl.lua:1349: in field 'returnAction'
+	src/Common/CommonBgLayer.lua:579: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:42:31] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:42:31] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:176: in function 'Adventure.BattleLayer.onEnterTransitionFinish'
+	src/Adventure/BattleLayer.lua:83: in function <src/Adventure/BattleLayer.lua:77>
+[20:53:15] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[20:53:55] Mở bảng điều khiển
+[20:53:58] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 266)
+[20:54:01] Quét mảnh: dừng - không có ải rơi mảnh đủ điều kiện (đã quét 0 lượt)
+[20:54:01] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:01] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:04] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:04] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:07] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:07] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:10] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:10] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:13] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:13] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:16] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:16] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:19] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:19] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:22] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:22] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:25] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:25] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:28] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:28] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:31] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:31] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:34] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:34] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:37] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:37] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:39] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:39] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:54:40] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:40] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:54:40] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:40] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:41] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:41] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:54:42] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:42] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:54:43] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:43] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:54:43] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:43] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:54:43] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:43] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:54:43] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:43] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:54:45] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:45] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:54:46] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:46] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:54:46] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:54:46] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:55:29] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:55:29] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:56:06] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:56:06] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:56:09] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:56:09] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:56:18] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:56:18] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:56:32] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:56:32] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:56:43] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:56:43] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:56:51] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:56:51] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:57:03] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:03] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:57:13] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:13] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:57:16] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:16] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:57:16] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:16] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:57:19] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:19] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:57:22] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:22] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:57:25] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:25] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:57:33] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:33] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:57:48] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:48] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:57:53] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:57:53] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:57:53] [LUA-ERR] src/Practice/XunYuScene.lua:811: attempt to index a nil value (field 'model')
+[20:57:53] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Practice/XunYuScene.lua:811: in field 'completeListener'
+	src/ComBattle/SkeletonAnimation.lua:270: in upvalue 'fn'
+	src/ComBattle/SkeletonAnimation.lua:235: in function <src/ComBattle/SkeletonAnimation.lua:230>
+[20:58:14] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[20:58:14] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:58:16] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:58:16] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:58:19] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:58:19] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:58:19] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:58:19] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:760: in function 'Common.SliderTableView.setSelectItemIndex'
+	src/Adventure/BattleLayer.
+[20:58:22] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:58:22] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:58:23] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:58:23] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:58:34] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:58:34] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:58:42] Mở bảng điều khiển
+[20:58:48] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:58:48] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:58:49] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:58:49] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:58:58] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:58:58] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:59:07] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:07] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:59:16] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:16] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:59:24] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:24] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:59:27] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:27] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:59:28] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:28] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:59:29] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:29] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:59:30] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:30] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:59:30] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:30] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[20:59:31] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:31] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[20:59:41] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:41] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[20:59:55] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[20:59:55] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:00:06] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:00:06] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:00:09] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:00:09] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:00:10] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:00:10] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:00:12] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:00:12] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:00:15] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:00:15] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:00:29] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:00:29] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:00:41] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:00:41] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:00:51] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:00:51] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:01:18] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:18] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:01:35] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:35] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:01:45] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:45] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:01:53] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:53] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:01:53] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:53] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:760: in function 'Common.SliderTableView.setSelectItemIndex'
+	src/Adventure/BattleLayer.
+[21:01:54] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:54] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:01:54] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:54] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:01:55] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:55] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:01:55] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:55] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:01:56] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:56] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:01:56] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:56] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:01:57] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:57] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:01:59] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:01:59] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:02:08] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:02:08] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:02:19] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:02:19] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:02:28] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:02:28] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:02:31] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:02:31] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:02:31] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:02:31] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:02:34] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:02:34] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:04:33] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[21:04:33] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[21:05:27] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[21:05:27] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[21:05:44] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:05:44] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:05:45] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:05:45] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:05:47] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:05:47] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:05:48] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:05:48] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:05:50] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:05:50] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:05:53] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:05:53] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:06:45] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:06:45] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:06:56] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:06:56] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:07:08] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:07:08] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:07:18] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:07:18] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:07:27] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:07:27] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:07:39] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:07:39] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:07:48] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:07:48] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:07:58] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:07:58] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:08:10] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:08:10] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:08:20] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:08:20] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:08:23] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:08:23] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:1460: in field 'selectItemChanged'
+	src/Common/SliderTableView.lua:543: in function 'Common.SliderTableView.calculateSelectIndex'
+	src/Common/SliderTableVi
+[21:08:23] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:08:23] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:08:26] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:08:26] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:08:42] Mở bảng điều khiển
+[21:08:56] Tự nhận quà miễn phí: BẬT
+[21:08:56] Quét quà miễn phí: bắt đầu (bật tự động)
+[21:08:57] Thể lực miễn phí: nhận thành công
+[21:08:57] Quét quà miễn phí: hoàn tất
+[21:08:59] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:08:59] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:176: in function 'Adventure.BattleLayer.onEnterTransitionFinish'
+	src/Adventure/BattleLayer.lua:83: in function <src/Adventure/BattleLayer.lua:77>
+[21:09:05] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:09:05] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:10:42] Mở bảng điều khiển
+[21:10:44] Auto đấu giá: BẬT
+[21:10:44] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[21:10:47] Auto đấu giá dừng: đã tắt theo yêu cầu
+[21:16:01] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:16:01] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:16:04] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:16:04] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[21:17:33] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[21:17:33] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[21:17:53] Mở bảng điều khiển
+[21:18:56] Quét quà miễn phí: bắt đầu (auto)
+[21:18:57] Quét quà miễn phí: hoàn tất
+[21:19:24] Mở bảng điều khiển
+[21:19:27] Mở bảng điều khiển
+[21:19:28] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: BẬT
+[21:19:33] Mở bảng điều khiển
+[21:19:34] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: TẮT
+[21:20:14] Mở bảng điều khiển
+[21:20:17] Auto đấu giá: BẬT
+[21:20:41] Đã ra giá Thuốc Thể Lực (tranh đấu X2): 0 Xu + 450 KC
+[21:20:41] Đã ra giá Thuốc Hoạt Lực (tranh đấu X2): 0 Xu + 300 KC
+[21:21:01] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[21:21:05] Auto đấu giá dừng: đã tắt theo yêu cầu
+[21:23:08] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[21:23:08] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[21:23:09] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[21:23:09] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[21:23:25] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[21:23:25] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[21:24:24] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:24:24] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:24:27] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[21:24:27] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[21:28:56] Quét quà miễn phí: bắt đầu (auto)
+[21:28:57] Quét quà miễn phí: hoàn tất
+[21:34:15] [LUA-ERR] src/Hero/HeroUpdateScene.lua:701: attempt to call a nil value (method 'numberChangeEffect')
+[21:34:15] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Hero/HeroUpdateScene.lua:701: in function 'Hero.HeroUpdateScene.refreshUpdateHeroInfor'
+	src/Hero/HeroUpdateScene.lua:2255: in field 'completeListener'
+	src/Common/Ui.lua:2760: in upvalue 'fn'
+	src/Common/Ui.lua:2735: in function <src/Common/Ui.lua:2730>
+[21:38:56] Quét quà miễn phí: bắt đầu (auto)
+[21:38:57] Quét quà miễn phí: hoàn tất
+[21:39:51] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[21:39:51] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[21:42:23] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[21:42:23] Auto nhận quà: HttpRequest chưa sẵn sàng
+[21:42:24] Auto nhận quà: HttpRequest chưa sẵn sàng
+[21:42:24] Auto nhận quà: HttpRequest chưa sẵn sàng
+[21:42:36] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[21:42:36] Auto nhận quà: HttpRequest chưa sẵn sàng
+[21:42:37] Auto nhận quà: HttpRequest chưa sẵn sàng
+[21:42:39] Quét quà miễn phí: bắt đầu (auto)
+[21:42:40] Quét quà miễn phí: hoàn tất
+[21:42:53] Mở bảng điều khiển
+[21:42:56] Auto đấu giá: BẬT
+[21:42:56] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[21:42:58] Mức bid đấu giá: X3
+[21:42:58] Mức bid đấu giá: X4
+[21:42:58] Mức bid đấu giá: X5
+[21:42:58] Mức bid đấu giá: X6
+[21:42:58] Mức bid đấu giá: X7
+[21:42:59] Mức bid đấu giá: X8
+[21:42:59] Mức bid đấu giá: X9
+[21:43:00] Mức bid đấu giá: X10
+[21:43:00] Mức bid đấu giá: X1
+[21:43:07] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[21:43:07] Auto nhận quà: HttpRequest chưa sẵn sàng
+[21:43:08] Auto nhận quà: HttpRequest chưa sẵn sàng
+[21:43:08] Auto nhận quà: HttpRequest chưa sẵn sàng
+[21:43:31] Quét quà miễn phí: bắt đầu (auto)
+[21:43:31] Trung tâm quà: nhận 1 thư quà
+[21:43:32] Quà online: nhận thành công
+[21:43:32] Điểm danh liên tục 4: nhận thành công
+[21:43:32] Mốc đăng nhập KC 4: nhận thành công
+[21:43:33] Thể lực miễn phí: nhận thành công
+[21:43:33] Thưởng thành tựu table: 00000204CC4EDF50: nhận thành công
+[21:43:33] Quét quà miễn phí: hoàn tất
+[21:43:35] Mở bảng điều khiển
+[21:43:37] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: BẬT
+[21:43:39] Tầm ngọc nhanh: bắt đầu kiểm tra thông tin...
+[21:43:41] Tầm ngọc nhanh: đã chạy 5 lượt...
+[21:43:43] Tầm ngọc nhanh: đã chạy 10 lượt...
+[21:43:44] Tầm ngọc nhanh: đã chạy 15 lượt...
+[21:43:46] Tầm ngọc nhanh: đã chạy 20 lượt...
+[21:43:48] Tầm ngọc nhanh: đã chạy 25 lượt...
+[21:43:48] Tầm ngọc nhanh: dừng - hết lượt hoặc hết Hoạt Lực (Status=-1) (đã tầm ngọc 26 lượt)
+[21:43:57] [LUA-ERR] src/Practice/XunYuScene.lua:811: attempt to index a nil value (field 'model')
+[21:43:57] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Practice/XunYuScene.lua:811: in field 'completeListener'
+	src/ComBattle/SkeletonAnimation.lua:270: in upvalue 'fn'
+	src/ComBattle/SkeletonAnimation.lua:235: in function <src/ComBattle/SkeletonAnimation.lua:230>
+[21:45:14] Mở bảng điều khiển
+[21:46:22] Mở bảng điều khiển
+[21:48:02] Mở bảng điều khiển
+[21:48:04] Nhiệm vụ ngày: bắt đầu (complete-all)
+[21:48:04] NV: 2 credit, 0 box, complete=true
+[21:48:04] OneKeyAllDone -> 0
+[21:48:04] Nhiệm vụ ngày: bắt đầu (manual)
+[21:48:05] NV: 0 credit, 5 box, complete=false
+[21:48:05] Box 30 -> 0
+[21:48:05] Box 80 -> 0
+[21:48:05] Box 130 -> 0
+[21:48:05] Box 170 -> 0
+[21:48:05] Box 220 -> 0
+[21:48:05] Nhiệm vụ ngày: xong
+[21:48:18] Mở bảng điều khiển
+[21:52:39] Quét quà miễn phí: bắt đầu (auto)
+[21:52:40] Quét quà miễn phí: hoàn tất
+[21:52:59] Mở bảng điều khiển
+[21:53:01] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 215)
+[21:53:03] Quét mảnh: ải 1115, 5 lượt; thể lực dự kiến còn 190
+[21:53:04] Quét mảnh: ải 1217, 5 lượt; thể lực dự kiến còn 165
+[21:53:04] Quét mảnh: ải 1318, 5 lượt; thể lực dự kiến còn 140
+[21:53:04] Quét mảnh: ải 1419, 5 lượt; thể lực dự kiến còn 115
+[21:53:04] Quét mảnh: ải 1520, 5 lượt; thể lực dự kiến còn 90
+[21:53:05] Quét mảnh: ải 1620, 5 lượt; thể lực dự kiến còn 65
+[21:53:05] Quét mảnh: ải 1720, 5 lượt; thể lực dự kiến còn 40
+[21:53:05] Quét mảnh: ải 1820, 5 lượt; thể lực dự kiến còn 15
+[21:53:05] Quét mảnh: ải 1920, 3 lượt; thể lực dự kiến còn 0
+[21:53:06] Quét mảnh: dừng - hết thể lực (đã quét 43 lượt)
+[21:53:31] Quét quà miễn phí: bắt đầu (auto)
+[21:53:32] Thưởng thành tựu table: 00000204CECB8C30: nhận thành công
+[21:53:32] Quét quà miễn phí: hoàn tất
+[21:56:48] Mở bảng điều khiển
+[21:56:50] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 100)
+[21:56:52] Quét mảnh: ải 1920, 2 lượt; thể lực dự kiến còn 90
+[21:56:53] Quét mảnh: ải 2020, 5 lượt; thể lực dự kiến còn 65
+[21:56:53] Quét mảnh: ải 2120, 5 lượt; thể lực dự kiến còn 40
+[21:56:53] Quét mảnh: ải 2220, 5 lượt; thể lực dự kiến còn 15
+[21:56:53] Quét mảnh: ải 2320, 3 lượt; thể lực dự kiến còn 0
+[21:56:54] Quét mảnh: dừng - hết thể lực (đã quét 20 lượt)
+[21:57:02] Mở bảng điều khiển
+[21:57:03] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 500)
+[21:57:05] Quét mảnh: ải 2320, 2 lượt; thể lực dự kiến còn 490
+[21:57:05] Quét mảnh: ải 2420, 5 lượt; thể lực dự kiến còn 465
+[21:57:06] Quét mảnh: ải 2520, 5 lượt; thể lực dự kiến còn 440
+[21:57:06] Quét mảnh: dừng - đã quét hết ải đủ điều kiện (đã quét 12 lượt)
+[21:57:10] Mở bảng điều khiển
+[21:57:12] Quét ải thường: bắt đầu (Lv44, 440 thể lực, chỉ dùng vé liên chiến)
+[21:57:14] Quét ải thường: ải 1111, 10 lượt; còn 390 thể lực, +4400 EXP
+[21:57:14] Quét ải thường: ải 1112, 10 lượt; còn 340 thể lực, +4400 EXP
+[21:57:14] Quét ải thường: ải 1113, 10 lượt; còn 290 thể lực, +4400 EXP
+[21:57:14] Quét ải thường: ải 1114, 10 lượt; còn 240 thể lực, +4400 EXP
+[21:57:15] Quét ải thường: ải 1114, 10 lượt; còn 190 thể lực, +4400 EXP
+[21:57:15] Quét ải thường: ải 1114, 10 lượt; còn 140 thể lực, +4400 EXP
+[21:57:15] Quét ải thường: ải 1114, 10 lượt; còn 90 thể lực, +4500 EXP
+[21:57:15] Quét ải thường: ải 1114, 10 lượt; còn 40 thể lực, +4500 EXP
+[21:57:16] Quét ải thường: ải 1114, 5 lượt; còn 15 thể lực, +2250 EXP
+[21:57:16] Quét ải thường: dừng - hết vé liên chiến, không tiêu KC (đã quét 85 lượt)
+[21:57:53] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[21:57:53] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[21:58:31] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[21:58:31] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[21:58:49] Mở bảng điều khiển
+[22:02:39] Quét quà miễn phí: bắt đầu (auto)
+[22:02:39] Quà online: nhận thành công
+[22:02:40] Quét quà miễn phí: hoàn tất
+[22:03:31] Quét quà miễn phí: bắt đầu (auto)
+[22:03:31] Quà cấp độ 45: nhận thành công
+[22:03:32] Quét quà miễn phí: hoàn tất
+[22:08:52] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[22:08:52] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[22:12:39] Quét quà miễn phí: bắt đầu (auto)
+[22:12:40] Quét quà miễn phí: hoàn tất
+[22:13:31] Quét quà miễn phí: bắt đầu (auto)
+[22:13:32] Quét quà miễn phí: hoàn tất
+[22:19:19] Mở bảng điều khiển
+[22:19:27] Auto đấu giá: BẬT
+[22:19:28] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[22:19:29] Auto đấu giá dừng: đã tắt theo yêu cầu
+[22:19:43] Mở bảng điều khiển
+[22:19:44] Đã chọn gói test: VIP 1 (ID=16010002, Giá=174 KC)
+[22:19:44] Đã chọn gói test: VIP 2 (ID=16010003, Giá=294 KC)
+[22:19:44] Đã chọn gói test: VIP 3 (ID=16010004, Giá=594 KC)
+[22:19:45] Đã chọn gói test: VIP 4 (ID=16010005, Giá=894 KC)
+[22:19:45] Đã chọn gói test: VIP 5 (ID=16010006, Giá=1494 KC)
+[22:19:45] Đã chọn gói test: VIP 6 (ID=16010007, Giá=2064 KC)
+[22:19:45] Đã chọn gói test: VIP 7 (ID=16010008, Giá=2664 KC)
+[22:19:45] Đã chọn gói test: VIP 8 (ID=16010009, Giá=5664 KC)
+[22:19:45] Đã chọn gói test: VIP 9 (ID=16010010, Giá=7464 KC)
+[22:19:46] Đã chọn gói test: VIP 10 (ID=16010011, Giá=9864 KC)
+[22:19:46] Đã chọn gói test: VIP 11 (ID=16010012, Giá=11964 KC)
+[22:19:46] Đã chọn gói test: VIP 12 (ID=16010013, Giá=16764 KC)
+[22:19:46] Đã chọn gói test: VIP 13 (ID=16010014, Giá=17364 KC)
+[22:19:46] Đã chọn gói test: VIP 14 (ID=16010015, Giá=17964 KC)
+[22:19:47] Đã chọn gói test: VIP 15 (ID=16010016, Giá=19464 KC)
+[22:19:48] Đã chọn gói test: VIP 16 (ID=16010017, Giá=20964 KC)
+[22:19:48] Đã chọn gói test: VIP 17 (ID=16010018, Giá=22464 KC)
+[22:19:48] Đã chọn gói test: VIP 18 (ID=16010019, Giá=23964 KC)
+[22:19:48] Đã chọn gói test: VIP 19 (ID=16010020, Giá=26664 KC)
+[22:19:48] Đã chọn gói test: VIP 20 (ID=16010021, Giá=29664 KC)
+[22:19:49] Đã chọn gói test: VIP 0 (ID=16010001, Giá=54 KC)
+[22:19:49] Đã chọn gói test: VIP 1 (ID=16010002, Giá=174 KC)
+[22:19:49] Đã chọn gói test: VIP 2 (ID=16010003, Giá=294 KC)
+[22:19:49] Đã chọn gói test: VIP 3 (ID=16010004, Giá=594 KC)
+[22:19:49] Đã chọn gói test: VIP 4 (ID=16010005, Giá=894 KC)
+[22:19:50] Đã chọn gói test: VIP 5 (ID=16010006, Giá=1494 KC)
+[22:19:50] Đã chọn gói test: VIP 6 (ID=16010007, Giá=2064 KC)
+[22:19:50] Đã chọn gói test: VIP 7 (ID=16010008, Giá=2664 KC)
+[22:19:50] Đã chọn gói test: VIP 8 (ID=16010009, Giá=5664 KC)
+[22:19:50] Đã chọn gói test: VIP 9 (ID=16010010, Giá=7464 KC)
+[22:19:51] Đã chọn gói test: VIP 10 (ID=16010011, Giá=9864 KC)
+[22:19:51] Đã chọn gói test: VIP 11 (ID=16010012, Giá=11964 KC)
+[22:19:51] Đã chọn gói test: VIP 12 (ID=16010013, Giá=16764 KC)
+[22:19:52] Đã chọn gói test: VIP 13 (ID=16010014, Giá=17364 KC)
+[22:19:53] [TEST-VIP] Gửi lệnh mua lại gói VIP 13: GoodsModelId=16010014 (Giá=17364 KC)
+[22:19:53] [TEST-VIP] Kết quả VIP 13 (16010014) -> Status=0 | Value={"BuyGiftRecord":{"GoodsModelId":16010014}}
+[22:20:40] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 360 KC
+[22:20:41] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 240 KC
+[22:21:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[22:21:11] [LUA-ERR] src/ComBattle/SkeletonAnimation.lua:222: attempt to concatenate a nil value (field 'animationName')
+[22:21:11] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/ComBattle/SkeletonAnimation.lua:222: in field 'action'
+	src/Common/CommonBgLayer.lua:634: in field 'completeListener'
+	src/Common/Ui.lua:2760: in upvalue 'fn'
+	src/Common/Ui.lua:2735: in function <src/Common/Ui.lua:2730>
+[22:21:46] [LUA-ERR] src/ComBattle/SkeletonAnimation.lua:222: attempt to concatenate a nil value (field 'animationName')
+[22:21:46] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/ComBattle/SkeletonAnimation.lua:222: in field 'action'
+	src/Common/CommonBgLayer.lua:634: in field 'completeListener'
+	src/Common/Ui.lua:2760: in upvalue 'fn'
+	src/Common/Ui.lua:2735: in function <src/Common/Ui.lua:2730>
+[22:22:39] Quét quà miễn phí: bắt đầu (auto)
+[22:22:39] Trung tâm quà: nhận 2 thư quà
+[22:22:40] Quét quà miễn phí: hoàn tất
+[22:23:31] Quét quà miễn phí: bắt đầu (auto)
+[22:23:32] Quét quà miễn phí: hoàn tất
+[22:24:11] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[22:24:11] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[22:27:26] [LUA-ERR] src/ComBattle/SkeletonAnimation.lua:222: attempt to concatenate a nil value (field 'animationName')
+[22:27:26] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/ComBattle/SkeletonAnimation.lua:222: in field 'action'
+	src/Common/CommonBgLayer.lua:634: in field 'completeListener'
+	src/Common/Ui.lua:2760: in upvalue 'fn'
+	src/Common/Ui.lua:2735: in function <src/Common/Ui.lua:2730>
+[22:28:42] Mở bảng điều khiển
+[22:28:44] Tự nhận quà miễn phí: TẮT
+[22:29:22] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[22:29:22] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[22:32:39] Quét quà miễn phí: bắt đầu (auto)
+[22:32:40] Quét quà miễn phí: hoàn tất
+[22:33:23] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[22:33:23] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[22:33:27] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[22:33:27] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:176: in function 'Adventure.BattleLayer.onEnterTransitionFinish'
+	src/Adventure/BattleLayer.lua:83: in function <src/Adventure/BattleLayer.lua:77>
+[22:33:52] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[22:33:52] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[22:33:55] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[22:33:55] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[22:33:58] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[22:33:58] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[22:39:04] Mở bảng điều khiển
+[22:39:07] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: TẮT
+[22:39:07] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: BẬT
+[22:39:13] Mở bảng điều khiển
+[22:39:32] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[22:39:53] Mở bảng điều khiển
+[22:39:54] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: BẬT
+[22:40:17] Mở bảng điều khiển
+[22:42:39] Quét quà miễn phí: bắt đầu (auto)
+[22:42:40] Quét quà miễn phí: hoàn tất
+[22:52:39] Quét quà miễn phí: bắt đầu (auto)
+[22:52:40] Quét quà miễn phí: hoàn tất
+[23:02:39] Quét quà miễn phí: bắt đầu (auto)
+[23:02:40] Quét quà miễn phí: hoàn tất
