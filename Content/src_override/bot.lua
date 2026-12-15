@@ -263,8 +263,10 @@ function Bot.hookHttpRequest()
         return function(...)
             local dbg = Bot.debugHttp
             local force = Bot.globalForceWin
-            -- Cả hai tắt: chuyển nguyên vẹn mọi tham số cho game (không đụng vào callback)
-            if not (dbg or force) then return origFn(...) end
+            local spy = Bot.apiSpy
+
+            -- Cả 3 tắt: chuyển nguyên vẹn mọi tham số cho game (không đụng vào callback)
+            if not (dbg or force or spy) then return origFn(...) end
 
             local ok, modStr, metStr, payload, cbIndex = pcall(parseRequest, ...)
             if not ok then return origFn(...) end
@@ -280,16 +282,22 @@ function Bot.hookHttpRequest()
                 end)
             end
 
-            if not dbg then return origFn(...) end
+            if spy then
+                pcall(Bot.recordSpyApi, modStr, metStr, payload, nil)
+            end
 
-            -- ===== chế độ debug =====
-            Bot.httpCount = Bot.httpCount + 1
-            local id = Bot.httpCount
-            pcall(function()
-                table.insert(Bot.httpHistory, string.format("#%d %s.%s", id, modStr, metStr))
-                if #Bot.httpHistory > 20 then table.remove(Bot.httpHistory, 1) end
-                Bot.log("[HTTP#%d] -> %s.%s %s", id, modStr, metStr, shortJson(payload))
-            end)
+            if not (dbg or spy) then return origFn(...) end
+
+            local id = 0
+            if dbg then
+                Bot.httpCount = Bot.httpCount + 1
+                id = Bot.httpCount
+                pcall(function()
+                    table.insert(Bot.httpHistory, string.format("#%d %s.%s", id, modStr, metStr))
+                    if #Bot.httpHistory > 20 then table.remove(Bot.httpHistory, 1) end
+                    Bot.log("[HTTP#%d] -> %s.%s %s", id, modStr, metStr, shortJson(payload))
+                end)
+            end
 
             local n = select("#", ...)
             local args = { ... }
@@ -297,13 +305,18 @@ function Bot.hookHttpRequest()
             if cbIndex <= n and type(cb) == "function" then
                 args[cbIndex] = function(...)
                     local packed = packArgs(...)
-                    pcall(function()
-                        local res = packed[1]
-                        local isTbl = type(res) == "table"
-                        Bot.log("[HTTP#%d] <- %s.%s Status=%s Value=%s", id, modStr, metStr,
-                            tostring(isTbl and res.Status or res),
-                            shortJson(isTbl and res.Value or nil))
-                    end)
+                    if spy then
+                        pcall(Bot.recordSpyApi, modStr, metStr, payload, packed[1])
+                    end
+                    if dbg then
+                        pcall(function()
+                            local res = packed[1]
+                            local isTbl = type(res) == "table"
+                            Bot.log("[HTTP#%d] <- %s.%s Status=%s Value=%s", id, modStr, metStr,
+                                tostring(isTbl and res.Status or res),
+                                shortJson(isTbl and res.Value or nil))
+                        end)
+                    end
                     local rets = packArgs(xpcall(function()
                         return cb(unpack(packed, 1, packed.n))
                     end, function(err)
@@ -352,6 +365,84 @@ function Bot.toggleDebugHttp()
     pcall(Bot.refreshPanelButtons)
 end
 
+
+Bot.srcCallSpy = false
+Bot._srcSpyActiveUntil = 0
+Bot._srcSpyLastKey = nil
+
+function Bot.toggleSrcCallSpy()
+    Bot.srcCallSpy = not Bot.srcCallSpy
+    Bot._srcSpyActiveUntil = 0
+    Bot._srcSpyLastKey = nil
+    if Bot.srcCallSpy then
+        Bot.installSpyTouch()
+        Bot.installSrcCallHook()
+        Bot.log("=== BẮT ĐẦU GHI LOG HÀM SRC KHI CLICK ===")
+    else
+        pcall(function() debug.sethook() end)
+        Bot.log("=== DỪNG GHI LOG HÀM SRC ===")
+    end
+    pcall(Bot.refreshPanelButtons)
+end
+
+function Bot.installSrcCallHook()
+    if Bot._srcCallHookInstalled or not (debug and debug.sethook and debug.getinfo) then return end
+
+    local function onHook(event)
+        if event ~= "call" then return end
+        if not Bot.srcCallSpy then return end
+        local now = os.clock()
+        if now > (Bot._srcSpyActiveUntil or 0) then return end
+
+        local info = debug.getinfo(2, "nS")
+        if not info then return end
+        local src = tostring(info.short_src or "")
+        -- Chỉ lấy file thuộc src/ của game, bỏ qua bot.lua và thư mục test/override của bot
+        if not src:find("src/", 1, true) and not src:find("src\\", 1, true) then
+            return
+        end
+        if src:find("src_override", 1, true) or src:find("bot%.lua") then
+            return
+        end
+
+        local fnName = info.name or "<anon>"
+        local line = info.linedefined or 0
+        local key = src .. ":" .. fnName .. ":" .. tostring(line)
+        if Bot._srcSpyLastKey == key then return end
+        Bot._srcSpyLastKey = key
+
+        local posStr = Bot.spyLastTouchPos
+            and string.format("(%d,%d)", Bot.spyLastTouchPos.x, Bot.spyLastTouchPos.y)
+            or "(-,-)"
+        Bot.log("[SRC-CALL] %s %s -> %s:%d", posStr, fnName, src, line)
+    end
+
+    local origInstallTouch = Bot.installSpyTouch
+    Bot.installSpyTouch = function()
+        origInstallTouch()
+        if Bot._clickWindowHooked then return end
+        Bot._clickWindowHooked = true
+        pcall(function()
+            local listener = cc.EventListenerTouchOneByOne:create()
+            listener:setSwallowTouches(false)
+            listener:registerScriptHandler(function(touch)
+                if Bot.srcCallSpy then
+                    local loc = touch:getLocation()
+                    Bot.spyLastTouchPos = { x = math.floor(loc.x), y = math.floor(loc.y) }
+                    Bot._srcSpyActiveUntil = os.clock() + 1.5
+                    Bot._srcSpyLastKey = nil
+                end
+                return false
+            end, cc.Handler.EVENT_TOUCH_BEGAN)
+            cc.Director:getInstance():getEventDispatcher():addEventListenerWithFixedPriority(listener, -10000)
+        end)
+    end
+
+    pcall(function()
+        debug.sethook(onHook, "c")
+    end)
+    Bot._srcCallHookInstalled = true
+end
 -- ============================================================
 -- API SPY: Dò API khi thao tác trong game
 -- ============================================================
@@ -2964,6 +3055,203 @@ function Bot.startQuickExplore()
     end
 end
 -- ============================================================
+-- Auto Ngộ Đạo (LightenStar - chạy đến khi hết sao chiến dịch)
+-- ============================================================
+Bot.lightenStarBusy = false
+Bot.lightenStarState = nil
+
+local function finishLightenStar(state, reason)
+    if Bot.lightenStarState ~= state then return end
+    Bot.lightenStarState = nil
+    Bot.lightenStarBusy = false
+    if state then state.active = false end
+    pcall(Bot.refreshPanelButtons)
+    Bot.log("Auto Ngộ đạo: dừng - %s (đã chạy %d lượt)",
+        tostring(reason or "xong"), tonumber(state and state.rounds) or 0)
+end
+
+function Bot.stopLightenStar(reason)
+    if not Bot.lightenStarState and not Bot.lightenStarBusy then return end
+    finishLightenStar(Bot.lightenStarState, reason or "người dùng yêu cầu dừng")
+end
+
+local function lightenStarNextInfo(starId)
+    local items = AttrtreeModel and AttrtreeModel.items
+    if type(items) ~= "table" then return nil, nil end
+    local curIdx = (tonumber(starId) or 0) + 1
+    local curItem = items[curIdx]
+    local nextItem = items[curIdx + 1] or curItem
+    return curItem, nextItem
+end
+
+local function runLightenStarStep(state)
+    if Bot.lightenStarState ~= state or not state.active then return end
+    if type(HttpRequest) ~= "function" then
+        finishLightenStar(state, "HttpRequest chưa sẵn sàng")
+        return
+    end
+    if not Bot.playerInfo() then
+        finishLightenStar(state, "chưa đăng nhập")
+        return
+    end
+    if Bot.inGuide() then
+        Bot.delay(1.0, function() runLightenStarStep(state) end)
+        return
+    end
+
+    state.requestSerial = (state.requestSerial or 0) + 1
+    local reqId = state.requestSerial
+    Bot.delay(25, function()
+        if Bot.lightenStarState == state and state.active and state.pendingReqId == reqId then
+            finishLightenStar(state, "quá thời gian chờ GetLightenStarInfo")
+        end
+    end)
+
+    state.pendingReqId = reqId
+    local ok, err = pcall(HttpRequest, "LightenStar", "GetLightenStarInfo", {}, function(res)
+        if Bot.lightenStarState ~= state or not state.active then return end
+        if state.pendingReqId ~= reqId then return end
+        state.pendingReqId = nil
+
+        if not (res and res.Status == 0 and type(res.Value) == "table") then
+            finishLightenStar(state, "tải thông tin ngộ đạo thất bại (Status="
+                .. tostring(res and res.Status) .. ")")
+            return
+        end
+
+        local val = res.Value
+        local starCount = tonumber(val.StarCount) or 0
+        local curItem, nextItem = lightenStarNextInfo(val.StarId)
+        local maxItem = AttrtreeModel and AttrtreeModel.items
+            and AttrtreeModel.items[#AttrtreeModel.items]
+
+        if curItem and maxItem and tonumber(curItem.ID) == tonumber(maxItem.ID) then
+            finishLightenStar(state, "đã đạt mốc ngộ đạo tối đa")
+            return
+        end
+
+        if starCount <= 0 then
+            finishLightenStar(state, "hết sao chiến dịch")
+            return
+        end
+
+        local needStar = tonumber(nextItem and nextItem.needStar) or 0
+        local needGold = tonumber(nextItem and nextItem.needGold) or 0
+        local needLv = tonumber(nextItem and nextItem.needLV) or 0
+        local player = Bot.playerInfo()
+        local playerGold = tonumber(player and player.Gold) or 0
+        local playerLv = tonumber(player and player.Lv) or 0
+
+        if needStar > 0 and starCount < needStar then
+            finishLightenStar(state, string.format("không đủ sao cho lượt kế (còn %d, cần %d)",
+                starCount, needStar))
+            return
+        end
+        if needLv > 0 and playerLv < needLv then
+            finishLightenStar(state, string.format("chưa đủ cấp Lv%d", needLv))
+            return
+        end
+        if needGold > 0 and playerGold < needGold then
+            finishLightenStar(state, string.format("không đủ vàng (cần %d, có %d)",
+                needGold, playerGold))
+            return
+        end
+
+        local method = "LightenStar"
+        local openOneKey = false
+        pcall(function()
+            if ModuleSub and ModuleSub.eOneKeyPracticeLightenStar
+                and NetworkResData and type(NetworkResData.modulePlayerIsOpen) == "function" then
+                openOneKey = NetworkResData:modulePlayerIsOpen(ModuleSub.eOneKeyPracticeLightenStar) == true
+            end
+        end)
+        if openOneKey and starCount >= math.max(1, needStar) then
+            method = "LightenStarForOneKey"
+        end
+
+        state.requestSerial = state.requestSerial + 1
+        local bidReqId = state.requestSerial
+        Bot.delay(25, function()
+            if Bot.lightenStarState == state and state.active and state.pendingReqId == bidReqId then
+                finishLightenStar(state, "quá thời gian chờ " .. method)
+            end
+        end)
+
+        state.pendingReqId = bidReqId
+        local sendOk, sendErr = pcall(HttpRequest, "LightenStar", method, {}, function(bidRes)
+            if Bot.lightenStarState ~= state or not state.active then return end
+            if state.pendingReqId ~= bidReqId then return end
+            state.pendingReqId = nil
+
+            if not (bidRes and bidRes.Status == 0 and type(bidRes.Value) == "table") then
+                finishLightenStar(state, method .. " thất bại (Status="
+                    .. tostring(bidRes and bidRes.Status) .. ")")
+                return
+            end
+
+            state.rounds = (state.rounds or 0) + 1
+            local remainStar = tonumber(bidRes.Value.StarCount)
+            if remainStar ~= nil then
+                Bot.log("Ngộ đạo lượt %d (%s): còn %d sao",
+                    state.rounds, method, remainStar)
+                if remainStar <= 0 then
+                    finishLightenStar(state, "hết sao chiến dịch")
+                    return
+                end
+            else
+                Bot.log("Ngộ đạo lượt %d (%s) thành công", state.rounds, method)
+            end
+
+            Bot.delay(0.2, function() runLightenStarStep(state) end)
+        end)
+
+        if not sendOk then
+            finishLightenStar(state, "gửi yêu cầu lỗi: " .. tostring(sendErr))
+        end
+    end)
+
+    if not ok then
+        finishLightenStar(state, "gửi GetLightenStarInfo lỗi: " .. tostring(err))
+    end
+end
+
+function Bot.toggleAutoLightenStar()
+    if Bot.lightenStarBusy or Bot.lightenStarState then
+        Bot.stopLightenStar("người dùng yêu cầu dừng")
+        return
+    end
+    if Bot.dailyBusy or Bot.rewardBusy or Bot.arenaBusy or Bot.xzyyAuto
+        or Bot.fragmentSweepBusy or Bot.normalSweepBusy or Bot.battleBusy or Bot.exploreBusy then
+        Bot.log("Đang có tác vụ khác, không thể bắt đầu Auto Ngộ đạo")
+        return
+    end
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() or Bot.inGuide() then
+        Bot.log("Auto Ngộ đạo: HttpRequest chưa sẵn sàng hoặc chưa đăng nhập")
+        return
+    end
+
+    local cfgOk, cfgErr = pcall(function()
+        require("Config.AttrtreeModel")
+    end)
+    if not cfgOk or type(AttrtreeModel) ~= "table" or type(AttrtreeModel.items) ~= "table" then
+        Bot.log("Auto Ngộ đạo: không tải được Config.AttrtreeModel (%s)", tostring(cfgErr))
+        return
+    end
+
+    local state = {
+        active = true,
+        rounds = 0,
+        requestSerial = 0,
+    }
+    Bot.lightenStarState = state
+    Bot.lightenStarBusy = true
+    pcall(Bot.refreshPanelButtons)
+    Bot.log("Auto Ngộ đạo: bắt đầu chạy đến khi hết sao...")
+    runLightenStarStep(state)
+end
+
+
+-- ============================================================
 -- Auto Mộ Thần Binh (XZYY / 神兵地穴, module ePracticeBloodyDemonDomain)
 -- ============================================================
 -- Danh sách 21 gói từ ShopVipGiftModel (VIP 0 -> VIP 20)
@@ -3735,69 +4023,7 @@ function Bot.refreshAuctionPanelButtons()
     end
 end
 
-function Bot.refreshPanelButtons()
-    if Bot.autoBtn and not tolua.isnull(Bot.autoBtn) then
-        if Bot.config.autoDaily then
-            Bot.autoBtn:setTitleText("Tự động NV: BẬT")
-            Bot.autoBtn:setTitleColor(cc.c3b(120, 255, 120))
-        else
-            Bot.autoBtn:setTitleText("Tự động NV: TẮT")
-            Bot.autoBtn:setTitleColor(cc.c3b(255, 150, 150))
-        end
-        if Bot.selectVipBtn and not tolua.isnull(Bot.selectVipBtn) then
-        local item = Bot.VIP_GIFT_LIST[Bot.selectedVipGiftIdx] or Bot.VIP_GIFT_LIST[1]
-        Bot.selectVipBtn:setTitleText(string.format("Gói: VIP %d (%d)", item.vip, item.price))
-        Bot.selectVipBtn:setTitleColor(cc.c3b(255, 220, 120))
-    end
-    if Bot.globalWinBtn and not tolua.isnull(Bot.globalWinBtn) then
-        local enabled = Bot.globalForceWin == true
-        Bot.globalWinBtn:setTitleText(enabled and "Ép Thắng: BẬT" or "Ép Thắng: TẮT")
-        Bot.globalWinBtn:setTitleColor(enabled and cc.c3b(120, 255, 120) or cc.c3b(255, 150, 150))
-    end
-    if Bot.apiSpyBtn and not tolua.isnull(Bot.apiSpyBtn) then
-    Bot.apiSpyBtn:setTitleText(Bot.apiSpy and "Dò API: BẬT" or "Dò API: TẮT")
-    Bot.apiSpyBtn:setTitleColor(Bot.apiSpy and cc.c3b(120, 255, 120) or cc.c3b(255, 150, 150))
-    end
-    end
-    
-    
 
-    if Bot.debugBtn and not tolua.isnull(Bot.debugBtn) then
-        Bot.debugBtn:setTitleText(Bot.debugHttp and "Debug HTTP: BẬT" or "Debug HTTP: TẮT")
-        Bot.debugBtn:setTitleColor(Bot.debugHttp and cc.c3b(120, 255, 120) or cc.c3b(255, 150, 150))
-    end
-    if Bot.exploreBtn and not tolua.isnull(Bot.exploreBtn) then
-    local running = Bot.exploreBusy == true
-    Bot.exploreBtn:setTitleText(running and "Dừng tầm ngọc" or "Tầm ngọc nhanh")
-    Bot.exploreBtn:setTitleColor(running and cc.c3b(255, 150, 150) or cc.c3b(120, 255, 120))
-    end
-    if Bot.speedBtn and not tolua.isnull(Bot.speedBtn) then
-        local spd = (Bot.getBattleSpeed and Bot.getBattleSpeed()) or 3
-        Bot.speedBtn:setTitleText(string.format("Tốc độ: x%d", spd))
-        Bot.speedBtn:setTitleColor(spd > 3 and cc.c3b(120, 255, 120) or cc.c3b(255, 255, 255))
-    end
-    if Bot.rewardBtn and not tolua.isnull(Bot.rewardBtn) then
-        local enabled = Bot.config.autoRewards == true
-        Bot.rewardBtn:setTitleText(enabled and "Tự nhận quà: BẬT" or "Tự nhận quà: TẮT")
-        Bot.rewardBtn:setTitleColor(enabled and cc.c3b(120, 255, 120) or cc.c3b(255, 150, 150))
-    end
-    if Bot.arenaBtn and not tolua.isnull(Bot.arenaBtn) then
-        local enabled = Bot.config.autoArena == true
-        Bot.arenaBtn:setTitleText(enabled and "Auto Đấu Trường: BẬT" or "Auto Đấu Trường: TẮT")
-        Bot.arenaBtn:setTitleColor(enabled and cc.c3b(255, 210, 100) or cc.c3b(255, 255, 255))
-    end
-    if Bot.fragmentSweepBtn and not tolua.isnull(Bot.fragmentSweepBtn) then
-        local running = Bot.fragmentSweepBusy == true
-        Bot.fragmentSweepBtn:setTitleText(running and "Dừng quét mảnh" or "Quét mảnh")
-        Bot.fragmentSweepBtn:setTitleColor(running and cc.c3b(255, 150, 150) or cc.c3b(120, 255, 120))
-    end
-    if Bot.normalSweepBtn and not tolua.isnull(Bot.normalSweepBtn) then
-        local running = Bot.normalSweepBusy == true
-        Bot.normalSweepBtn:setTitleText(running and "Dừng quét ải" or "Quét ải thường")
-        Bot.normalSweepBtn:setTitleColor(running and cc.c3b(255, 150, 150) or cc.c3b(120, 255, 120))
-    end
-    Bot.refreshAuctionPanelButtons()
-end
 
 function Bot.closeAuctionPanel()
     if Bot.auctionPanel and not tolua.isnull(Bot.auctionPanel) then
@@ -3821,24 +4047,6 @@ function Bot.closeAuctionPanel()
     end
 end
 
-function Bot.closePanel()
-    Bot.closeAuctionPanel()
-    if Bot.panel and not tolua.isnull(Bot.panel) then
-        pcall(function() Bot.panel:removeFromParent() end)
-    end
-    Bot.panel = nil
-    Bot.panelBg = nil
-    Bot.logLabel = nil
-    Bot.autoBtn = nil
-    Bot.speedBtn = nil
-    Bot.selectVipBtn = nil
-    Bot.exploreBtn = nil
-    Bot.rewardBtn = nil
-    Bot.arenaBtn = nil
-    Bot.fragmentSweepBtn = nil
-    Bot.normalSweepBtn = nil
-    Bot.auctionSettingsBtn = nil
-end
 
 function Bot.togglePanel()
     if Bot.panel and not tolua.isnull(Bot.panel) then
@@ -3993,7 +4201,7 @@ function Bot.openAuctionPanel()
     if not Bot.root or tolua.isnull(Bot.root) then return end
     if Bot.auctionPanel and not tolua.isnull(Bot.auctionPanel) then return end
 
-    local W, H = 600, 600
+    local W, H = 600, 400
     local dim = cc.LayerColor:create(cc.c4b(0, 0, 0, 170))
     dim:setAnchorPoint(0, 0)
     dim:setPosition(0, 0)
@@ -4182,17 +4390,328 @@ function Bot.openAuctionPanel()
 end
 
 
+Bot.panelPage = 1
+
+local function getPanelPages()
+    return {
+        {
+            {
+                text = "Nhận NV ngày",
+                onClick = function() Bot.runDaily("manual") end,
+            },
+            {
+                text = "Hoàn thành tất cả",
+                onClick = function() Bot.startCompleteAll() end,
+            },
+            {
+                bind = function(btn)
+                    Bot.autoBtn = btn
+                    local on = Bot.config.autoDaily == true
+                    btn:setTitleText(on and "Tự động NV: BẬT" or "Tự động NV: TẮT")
+                    btn:setTitleColor(on and cc.c3b(120, 255, 120) or cc.c3b(255, 145, 145))
+                end,
+                onClick = function()
+                    Bot.config.autoDaily = not Bot.config.autoDaily
+                    Bot.saveConfig()
+                    Bot.refreshPanelButtons()
+                    Bot.log("Tự động NV: %s", Bot.config.autoDaily and "BẬT" or "TẮT")
+                end,
+            },
+            {
+                bind = function(btn)
+                    Bot.rewardBtn = btn
+                    local on = Bot.config.autoRewards == true
+                    btn:setTitleText(on and "Tự nhận quà: BẬT" or "Tự nhận quà: TẮT")
+                    btn:setTitleColor(on and cc.c3b(120, 255, 120) or cc.c3b(255, 145, 145))
+                end,
+                onClick = function()
+                    Bot.config.autoRewards = not Bot.config.autoRewards
+                    Bot.saveConfig()
+                    Bot.refreshPanelButtons()
+                    Bot.log("Tự nhận quà miễn phí: %s", Bot.config.autoRewards and "BẬT" or "TẮT")
+                    if Bot.config.autoRewards then Bot.runRewardSweep("bật tự động") end
+                end,
+            },
+            {
+                text = "Quét quà ngay",
+                onClick = function() Bot.runRewardSweep("quét thủ công") end,
+            },
+            {
+                bind = function(btn)
+                    Bot.arenaBtn = btn
+                    local on = Bot.config.autoArena == true
+                    btn:setTitleText(on and "Auto Đấu Trường: BẬT" or "Auto Đấu Trường: TẮT")
+                    btn:setTitleColor(on and cc.c3b(255, 220, 110) or cc.c3b(240, 245, 255))
+                end,
+                onClick = function()
+                    Bot.config.autoArena = not Bot.config.autoArena
+                    Bot.saveConfig()
+                    Bot.refreshPanelButtons()
+                    Bot.log("Auto Đấu Trường (5 lượt, dùng thể lực): %s", Bot.config.autoArena and "BẬT" or "TẮT")
+                    if Bot.config.autoArena then Bot.runArenaBatch("bật tự động") end
+                end,
+            },
+        },
+        {
+            {
+                bind = function(btn)
+                    Bot.fragmentSweepBtn = btn
+                    local running = Bot.fragmentSweepBusy == true
+                    btn:setTitleText(running and "Dừng quét mảnh" or "Quét mảnh")
+                    btn:setTitleColor(running and cc.c3b(255, 145, 145) or cc.c3b(120, 255, 120))
+                end,
+                onClick = function()
+                    if Bot.fragmentSweepBusy then
+                        Bot.startFragmentSweep()
+                        return
+                    end
+                    Bot.confirmSweep(
+                        "Xác nhận quét mảnh",
+                        "Bạn có chắc muốn quét tất cả ải rơi mảnh tướng?\n(Chỉ dùng thể lực và vé liên chiến hiện có, không tiêu KC)",
+                        function() Bot.startFragmentSweep() end
+                    )
+                end,
+            },
+            {
+                bind = function(btn)
+                    Bot.normalSweepBtn = btn
+                    local running = Bot.normalSweepBusy == true
+                    btn:setTitleText(running and "Dừng quét ải" or "Quét ải thường")
+                    btn:setTitleColor(running and cc.c3b(255, 145, 145) or cc.c3b(120, 255, 120))
+                end,
+                onClick = function()
+                    if Bot.normalSweepBusy then
+                        Bot.startNormalSweep()
+                        return
+                    end
+                    Bot.confirmSweep(
+                        "Xác nhận quét ải thường",
+                        "Bạn có chắc muốn quét càn ải thường nhận EXP?\n(Chỉ dùng thể lực và vé liên chiến hiện có, không tiêu KC)",
+                        function() Bot.startNormalSweep() end
+                    )
+                end,
+            },
+            {
+                bind = function(btn)
+                    Bot.exploreBtn = btn
+                    local running = Bot.exploreBusy == true
+                    btn:setTitleText(running and "Dừng tầm ngọc" or "Tầm ngọc nhanh")
+                    btn:setTitleColor(running and cc.c3b(255, 145, 145) or cc.c3b(120, 255, 120))
+                end,
+                onClick = function()
+                    if Bot.exploreBusy then
+                        Bot.startQuickExplore()
+                        return
+                    end
+                    Bot.confirmSweep(
+                        "Xác nhận tầm ngọc nhanh",
+                        "Tự động tầm ngọc liên tục cho đến khi hết lượt hoặc hết Hoạt Lực (STA)?",
+                        function() Bot.startQuickExplore() end
+                    )
+                end,
+            },
+            {
+                bind = function(btn)
+                    Bot.lightenStarBtn = btn
+                    local running = Bot.lightenStarBusy == true
+                    btn:setTitleText(running and "Dừng ngộ đạo" or "Auto Ngộ đạo")
+                    btn:setTitleColor(running and cc.c3b(255, 145, 145) or cc.c3b(120, 255, 120))
+                end,
+                onClick = function()
+                    if type(Bot.toggleAutoLightenStar) == "function" then
+                        Bot.toggleAutoLightenStar()
+                    end
+                end,
+            },
+            {
+                bind = function(btn)
+                    Bot.speedBtn = btn
+                    local spd = (Bot.getBattleSpeed and Bot.getBattleSpeed()) or 3
+                    btn:setTitleText(string.format("Tốc độ: x%d", spd))
+                    btn:setTitleColor(spd > 3 and cc.c3b(120, 255, 120) or cc.c3b(245, 250, 255))
+                end,
+                onClick = function()
+                    Bot.cycleBattleSpeed()
+                    Bot.refreshPanelButtons()
+                end,
+            },
+            {
+                bind = function(btn)
+                    Bot.globalWinBtn = btn
+                    local enabled = Bot.globalForceWin == true
+                    btn:setTitleText(enabled and "Ép Thắng: BẬT" or "Ép Thắng: TẮT")
+                    btn:setTitleColor(enabled and cc.c3b(120, 255, 120) or cc.c3b(255, 145, 145))
+                end,
+                onClick = function(btn)
+                    Bot.toggleGlobalForceWin(btn or Bot.globalWinBtn)
+                    Bot.refreshPanelButtons()
+                end,
+            },
+        },
+        {
+            {
+                text = "Mở bảng chốt quà",
+                onClick = function() Bot.openAuctionPanel() end,
+            },
+            {
+                bind = function(btn)
+                    Bot.selectVipBtn = btn
+                    local list = Bot.VIP_GIFT_LIST or {}
+                    local item = list[Bot.selectedVipGiftIdx] or list[1] or { vip = 0, price = 0 }
+                    btn:setTitleText(string.format("Gói: VIP %d (%d)", item.vip, item.price))
+                    btn:setTitleColor(cc.c3b(255, 225, 120))
+                end,
+                onClick = function()
+                    if type(Bot.cycleSelectedVipGift) == "function" then
+                        Bot.cycleSelectedVipGift()
+                    end
+                end,
+            },
+            {
+                text = "Mua thử gói VIP",
+                onClick = function()
+                    if type(Bot.testBuySelectedVipGift) == "function" then
+                        Bot.testBuySelectedVipGift()
+                    end
+                end,
+            },
+            {
+                bind = function(btn)
+                    Bot.debugBtn = btn
+                    local on = Bot.debugHttp == true
+                    btn:setTitleText(on and "Debug HTTP: BẬT" or "Debug HTTP: TẮT")
+                    btn:setTitleColor(on and cc.c3b(120, 255, 120) or cc.c3b(255, 145, 145))
+                end,
+                onClick = function()
+                    if type(Bot.toggleDebugHttp) == "function" then
+                        Bot.toggleDebugHttp()
+                    end
+                end,
+            },
+        },
+    }
+end
+
+local function clearDynamicPanelButtons()
+    if Bot._pageButtons then
+        for _, b in ipairs(Bot._pageButtons) do
+            if b and not tolua.isnull(b) then
+                pcall(function() b:removeFromParent() end)
+            end
+        end
+    end
+    Bot._pageButtons = {}
+    Bot._pageBinders = {}
+    Bot.autoBtn = nil
+    Bot.speedBtn = nil
+    Bot.debugBtn = nil
+    Bot.selectVipBtn = nil
+    Bot.exploreBtn = nil
+    Bot.rewardBtn = nil
+    Bot.arenaBtn = nil
+    Bot.fragmentSweepBtn = nil
+    Bot.normalSweepBtn = nil
+    Bot.auctionSettingsBtn = nil
+    Bot.globalWinBtn = nil
+    Bot.lightenStarBtn = nil
+end
+
+function Bot.setPanelPage(pageIdx)
+    local pages = getPanelPages()
+    local total = #pages
+    local idx = tonumber(pageIdx) or 1
+    if idx < 1 then idx = total end
+    if idx > total then idx = 1 end
+    Bot.panelPage = idx
+
+    clearDynamicPanelButtons()
+    if not Bot.panelBg or tolua.isnull(Bot.panelBg) then return end
+
+    local panelW = Bot._curPanelW or PANEL_W
+    local panelH = Bot._curPanelH or PANEL_H
+    local items = pages[idx] or {}
+    local rows = math.max(1, math.ceil(#items / 2))
+    local topBound = panelH - 138
+    local bottomBound = 198
+    local span = math.max(84, topBound - bottomBound)
+    local stepY = rows > 1 and math.min(106, span / (rows - 1)) or 0
+    local centerY = (topBound + bottomBound) * 0.5
+
+    for i, spec in ipairs(items) do
+        local r = math.floor((i - 1) / 2)
+        local c = ((i - 1) % 2) + 1
+        local x = c == 1 and panelW * 0.265 or panelW * 0.735
+        local y = rows == 1 and centerY or (topBound - r * stepY)
+
+        local btn
+        btn = ui.newButton({
+            normalImage = "c_7.png",
+            text = spec.text or "",
+            fontSize = 19,
+            needOutLine = true,
+            position = cc.p(x, y),
+            scale = 0.92,
+            clickAction = function() pcall(spec.onClick, btn) end,
+        })
+        if btn then
+            Bot.panelBg:addChild(btn, 2)
+            Bot._pageButtons[#Bot._pageButtons + 1] = btn
+            if type(spec.bind) == "function" then
+                Bot._pageBinders[#Bot._pageBinders + 1] = { btn = btn, fn = spec.bind }
+            end
+        end
+    end
+
+    if Bot.pageLabel and not tolua.isnull(Bot.pageLabel) then
+        pcall(function()
+            Bot.pageLabel:setString(string.format("Trang %d / %d", idx, total))
+        end)
+    end
+    Bot.refreshPanelButtons()
+end
+
+function Bot.closePanel()
+    Bot.closeAuctionPanel()
+    clearDynamicPanelButtons()
+    if Bot.panel and not tolua.isnull(Bot.panel) then
+        pcall(function() Bot.panel:removeFromParent() end)
+    end
+    Bot.panel = nil
+    Bot.panelBg = nil
+    Bot.logLabel = nil
+    Bot.pageLabel = nil
+    Bot._curPanelW = nil
+    Bot._curPanelH = nil
+end
 
 function Bot.openPanel()
     Bot.ensureRoot()
     if not Bot.root or tolua.isnull(Bot.root) then return end
     if Bot.panel and not tolua.isnull(Bot.panel) then return end
 
-    local dim = cc.LayerColor:create(cc.c4b(0, 0, 0, 150))
+    local winSize = cc.Director:getInstance():getWinSize()
+    local screenW = (winSize and winSize.width) or display.width
+    local screenH = (winSize and winSize.height) or display.height
+    local safeTop = (Adapter and Adapter.SafeTop) or screenH
+    local safeBottom = (Adapter and Adapter.SafeBottom) or 0
+    local safeLeft = (Adapter and Adapter.SafeLeft) or 0
+    local safeRight = (Adapter and Adapter.SafeRight) or screenW
+
+    local vMargin = 32
+    local hMargin = 24
+    local availW = math.max(320, (safeRight - safeLeft) - hMargin * 2)
+    local availH = math.max(420, (safeTop - safeBottom) - vMargin * 2)
+
+    local panelW = math.min(PANEL_W, availW)
+    local panelH = math.min(PANEL_H, availH)
+    Bot._curPanelW = panelW
+    Bot._curPanelH = panelH
+
+    local dim = cc.LayerColor:create(cc.c4b(0, 0, 0, 160))
     dim:setAnchorPoint(0, 0)
     dim:setPosition(0, 0)
     pcall(function()
-        dim:setContentSize(cc.Director:getInstance():getWinSize())
+        dim:setContentSize(winSize)
     end)
     dim:setTouchEnabled(true)
     pcall(function()
@@ -4200,12 +4719,14 @@ function Bot.openPanel()
     end)
     Bot.root:addChild(dim, 200)
 
-    local bgX = (display.width - PANEL_W) / 2
-    local bgY = (display.height - PANEL_H) / 2
+    local centerX = (safeLeft + safeRight) * 0.5
+    local centerY = (safeBottom + safeTop) * 0.5
+    local bgX = centerX - panelW * 0.5
+    local bgY = centerY - panelH * 0.5
 
     local bg = ccui.Layout:create()
     bg:setAnchorPoint(0, 0)
-    bg:setContentSize(cc.size(PANEL_W, PANEL_H))
+    bg:setContentSize(cc.size(panelW, panelH))
     bg:setPosition(bgX, bgY)
     pcall(function()
         bg:setBackGroundImage("c_43.png", ccui.TextureResType.localType)
@@ -4220,143 +4741,88 @@ function Bot.openPanel()
         text = "INUYASHA BOT",
         font = _FONT_TITLE or _FONT_DEFAULT,
         size = 34,
-        color = ColorList and ColorList.ccGold or cc.c3b(255, 220, 120),
+        color = ColorList and ColorList.ccGold or cc.c3b(255, 225, 115),
         needOutLine = true,
-        x = PANEL_W / 2,
-        y = PANEL_H - 52,
+        x = panelW / 2,
+        y = panelH - 56,
     })
     if title then bg:addChild(title, 2) end
 
     local close = ui.newButton({
         normalImage = "c_15.png",
-        position = cc.p(PANEL_W - 44, PANEL_H - 44),
-        scale = 0.8,
+        position = cc.p(panelW - 46, panelH - 48),
+        scale = 0.9,
         clickAction = function() pcall(Bot.closePanel) end,
     })
     if close then bg:addChild(close, 3) end
 
-    local startY = PANEL_H - 112
-    local function addButtonAt(text, cb, ypos, xpos, buttonScale)
-        local b = ui.newButton({
-            normalImage = "c_7.png",
-            text = text,
-            fontSize = buttonScale and 18 or 22,
-            needOutLine = true,
-            position = cc.p(xpos or PANEL_W / 2, ypos),
-            scale = buttonScale,
-            clickAction = function() pcall(cb) end,
-        })
-        if b then bg:addChild(b, 2) end
-        return b
-    end
+    local navY = 132
+    local prevBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "< Trước",
+        fontSize = 19,
+        needOutLine = true,
+        position = cc.p(panelW * 0.21, navY),
+        scale = 0.84,
+        clickAction = function() pcall(Bot.setPanelPage, (Bot.panelPage or 1) - 1) end,
+    })
+    if prevBtn then bg:addChild(prevBtn, 2) end
 
-    local function addGridButton(row, column, text, callback)
-        local x = column == 1 and PANEL_W * 0.27 or PANEL_W * 0.73
-        local y = startY - 24 - (row - 1) * 78
-        return addButtonAt(text, callback, y, x, 0.8)
-    end
+    local pagePill = ccui.Layout:create()
+    pagePill:setAnchorPoint(0.5, 0.5)
+    pagePill:setContentSize(cc.size(136, 36))
+    pagePill:setPosition(panelW * 0.5, navY)
+    pcall(function()
+        pagePill:setBackGroundColorType(ccui.LayoutBackGroundColorType.solid)
+        pagePill:setBackGroundColor(cc.c3b(15, 23, 42))
+        pagePill:setBackGroundColorOpacity(215)
+    end)
+    bg:addChild(pagePill, 1)
 
-    addGridButton(1, 1, "Nhận NV ngày", function() Bot.runDaily("manual") end)
-    addGridButton(1, 2, "Hoàn thành tất cả", function() Bot.startCompleteAll() end)
-    Bot.autoBtn = addGridButton(2, 1, "", function()
-        Bot.config.autoDaily = not Bot.config.autoDaily
-        Bot.saveConfig()
-        Bot.refreshPanelButtons()
-        Bot.log("Tự động NV: %s", Bot.config.autoDaily and "BẬT" or "TẮT")
-    end)
-    Bot.speedBtn = addGridButton(2, 2, "", function()
-        Bot.cycleBattleSpeed()
-        Bot.refreshPanelButtons()
-    end)
-    Bot.rewardBtn = addGridButton(3, 1, "", function()
-        Bot.config.autoRewards = not Bot.config.autoRewards
-        Bot.saveConfig()
-        Bot.refreshPanelButtons()
-        Bot.log("Tự nhận quà miễn phí: %s", Bot.config.autoRewards and "BẬT" or "TẮT")
-        if Bot.config.autoRewards then Bot.runRewardSweep("bật tự động") end
-    end)
-    Bot.arenaBtn = addGridButton(3, 2, "", function()
-        Bot.config.autoArena = not Bot.config.autoArena
-        Bot.saveConfig()
-        Bot.refreshPanelButtons()
-        Bot.log("Auto Đấu Trường (5 lượt, dùng thể lực): %s", Bot.config.autoArena and "BẬT" or "TẮT")
-        if Bot.config.autoArena then Bot.runArenaBatch("bật tự động") end
-    end)
-    addGridButton(4, 1, "Quét quà ngay", function()
-        Bot.runRewardSweep("quét thủ công")
-    end)
-   Bot.selectVipBtn = addGridButton(7, 1, "", function()
-    Bot.cycleSelectedVipGift()
-end)
+    Bot.pageLabel = ui.newLabel({
+        text = "Trang 1 / 3",
+        font = "Arial",
+        size = 21,
+        color = cc.c3b(255, 235, 120),
+        needOutLine = true,
+        x = panelW * 0.5,
+        y = navY,
+    })
+    if Bot.pageLabel then bg:addChild(Bot.pageLabel, 2) end
 
-addGridButton(7, 2, "Mua thử gói VIP", function()
-    Bot.testBuySelectedVipGift()
-end)
+    local nextBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Sau >",
+        fontSize = 19,
+        needOutLine = true,
+        position = cc.p(panelW * 0.79, navY),
+        scale = 0.84,
+        clickAction = function() pcall(Bot.setPanelPage, (Bot.panelPage or 1) + 1) end,
+    })
+    if nextBtn then bg:addChild(nextBtn, 2) end
 
-  Bot.globalWinBtn = addGridButton(6, 2, "", function()
-        Bot.toggleGlobalForceWin(Bot.globalWinBtn)
-    end)
-    Bot.auctionSettingsBtn = addGridButton(4, 2, "Mở bảng chốt quà", function()
-        Bot.openAuctionPanel()
-    end)
-   Bot.fragmentSweepBtn = addGridButton(5, 1, "", function()
-        if Bot.fragmentSweepBusy then
-            Bot.startFragmentSweep()
-            return
-        end
-        Bot.confirmSweep(
-            "Xác nhận quét mảnh",
-            "Bạn có chắc muốn quét tất cả ải rơi mảnh tướng?\n(Chỉ dùng thể lực và vé liên chiến hiện có, không tiêu KC)",
-            function() Bot.startFragmentSweep() end
-        )
-    end)
-    Bot.normalSweepBtn = addGridButton(5, 2, "", function()
-        if Bot.normalSweepBusy then
-            Bot.startNormalSweep()
-            return
-        end
-        Bot.confirmSweep(
-            "Xác nhận quét ải thường",
-            "Bạn có chắc muốn quét càn ải thường nhận EXP?\n(Chỉ dùng thể lực và vé liên chiến hiện có, không tiêu KC)",
-            function() Bot.startNormalSweep() end
-        )
-    end)
-    Bot.exploreBtn = addGridButton(6, 1, "", function()
-    if Bot.exploreBusy then
-        Bot.startQuickExplore()
-        return
-    end
-    Bot.confirmSweep(
-        "Xác nhận tầm ngọc nhanh",
-        "Tự động tầm ngọc liên tục cho đến khi hết lượt hoặc hết Hoạt Lực (STA)?",
-        function() Bot.startQuickExplore() end
-    )
-end)
-    -- Bot.debugBtn = addButtonAt("", function() Bot.toggleDebugHttp() end, 124, PANEL_W * 0.27, 0.8)
-    -- addButtonAt("Dump debug", function() Bot.dumpDebug() end, 124, PANEL_W * 0.73, 0.8)
-    -- Log area on its own dark backdrop so the light text stays readable even
-    -- when the panel background (c_43.png) is light/white.
-    local logBoxX, logBoxY = 14, 6
-    local logBoxW, logBoxH = PANEL_W - 28, 88
+    local logBoxX, logBoxY = 16, 16
+    local logBoxW, logBoxH = panelW - 32, 88
     local logBox = ccui.Layout:create()
     logBox:setAnchorPoint(0, 0)
     logBox:setContentSize(cc.size(logBoxW, logBoxH))
     logBox:setPosition(logBoxX, logBoxY)
     pcall(function()
         logBox:setBackGroundColorType(ccui.LayoutBackGroundColorType.solid)
-        logBox:setBackGroundColor(cc.c3b(0, 0, 0))
-        logBox:setBackGroundColorOpacity(160)
+        logBox:setBackGroundColor(cc.c3b(10, 15, 26))
+        logBox:setBackGroundColorOpacity(220)
     end)
     bg:addChild(logBox, 1)
 
     local logLabel = ui.newLabel({
         text = "",
         font = "Arial",
-        size = 17,
-        color = cc.c3b(225, 235, 255),
+        size = 18,
+        color = cc.c3b(248, 250, 252),
+        needOutLine = true,
         x = logBoxW / 2,
         y = logBoxH - 6,
-        dimensions = cc.size(logBoxW - 16, 0),
+        dimensions = cc.size(logBoxW - 18, 0),
         align = ui.TEXT_ALIGN_LEFT,
     })
     if logLabel then
@@ -4367,10 +4833,21 @@ end)
 
     Bot.panel = dim
     Bot.panelBg = bg
-    Bot.refreshPanelButtons()
+    Bot.setPanelPage(Bot.panelPage or 1)
     Bot.updateAuctionPanel()
     Bot.flushLog()
     Bot.log("Mở bảng điều khiển")
+end
+
+function Bot.refreshPanelButtons()
+    if Bot._pageBinders then
+        for _, entry in ipairs(Bot._pageBinders) do
+            if entry.btn and not tolua.isnull(entry.btn) then
+                pcall(entry.fn, entry.btn)
+            end
+        end
+    end
+    Bot.refreshAuctionPanelButtons()
 end
 
 -- ============================================================

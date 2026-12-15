@@ -4183,3 +4183,213 @@ stack traceback:
 [22:52:40] Quét quà miễn phí: hoàn tất
 [23:02:39] Quét quà miễn phí: bắt đầu (auto)
 [23:02:40] Quét quà miễn phí: hoàn tất
+[23:12:39] Quét quà miễn phí: bắt đầu (auto)
+[23:12:39] Trung tâm quà: nhận 1 thư quà
+[23:12:40] Quét quà miễn phí: hoàn tất
+[23:13:28] Mở bảng điều khiển
+[23:13:35] Quét quà miễn phí: bắt đầu (quét thủ công)
+[23:13:36] Quét quà miễn phí: hoàn tất
+[23:13:49] Mở bảng điều khiển
+[23:13:55] Auto đấu giá dừng: đã tắt theo yêu cầu
+[23:13:56] Tự nhận quà miễn phí: TẮT
+[23:13:58] Auto đấu giá: BẬT
+[23:20:41] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 360 KC
+[23:20:41] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 240 KC
+[23:20:56] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 280 KC
+[23:20:58] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 420 KC
+[23:21:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[23:26:10] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[23:26:10] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[23:26:14] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[23:26:14] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:335: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:739: in function <src/Adventure/BattleLayer.lua:737>
+[23:36:12] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[23:46:20] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[23:46:30] Mở bảng điều khiển
+[23:46:33] === BẮT ĐẦU GHI LOG HÀM SRC KHI CLICK ===
+[23:47:29] Mở bảng điều khiển
+[23:47:32] Debug HTTP: BẬT (chi tiết ghi vào bot.log)
+[23:47:42] [HTTP#1] -> TreasureLootProtect.GetTreasureLootProtectInfo {}
+[23:47:42] [HTTP#1] <- TreasureLootProtect.GetTreasureLootProtectInfo Status=0 Value={"EndTime":0}
+[23:47:59] [HTTP#2] -> SlotFormation.GetFormation {}
+[23:47:59] [HTTP#2] <- SlotFormation.GetFormation Status=0 Value={"SlotFormationInfo":{"Formation6":1,"Formation2":4,"Formation4":5,"Formation1":3,"Formation5":2,"Formation3":6}}
+[23:47:59] [HTTP#3] -> LightenStar.GetLightenStarInfo {}
+[23:47:59] [HTTP#4] -> LightenStar.GetLightenStarInfo {}
+[23:47:59] [HTTP#4] <- LightenStar.GetLightenStarInfo Status=0 Value={"StarCount":134,"StarId":845,"AddValueInfo":[{"SlotId":1,"FightAttr":5,"AddValue":0},{"SlotId":1,"FightAttr":6,"AddValue":0},{"SlotId":1,"FightAttr":7,"AddValue":0},{"SlotId":1,"FightAttr":8,"AddValue":0},{"SlotId":1,"FightAttr":9,"AddValu...(3131)
+[23:47:59] [HTTP#3] <- LightenStar.GetLightenStarInfo Status=0 Value={"StarCount":134,"StarId":845,"AddValueInfo":[{"SlotId":1,"FightAttr":5,"AddValue":0},{"SlotId":1,"FightAttr":6,"AddValue":0},{"SlotId":1,"FightAttr":7,"AddValue":0},{"SlotId":1,"FightAttr":8,"AddValue":0},{"SlotId":1,"FightAttr":9,"AddValu...(3131)
+[23:48:04] [HTTP#5] -> LightenStar.LightenStar {}
+[23:48:05] [HTTP#5] <- LightenStar.LightenStar Status=0 Value={"StarCount":131,"StarId":846,"AddValueInfo":[{"SlotId":1,"FightAttr":5,"AddValue":0},{"SlotId":1,"FightAttr":6,"AddValue":0},{"SlotId":1,"FightAttr":7,"AddValue":0},{"SlotId":1,"FightAttr":8,"AddValue":0},{"SlotId":1,"FightAttr":9,"AddValu...(3131)
+[23:50:14] [HTTP#6] -> Player.AvatarInfo {}
+[23:50:15] [HTTP#6] <- Player.AvatarInfo Status=0 Value={"PetCoin":450,"FAP":18738702,"STAMaxNum":20,"GuildId":"guild-default-s1","Vip":0,"IfDisableSendMsg":false,"XYCurCount":637,"Contribution":0,"LastLoginTime":1797353186,"PvpCoin":62059,"MarqueeInterval":60,"Merit":0,"HeroEXP":4863163,"IsDefa...(1602)
+[23:55:16] [HTTP#7] -> Player.AvatarInfo {}
+[23:55:16] [HTTP#7] <- Player.AvatarInfo Status=0 Value={"PetCoin":450,"FAP":18738702,"STAMaxNum":20,"GuildId":"guild-default-s1","Vip":0,"IfDisableSendMsg":false,"XYCurCount":637,"Contribution":0,"LastLoginTime":1797353186,"PvpCoin":62059,"MarqueeInterval":60,"Merit":0,"HeroEXP":4866107,"IsDefa...(1602)
+[23:56:15] [HTTP#8] -> Player.AvatarInfo {}
+[23:56:15] [HTTP#8] <- Player.AvatarInfo Status=0 Value={"PetCoin":450,"FAP":18738702,"STAMaxNum":20,"GuildId":"guild-default-s1","Vip":0,"IfDisableSendMsg":false,"XYCurCount":637,"Contribution":0,"LastLoginTime":1797353186,"PvpCoin":62059,"MarqueeInterval":60,"Merit":0,"HeroEXP":4866634,"IsDefa...(1602)
+[00:02:14] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[00:02:22] Mở bảng điều khiển
+[00:02:30] Mở bảng điều khiển
+[00:02:34] Mở bảng điều khiển
+[00:02:43] Auto Ngộ đạo: bắt đầu chạy đến khi hết sao...
+[00:02:44] Ngộ đạo lượt 1 (LightenStar): còn 163 sao
+[00:02:45] Ngộ đạo lượt 2 (LightenStar): còn 160 sao
+[00:02:45] Ngộ đạo lượt 3 (LightenStar): còn 157 sao
+[00:02:46] Ngộ đạo lượt 4 (LightenStar): còn 154 sao
+[00:02:46] Ngộ đạo lượt 5 (LightenStar): còn 151 sao
+[00:02:46] Ngộ đạo lượt 6 (LightenStar): còn 148 sao
+[00:02:47] Ngộ đạo lượt 7 (LightenStar): còn 145 sao
+[00:02:47] Ngộ đạo lượt 8 (LightenStar): còn 142 sao
+[00:02:48] Ngộ đạo lượt 9 (LightenStar): còn 139 sao
+[00:02:48] Ngộ đạo lượt 10 (LightenStar): còn 136 sao
+[00:02:48] Ngộ đạo lượt 11 (LightenStar): còn 133 sao
+[00:02:49] Ngộ đạo lượt 12 (LightenStar): còn 130 sao
+[00:02:50] Ngộ đạo lượt 13 (LightenStar): còn 127 sao
+[00:02:50] Ngộ đạo lượt 14 (LightenStar): còn 124 sao
+[00:02:50] Ngộ đạo lượt 15 (LightenStar): còn 121 sao
+[00:02:51] Ngộ đạo lượt 16 (LightenStar): còn 118 sao
+[00:02:51] Ngộ đạo lượt 17 (LightenStar): còn 115 sao
+[00:02:52] Ngộ đạo lượt 18 (LightenStar): còn 112 sao
+[00:02:52] Ngộ đạo lượt 19 (LightenStar): còn 110 sao
+[00:02:52] Ngộ đạo lượt 20 (LightenStar): còn 107 sao
+[00:02:53] Ngộ đạo lượt 21 (LightenStar): còn 104 sao
+[00:02:53] Ngộ đạo lượt 22 (LightenStar): còn 101 sao
+[00:02:53] Ngộ đạo lượt 23 (LightenStar): còn 98 sao
+[00:02:55] Ngộ đạo lượt 24 (LightenStar): còn 95 sao
+[00:02:55] Ngộ đạo lượt 25 (LightenStar): còn 92 sao
+[00:02:55] Ngộ đạo lượt 26 (LightenStar): còn 89 sao
+[00:02:56] Ngộ đạo lượt 27 (LightenStar): còn 86 sao
+[00:02:56] Ngộ đạo lượt 28 (LightenStar): còn 83 sao
+[00:02:56] Ngộ đạo lượt 29 (LightenStar): còn 80 sao
+[00:02:56] Mở bảng điều khiển
+[00:02:57] Ngộ đạo lượt 30 (LightenStar): còn 77 sao
+[00:02:57] Ngộ đạo lượt 31 (LightenStar): còn 74 sao
+[00:02:58] Ngộ đạo lượt 32 (LightenStar): còn 71 sao
+[00:02:58] Ngộ đạo lượt 33 (LightenStar): còn 68 sao
+[00:02:58] Ngộ đạo lượt 34 (LightenStar): còn 65 sao
+[00:02:59] Ngộ đạo lượt 35 (LightenStar): còn 62 sao
+[00:02:59] Ngộ đạo lượt 36 (LightenStar): còn 59 sao
+[00:03:00] Ngộ đạo lượt 37 (LightenStar): còn 56 sao
+[00:03:00] Ngộ đạo lượt 38 (LightenStar): còn 53 sao
+[00:03:00] Ngộ đạo lượt 39 (LightenStar): còn 50 sao
+[00:03:01] Ngộ đạo lượt 40 (LightenStar): còn 47 sao
+[00:03:01] Ngộ đạo lượt 41 (LightenStar): còn 44 sao
+[00:03:02] Ngộ đạo lượt 42 (LightenStar): còn 41 sao
+[00:03:02] Ngộ đạo lượt 43 (LightenStar): còn 38 sao
+[00:03:02] Ngộ đạo lượt 44 (LightenStar): còn 35 sao
+[00:03:03] Ngộ đạo lượt 45 (LightenStar): còn 32 sao
+[00:03:03] Ngộ đạo lượt 46 (LightenStar): còn 29 sao
+[00:03:04] Ngộ đạo lượt 47 (LightenStar): còn 26 sao
+[00:03:04] Ngộ đạo lượt 48 (LightenStar): còn 23 sao
+[00:03:05] Ngộ đạo lượt 49 (LightenStar): còn 20 sao
+[00:03:05] Ngộ đạo lượt 50 (LightenStar): còn 17 sao
+[00:03:05] Ngộ đạo lượt 51 (LightenStar): còn 14 sao
+[00:03:06] Ngộ đạo lượt 52 (LightenStar): còn 11 sao
+[00:03:06] Ngộ đạo lượt 53 (LightenStar): còn 8 sao
+[00:03:07] Ngộ đạo lượt 54 (LightenStar): còn 5 sao
+[00:03:07] Ngộ đạo lượt 55 (LightenStar): còn 2 sao
+[00:03:08] Auto Ngộ đạo: dừng - không đủ sao cho lượt kế (còn 2, cần 3) (đã chạy 55 lượt)
+[00:03:15] Mở bảng điều khiển
+[00:03:17] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: BẬT
+[00:03:17] [GLOBAL-WIN] Chế độ Ép Thắng Mọi Ải: TẮT
+[00:03:18] Auto Ngộ đạo: bắt đầu chạy đến khi hết sao...
+[00:03:18] Ngộ đạo lượt 1 (LightenStar): còn 0 sao
+[00:03:18] Auto Ngộ đạo: dừng - hết sao chiến dịch (đã chạy 1 lượt)
+[00:03:22] Auto Ngộ đạo: bắt đầu chạy đến khi hết sao...
+[00:03:23] Auto Ngộ đạo: dừng - hết sao chiến dịch (đã chạy 0 lượt)
+[00:04:17] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[00:04:19] Mở bảng điều khiển
+[00:05:05] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[00:05:20] Mở bảng điều khiển
+[00:05:31] Quét quà miễn phí: bắt đầu (quét thủ công)
+[00:05:31] Điểm danh liên tục 6: nhận thành công
+[00:05:32] Điểm danh tháng 16: nhận thành công
+[00:05:32] Quét quà miễn phí: hoàn tất
+[00:05:47] Mở bảng điều khiển
+[00:05:48] Nhiệm vụ ngày: bắt đầu (complete-all)
+[00:05:48] NV: 0 credit, 0 box, complete=true
+[00:05:49] OneKeyAllDone -> 0
+[00:05:49] Nhiệm vụ ngày: bắt đầu (claim-after-complete)
+[00:05:49] NV: 0 credit, 5 box, complete=false
+[00:05:49] Box 30 -> 0
+[00:05:49] Box 80 -> 0
+[00:05:50] Box 130 -> 0
+[00:05:50] Box 170 -> 0
+[00:05:50] Box 220 -> 0
+[00:05:50] Nhiệm vụ ngày: xong
+[00:05:52] Nhiệm vụ ngày: bắt đầu (manual)
+[00:05:52] NV: 0 credit, 0 box, complete=false
+[00:05:52] Nhiệm vụ ngày: xong
+[00:05:55] Tự nhận quà miễn phí: BẬT
+[00:05:55] Quét quà miễn phí: bắt đầu (bật tự động)
+[00:05:56] Quét quà miễn phí: hoàn tất
+[00:06:00] Mở bảng điều khiển
+[00:06:17] Tầm ngọc nhanh: bắt đầu kiểm tra thông tin...
+[00:06:18] Tầm ngọc nhanh: đã chạy 5 lượt...
+[00:06:20] Tầm ngọc nhanh: đã chạy 10 lượt...
+[00:06:21] Tầm ngọc nhanh: dừng - hết lượt hoặc hết Hoạt Lực (Status=-1) (đã tầm ngọc 11 lượt)
+[00:09:48] Mở bảng điều khiển
+[00:10:58] Mở bảng điều khiển
+[00:13:50] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[00:13:51] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:13:51] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:13:52] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:13:52] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:13:52] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:13:53] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:13:54] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:13:54] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:01] Quét quà miễn phí: bắt đầu (auto)
+[00:14:01] Mở bảng điều khiển
+[00:14:02] Quét quà miễn phí: hoàn tất
+[00:14:16] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[00:14:16] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:17] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:17] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:18] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:18] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:19] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:19] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:20] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:22] Quét quà miễn phí: bắt đầu (auto)
+[00:14:24] Quét quà miễn phí: hoàn tất
+[00:14:25] Mở bảng điều khiển
+[00:14:43] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[00:14:43] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:44] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:44] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:45] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:45] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:14:48] Quét quà miễn phí: bắt đầu (auto)
+[00:14:49] Mở bảng điều khiển
+[00:14:50] Quét quà miễn phí: hoàn tất
+[00:14:58] Mở bảng điều khiển
+[00:19:09] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[00:19:09] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:19:10] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:19:10] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:19:11] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:19:11] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:19:12] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:19:12] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:19:13] Auto nhận quà: HttpRequest chưa sẵn sàng
+[00:19:15] Quét quà miễn phí: bắt đầu (auto)
+[00:19:16] Mở bảng điều khiển
+[00:19:17] Quét quà miễn phí: hoàn tất
+[00:19:23] Mở bảng điều khiển
+[00:19:27] Mở bảng điều khiển
+[00:19:34] Mở bảng điều khiển
