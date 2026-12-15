@@ -1,0 +1,111 @@
+
+effect_quanyecha_pugong.png
+size: 220,1037
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_duanbing_jinzhan_pugong_04_daoguang_01
+  rotate: false
+  xy: 2, 198
+  size: 130, 98
+  orig: 135, 115
+  offset: 0, 6
+  index: -1
+effect_duanbing_jinzhan_pugong_04_daoguang_02
+  rotate: false
+  xy: 2, 405
+  size: 131, 103
+  orig: 135, 115
+  offset: 0, 5
+  index: -1
+effect_duanbing_jinzhan_pugong_04_daoguang_03
+  rotate: false
+  xy: 2, 298
+  size: 131, 105
+  orig: 135, 115
+  offset: 0, 5
+  index: -1
+effect_duanbing_jinzhan_pugong_04_daoguang_04
+  rotate: false
+  xy: 2, 93
+  size: 105, 103
+  orig: 135, 115
+  offset: 7, 7
+  index: -1
+guang
+  rotate: true
+  xy: 170, 33
+  size: 65, 24
+  orig: 67, 26
+  offset: 1, 1
+  index: -1
+qibo_01
+  rotate: false
+  xy: 2, 924
+  size: 210, 111
+  orig: 210, 136
+  offset: 0, 0
+  index: -1
+qibo_02
+  rotate: false
+  xy: 2, 786
+  size: 210, 136
+  orig: 210, 136
+  offset: 0, 0
+  index: -1
+qibo_03
+  rotate: false
+  xy: 2, 648
+  size: 210, 136
+  orig: 210, 136
+  offset: 0, 0
+  index: -1
+qibo_04
+  rotate: false
+  xy: 2, 510
+  size: 210, 136
+  orig: 210, 136
+  offset: 0, 0
+  index: -1
+tx1_0001
+  rotate: false
+  xy: 101, 2
+  size: 67, 89
+  orig: 97, 90
+  offset: 15, 0
+  index: -1
+tx1_0002
+  rotate: true
+  xy: 109, 100
+  size: 96, 85
+  orig: 97, 90
+  offset: 0, 5
+  index: -1
+tx1_0003
+  rotate: true
+  xy: 135, 315
+  size: 95, 83
+  orig: 97, 90
+  offset: 1, 6
+  index: -1
+tx1_0004
+  rotate: false
+  xy: 2, 6
+  size: 97, 85
+  orig: 97, 90
+  offset: 0, 5
+  index: -1
+tx1_0005
+  rotate: true
+  xy: 135, 412
+  size: 96, 83
+  orig: 97, 90
+  offset: 1, 5
+  index: -1
+tx1_0006
+  rotate: true
+  xy: 135, 222
+  size: 91, 79
+  orig: 97, 90
+  offset: 4, 8
+  index: -1

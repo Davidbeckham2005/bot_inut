@@ -1,0 +1,20 @@
+
+effect_ui_liuxingsanguang.png
+size: 96,41
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+liuxingguang
+  rotate: false
+  xy: 2, 2
+  size: 30, 31
+  orig: 30, 31
+  offset: 0, 0
+  index: -1
+liuxingwai
+  rotate: false
+  xy: 2, 35
+  size: 92, 4
+  orig: 96, 4
+  offset: 0, 0
+  index: -1

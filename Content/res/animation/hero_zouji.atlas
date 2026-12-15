@@ -1,0 +1,188 @@
+
+hero_zouji.png
+size: 191,1032
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 39, 42
+  size: 67, 58
+  orig: 67, 58
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 102
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: true
+  xy: 39, 2
+  size: 38, 64
+  orig: 38, 64
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: false
+  xy: 2, 8
+  size: 35, 92
+  orig: 35, 92
+  offset: 0, 0
+  index: -1
+root_head_05
+  rotate: false
+  xy: 151, 739
+  size: 20, 84
+  orig: 20, 84
+  offset: 0, 0
+  index: -1
+root_head_06
+  rotate: true
+  xy: 2, 825
+  size: 205, 179
+  orig: 205, 179
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 313
+  size: 155, 168
+  orig: 155, 168
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 654
+  size: 147, 169
+  orig: 147, 169
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 2, 483
+  size: 136, 169
+  orig: 136, 169
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 151, 680
+  size: 57, 35
+  orig: 57, 35
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 159, 437
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 140, 553
+  size: 47, 49
+  orig: 47, 49
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 169, 74
+  size: 20, 25
+  orig: 20, 25
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 108, 49
+  size: 59, 50
+  orig: 59, 50
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 150, 230
+  size: 39, 32
+  orig: 39, 32
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 140, 487
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 108, 2
+  size: 28, 45
+  orig: 28, 45
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 159, 468
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+root_l_shoulder_01
+  rotate: true
+  xy: 140, 602
+  size: 50, 32
+  orig: 50, 32
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 130, 163
+  size: 65, 53
+  orig: 65, 53
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 150, 271
+  size: 40, 38
+  orig: 43, 38
+  offset: 3, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 169, 53
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 140, 504
+  size: 47, 47
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 138, 3
+  size: 44, 33
+  orig: 44, 33
+  offset: 0, 0
+  index: -1
+root_r_shoulder_01
+  rotate: true
+  xy: 130, 101
+  size: 60, 40
+  orig: 60, 40
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: false
+  xy: 2, 230
+  size: 146, 81
+  orig: 146, 81
+  offset: 0, 0
+  index: -1

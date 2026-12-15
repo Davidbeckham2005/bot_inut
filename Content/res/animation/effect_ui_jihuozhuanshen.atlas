@@ -1,0 +1,55 @@
+
+effect_ui_jihuozhuanshen.png
+size: 692,118
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: true
+  xy: 127, 2
+  size: 114, 111
+  orig: 125, 114
+  offset: 6, 0
+  index: -1
+bao_02
+  rotate: false
+  xy: 2, 3
+  size: 123, 113
+  orig: 125, 114
+  offset: 2, 0
+  index: -1
+bao_03
+  rotate: true
+  xy: 240, 13
+  size: 103, 99
+  orig: 125, 114
+  offset: 15, 0
+  index: -1
+bao_04
+  rotate: true
+  xy: 439, 15
+  size: 101, 99
+  orig: 125, 114
+  offset: 17, 0
+  index: -1
+bao_05
+  rotate: true
+  xy: 540, 15
+  size: 101, 93
+  orig: 125, 114
+  offset: 17, 5
+  index: -1
+bao_06
+  rotate: true
+  xy: 341, 13
+  size: 103, 96
+  orig: 125, 114
+  offset: 15, 3
+  index: -1
+shan
+  rotate: false
+  xy: 635, 61
+  size: 55, 55
+  orig: 55, 55
+  offset: 0, 0
+  index: -1

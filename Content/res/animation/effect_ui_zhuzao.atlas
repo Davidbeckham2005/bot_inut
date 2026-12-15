@@ -1,0 +1,328 @@
+
+effect_ui_zhuzao.png
+size: 1714,650
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_zhuzao_bao_01
+  rotate: false
+  xy: 619, 4
+  size: 177, 16
+  orig: 210, 39
+  offset: 18, 9
+  index: -1
+effect_ui_zhuzao_bao_02
+  rotate: false
+  xy: 627, 329
+  size: 185, 19
+  orig: 210, 39
+  offset: 14, 9
+  index: -1
+effect_ui_zhuzao_bao_03
+  rotate: false
+  xy: 798, 3
+  size: 177, 17
+  orig: 210, 39
+  offset: 18, 8
+  index: -1
+effect_ui_zhuzao_baodian_01
+  rotate: false
+  xy: 2, 6
+  size: 331, 301
+  orig: 369, 356
+  offset: 18, 33
+  index: -1
+effect_ui_zhuzao_baodian_02
+  rotate: true
+  xy: 2, 309
+  size: 339, 316
+  orig: 369, 356
+  offset: 25, 33
+  index: -1
+effect_ui_zhuzao_baodian_03
+  rotate: true
+  xy: 320, 323
+  size: 325, 305
+  orig: 369, 356
+  offset: 27, 31
+  index: -1
+effect_ui_zhuzao_baodian_04
+  rotate: true
+  xy: 335, 3
+  size: 318, 282
+  orig: 369, 356
+  offset: 31, 43
+  index: -1
+effect_ui_zhuzao_baodian_05
+  rotate: true
+  xy: 619, 22
+  size: 299, 285
+  orig: 369, 356
+  offset: 42, 38
+  index: -1
+effect_ui_zhuzao_baodian_06
+  rotate: true
+  xy: 627, 350
+  size: 298, 283
+  orig: 369, 356
+  offset: 41, 40
+  index: -1
+effect_ui_zhuzao_baodian_07
+  rotate: true
+  xy: 906, 63
+  size: 285, 237
+  orig: 369, 356
+  offset: 49, 74
+  index: -1
+effect_ui_zhuzao_baodian_08
+  rotate: true
+  xy: 912, 397
+  size: 251, 183
+  orig: 369, 356
+  offset: 70, 88
+  index: -1
+effect_ui_zhuzao_liuti_01
+  rotate: true
+  xy: 1197, 106
+  size: 166, 46
+  orig: 177, 66
+  offset: 6, 16
+  index: -1
+effect_ui_zhuzao_liuti_02
+  rotate: false
+  xy: 912, 353
+  size: 168, 42
+  orig: 177, 66
+  offset: 5, 10
+  index: -1
+effect_ui_zhuzao_liuti_03
+  rotate: true
+  xy: 1245, 107
+  size: 165, 49
+  orig: 177, 66
+  offset: 6, 16
+  index: -1
+effect_ui_zhuzao_liuti_04
+  rotate: false
+  xy: 906, 38
+  size: 169, 23
+  orig: 177, 66
+  offset: 4, 13
+  index: -1
+effect_ui_zhuzao_liuti_05
+  rotate: false
+  xy: 1077, 8
+  size: 167, 53
+  orig: 177, 66
+  offset: 6, 9
+  index: -1
+effect_ui_zhuzao_liuti_06
+  rotate: true
+  xy: 1145, 105
+  size: 167, 50
+  orig: 177, 66
+  offset: 5, 7
+  index: -1
+effect_ui_zhuzao_maopao_01
+  rotate: true
+  xy: 320, 309
+  size: 12, 4
+  orig: 30, 20
+  offset: 9, 8
+  index: -1
+effect_ui_zhuzao_maopao_02
+  rotate: false
+  xy: 1519, 217
+  size: 14, 6
+  orig: 30, 20
+  offset: 8, 7
+  index: -1
+effect_ui_zhuzao_maopao_03
+  rotate: true
+  xy: 1229, 459
+  size: 18, 9
+  orig: 30, 20
+  offset: 6, 6
+  index: -1
+effect_ui_zhuzao_maopao_04
+  rotate: false
+  xy: 1477, 314
+  size: 22, 12
+  orig: 30, 20
+  offset: 5, 4
+  index: -1
+effect_ui_zhuzao_maopao_05
+  rotate: true
+  xy: 814, 323
+  size: 25, 15
+  orig: 30, 20
+  offset: 4, 2
+  index: -1
+effect_ui_zhuzao_maopao_06
+  rotate: true
+  xy: 831, 323
+  size: 25, 14
+  orig: 30, 20
+  offset: 3, 3
+  index: -1
+effect_ui_zhuzao_xishou_01
+  rotate: true
+  xy: 1229, 479
+  size: 169, 145
+  orig: 227, 214
+  offset: 44, 27
+  index: -1
+effect_ui_zhuzao_xishou_02
+  rotate: true
+  xy: 1376, 506
+  size: 142, 128
+  orig: 227, 214
+  offset: 48, 35
+  index: -1
+effect_ui_zhuzao_xishou_03
+  rotate: false
+  xy: 1097, 459
+  size: 130, 189
+  orig: 227, 214
+  offset: 53, 25
+  index: -1
+effect_ui_zhuzao_xishou_04
+  rotate: false
+  xy: 1145, 274
+  size: 178, 183
+  orig: 227, 214
+  offset: 15, 5
+  index: -1
+effect_ui_zhuzao_xishou_05
+  rotate: false
+  xy: 1325, 313
+  size: 150, 164
+  orig: 227, 214
+  offset: 47, 7
+  index: -1
+effect_ui_zhuzao_xishou_06
+  rotate: true
+  xy: 1296, 107
+  size: 165, 144
+  orig: 227, 214
+  offset: 32, 24
+  index: -1
+effect_ui_zhuzao_xishou_07
+  rotate: false
+  xy: 1506, 414
+  size: 137, 116
+  orig: 227, 214
+  offset: 44, 40
+  index: -1
+effect_ui_zhuzao_xishou_08
+  rotate: false
+  xy: 1506, 532
+  size: 142, 116
+  orig: 227, 214
+  offset: 23, 51
+  index: -1
+effect_ui_zhuzao_xishou_09
+  rotate: true
+  xy: 1519, 225
+  size: 101, 98
+  orig: 227, 214
+  offset: 60, 51
+  index: -1
+effect_ui_zhuzao_xishou_10
+  rotate: false
+  xy: 1475, 29
+  size: 98, 98
+  orig: 227, 214
+  offset: 63, 51
+  index: -1
+guangmang_01
+  rotate: false
+  xy: 1551, 132
+  size: 80, 83
+  orig: 80, 83
+  offset: 0, 0
+  index: -1
+guangmang_02
+  rotate: false
+  xy: 1575, 47
+  size: 80, 83
+  orig: 80, 83
+  offset: 0, 0
+  index: -1
+quan
+  rotate: false
+  xy: 1650, 592
+  size: 57, 56
+  orig: 57, 56
+  offset: 0, 0
+  index: -1
+xi_01
+  rotate: false
+  xy: 1246, 15
+  size: 117, 90
+  orig: 173, 154
+  offset: 28, 46
+  index: -1
+xi_02
+  rotate: true
+  xy: 1442, 204
+  size: 107, 75
+  orig: 173, 154
+  offset: 40, 49
+  index: -1
+xi_03
+  rotate: false
+  xy: 1442, 129
+  size: 107, 73
+  orig: 173, 154
+  offset: 26, 43
+  index: -1
+xi_04
+  rotate: false
+  xy: 1619, 315
+  size: 92, 97
+  orig: 173, 154
+  offset: 36, 38
+  index: -1
+xi_05
+  rotate: false
+  xy: 1633, 135
+  size: 77, 80
+  orig: 173, 154
+  offset: 44, 43
+  index: -1
+xi_06
+  rotate: false
+  xy: 1619, 217
+  size: 72, 96
+  orig: 173, 154
+  offset: 45, 27
+  index: -1
+xi_07
+  rotate: false
+  xy: 1477, 328
+  size: 105, 84
+  orig: 173, 154
+  offset: 56, 33
+  index: -1
+xi_08
+  rotate: true
+  xy: 1365, 11
+  size: 94, 108
+  orig: 173, 154
+  offset: 52, 40
+  index: -1
+xi_09
+  rotate: false
+  xy: 1645, 442
+  size: 67, 88
+  orig: 173, 154
+  offset: 65, 44
+  index: -1
+xi_10
+  rotate: true
+  xy: 1575, 2
+  size: 43, 72
+  orig: 173, 154
+  offset: 77, 44
+  index: -1

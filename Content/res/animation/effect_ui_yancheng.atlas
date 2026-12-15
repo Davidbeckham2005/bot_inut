@@ -1,0 +1,48 @@
+
+effect_ui_yancheng.png
+size: 455,540
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_yanchen＿01
+  rotate: false
+  xy: 117, 2
+  size: 308, 49
+  orig: 397, 134
+  offset: 44, 11
+  index: -1
+effect_yanchen＿02
+  rotate: true
+  xy: 350, 77
+  size: 346, 103
+  orig: 397, 134
+  offset: 27, 10
+  index: -1
+effect_yanchen＿03
+  rotate: true
+  xy: 233, 63
+  size: 360, 115
+  orig: 397, 134
+  offset: 19, 10
+  index: -1
+effect_yanchen＿04
+  rotate: true
+  xy: 117, 53
+  size: 370, 114
+  orig: 397, 134
+  offset: 11, 10
+  index: -1
+effect_yanchen＿05
+  rotate: true
+  xy: 2, 50
+  size: 373, 113
+  orig: 397, 134
+  offset: 11, 10
+  index: -1
+effect_yanchen＿06
+  rotate: false
+  xy: 2, 425
+  size: 375, 113
+  orig: 397, 134
+  offset: 11, 10
+  index: -1

@@ -1,0 +1,97 @@
+
+effect_kongshouboji_jinzhan_pugong.png
+size: 482,1035
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+124
+  rotate: false
+  xy: 266, 874
+  size: 159, 159
+  orig: 205, 205
+  offset: 24, 22
+  index: -1
+effect_kongshouboji_jinzhan_pugong_01
+  rotate: false
+  xy: 188, 29
+  size: 174, 174
+  orig: 216, 184
+  offset: 0, 10
+  index: -1
+effect_kongshouboji_jinzhan_pugong_02
+  rotate: true
+  xy: 2, 2
+  size: 201, 184
+  orig: 216, 184
+  offset: 0, 0
+  index: -1
+effect_kongshouboji_jinzhan_pugong_03
+  rotate: false
+  xy: 262, 303
+  size: 212, 184
+  orig: 216, 184
+  offset: 0, 0
+  index: -1
+effect_kongshouboji_jinzhan_pugong_04
+  rotate: false
+  xy: 264, 489
+  size: 215, 184
+  orig: 216, 184
+  offset: 0, 0
+  index: -1
+effect_kongshouboji_jinzhan_pugong_05
+  rotate: false
+  xy: 264, 675
+  size: 216, 184
+  orig: 216, 184
+  offset: 0, 0
+  index: -1
+feixing_01
+  rotate: true
+  xy: 2, 861
+  size: 172, 262
+  orig: 224, 262
+  offset: 28, 0
+  index: -1
+feixing_02
+  rotate: true
+  xy: 2, 638
+  size: 221, 260
+  orig: 224, 262
+  offset: 0, 0
+  index: -1
+feixing_03
+  rotate: true
+  xy: 2, 412
+  size: 224, 258
+  orig: 224, 262
+  offset: 0, 0
+  index: -1
+feixing_04
+  rotate: false
+  xy: 2, 205
+  size: 208, 205
+  orig: 224, 262
+  offset: 8, 4
+  index: -1
+feixing_05
+  rotate: false
+  xy: 364, 181
+  size: 104, 120
+  orig: 224, 262
+  offset: 60, 47
+  index: -1
+feixing_06
+  rotate: true
+  xy: 212, 213
+  size: 88, 124
+  orig: 224, 262
+  offset: 60, 47
+  index: -1
+feixing_07
+  rotate: true
+  xy: 364, 116
+  size: 63, 75
+  orig: 224, 262
+  offset: 85, 51
+  index: -1

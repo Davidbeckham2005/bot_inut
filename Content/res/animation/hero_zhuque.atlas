@@ -1,0 +1,195 @@
+
+hero_zhuque.png
+size: 554,205
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 278, 7
+  size: 64, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 278, 62
+  size: 141, 108
+  orig: 141, 108
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 388, 5
+  size: 82, 65
+  orig: 82, 65
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 472, 3
+  size: 76, 67
+  orig: 76, 67
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 2, 43
+  size: 160, 141
+  orig: 160, 141
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 388, 72
+  size: 141, 131
+  orig: 141, 135
+  offset: 0, 4
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 145, 60
+  size: 143, 131
+  orig: 143, 139
+  offset: 0, 8
+  index: -1
+root_hip
+  rotate: true
+  xy: 344, 6
+  size: 54, 29
+  orig: 54, 29
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 531, 165
+  size: 18, 38
+  orig: 18, 38
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 169, 9
+  size: 43, 49
+  orig: 43, 49
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 145, 8
+  size: 22, 50
+  orig: 22, 50
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 64, 3
+  size: 14, 21
+  orig: 14, 21
+  offset: 0, 0
+  index: -1
+root_l_calf_a
+  rotate: true
+  xy: 87, 3
+  size: 14, 21
+  orig: 14, 21
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 531, 103
+  size: 28, 15
+  orig: 28, 15
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 46, 2
+  size: 13, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 64, 19
+  size: 22, 14
+  orig: 22, 14
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 248, 28
+  size: 21, 30
+  orig: 21, 30
+  offset: 0, 0
+  index: -1
+root_l_leg_a
+  rotate: false
+  xy: 531, 133
+  size: 21, 30
+  orig: 21, 30
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 214, 7
+  size: 14, 33
+  orig: 14, 33
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 249, 2
+  size: 16, 24
+  orig: 16, 24
+  offset: 0, 0
+  index: -1
+root_r_calf_a
+  rotate: false
+  xy: 46, 17
+  size: 16, 24
+  orig: 16, 24
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 531, 73
+  size: 15, 28
+  orig: 15, 28
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 267, 16
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 80, 19
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 2, 13
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+root_r_leg_a
+  rotate: false
+  xy: 24, 13
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 214, 23
+  size: 32, 35
+  orig: 32, 35
+  offset: 0, 0
+  index: -1

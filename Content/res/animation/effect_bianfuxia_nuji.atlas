@@ -1,0 +1,125 @@
+
+effect_bianfuxia_nuji.png
+size: 867,527
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+110001
+  rotate: true
+  xy: 511, 279
+  size: 53, 51
+  orig: 55, 55
+  offset: 0, 2
+  index: -1
+di0001
+  rotate: false
+  xy: 674, 29
+  size: 156, 35
+  orig: 184, 35
+  offset: 14, 0
+  index: -1
+effect_bao_01
+  rotate: false
+  xy: 343, 16
+  size: 162, 116
+  orig: 203, 180
+  offset: 28, 28
+  index: -1
+effect_bao_02
+  rotate: false
+  xy: 674, 66
+  size: 175, 151
+  orig: 203, 180
+  offset: 22, 12
+  index: -1
+effect_bao_03
+  rotate: false
+  xy: 670, 361
+  size: 189, 164
+  orig: 203, 180
+  offset: 13, 8
+  index: -1
+effect_bao_04
+  rotate: true
+  xy: 499, 334
+  size: 191, 169
+  orig: 203, 180
+  offset: 10, 6
+  index: -1
+effect_bao_05
+  rotate: true
+  xy: 166, 99
+  size: 197, 175
+  orig: 203, 180
+  offset: 6, 4
+  index: -1
+effect_bao_06
+  rotate: true
+  xy: 166, 2
+  size: 95, 175
+  orig: 203, 180
+  offset: 57, 4
+  index: -1
+feibiao
+  rotate: false
+  xy: 832, 43
+  size: 33, 21
+  orig: 35, 23
+  offset: 2, 0
+  index: -1
+guangtiao0001
+  rotate: false
+  xy: 2, 28
+  size: 161, 28
+  orig: 172, 30
+  offset: 6, 1
+  index: -1
+qirao0001
+  rotate: false
+  xy: 670, 219
+  size: 188, 140
+  orig: 239, 185
+  offset: 23, 2
+  index: -1
+qirao0003
+  rotate: true
+  xy: 343, 134
+  size: 192, 166
+  orig: 239, 185
+  offset: 39, 5
+  index: -1
+qirao0005
+  rotate: true
+  xy: 511, 33
+  size: 184, 161
+  orig: 239, 185
+  offset: 42, 14
+  index: -1
+qirao0007
+  rotate: true
+  xy: 333, 328
+  size: 197, 164
+  orig: 239, 185
+  offset: 26, 18
+  index: -1
+qirao0009
+  rotate: true
+  xy: 166, 298
+  size: 227, 165
+  orig: 239, 185
+  offset: 6, 20
+  index: -1
+qirao0011
+  rotate: true
+  xy: 2, 58
+  size: 232, 162
+  orig: 239, 185
+  offset: 3, 23
+  index: -1
+qirao0013
+  rotate: true
+  xy: 2, 292
+  size: 233, 162
+  orig: 239, 185
+  offset: 3, 23
+  index: -1

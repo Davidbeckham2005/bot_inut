@@ -1,0 +1,76 @@
+
+effect_ui_siwangxiaoshi.png
+size: 1249,464
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_siwangxiaoshi_01
+  rotate: true
+  xy: 991, 8
+  size: 223, 234
+  orig: 256, 291
+  offset: 14, 21
+  index: -1
+effect_ui_siwangxiaoshi_02
+  rotate: true
+  xy: 503, 6
+  size: 225, 242
+  orig: 256, 291
+  offset: 13, 14
+  index: -1
+effect_ui_siwangxiaoshi_03
+  rotate: true
+  xy: 747, 6
+  size: 225, 242
+  orig: 256, 291
+  offset: 14, 14
+  index: -1
+effect_ui_siwangxiaoshi_04
+  rotate: true
+  xy: 256, 2
+  size: 229, 245
+  orig: 256, 291
+  offset: 14, 14
+  index: -1
+effect_ui_siwangxiaoshi_05
+  rotate: true
+  xy: 781, 233
+  size: 229, 252
+  orig: 256, 291
+  offset: 14, 14
+  index: -1
+effect_ui_siwangxiaoshi_06
+  rotate: true
+  xy: 2, 2
+  size: 229, 252
+  orig: 256, 291
+  offset: 14, 14
+  index: -1
+effect_ui_siwangxiaoshi_07
+  rotate: true
+  xy: 263, 233
+  size: 229, 257
+  orig: 256, 291
+  offset: 14, 14
+  index: -1
+effect_ui_siwangxiaoshi_08
+  rotate: true
+  xy: 522, 233
+  size: 229, 257
+  orig: 256, 291
+  offset: 14, 14
+  index: -1
+effect_ui_siwangxiaoshi_09
+  rotate: true
+  xy: 2, 233
+  size: 229, 259
+  orig: 256, 291
+  offset: 14, 14
+  index: -1
+guangmang
+  rotate: true
+  xy: 1035, 238
+  size: 224, 212
+  orig: 224, 212
+  offset: 0, 0
+  index: -1

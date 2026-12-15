@@ -1,0 +1,132 @@
+
+hero_nailuo_b.png
+size: 724,273
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_nailuo
+  rotate: true
+  xy: 2, 10
+  size: 261, 166
+  orig: 261, 166
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 442, 32
+  size: 98, 86
+  orig: 98, 86
+  offset: 0, 0
+  index: -1
+root_chest_01
+  rotate: true
+  xy: 339, 21
+  size: 109, 56
+  orig: 109, 56
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 311, 132
+  size: 134, 139
+  orig: 134, 139
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 170, 7
+  size: 119, 120
+  orig: 119, 120
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 170, 129
+  size: 142, 139
+  orig: 142, 139
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 447, 132
+  size: 134, 139
+  orig: 134, 139
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 583, 137
+  size: 134, 139
+  orig: 134, 139
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 397, 28
+  size: 102, 43
+  orig: 102, 43
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 578, 57
+  size: 73, 61
+  orig: 73, 61
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 641, 69
+  size: 66, 68
+  orig: 66, 68
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 291, 11
+  size: 46, 116
+  orig: 46, 116
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 397, 2
+  size: 24, 60
+  orig: 24, 60
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 339, 3
+  size: 16, 19
+  orig: 16, 19
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 637, 9
+  size: 40, 46
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 530, 41
+  size: 46, 89
+  orig: 46, 90
+  offset: 0, 1
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 459, 8
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 578, 8
+  size: 47, 57
+  orig: 47, 57
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,139 @@
+
+hero_shiyuanzhanglao.png
+size: 807,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang
+  rotate: true
+  xy: 2, 7
+  size: 307, 476
+  orig: 307, 476
+  offset: 0, 0
+  index: -1
+daoguang2
+  rotate: false
+  xy: 480, 208
+  size: 249, 106
+  orig: 249, 106
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 731, 248
+  size: 66, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 480, 54
+  size: 91, 95
+  orig: 91, 95
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 673, 115
+  size: 91, 97
+  orig: 91, 97
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 577, 50
+  size: 91, 95
+  orig: 91, 95
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 670, 22
+  size: 91, 95
+  orig: 91, 95
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 731, 215
+  size: 67, 31
+  orig: 67, 31
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 480, 11
+  size: 41, 59
+  orig: 41, 59
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 772, 161
+  size: 33, 52
+  orig: 33, 52
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 772, 115
+  size: 29, 44
+  orig: 29, 44
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 767, 52
+  size: 37, 61
+  orig: 37, 61
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 643, 13
+  size: 18, 15
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 643, 30
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 541, 14
+  size: 34, 49
+  orig: 34, 49
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 592, 2
+  size: 49, 46
+  orig: 49, 46
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 663, 8
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 767, 20
+  size: 31, 30
+  orig: 31, 30
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: true
+  xy: 480, 147
+  size: 59, 191
+  orig: 59, 191
+  offset: 0, 0
+  index: -1

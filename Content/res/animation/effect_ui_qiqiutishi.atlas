@@ -1,0 +1,55 @@
+
+effect_ui_qiqiutishi.png
+size: 157,138
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 2
+  size: 133, 134
+  orig: 133, 134
+  offset: 0, 0
+  index: -1
+youyan
+  rotate: false
+  xy: 137, 53
+  size: 4, 5
+  orig: 4, 5
+  offset: 0, 0
+  index: -1
+z1
+  rotate: false
+  xy: 137, 78
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+z2
+  rotate: false
+  xy: 137, 116
+  size: 17, 20
+  orig: 17, 20
+  offset: 0, 0
+  index: -1
+z3
+  rotate: true
+  xy: 137, 60
+  size: 16, 10
+  orig: 16, 10
+  offset: 0, 0
+  index: -1
+z4
+  rotate: true
+  xy: 137, 97
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+zuoyan
+  rotate: false
+  xy: 137, 46
+  size: 5, 5
+  orig: 5, 5
+  offset: 0, 0
+  index: -1

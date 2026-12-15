@@ -1,0 +1,69 @@
+
+effect_dongwu_pugong_biaoxie.png
+size: 410,1079
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_wangxie_pugong_jinzhan_a_xue_01
+  rotate: true
+  xy: 236, 554
+  size: 189, 172
+  orig: 258, 251
+  offset: 42, 33
+  index: -1
+effect_wangxie_pugong_jinzhan_a_xue_02
+  rotate: false
+  xy: 2, 46
+  size: 226, 223
+  orig: 258, 251
+  offset: 17, 8
+  index: -1
+effect_wangxie_pugong_jinzhan_a_xue_03
+  rotate: false
+  xy: 2, 271
+  size: 232, 232
+  orig: 258, 251
+  offset: 13, 4
+  index: -1
+effect_wangxie_pugong_jinzhan_a_xue_04
+  rotate: false
+  xy: 2, 505
+  size: 232, 238
+  orig: 258, 251
+  offset: 10, 4
+  index: -1
+effect_xue_01
+  rotate: true
+  xy: 230, 2
+  size: 124, 125
+  orig: 145, 142
+  offset: 9, 15
+  index: -1
+effect_xue_02
+  rotate: false
+  xy: 230, 128
+  size: 136, 136
+  orig: 145, 142
+  offset: 4, 4
+  index: -1
+effect_xue_03
+  rotate: false
+  xy: 236, 410
+  size: 145, 142
+  orig: 145, 142
+  offset: 0, 0
+  index: -1
+effect_xue_04
+  rotate: false
+  xy: 236, 266
+  size: 145, 142
+  orig: 145, 142
+  offset: 0, 0
+  index: -1
+xinxin
+  rotate: false
+  xy: 2, 745
+  size: 330, 332
+  orig: 350, 349
+  offset: 8, 10
+  index: -1

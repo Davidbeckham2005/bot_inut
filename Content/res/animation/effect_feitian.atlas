@@ -1,0 +1,209 @@
+
+effect_feitian.png
+size: 1016,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_feitian_baodian2_0001
+  rotate: false
+  xy: 511, 114
+  size: 12, 34
+  orig: 143, 115
+  offset: 41, 38
+  index: -1
+effect_feitian_baodian2_0002
+  rotate: false
+  xy: 511, 114
+  size: 12, 34
+  orig: 143, 115
+  offset: 41, 38
+  index: -1
+effect_feitian_baodian2_0003
+  rotate: true
+  xy: 739, 44
+  size: 44, 55
+  orig: 143, 115
+  offset: 37, 28
+  index: -1
+effect_feitian_baodian2_0004
+  rotate: true
+  xy: 377, 8
+  size: 45, 55
+  orig: 143, 115
+  offset: 37, 28
+  index: -1
+effect_feitian_baodian2_0005
+  rotate: false
+  xy: 558, 183
+  size: 122, 83
+  orig: 143, 115
+  offset: 7, 14
+  index: -1
+effect_feitian_baodian2_0006
+  rotate: false
+  xy: 682, 181
+  size: 122, 85
+  orig: 143, 115
+  offset: 7, 13
+  index: -1
+effect_feitian_baodian2_0007
+  rotate: false
+  xy: 556, 93
+  size: 119, 88
+  orig: 143, 115
+  offset: 13, 12
+  index: -1
+effect_feitian_baodian2_0008
+  rotate: false
+  xy: 677, 90
+  size: 119, 89
+  orig: 143, 115
+  offset: 13, 11
+  index: -1
+effect_feitian_baodian2_0009
+  rotate: false
+  xy: 904, 67
+  size: 94, 91
+  orig: 143, 115
+  offset: 28, 10
+  index: -1
+effect_feitian_baodian2_0010
+  rotate: false
+  xy: 415, 55
+  size: 94, 93
+  orig: 143, 115
+  offset: 28, 9
+  index: -1
+effect_feitian_baodian2_0011
+  rotate: true
+  xy: 903, 3
+  size: 62, 93
+  orig: 143, 115
+  offset: 28, 10
+  index: -1
+effect_feitian_baodian2_0012
+  rotate: false
+  xy: 606, 6
+  size: 47, 85
+  orig: 143, 115
+  offset: 44, 18
+  index: -1
+effect_feitian_jianqi_01
+  rotate: false
+  xy: 666, 53
+  size: 71, 35
+  orig: 155, 126
+  offset: 10, 62
+  index: -1
+effect_feitian_jianqi_02
+  rotate: false
+  xy: 798, 112
+  size: 104, 49
+  orig: 155, 126
+  offset: 0, 57
+  index: -1
+effect_feitian_jianqi_03
+  rotate: false
+  xy: 266, 2
+  size: 109, 59
+  orig: 155, 126
+  offset: 15, 54
+  index: -1
+effect_feitian_jianqi_04
+  rotate: true
+  xy: 929, 160
+  size: 106, 68
+  orig: 155, 126
+  offset: 27, 45
+  index: -1
+effect_feitian_jianqi_05
+  rotate: false
+  xy: 266, 63
+  size: 145, 77
+  orig: 155, 126
+  offset: 7, 20
+  index: -1
+effect_feitian_jianqi_06
+  rotate: false
+  xy: 415, 150
+  size: 139, 99
+  orig: 155, 126
+  offset: 13, 14
+  index: -1
+effect_feitian_jianqi_07
+  rotate: false
+  xy: 266, 142
+  size: 147, 124
+  orig: 155, 126
+  offset: 3, 0
+  index: -1
+effect_feitian_jianqi_08
+  rotate: false
+  xy: 806, 163
+  size: 121, 103
+  orig: 155, 126
+  offset: 28, 20
+  index: -1
+effect_feitian_jianqi_09
+  rotate: false
+  xy: 798, 18
+  size: 103, 92
+  orig: 155, 126
+  offset: 38, 19
+  index: -1
+effect_feitian_jianqi_10
+  rotate: false
+  xy: 511, 31
+  size: 93, 60
+  orig: 155, 126
+  offset: 48, 52
+  index: -1
+effect_feitian_jianqi_11
+  rotate: false
+  xy: 666, 21
+  size: 70, 30
+  orig: 155, 126
+  offset: 70, 65
+  index: -1
+huiguang
+  rotate: false
+  xy: 2, 4
+  size: 262, 262
+  orig: 350, 350
+  offset: 52, 51
+  index: -1
+pugong_shashengwan_gensui0003
+  rotate: true
+  xy: 1000, 80
+  size: 82, 14
+  orig: 199, 31
+  offset: 68, 8
+  index: -1
+pugong_shashengwan_gensui0005
+  rotate: false
+  xy: 415, 251
+  size: 141, 15
+  orig: 199, 31
+  offset: 14, 8
+  index: -1
+pugong_shashengwan_gensui0007
+  rotate: true
+  xy: 999, 164
+  size: 102, 12
+  orig: 199, 31
+  offset: 13, 9
+  index: -1
+pugong_shashengwan_gensui0009
+  rotate: false
+  xy: 666, 8
+  size: 67, 11
+  orig: 199, 31
+  offset: 28, 10
+  index: -1
+pugong_shashengwan_gensui0011
+  rotate: true
+  xy: 655, 18
+  size: 73, 9
+  orig: 199, 31
+  offset: 19, 11
+  index: -1

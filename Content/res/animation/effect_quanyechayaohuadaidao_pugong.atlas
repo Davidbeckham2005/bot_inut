@@ -1,0 +1,97 @@
+
+effect_quanyechayaohuadaidao_pugong.png
+size: 418,1052
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+item_eff_auto_zdsr_fs_04
+  rotate: false
+  xy: 352, 63
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+mask_21
+  rotate: false
+  xy: 269, 552
+  size: 123, 122
+  orig: 128, 128
+  offset: 3, 3
+  index: -1
+pu_add0001
+  rotate: true
+  xy: 282, 861
+  size: 189, 86
+  orig: 288, 273
+  offset: 48, 51
+  index: -1
+pu_add0002
+  rotate: true
+  xy: 242, 335
+  size: 207, 171
+  orig: 288, 273
+  offset: 64, 32
+  index: -1
+pu_add0004
+  rotate: true
+  xy: 2, 2
+  size: 133, 179
+  orig: 288, 273
+  offset: 135, 43
+  index: -1
+pu_add0006
+  rotate: false
+  xy: 370, 995
+  size: 42, 55
+  orig: 288, 273
+  offset: 172, 172
+  index: -1
+pu_an0001
+  rotate: true
+  xy: 221, 129
+  size: 204, 176
+  orig: 288, 273
+  offset: 26, 33
+  index: -1
+pu_an0002
+  rotate: false
+  xy: 2, 781
+  size: 278, 269
+  orig: 288, 273
+  offset: 0, 4
+  index: -1
+pu_an0004
+  rotate: false
+  xy: 2, 544
+  size: 265, 235
+  orig: 288, 273
+  offset: 9, 16
+  index: -1
+pu_an0006
+  rotate: false
+  xy: 2, 337
+  size: 238, 205
+  orig: 288, 273
+  offset: 28, 31
+  index: -1
+pu_an0007
+  rotate: false
+  xy: 2, 137
+  size: 217, 198
+  orig: 288, 273
+  offset: 48, 43
+  index: -1
+pu_an0009
+  rotate: false
+  xy: 282, 676
+  size: 132, 183
+  orig: 288, 273
+  offset: 132, 52
+  index: -1
+pu_an0011
+  rotate: true
+  xy: 183, 39
+  size: 88, 167
+  orig: 288, 273
+  offset: 170, 61
+  index: -1

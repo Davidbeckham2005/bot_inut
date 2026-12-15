@@ -1,0 +1,195 @@
+
+hero_shenwu.png
+size: 284,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 190, 94
+  size: 64, 57
+  orig: 64, 57
+  offset: 0, 0
+  index: -1
+root_hair_06
+  rotate: false
+  xy: 131, 406
+  size: 120, 115
+  orig: 120, 115
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 29
+  size: 120, 123
+  orig: 120, 123
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: true
+  xy: 128, 160
+  size: 46, 74
+  orig: 46, 74
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 222, 236
+  size: 60, 79
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: false
+  xy: 220, 162
+  size: 60, 72
+  orig: 60, 72
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 154
+  size: 124, 123
+  orig: 124, 123
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 402
+  size: 127, 119
+  orig: 127, 120
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 2, 279
+  size: 126, 121
+  orig: 126, 121
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 253, 463
+  size: 28, 58
+  orig: 30, 58
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 124, 2
+  size: 32, 57
+  orig: 33, 59
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: true
+  xy: 226, 337
+  size: 31, 55
+  orig: 33, 56
+  offset: 2, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 253, 317
+  size: 18, 24
+  orig: 18, 24
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 2, 5
+  size: 22, 31
+  orig: 22, 31
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 204, 189
+  size: 17, 10
+  orig: 17, 10
+  offset: 0, 0
+  index: -1
+root_l_hair_01
+  rotate: true
+  xy: 190, 43
+  size: 49, 64
+  orig: 49, 64
+  offset: 0, 0
+  index: -1
+root_l_hair_02
+  rotate: true
+  xy: 131, 317
+  size: 87, 93
+  orig: 87, 93
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 35, 2
+  size: 12, 25
+  orig: 12, 25
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 231, 5
+  size: 36, 41
+  orig: 36, 41
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 226, 317
+  size: 18, 25
+  orig: 20, 25
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 183, 2
+  size: 46, 32
+  orig: 46, 32
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 49, 16
+  size: 16, 11
+  orig: 16, 11
+  offset: 0, 0
+  index: -1
+root_r_hair_01
+  rotate: true
+  xy: 130, 244
+  size: 71, 90
+  orig: 71, 90
+  offset: 0, 0
+  index: -1
+root_r_hair_02
+  rotate: false
+  xy: 124, 36
+  size: 64, 116
+  orig: 65, 116
+  offset: 1, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 253, 439
+  size: 15, 22
+  orig: 15, 22
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 226, 370
+  size: 34, 56
+  orig: 34, 56
+  offset: 0, 0
+  index: -1
+root_r_weapon
+  rotate: true
+  xy: 128, 208
+  size: 34, 90
+  orig: 34, 90
+  offset: 0, 0
+  index: -1

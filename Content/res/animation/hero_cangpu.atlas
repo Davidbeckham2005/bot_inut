@@ -1,0 +1,300 @@
+
+hero_cangpu.png
+size: 729,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_cangpu_01
+  rotate: false
+  xy: 252, 239
+  size: 218, 282
+  orig: 265, 304
+  offset: 27, 10
+  index: -1
+pugong_cangpu_02
+  rotate: false
+  xy: 2, 9
+  size: 248, 512
+  orig: 248, 512
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 583, 154
+  size: 77, 74
+  orig: 77, 74
+  offset: 0, 0
+  index: -1
+root_chest_a
+  rotate: false
+  xy: 583, 78
+  size: 77, 74
+  orig: 77, 74
+  offset: 0, 0
+  index: -1
+root_cloak_01
+  rotate: true
+  xy: 599, 230
+  size: 73, 83
+  orig: 73, 83
+  offset: 0, 0
+  index: -1
+root_cloak_02
+  rotate: true
+  xy: 252, 4
+  size: 67, 107
+  orig: 67, 107
+  offset: 0, 0
+  index: -1
+root_cloak_03
+  rotate: true
+  xy: 535, 2
+  size: 74, 69
+  orig: 74, 69
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 472, 236
+  size: 125, 123
+  orig: 125, 123
+  offset: 0, 0
+  index: -1
+root_head _yun
+  rotate: false
+  xy: 522, 395
+  size: 125, 126
+  orig: 125, 126
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 649, 410
+  size: 46, 111
+  orig: 46, 111
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 606, 6
+  size: 47, 70
+  orig: 47, 70
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: false
+  xy: 456, 31
+  size: 77, 76
+  orig: 77, 76
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: false
+  xy: 472, 361
+  size: 48, 160
+  orig: 48, 160
+  offset: 0, 0
+  index: -1
+root_head_07
+  rotate: false
+  xy: 252, 73
+  size: 75, 164
+  orig: 75, 164
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 456, 109
+  size: 125, 125
+  orig: 125, 125
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 329, 101
+  size: 125, 136
+  orig: 125, 136
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 662, 168
+  size: 49, 60
+  orig: 49, 60
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 662, 68
+  size: 43, 50
+  orig: 43, 50
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 361, 3
+  size: 49, 40
+  orig: 49, 40
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 675, 332
+  size: 28, 36
+  orig: 28, 36
+  offset: 0, 0
+  index: -1
+root_l_calf_a
+  rotate: true
+  xy: 689, 4
+  size: 28, 36
+  orig: 28, 36
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 684, 242
+  size: 33, 20
+  orig: 33, 20
+  offset: 0, 0
+  index: -1
+root_l_elbow_a
+  rotate: true
+  xy: 703, 278
+  size: 33, 20
+  orig: 33, 20
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 329, 83
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+root_l_hard
+  rotate: false
+  xy: 582, 379
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 535, 78
+  size: 29, 42
+  orig: 29, 42
+  offset: 0, 0
+  index: -1
+root_l_leg_a
+  rotate: true
+  xy: 412, 14
+  size: 29, 42
+  orig: 29, 42
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 456, 9
+  size: 20, 34
+  orig: 20, 34
+  offset: 0, 0
+  index: -1
+root_l_shoulder_01
+  rotate: false
+  xy: 662, 113
+  size: 53, 53
+  orig: 53, 53
+  offset: 0, 0
+  index: -1
+root_l_shoulder_a
+  rotate: true
+  xy: 492, 9
+  size: 20, 34
+  orig: 20, 34
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 689, 34
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+root_r_calf_a
+  rotate: false
+  xy: 675, 370
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 675, 313
+  size: 34, 17
+  orig: 34, 17
+  offset: 0, 0
+  index: -1
+root_r_elbow_a
+  rotate: true
+  xy: 684, 277
+  size: 34, 17
+  orig: 34, 17
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 568, 377
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+root_r_hard
+  rotate: false
+  xy: 649, 395
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 522, 361
+  size: 32, 44
+  orig: 32, 44
+  offset: 0, 0
+  index: -1
+root_r_leg_a
+  rotate: false
+  xy: 655, 22
+  size: 32, 44
+  orig: 32, 44
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 697, 479
+  size: 24, 42
+  orig: 24, 42
+  offset: 0, 0
+  index: -1
+root_r_shoulder_01
+  rotate: false
+  xy: 361, 45
+  size: 90, 54
+  orig: 90, 54
+  offset: 0, 0
+  index: -1
+root_r_shoulder_a
+  rotate: false
+  xy: 697, 435
+  size: 24, 42
+  orig: 24, 42
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: true
+  xy: 599, 305
+  size: 88, 74
+  orig: 88, 74
+  offset: 0, 0
+  index: -1

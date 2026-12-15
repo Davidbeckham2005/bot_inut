@@ -1,0 +1,188 @@
+
+effect_xiaolin.png
+size: 1854,373
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+I20001
+  rotate: false
+  xy: 1207, 37
+  size: 202, 124
+  orig: 250, 150
+  offset: 38, 9
+  index: -1
+I20002
+  rotate: true
+  xy: 1335, 169
+  size: 202, 124
+  orig: 250, 150
+  offset: 38, 9
+  index: -1
+I20003
+  rotate: false
+  xy: 2, 2
+  size: 211, 125
+  orig: 250, 150
+  offset: 29, 9
+  index: -1
+I20004
+  rotate: false
+  xy: 1411, 43
+  size: 198, 124
+  orig: 250, 150
+  offset: 29, 10
+  index: -1
+I20005
+  rotate: true
+  xy: 1207, 163
+  size: 208, 126
+  orig: 250, 150
+  offset: 19, 10
+  index: -1
+I20006
+  rotate: true
+  xy: 1461, 173
+  size: 198, 126
+  orig: 250, 150
+  offset: 19, 10
+  index: -1
+I20007
+  rotate: true
+  xy: 1589, 174
+  size: 197, 126
+  orig: 250, 150
+  offset: 19, 10
+  index: -1
+I20008
+  rotate: false
+  xy: 1717, 289
+  size: 135, 82
+  orig: 250, 150
+  offset: 70, 10
+  index: -1
+I20009
+  rotate: false
+  xy: 1717, 205
+  size: 135, 82
+  orig: 250, 150
+  offset: 70, 10
+  index: -1
+I20010
+  rotate: true
+  xy: 1611, 25
+  size: 147, 82
+  orig: 250, 150
+  offset: 58, 10
+  index: -1
+I20011
+  rotate: false
+  xy: 1695, 90
+  size: 139, 82
+  orig: 250, 150
+  offset: 58, 10
+  index: -1
+I20012
+  rotate: false
+  xy: 1695, 6
+  size: 139, 82
+  orig: 250, 150
+  offset: 58, 10
+  index: -1
+effect_xiaoling_feng_01
+  rotate: false
+  xy: 215, 8
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+effect_xiaoling_feng_02
+  rotate: true
+  xy: 1076, 11
+  size: 116, 114
+  orig: 134, 119
+  offset: 6, 5
+  index: -1
+effect_xiaoling_feng_03
+  rotate: false
+  xy: 487, 11
+  size: 131, 116
+  orig: 134, 119
+  offset: 0, 3
+  index: -1
+effect_xiaoling_feng_04
+  rotate: false
+  xy: 620, 8
+  size: 131, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+effect_xiaoling_feng_05
+  rotate: false
+  xy: 753, 8
+  size: 131, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+effect_xiaoling_feng_06
+  rotate: false
+  xy: 886, 8
+  size: 131, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+effect_xiaoling_feng_07
+  rotate: false
+  xy: 351, 8
+  size: 134, 119
+  orig: 134, 119
+  offset: 0, 0
+  index: -1
+shandian1
+  rotate: false
+  xy: 1019, 2
+  size: 55, 125
+  orig: 230, 242
+  offset: 51, 112
+  index: -1
+shandian2
+  rotate: false
+  xy: 2, 129
+  size: 99, 242
+  orig: 230, 242
+  offset: 38, 0
+  index: -1
+shandian3
+  rotate: false
+  xy: 103, 129
+  size: 194, 242
+  orig: 230, 242
+  offset: 0, 0
+  index: -1
+shandian4
+  rotate: false
+  xy: 299, 129
+  size: 220, 242
+  orig: 230, 242
+  offset: 0, 0
+  index: -1
+shandian5
+  rotate: false
+  xy: 521, 129
+  size: 225, 242
+  orig: 230, 242
+  offset: 0, 0
+  index: -1
+shandian6
+  rotate: false
+  xy: 748, 129
+  size: 226, 242
+  orig: 230, 242
+  offset: 0, 0
+  index: -1
+shandian7
+  rotate: false
+  xy: 976, 129
+  size: 229, 242
+  orig: 230, 242
+  offset: 0, 0
+  index: -1

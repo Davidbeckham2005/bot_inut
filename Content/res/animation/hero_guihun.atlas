@@ -1,0 +1,160 @@
+
+hero_guihun.png
+size: 314,518
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_guihun
+  rotate: false
+  xy: 2, 98
+  size: 194, 418
+  orig: 211, 427
+  offset: 15, 2
+  index: -1
+root_chest
+  rotate: false
+  xy: 198, 135
+  size: 57, 67
+  orig: 57, 67
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 229, 334
+  size: 83, 87
+  orig: 83, 87
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: false
+  xy: 287, 264
+  size: 24, 68
+  orig: 24, 68
+  offset: 0, 0
+  index: -1
+root_head_05
+  rotate: false
+  xy: 198, 342
+  size: 28, 79
+  orig: 28, 79
+  offset: 0, 0
+  index: -1
+root_head_06
+  rotate: false
+  xy: 116, 2
+  size: 111, 94
+  orig: 111, 94
+  offset: 0, 0
+  index: -1
+root_head_08
+  rotate: true
+  xy: 198, 204
+  size: 43, 74
+  orig: 43, 74
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 198, 423
+  size: 93, 102
+  orig: 93, 102
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 2, 4
+  size: 92, 112
+  orig: 92, 112
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 198, 249
+  size: 83, 87
+  orig: 83, 87
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 302, 471
+  size: 45, 9
+  orig: 45, 9
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 229, 62
+  size: 47, 39
+  orig: 47, 39
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 229, 30
+  size: 30, 36
+  orig: 30, 36
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 257, 141
+  size: 39, 51
+  orig: 39, 51
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 257, 186
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 267, 28
+  size: 28, 31
+  orig: 28, 31
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 229, 4
+  size: 24, 36
+  orig: 24, 36
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 257, 103
+  size: 50, 36
+  orig: 50, 36
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 274, 182
+  size: 37, 65
+  orig: 37, 65
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 240, 118
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 278, 58
+  size: 43, 34
+  orig: 43, 34
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 198, 106
+  size: 27, 40
+  orig: 27, 40
+  offset: 0, 0
+  index: -1

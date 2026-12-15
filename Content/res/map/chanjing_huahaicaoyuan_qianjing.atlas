@@ -1,0 +1,55 @@
+
+chanjing_huahaicaoyuan_qianjing.png
+size: 957,215
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_huahaicaoyuan_qianjing
+  rotate: false
+  xy: 2, 12
+  size: 909, 201
+  orig: 909, 202
+  offset: 0, 0
+  index: -1
+changjing_huahaicaoyuan_qianjing_hua01
+  rotate: true
+  xy: 913, 167
+  size: 46, 41
+  orig: 46, 41
+  offset: 0, 0
+  index: -1
+changjing_huahaicaoyuan_qianjing_hua02
+  rotate: false
+  xy: 913, 123
+  size: 42, 42
+  orig: 42, 42
+  offset: 0, 0
+  index: -1
+changjing_huahaicaoyuan_qianjing_hua03
+  rotate: true
+  xy: 913, 32
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+changjing_huahaicaoyuan_qianjing_hua04
+  rotate: false
+  xy: 913, 91
+  size: 39, 30
+  orig: 39, 30
+  offset: 0, 0
+  index: -1
+changjing_huahaicaoyuan_qianjing_hua05
+  rotate: true
+  xy: 913, 60
+  size: 29, 38
+  orig: 29, 38
+  offset: 0, 0
+  index: -1
+changjing_huahaicaoyuan_qianjing_hua06
+  rotate: true
+  xy: 913, 2
+  size: 28, 32
+  orig: 28, 32
+  offset: 0, 0
+  index: -1

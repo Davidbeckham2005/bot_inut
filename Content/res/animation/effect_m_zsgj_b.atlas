@@ -1,0 +1,62 @@
+
+effect_m_zsgj_b.png
+size: 1596,171
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changbing_bao_01
+  rotate: false
+  xy: 1515, 83
+  size: 79, 86
+  orig: 155, 151
+  offset: 43, 24
+  index: -1
+changbing_bao_02
+  rotate: false
+  xy: 1419, 62
+  size: 94, 107
+  orig: 155, 151
+  offset: 25, 23
+  index: -1
+changbing_bao_03
+  rotate: true
+  xy: 1303, 43
+  size: 126, 114
+  orig: 155, 151
+  offset: 10, 23
+  index: -1
+changbing_daoguang_01
+  rotate: false
+  xy: 869, 21
+  size: 215, 148
+  orig: 338, 184
+  offset: 27, 9
+  index: -1
+changbing_daoguang_02
+  rotate: false
+  xy: 1086, 2
+  size: 215, 167
+  orig: 338, 184
+  offset: 27, 9
+  index: -1
+changbing_daoguang_03
+  rotate: false
+  xy: 589, 2
+  size: 278, 167
+  orig: 338, 184
+  offset: 27, 9
+  index: -1
+changbing_daoguang_04
+  rotate: false
+  xy: 296, 2
+  size: 291, 167
+  orig: 338, 184
+  offset: 27, 9
+  index: -1
+changbing_daoguang_05
+  rotate: false
+  xy: 2, 3
+  size: 292, 166
+  orig: 338, 184
+  offset: 27, 10
+  index: -1

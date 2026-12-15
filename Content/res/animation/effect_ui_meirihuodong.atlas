@@ -1,0 +1,13 @@
+
+effect_ui_meirihuodong.png
+size: 45,45
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quan
+  rotate: false
+  xy: 2, 2
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1

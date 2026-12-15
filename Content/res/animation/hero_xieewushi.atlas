@@ -1,0 +1,139 @@
+
+hero_xieewushi.png
+size: 316,522
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang
+  rotate: false
+  xy: 2, 93
+  size: 211, 427
+  orig: 211, 427
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 215, 418
+  size: 102, 62
+  orig: 102, 62
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 215, 314
+  size: 96, 102
+  orig: 96, 102
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 215, 210
+  size: 97, 102
+  orig: 106, 102
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 215, 106
+  size: 96, 102
+  orig: 96, 102
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 215, 2
+  size: 96, 102
+  orig: 96, 102
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 279, 464
+  size: 56, 16
+  orig: 56, 16
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 2, 3
+  size: 40, 54
+  orig: 40, 54
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 111, 38
+  size: 53, 57
+  orig: 53, 57
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 170, 37
+  size: 42, 54
+  orig: 42, 54
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 279, 434
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 191, 15
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 297, 506
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 142, 8
+  size: 21, 28
+  orig: 21, 28
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 58, 5
+  size: 38, 41
+  orig: 38, 41
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 279, 418
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 165, 15
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 101, 3
+  size: 33, 39
+  orig: 33, 39
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: false
+  xy: 2, 45
+  size: 107, 46
+  orig: 107, 46
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,153 @@
+
+effect_shanamengwan.png
+size: 1994,413
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+LeiDian0001
+  rotate: true
+  xy: 889, 5
+  size: 64, 179
+  orig: 100, 200
+  offset: 13, 7
+  index: -1
+LeiDian0002
+  rotate: true
+  xy: 1246, 5
+  size: 65, 172
+  orig: 100, 200
+  offset: 18, 6
+  index: -1
+LeiDian0003
+  rotate: true
+  xy: 1808, 299
+  size: 81, 176
+  orig: 100, 200
+  offset: 3, 6
+  index: -1
+LeiDian0004
+  rotate: true
+  xy: 1070, 2
+  size: 67, 174
+  orig: 100, 200
+  offset: 11, 6
+  index: -1
+LeiDian0005
+  rotate: true
+  xy: 509, 11
+  size: 56, 193
+  orig: 100, 200
+  offset: 15, 4
+  index: -1
+LeiDian0006
+  rotate: true
+  xy: 704, 25
+  size: 42, 183
+  orig: 100, 200
+  offset: 25, 4
+  index: -1
+LeiDian0007
+  rotate: true
+  xy: 259, 24
+  size: 31, 185
+  orig: 100, 200
+  offset: 27, 6
+  index: -1
+LeiDian0008
+  rotate: true
+  xy: 1808, 382
+  size: 29, 184
+  orig: 100, 200
+  offset: 32, 5
+  index: -1
+effect_shanamengwan_bao_01
+  rotate: true
+  xy: 1420, 2
+  size: 136, 163
+  orig: 189, 174
+  offset: 21, 11
+  index: -1
+effect_shanamengwan_bao_02
+  rotate: true
+  xy: 1617, 95
+  size: 155, 163
+  orig: 189, 174
+  offset: 12, 11
+  index: -1
+effect_shanamengwan_bao_03
+  rotate: true
+  xy: 1808, 129
+  size: 168, 169
+  orig: 189, 174
+  offset: 3, 5
+  index: -1
+effect_shanamengwan_bao_04
+  rotate: false
+  xy: 1617, 252
+  size: 189, 159
+  orig: 189, 174
+  offset: 0, 3
+  index: -1
+effect_shanamengwan_chong_01
+  rotate: false
+  xy: 1361, 140
+  size: 254, 271
+  orig: 288, 395
+  offset: 28, 0
+  index: -1
+effect_shanamengwan_chong_02
+  rotate: false
+  xy: 2, 21
+  size: 255, 390
+  orig: 288, 395
+  offset: 27, 5
+  index: -1
+effect_shanamengwan_chong_03
+  rotate: false
+  xy: 259, 57
+  size: 248, 354
+  orig: 288, 395
+  offset: 34, 5
+  index: -1
+effect_shanamengwan_chong_04
+  rotate: false
+  xy: 509, 69
+  size: 270, 342
+  orig: 288, 395
+  offset: 12, 9
+  index: -1
+effect_shanamengwan_chong_05
+  rotate: false
+  xy: 781, 71
+  size: 288, 340
+  orig: 288, 395
+  offset: 0, 40
+  index: -1
+effect_shanamengwan_chong_06
+  rotate: false
+  xy: 1071, 72
+  size: 288, 339
+  orig: 288, 395
+  offset: 0, 40
+  index: -1
+effect_shanamengwan_chong_07
+  rotate: true
+  xy: 2, 16
+  size: 3, 332
+  orig: 288, 395
+  offset: 165, 45
+  index: -1
+zhanji_fire_fire_1029
+  rotate: true
+  xy: 1585, 30
+  size: 63, 128
+  orig: 64, 128
+  offset: 1, 0
+  index: -1
+复件 002
+  rotate: true
+  xy: 1782, 34
+  size: 93, 127
+  orig: 128, 128
+  offset: 17, 1
+  index: -1

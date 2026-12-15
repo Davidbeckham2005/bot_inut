@@ -1,0 +1,125 @@
+
+effect_ui_jinglianjinjie.png
+size: 1999,801
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao01
+  rotate: true
+  xy: 1493, 298
+  size: 190, 191
+  orig: 413, 404
+  offset: 110, 103
+  index: -1
+bao02
+  rotate: false
+  xy: 1741, 22
+  size: 219, 220
+  orig: 413, 404
+  offset: 95, 88
+  index: -1
+bao03
+  rotate: true
+  xy: 1493, 2
+  size: 240, 246
+  orig: 413, 404
+  offset: 83, 77
+  index: -1
+bao04
+  rotate: true
+  xy: 1705, 244
+  size: 265, 272
+  orig: 413, 404
+  offset: 68, 67
+  index: -1
+bao05
+  rotate: true
+  xy: 1705, 511
+  size: 288, 292
+  orig: 413, 404
+  offset: 52, 59
+  index: -1
+bao06
+  rotate: false
+  xy: 1394, 490
+  size: 309, 309
+  orig: 413, 404
+  offset: 39, 52
+  index: -1
+bao07
+  rotate: false
+  xy: 1163, 121
+  size: 328, 330
+  orig: 413, 404
+  offset: 28, 41
+  index: -1
+bao08
+  rotate: false
+  xy: 816, 89
+  size: 345, 346
+  orig: 413, 404
+  offset: 17, 33
+  index: -1
+bao09
+  rotate: false
+  xy: 698, 437
+  size: 360, 362
+  orig: 413, 404
+  offset: 9, 24
+  index: -1
+guang
+  rotate: false
+  xy: 1163, 13
+  size: 105, 106
+  orig: 105, 106
+  offset: 0, 0
+  index: -1
+jinglian
+  rotate: true
+  xy: 1962, 106
+  size: 136, 32
+  orig: 136, 57
+  offset: 0, 10
+  index: -1
+jinjie
+  rotate: false
+  xy: 1493, 263
+  size: 135, 33
+  orig: 136, 57
+  offset: 1, 13
+  index: -1
+xishou01
+  rotate: true
+  xy: 1060, 453
+  size: 346, 332
+  orig: 387, 427
+  offset: 3, 83
+  index: -1
+xishou02
+  rotate: false
+  xy: 2, 394
+  size: 346, 405
+  orig: 387, 427
+  offset: 3, 10
+  index: -1
+xishou03
+  rotate: true
+  xy: 2, 46
+  size: 346, 405
+  orig: 387, 427
+  offset: 3, 10
+  index: -1
+xishou04
+  rotate: false
+  xy: 350, 394
+  size: 346, 405
+  orig: 387, 427
+  offset: 3, 10
+  index: -1
+xishou05
+  rotate: true
+  xy: 409, 46
+  size: 346, 405
+  orig: 387, 427
+  offset: 3, 10
+  index: -1

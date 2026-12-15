@@ -1,0 +1,146 @@
+
+fly_sihunchong.png
+size: 205,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chest
+  rotate: false
+  xy: 2, 129
+  size: 121, 26
+  orig: 121, 26
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: true
+  xy: 133, 170
+  size: 56, 57
+  orig: 75, 75
+  offset: 10, 9
+  index: -1
+head
+  rotate: false
+  xy: 138, 228
+  size: 59, 39
+  orig: 59, 39
+  offset: 0, 0
+  index: -1
+hun_0001
+  rotate: false
+  xy: 2, 2
+  size: 46, 10
+  orig: 160, 50
+  offset: 1, 8
+  index: -1
+hun_0002
+  rotate: false
+  xy: 93, 32
+  size: 71, 19
+  orig: 160, 50
+  offset: 1, 8
+  index: -1
+hun_0003
+  rotate: false
+  xy: 2, 37
+  size: 89, 28
+  orig: 160, 50
+  offset: 5, 9
+  index: -1
+hun_0004
+  rotate: false
+  xy: 2, 194
+  size: 129, 36
+  orig: 160, 50
+  offset: 11, 10
+  index: -1
+hun_0005
+  rotate: false
+  xy: 2, 232
+  size: 134, 35
+  orig: 160, 50
+  offset: 19, 12
+  index: -1
+hun_0006
+  rotate: false
+  xy: 2, 157
+  size: 126, 35
+  orig: 160, 50
+  offset: 29, 12
+  index: -1
+hun_0007
+  rotate: false
+  xy: 2, 96
+  size: 112, 31
+  orig: 160, 50
+  offset: 43, 15
+  index: -1
+hun_0008
+  rotate: false
+  xy: 2, 67
+  size: 101, 27
+  orig: 160, 50
+  offset: 54, 18
+  index: -1
+hun_0009
+  rotate: false
+  xy: 2, 14
+  size: 79, 21
+  orig: 160, 50
+  offset: 76, 23
+  index: -1
+hun_0010
+  rotate: false
+  xy: 130, 148
+  size: 44, 20
+  orig: 160, 50
+  offset: 111, 23
+  index: -1
+l_leg_01
+  rotate: false
+  xy: 166, 31
+  size: 30, 20
+  orig: 30, 20
+  offset: 0, 0
+  index: -1
+l_leg_02
+  rotate: true
+  xy: 143, 5
+  size: 24, 25
+  orig: 24, 26
+  offset: 0, 1
+  index: -1
+l_leg_03
+  rotate: true
+  xy: 115, 16
+  size: 14, 26
+  orig: 35, 26
+  offset: 0, 0
+  index: -1
+quan_
+  rotate: false
+  xy: 116, 53
+  size: 74, 74
+  orig: 100, 100
+  offset: 13, 13
+  index: -1
+r_leg_01
+  rotate: true
+  xy: 83, 10
+  size: 20, 30
+  orig: 20, 30
+  offset: 0, 0
+  index: -1
+r_leg_02
+  rotate: true
+  xy: 176, 138
+  size: 30, 27
+  orig: 30, 27
+  offset: 0, 0
+  index: -1
+r_leg_03
+  rotate: false
+  xy: 170, 5
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,125 @@
+
+effect_fengyaozhandou.png
+size: 1634,355
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chi_01
+  rotate: false
+  xy: 2, 4
+  size: 237, 169
+  orig: 332, 232
+  offset: 50, 37
+  index: -1
+chi_02
+  rotate: false
+  xy: 302, 3
+  size: 245, 174
+  orig: 332, 232
+  offset: 41, 20
+  index: -1
+chi_03
+  rotate: false
+  xy: 302, 179
+  size: 289, 174
+  orig: 332, 232
+  offset: 33, 16
+  index: -1
+chi_04
+  rotate: false
+  xy: 593, 166
+  size: 278, 187
+  orig: 332, 232
+  offset: 36, 21
+  index: -1
+chi_05
+  rotate: false
+  xy: 2, 175
+  size: 298, 178
+  orig: 332, 232
+  offset: 10, 32
+  index: -1
+fei_01
+  rotate: false
+  xy: 1075, 10
+  size: 184, 189
+  orig: 238, 236
+  offset: 10, 16
+  index: -1
+fei_02
+  rotate: true
+  xy: 1273, 180
+  size: 173, 193
+  orig: 238, 236
+  offset: 43, 11
+  index: -1
+fei_03
+  rotate: true
+  xy: 549, 11
+  size: 153, 154
+  orig: 238, 236
+  offset: 65, 31
+  index: -1
+fei_04
+  rotate: false
+  xy: 1075, 201
+  size: 196, 152
+  orig: 238, 236
+  offset: 28, 37
+  index: -1
+fei_05
+  rotate: false
+  xy: 1468, 186
+  size: 164, 167
+  orig: 238, 236
+  offset: 37, 23
+  index: -1
+fei_06
+  rotate: true
+  xy: 873, 34
+  size: 157, 187
+  orig: 238, 236
+  offset: 39, 23
+  index: -1
+fei_07
+  rotate: true
+  xy: 1261, 2
+  size: 176, 185
+  orig: 238, 236
+  offset: 14, 24
+  index: -1
+fei_08
+  rotate: true
+  xy: 1448, 15
+  size: 163, 183
+  orig: 238, 236
+  offset: 47, 18
+  index: -1
+fei_09
+  rotate: false
+  xy: 873, 193
+  size: 200, 160
+  orig: 238, 236
+  offset: 16, 29
+  index: -1
+fei_10
+  rotate: true
+  xy: 705, 11
+  size: 153, 121
+  orig: 238, 236
+  offset: 56, 27
+  index: -1
+guang
+  rotate: false
+  xy: 241, 125
+  size: 48, 48
+  orig: 50, 50
+  offset: 1, 1
+  index: -1
+xian
+  rotate: false
+  xy: 828, 114
+  size: 7, 50
+  orig: 10, 50
+  offset: 1, 0
+  index: -1

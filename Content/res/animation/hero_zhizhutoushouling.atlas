@@ -1,0 +1,146 @@
+
+hero_zhizhutoushouling.png
+size: 945,215
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_zhizhutoushouling
+  rotate: false
+  xy: 2, 107
+  size: 249, 106
+  orig: 249, 106
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 253, 3
+  size: 210, 245
+  orig: 210, 245
+  offset: 0, 0
+  index: -1
+root_chest_01
+  rotate: true
+  xy: 850, 46
+  size: 69, 55
+  orig: 69, 55
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 2, 17
+  size: 88, 110
+  orig: 88, 110
+  offset: 0, 0
+  index: -1
+root_head_a
+  rotate: false
+  xy: 582, 6
+  size: 88, 95
+  orig: 88, 95
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 500, 103
+  size: 94, 110
+  orig: 94, 110
+  offset: 0, 0
+  index: -1
+root_head_cry_a
+  rotate: false
+  xy: 678, 112
+  size: 94, 101
+  orig: 94, 101
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 596, 110
+  size: 80, 103
+  orig: 80, 103
+  offset: 0, 0
+  index: -1
+root_head_die_a
+  rotate: false
+  xy: 500, 5
+  size: 80, 96
+  orig: 84, 100
+  offset: 2, 4
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 114, 18
+  size: 87, 110
+  orig: 87, 110
+  offset: 0, 0
+  index: -1
+root_head_yun_a
+  rotate: false
+  xy: 774, 117
+  size: 87, 96
+  orig: 87, 102
+  offset: 0, 6
+  index: -1
+root_r_elbow_01
+  rotate: false
+  xy: 774, 51
+  size: 74, 64
+  orig: 74, 64
+  offset: 0, 0
+  index: -1
+root_r_elbow_02
+  rotate: false
+  xy: 672, 2
+  size: 84, 52
+  orig: 84, 52
+  offset: 0, 0
+  index: -1
+root_r_elbow_03
+  rotate: false
+  xy: 905, 144
+  size: 38, 69
+  orig: 38, 69
+  offset: 0, 0
+  index: -1
+root_r_hand_01
+  rotate: false
+  xy: 874, 3
+  size: 51, 41
+  orig: 51, 41
+  offset: 0, 0
+  index: -1
+root_r_hand_02
+  rotate: true
+  xy: 758, 8
+  size: 41, 56
+  orig: 41, 56
+  offset: 0, 0
+  index: -1
+root_r_hand_03
+  rotate: true
+  xy: 907, 95
+  size: 47, 30
+  orig: 47, 30
+  offset: 0, 0
+  index: -1
+root_r_shoulder_01
+  rotate: false
+  xy: 678, 56
+  size: 90, 54
+  orig: 90, 54
+  offset: 0, 0
+  index: -1
+root_r_shoulder_02
+  rotate: false
+  xy: 863, 119
+  size: 40, 94
+  orig: 40, 94
+  offset: 0, 0
+  index: -1
+root_r_shoulder_03
+  rotate: false
+  xy: 816, 2
+  size: 56, 42
+  orig: 56, 42
+  offset: 0, 0
+  index: -1

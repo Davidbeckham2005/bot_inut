@@ -1,0 +1,125 @@
+
+effect_ui_zhaohuanduiwu_lanlvjiang.png
+size: 1947,996
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_01
+  rotate: false
+  xy: 1485, 27
+  size: 341, 302
+  orig: 438, 335
+  offset: 47, 28
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_02
+  rotate: false
+  xy: 871, 678
+  size: 352, 316
+  orig: 438, 335
+  offset: 39, 14
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_03
+  rotate: false
+  xy: 1225, 664
+  size: 352, 330
+  orig: 438, 335
+  offset: 39, 1
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_04
+  rotate: false
+  xy: 1579, 664
+  size: 352, 330
+  orig: 438, 335
+  offset: 39, 1
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_05
+  rotate: false
+  xy: 475, 378
+  size: 352, 330
+  orig: 438, 335
+  offset: 39, 1
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_06
+  rotate: false
+  xy: 829, 346
+  size: 352, 330
+  orig: 438, 335
+  offset: 39, 1
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_07
+  rotate: false
+  xy: 1183, 331
+  size: 352, 331
+  orig: 438, 335
+  offset: 39, 0
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_08
+  rotate: false
+  xy: 1537, 331
+  size: 352, 331
+  orig: 438, 335
+  offset: 39, 0
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_09
+  rotate: false
+  xy: 426, 45
+  size: 352, 331
+  orig: 438, 335
+  offset: 39, 0
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_bao_10
+  rotate: false
+  xy: 780, 13
+  size: 352, 331
+  orig: 438, 335
+  offset: 39, 0
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_guang
+  rotate: false
+  xy: 2, 621
+  size: 471, 373
+  orig: 471, 373
+  offset: 0, 0
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_juji_01
+  rotate: false
+  xy: 1134, 2
+  size: 349, 327
+  orig: 481, 360
+  offset: 96, 33
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_juji_02
+  rotate: false
+  xy: 2, 310
+  size: 422, 309
+  orig: 481, 360
+  offset: 12, 51
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_juji_03
+  rotate: false
+  xy: 475, 710
+  size: 394, 284
+  orig: 481, 360
+  offset: 23, 56
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_juji_04
+  rotate: false
+  xy: 2, 113
+  size: 356, 195
+  orig: 481, 360
+  offset: 34, 105
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_juji_05
+  rotate: true
+  xy: 1828, 166
+  size: 163, 117
+  orig: 481, 360
+  offset: 147, 138
+  index: -1
+effect_ui_zhaohuanduiwu_lanlvjiang_xingxing
+  rotate: false
+  xy: 829, 689
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1

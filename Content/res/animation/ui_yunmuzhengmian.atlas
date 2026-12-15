@@ -1,0 +1,90 @@
+
+ui_yunmuzhengmian.png
+size: 213,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 159, 56
+  size: 49, 43
+  orig: 49, 43
+  offset: 0, 0
+  index: -1
+root_eye
+  rotate: true
+  xy: 2, 11
+  size: 66, 25
+  orig: 66, 25
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 2, 79
+  size: 71, 65
+  orig: 71, 65
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 115, 3
+  size: 42, 31
+  orig: 42, 31
+  offset: 0, 0
+  index: -1
+root_l_ear
+  rotate: false
+  xy: 159, 26
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+root_l_tail_01
+  rotate: true
+  xy: 29, 17
+  size: 60, 42
+  orig: 60, 42
+  offset: 0, 0
+  index: -1
+root_l_tail_02
+  rotate: false
+  xy: 73, 31
+  size: 40, 58
+  orig: 40, 58
+  offset: 0, 0
+  index: -1
+root_l_tail_03
+  rotate: true
+  xy: 119, 102
+  size: 48, 35
+  orig: 48, 35
+  offset: 0, 0
+  index: -1
+root_r_ear
+  rotate: true
+  xy: 73, 2
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+root_r_tail_01
+  rotate: false
+  xy: 159, 101
+  size: 52, 49
+  orig: 52, 49
+  offset: 0, 0
+  index: -1
+root_r_tail_02
+  rotate: false
+  xy: 69, 91
+  size: 48, 59
+  orig: 48, 59
+  offset: 0, 0
+  index: -1
+root_r_tail_03
+  rotate: false
+  xy: 115, 36
+  size: 42, 53
+  orig: 42, 53
+  offset: 0, 0
+  index: -1

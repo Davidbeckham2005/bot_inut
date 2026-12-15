@@ -1,0 +1,20 @@
+
+effect_ui_tishikuang.png
+size: 139,46
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d
+  rotate: false
+  xy: 2, 2
+  size: 72, 42
+  orig: 72, 42
+  offset: 0, 0
+  index: -1
+kuang
+  rotate: false
+  xy: 76, 6
+  size: 61, 38
+  orig: 61, 38
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,104 @@
+
+effect_ui_xianshihuodong.png
+size: 347,561
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: false
+  xy: 2, 430
+  size: 165, 129
+  orig: 205, 194
+  offset: 19, 41
+  index: -1
+bao_02
+  rotate: false
+  xy: 2, 268
+  size: 160, 160
+  orig: 205, 194
+  offset: 22, 28
+  index: -1
+bao_03
+  rotate: false
+  xy: 2, 106
+  size: 158, 160
+  orig: 205, 194
+  offset: 24, 28
+  index: -1
+bao_04
+  rotate: false
+  xy: 169, 411
+  size: 158, 148
+  orig: 205, 194
+  offset: 22, 32
+  index: -1
+huo_01
+  rotate: false
+  xy: 171, 32
+  size: 84, 89
+  orig: 118, 121
+  offset: 19, 9
+  index: -1
+huo_02
+  rotate: false
+  xy: 262, 218
+  size: 83, 91
+  orig: 118, 121
+  offset: 19, 10
+  index: -1
+huo_03
+  rotate: false
+  xy: 86, 8
+  size: 83, 96
+  orig: 118, 121
+  offset: 18, 9
+  index: -1
+huo_04
+  rotate: false
+  xy: 164, 308
+  size: 83, 101
+  orig: 118, 121
+  offset: 17, 9
+  index: -1
+huo_05
+  rotate: false
+  xy: 257, 36
+  size: 85, 88
+  orig: 118, 121
+  offset: 18, 9
+  index: -1
+huo_06
+  rotate: false
+  xy: 248, 126
+  size: 84, 90
+  orig: 118, 121
+  offset: 18, 9
+  index: -1
+huo_07
+  rotate: false
+  xy: 162, 123
+  size: 84, 93
+  orig: 118, 121
+  offset: 17, 9
+  index: -1
+huo_08
+  rotate: false
+  xy: 249, 311
+  size: 84, 98
+  orig: 118, 121
+  offset: 18, 9
+  index: -1
+huo_09
+  rotate: false
+  xy: 2, 2
+  size: 82, 102
+  orig: 118, 121
+  offset: 18, 9
+  index: -1
+shan
+  rotate: false
+  xy: 164, 218
+  size: 96, 88
+  orig: 96, 88
+  offset: 0, 0
+  index: -1

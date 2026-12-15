@@ -1,0 +1,132 @@
+
+effect_ui_renwuqianghua.png
+size: 1714,558
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_renwuqianghua_baidi
+  rotate: false
+  xy: 565, 3
+  size: 208, 273
+  orig: 227, 281
+  offset: 10, 1
+  index: -1
+effect_ui_renwuqianghua_bantouming
+  rotate: true
+  xy: 282, 41
+  size: 227, 281
+  orig: 227, 281
+  offset: 0, 0
+  index: -1
+effect_ui_renwuqianghua_shangsheng_01
+  rotate: true
+  xy: 831, 293
+  size: 263, 213
+  orig: 361, 298
+  offset: 35, 7
+  index: -1
+effect_ui_renwuqianghua_shangsheng_02
+  rotate: false
+  xy: 562, 278
+  size: 267, 278
+  orig: 361, 298
+  offset: 35, 2
+  index: -1
+effect_ui_renwuqianghua_shangsheng_03
+  rotate: true
+  xy: 282, 270
+  size: 286, 278
+  orig: 361, 298
+  offset: 35, 2
+  index: -1
+effect_ui_renwuqianghua_shangsheng_04
+  rotate: true
+  xy: 2, 209
+  size: 347, 278
+  orig: 361, 298
+  offset: 7, 2
+  index: -1
+effect_ui_renwuqianghua_shangsheng_05
+  rotate: true
+  xy: 985, 28
+  size: 263, 230
+  orig: 361, 298
+  offset: 35, 1
+  index: -1
+effect_ui_renwuqianghua_shangsheng_06
+  rotate: true
+  xy: 1046, 295
+  size: 261, 206
+  orig: 361, 298
+  offset: 36, 1
+  index: -1
+effect_ui_renwuqianghua_shangsheng_07
+  rotate: false
+  xy: 2, 37
+  size: 259, 170
+  orig: 361, 298
+  offset: 37, 0
+  index: -1
+effect_ui_renwuqianghua_waifaguang
+  rotate: false
+  xy: 775, 3
+  size: 208, 273
+  orig: 227, 281
+  offset: 10, 1
+  index: -1
+effect_ui_renwuqianghua_xiajiang_01
+  rotate: false
+  xy: 1217, 2
+  size: 153, 60
+  orig: 218, 240
+  offset: 35, 101
+  index: -1
+effect_ui_renwuqianghua_xiajiang_02
+  rotate: false
+  xy: 1544, 28
+  size: 159, 79
+  orig: 218, 240
+  offset: 30, 82
+  index: -1
+effect_ui_renwuqianghua_xiajiang_03
+  rotate: false
+  xy: 1544, 109
+  size: 168, 95
+  orig: 218, 240
+  offset: 26, 67
+  index: -1
+effect_ui_renwuqianghua_xiajiang_04
+  rotate: true
+  xy: 1427, 22
+  size: 182, 115
+  orig: 218, 240
+  offset: 19, 48
+  index: -1
+effect_ui_renwuqianghua_xiajiang_05
+  rotate: false
+  xy: 1466, 206
+  size: 198, 146
+  orig: 218, 240
+  offset: 9, 31
+  index: -1
+effect_ui_renwuqianghua_xiajiang_06
+  rotate: true
+  xy: 1466, 354
+  size: 202, 226
+  orig: 218, 240
+  offset: 8, 3
+  index: -1
+effect_ui_renwuqianghua_xiajiang_07
+  rotate: false
+  xy: 1217, 64
+  size: 208, 229
+  orig: 218, 240
+  offset: 5, 4
+  index: -1
+effect_ui_renwuqianghua_xiajiang_08
+  rotate: false
+  xy: 1254, 329
+  size: 210, 227
+  orig: 218, 240
+  offset: 2, 7
+  index: -1

@@ -1,0 +1,104 @@
+
+effect_ui_zhujuedengjitisheng.png
+size: 1115,583
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2, 446
+  size: 135, 407
+  orig: 135, 407
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 411, 446
+  size: 135, 407
+  orig: 135, 407
+  offset: 0, 0
+  index: -1
+baiquan
+  rotate: true
+  xy: 875, 19
+  size: 186, 187
+  orig: 186, 187
+  offset: 0, 0
+  index: -1
+guangshu
+  rotate: false
+  xy: 820, 207
+  size: 101, 374
+  orig: 101, 374
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 236, 234
+  size: 210, 231
+  orig: 250, 272
+  offset: 9, 40
+  index: -1
+shou2
+  rotate: false
+  xy: 2, 2
+  size: 216, 231
+  orig: 250, 272
+  offset: 0, 41
+  index: -1
+shou3
+  rotate: true
+  xy: 2, 235
+  size: 209, 232
+  orig: 250, 272
+  offset: 9, 38
+  index: -1
+shou4
+  rotate: false
+  xy: 469, 221
+  size: 205, 223
+  orig: 250, 272
+  offset: 11, 39
+  index: -1
+shou5
+  rotate: true
+  xy: 220, 35
+  size: 197, 220
+  orig: 250, 272
+  offset: 15, 40
+  index: -1
+shou6
+  rotate: true
+  xy: 442, 27
+  size: 192, 218
+  orig: 250, 272
+  offset: 18, 42
+  index: -1
+shou7
+  rotate: true
+  xy: 662, 17
+  size: 188, 211
+  orig: 250, 272
+  offset: 18, 49
+  index: -1
+shou8
+  rotate: true
+  xy: 676, 265
+  size: 179, 101
+  orig: 250, 272
+  offset: 22, 94
+  index: -1
+xian01
+  rotate: false
+  xy: 923, 207
+  size: 96, 374
+  orig: 96, 374
+  offset: 0, 0
+  index: -1
+xianbv
+  rotate: false
+  xy: 1021, 207
+  size: 92, 374
+  orig: 92, 374
+  offset: 0, 0
+  index: -1

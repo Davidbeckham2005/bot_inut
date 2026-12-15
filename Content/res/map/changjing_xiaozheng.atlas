@@ -1,0 +1,118 @@
+
+changjing_xiaozheng.png
+size: 239,1009
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_xiaozheng_jingjing
+  rotate: true
+  xy: 2, 98
+  size: 909, 177
+  orig: 909, 512
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_01
+  rotate: true
+  xy: 181, 898
+  size: 109, 56
+  orig: 109, 56
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_02
+  rotate: false
+  xy: 98, 26
+  size: 79, 70
+  orig: 79, 70
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_03
+  rotate: false
+  xy: 2, 38
+  size: 94, 58
+  orig: 94, 58
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_04
+  rotate: true
+  xy: 181, 310
+  size: 85, 53
+  orig: 85, 53
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_05
+  rotate: true
+  xy: 181, 493
+  size: 94, 46
+  orig: 94, 46
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_06
+  rotate: true
+  xy: 181, 589
+  size: 96, 50
+  orig: 96, 50
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_07
+  rotate: true
+  xy: 181, 790
+  size: 106, 51
+  orig: 106, 51
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_08
+  rotate: true
+  xy: 181, 397
+  size: 94, 38
+  orig: 94, 38
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_09
+  rotate: true
+  xy: 181, 102
+  size: 58, 32
+  orig: 58, 32
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_10
+  rotate: true
+  xy: 181, 162
+  size: 71, 45
+  orig: 71, 45
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_11
+  rotate: true
+  xy: 181, 235
+  size: 73, 36
+  orig: 73, 36
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_12
+  rotate: false
+  xy: 179, 23
+  size: 52, 37
+  orig: 52, 37
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_13
+  rotate: true
+  xy: 181, 687
+  size: 101, 45
+  orig: 101, 45
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_14
+  rotate: false
+  xy: 2, 2
+  size: 52, 34
+  orig: 52, 34
+  offset: 0, 0
+  index: -1
+changjing_xiaozheng_shuye_15
+  rotate: false
+  xy: 181, 62
+  size: 56, 38
+  orig: 56, 38
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+effect_buff_qingchufumianzhuangtai.png
+size: 488,278
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_qingchufumianzhuangtai_guangsu
+  rotate: false
+  xy: 2, 64
+  size: 91, 212
+  orig: 102, 215
+  offset: 5, 3
+  index: -1
+effect_buff_qingchufumianzhuangtai_quan
+  rotate: true
+  xy: 448, 15
+  size: 102, 28
+  orig: 107, 40
+  offset: 3, 5
+  index: -1
+effect_buff_qingchufumianzhuangtai_shangsheng_01
+  rotate: false
+  xy: 340, 10
+  size: 106, 107
+  orig: 133, 191
+  offset: 17, 7
+  index: -1
+effect_buff_qingchufumianzhuangtai_shangsheng_02
+  rotate: true
+  xy: 213, 160
+  size: 116, 157
+  orig: 133, 191
+  offset: 8, 7
+  index: -1
+effect_buff_qingchufumianzhuangtai_shangsheng_03
+  rotate: false
+  xy: 95, 113
+  size: 116, 163
+  orig: 133, 191
+  offset: 8, 7
+  index: -1
+effect_buff_qingchufumianzhuangtai_shangsheng_04
+  rotate: false
+  xy: 372, 119
+  size: 114, 157
+  orig: 133, 191
+  offset: 8, 9
+  index: -1
+effect_buff_qingchufumianzhuangtai_shangsheng_05
+  rotate: true
+  xy: 95, 2
+  size: 109, 145
+  orig: 133, 191
+  offset: 9, 35
+  index: -1
+effect_buff_qingchufumianzhuangtai_shangsheng_06
+  rotate: false
+  xy: 242, 17
+  size: 96, 141
+  orig: 133, 191
+  offset: 21, 45
+  index: -1

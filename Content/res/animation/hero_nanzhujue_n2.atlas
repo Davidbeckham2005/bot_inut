@@ -1,0 +1,230 @@
+
+hero_nanzhujue_n2.png
+size: 400,1025
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: false
+  xy: 85, 897
+  size: 280, 126
+  orig: 280, 151
+  offset: 0, 21
+  index: -1
+bao_02
+  rotate: false
+  xy: 85, 750
+  size: 246, 145
+  orig: 280, 151
+  offset: 17, 3
+  index: -1
+bao_03
+  rotate: false
+  xy: 85, 481
+  size: 152, 151
+  orig: 280, 151
+  offset: 72, 0
+  index: -1
+bao_04
+  rotate: false
+  xy: 212, 301
+  size: 117, 116
+  orig: 280, 151
+  offset: 92, 17
+  index: -1
+bao_05
+  rotate: false
+  xy: 83, 266
+  size: 112, 112
+  orig: 280, 151
+  offset: 90, 21
+  index: -1
+bao_06
+  rotate: true
+  xy: 197, 189
+  size: 110, 106
+  orig: 280, 151
+  offset: 90, 27
+  index: -1
+bao_07
+  rotate: false
+  xy: 83, 164
+  size: 110, 100
+  orig: 280, 151
+  offset: 89, 34
+  index: -1
+chest
+  rotate: false
+  xy: 331, 347
+  size: 67, 70
+  orig: 67, 70
+  offset: 0, 0
+  index: -1
+effect0001
+  rotate: false
+  xy: 2, 2
+  size: 372, 83
+  orig: 445, 99
+  offset: 49, 13
+  index: -1
+effect0003
+  rotate: true
+  xy: 2, 578
+  size: 445, 81
+  orig: 445, 99
+  offset: 0, 5
+  index: -1
+effect0005
+  rotate: true
+  xy: 2, 164
+  size: 412, 79
+  orig: 445, 99
+  offset: 33, 14
+  index: -1
+effect0007
+  rotate: false
+  xy: 2, 87
+  size: 386, 75
+  orig: 445, 99
+  offset: 59, 14
+  index: -1
+feibiao
+  rotate: true
+  xy: 368, 524
+  size: 45, 29
+  orig: 48, 32
+  offset: 3, 0
+  index: -1
+head
+  rotate: false
+  xy: 277, 621
+  size: 99, 127
+  orig: 99, 127
+  offset: 0, 0
+  index: -1
+head_cry
+  rotate: true
+  xy: 239, 520
+  size: 99, 127
+  orig: 99, 127
+  offset: 0, 0
+  index: -1
+head_die
+  rotate: true
+  xy: 239, 419
+  size: 99, 127
+  orig: 99, 127
+  offset: 0, 0
+  index: -1
+head_yun
+  rotate: true
+  xy: 83, 380
+  size: 99, 127
+  orig: 99, 127
+  offset: 0, 0
+  index: -1
+hip
+  rotate: false
+  xy: 333, 862
+  size: 51, 33
+  orig: 51, 33
+  offset: 0, 0
+  index: -1
+l_calf
+  rotate: false
+  xy: 212, 451
+  size: 24, 28
+  orig: 24, 28
+  offset: 0, 0
+  index: -1
+l_elbow
+  rotate: false
+  xy: 376, 55
+  size: 22, 30
+  orig: 22, 30
+  offset: 0, 0
+  index: -1
+l_foot
+  rotate: true
+  xy: 390, 326
+  size: 19, 8
+  orig: 19, 8
+  offset: 0, 0
+  index: -1
+l_hand
+  rotate: false
+  xy: 195, 164
+  size: 19, 23
+  orig: 19, 23
+  offset: 0, 0
+  index: -1
+l_leg
+  rotate: true
+  xy: 333, 753
+  size: 35, 47
+  orig: 35, 47
+  offset: 0, 0
+  index: -1
+l_shoulder
+  rotate: false
+  xy: 367, 981
+  size: 31, 42
+  orig: 31, 42
+  offset: 0, 0
+  index: -1
+r_calf
+  rotate: true
+  xy: 368, 501
+  size: 21, 30
+  orig: 21, 30
+  offset: 0, 0
+  index: -1
+r_elbow
+  rotate: true
+  xy: 368, 472
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+r_foot
+  rotate: false
+  xy: 376, 44
+  size: 21, 9
+  orig: 21, 9
+  offset: 0, 0
+  index: -1
+r_hand
+  rotate: false
+  xy: 378, 731
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+r_leg
+  rotate: false
+  xy: 368, 571
+  size: 26, 48
+  orig: 26, 48
+  offset: 0, 0
+  index: -1
+r_shoulder
+  rotate: true
+  xy: 333, 828
+  size: 32, 50
+  orig: 32, 50
+  offset: 0, 0
+  index: -1
+weapon
+  rotate: true
+  xy: 333, 790
+  size: 36, 48
+  orig: 36, 48
+  offset: 0, 0
+  index: -1
+wing
+  rotate: false
+  xy: 85, 634
+  size: 190, 114
+  orig: 190, 114
+  offset: 0, 0
+  index: -1

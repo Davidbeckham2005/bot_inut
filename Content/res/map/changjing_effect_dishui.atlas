@@ -1,0 +1,90 @@
+
+changjing_effect_dishui.png
+size: 284,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_bao_01
+  rotate: false
+  xy: 187, 10
+  size: 49, 39
+  orig: 67, 50
+  offset: 13, 5
+  index: -1
+effect_bao_02
+  rotate: false
+  xy: 67, 3
+  size: 56, 39
+  orig: 67, 50
+  offset: 6, 3
+  index: -1
+effect_bao_03
+  rotate: false
+  xy: 2, 2
+  size: 63, 47
+  orig: 67, 50
+  offset: 2, 3
+  index: -1
+effect_bao_04
+  rotate: false
+  xy: 69, 44
+  size: 62, 38
+  orig: 67, 50
+  offset: 0, 2
+  index: -1
+effect_bao_05
+  rotate: false
+  xy: 238, 7
+  size: 42, 26
+  orig: 67, 50
+  offset: 14, 8
+  index: -1
+effect_bao_06
+  rotate: true
+  xy: 253, 35
+  size: 47, 29
+  orig: 67, 50
+  offset: 11, 6
+  index: -1
+effect_bao_07
+  rotate: false
+  xy: 133, 20
+  size: 52, 31
+  orig: 67, 50
+  offset: 8, 4
+  index: -1
+effect_bao_08
+  rotate: false
+  xy: 195, 51
+  size: 56, 31
+  orig: 67, 50
+  offset: 6, 3
+  index: -1
+effect_bao_09
+  rotate: false
+  xy: 133, 53
+  size: 60, 29
+  orig: 67, 50
+  offset: 4, 3
+  index: -1
+effect_bao_10
+  rotate: false
+  xy: 2, 51
+  size: 65, 31
+  orig: 67, 50
+  offset: 1, 0
+  index: -1
+effect_bao_11
+  rotate: false
+  xy: 2, 51
+  size: 65, 31
+  orig: 67, 50
+  offset: 1, 0
+  index: -1
+effect_shuidi
+  rotate: true
+  xy: 125, 4
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1

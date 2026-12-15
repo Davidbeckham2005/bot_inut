@@ -1,0 +1,104 @@
+
+c_qietu2.png
+size: 2012,846
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+C+-01
+  rotate: false
+  xy: 436, 413
+  size: 357, 431
+  orig: 357, 431
+  offset: 0, 0
+  index: -1
+C+-01a
+  rotate: false
+  xy: 1452, 244
+  size: 211, 297
+  orig: 211, 297
+  offset: 0, 0
+  index: -1
+C+-01b
+  rotate: true
+  xy: 1526, 32
+  size: 210, 297
+  orig: 211, 297
+  offset: 0, 0
+  index: -1
+C+-01c
+  rotate: false
+  xy: 1665, 244
+  size: 210, 297
+  orig: 211, 297
+  offset: 1, 0
+  index: -1
+C+-02
+  rotate: false
+  xy: 795, 416
+  size: 412, 428
+  orig: 412, 428
+  offset: 0, 0
+  index: -1
+C+-02a
+  rotate: true
+  xy: 795, 2
+  size: 412, 428
+  orig: 412, 428
+  offset: 0, 0
+  index: -1
+C+-02b
+  rotate: false
+  xy: 1444, 543
+  size: 272, 301
+  orig: 272, 314
+  offset: 0, 6
+  index: -1
+C+-02c
+  rotate: false
+  xy: 1825, 16
+  size: 184, 226
+  orig: 272, 314
+  offset: 88, 5
+  index: -1
+bao_01
+  rotate: false
+  xy: 1225, 8
+  size: 299, 225
+  orig: 365, 263
+  offset: 37, 19
+  index: -1
+bao_02
+  rotate: true
+  xy: 1209, 539
+  size: 305, 233
+  orig: 365, 263
+  offset: 36, 15
+  index: -1
+bao_03
+  rotate: false
+  xy: 436, 176
+  size: 310, 235
+  orig: 365, 263
+  offset: 32, 14
+  index: -1
+bao_04
+  rotate: true
+  xy: 1225, 235
+  size: 302, 225
+  orig: 365, 263
+  offset: 36, 19
+  index: -1
+bao_05
+  rotate: false
+  xy: 1718, 628
+  size: 292, 216
+  orig: 365, 263
+  offset: 42, 23
+  index: -1
+分镜头c+
+  rotate: true
+  xy: 2, 58
+  size: 786, 432
+  orig: 795, 441
+  offset: 9, 3
+  index: -1

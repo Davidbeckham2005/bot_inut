@@ -1,0 +1,223 @@
+
+hero_yanzhu.png
+size: 650,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 565, 94
+  size: 55, 46
+  orig: 55, 46
+  offset: 0, 0
+  index: -1
+root_hair_06
+  rotate: false
+  xy: 454, 45
+  size: 70, 95
+  orig: 70, 95
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 26
+  size: 111, 114
+  orig: 111, 114
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 622, 91
+  size: 25, 49
+  orig: 25, 49
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 582, 41
+  size: 36, 51
+  orig: 36, 51
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: true
+  xy: 526, 15
+  size: 30, 48
+  orig: 30, 48
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: false
+  xy: 526, 84
+  size: 37, 56
+  orig: 37, 56
+  offset: 0, 0
+  index: -1
+root_head_05
+  rotate: false
+  xy: 454, 9
+  size: 53, 34
+  orig: 53, 34
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 115, 26
+  size: 111, 114
+  orig: 111, 114
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 228, 26
+  size: 111, 114
+  orig: 111, 114
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 341, 26
+  size: 111, 114
+  orig: 111, 114
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 2, 3
+  size: 54, 21
+  orig: 54, 21
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 509, 9
+  size: 14, 34
+  orig: 14, 34
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 196, 12
+  size: 12, 31
+  orig: 12, 31
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 526, 47
+  size: 54, 35
+  orig: 54, 35
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 411, 11
+  size: 13, 24
+  orig: 13, 24
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 356, 9
+  size: 15, 26
+  orig: 15, 26
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 635, 57
+  size: 13, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+root_l_hair
+  rotate: true
+  xy: 112, 5
+  size: 19, 48
+  orig: 19, 48
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 437, 11
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+root_l_hip
+  rotate: false
+  xy: 576, 5
+  size: 36, 34
+  orig: 36, 34
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 262, 5
+  size: 19, 30
+  orig: 19, 30
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 162, 6
+  size: 18, 32
+  orig: 18, 32
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 384, 9
+  size: 15, 25
+  orig: 15, 25
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 620, 68
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 635, 45
+  size: 12, 10
+  orig: 12, 10
+  offset: 0, 0
+  index: -1
+root_r_hair
+  rotate: true
+  xy: 58, 5
+  size: 19, 52
+  orig: 19, 52
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 620, 46
+  size: 20, 13
+  orig: 20, 13
+  offset: 0, 0
+  index: -1
+root_r_hip
+  rotate: true
+  xy: 294, 4
+  size: 20, 29
+  orig: 20, 29
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 229, 2
+  size: 22, 31
+  orig: 22, 31
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 325, 4
+  size: 20, 29
+  orig: 20, 30
+  offset: 0, 0
+  index: -1

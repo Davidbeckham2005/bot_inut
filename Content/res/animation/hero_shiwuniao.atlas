@@ -1,0 +1,118 @@
+
+hero_shiwuniao.png
+size: 358,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+empty
+  rotate: false
+  xy: 115, 132
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 288, 37
+  size: 68, 51
+  orig: 68, 51
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 118, 87
+  size: 93, 83
+  orig: 93, 84
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 210, 6
+  size: 37, 35
+  orig: 37, 35
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 36, 34
+  size: 99, 77
+  orig: 99, 78
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 222, 107
+  size: 93, 91
+  orig: 93, 91
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 115, 2
+  size: 93, 83
+  orig: 93, 84
+  offset: 0, 0
+  index: -1
+root_l_wing_01
+  rotate: true
+  xy: 222, 200
+  size: 67, 98
+  orig: 67, 98
+  offset: 0, 0
+  index: -1
+root_l_wing_02
+  rotate: true
+  xy: 213, 43
+  size: 62, 73
+  orig: 62, 73
+  offset: 0, 0
+  index: -1
+root_l_wing_03
+  rotate: true
+  xy: 322, 187
+  size: 80, 34
+  orig: 80, 34
+  offset: 0, 0
+  index: -1
+root_r_wing_01
+  rotate: false
+  xy: 118, 172
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+root_r_wing_02
+  rotate: true
+  xy: 2, 9
+  size: 124, 32
+  orig: 124, 32
+  offset: 0, 0
+  index: -1
+root_r_wing_03
+  rotate: false
+  xy: 2, 135
+  size: 114, 132
+  orig: 114, 132
+  offset: 0, 0
+  index: -1
+root_tail_01
+  rotate: false
+  xy: 36, 2
+  size: 29, 30
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+root_tail_02
+  rotate: false
+  xy: 67, 10
+  size: 20, 22
+  orig: 20, 22
+  offset: 0, 0
+  index: -1
+root_tail_03
+  rotate: false
+  xy: 249, 12
+  size: 19, 29
+  orig: 19, 29
+  offset: 0, 0
+  index: -1

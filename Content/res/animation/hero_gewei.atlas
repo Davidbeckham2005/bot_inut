@@ -1,0 +1,216 @@
+
+hero_gewei.png
+size: 1190,173
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hair_01
+  rotate: true
+  xy: 772, 33
+  size: 138, 121
+  orig: 142, 123
+  offset: 2, 2
+  index: -1
+hip_01
+  rotate: false
+  xy: 895, 2
+  size: 93, 41
+  orig: 93, 41
+  offset: 0, 0
+  index: -1
+root_arrow
+  rotate: true
+  xy: 1076, 21
+  size: 73, 68
+  orig: 73, 68
+  offset: 0, 0
+  index: -1
+root_bow_01
+  rotate: true
+  xy: 1160, 81
+  size: 23, 25
+  orig: 23, 25
+  offset: 0, 0
+  index: -1
+root_bow_02
+  rotate: false
+  xy: 1173, 61
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+root_bow_03
+  rotate: false
+  xy: 880, 2
+  size: 11, 29
+  orig: 11, 29
+  offset: 0, 0
+  index: -1
+root_bow_04
+  rotate: false
+  xy: 1173, 44
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+root_bow_05
+  rotate: false
+  xy: 1031, 86
+  size: 27, 8
+  orig: 27, 8
+  offset: 0, 0
+  index: -1
+root_chord_01
+  rotate: false
+  xy: 1146, 54
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+root_chord_02
+  rotate: false
+  xy: 1146, 28
+  size: 25, 24
+  orig: 25, 24
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: false
+  xy: 989, 86
+  size: 40, 85
+  orig: 40, 85
+  offset: 0, 0
+  index: -1
+root_hair_02
+  rotate: false
+  xy: 895, 45
+  size: 92, 126
+  orig: 92, 126
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 626, 6
+  size: 144, 165
+  orig: 211, 165
+  offset: 67, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 8
+  size: 206, 163
+  orig: 206, 163
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 210, 8
+  size: 206, 163
+  orig: 206, 163
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 418, 8
+  size: 206, 163
+  orig: 206, 163
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 846, 9
+  size: 22, 32
+  orig: 22, 32
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 1100, 136
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 1146, 4
+  size: 22, 13
+  orig: 22, 13
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 1161, 6
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 1132, 102
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 1100, 101
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+root_quiver
+  rotate: false
+  xy: 990, 15
+  size: 84, 69
+  orig: 84, 69
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 1160, 106
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+root_r_chest
+  rotate: false
+  xy: 1031, 96
+  size: 67, 75
+  orig: 67, 75
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 1137, 139
+  size: 27, 32
+  orig: 27, 32
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 1146, 82
+  size: 18, 11
+  orig: 18, 11
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 1166, 148
+  size: 23, 16
+  orig: 23, 16
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 772, 2
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 810, 8
+  size: 23, 34
+  orig: 23, 34
+  offset: 0, 0
+  index: -1

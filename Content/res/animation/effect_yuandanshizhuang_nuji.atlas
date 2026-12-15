@@ -1,0 +1,265 @@
+
+effect_yuandanshizhuang_nuji.png
+size: 1167,540
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+474_
+  rotate: false
+  xy: 681, 8
+  size: 36, 36
+  orig: 40, 40
+  offset: 1, 1
+  index: -1
+dao_0001
+  rotate: false
+  xy: 992, 278
+  size: 43, 118
+  orig: 44, 128
+  offset: 1, 10
+  index: -1
+dao_0002
+  rotate: false
+  xy: 906, 2
+  size: 43, 101
+  orig: 44, 128
+  offset: 1, 1
+  index: -1
+dicen_474
+  rotate: true
+  xy: 640, 4
+  size: 40, 39
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+dilie_
+  rotate: true
+  xy: 2, 321
+  size: 217, 49
+  orig: 225, 65
+  offset: 4, 10
+  index: -1
+fire_0001
+  rotate: false
+  xy: 1110, 133
+  size: 52, 62
+  orig: 158, 200
+  offset: 49, 7
+  index: -1
+fire_0002
+  rotate: false
+  xy: 805, 388
+  size: 120, 150
+  orig: 158, 200
+  offset: 20, 6
+  index: -1
+fire_0003
+  rotate: false
+  xy: 606, 201
+  size: 138, 165
+  orig: 158, 200
+  offset: 9, 4
+  index: -1
+fire_0004
+  rotate: false
+  xy: 374, 190
+  size: 138, 170
+  orig: 158, 200
+  offset: 6, 5
+  index: -1
+fire_0005
+  rotate: false
+  xy: 226, 176
+  size: 146, 176
+  orig: 158, 200
+  offset: 5, 5
+  index: -1
+fire_0006
+  rotate: false
+  xy: 53, 354
+  size: 153, 184
+  orig: 158, 200
+  offset: 2, 3
+  index: -1
+fire_0007
+  rotate: true
+  xy: 280, 50
+  size: 124, 175
+  orig: 158, 200
+  offset: 31, 12
+  index: -1
+fire_0008
+  rotate: false
+  xy: 98, 168
+  size: 126, 184
+  orig: 158, 200
+  offset: 30, 8
+  index: -1
+fire_0009
+  rotate: false
+  xy: 208, 354
+  size: 115, 184
+  orig: 158, 200
+  offset: 39, 11
+  index: -1
+fire__0001
+  rotate: false
+  xy: 280, 5
+  size: 35, 43
+  orig: 164, 165
+  offset: 61, 4
+  index: -1
+fire__0002
+  rotate: false
+  xy: 1037, 107
+  size: 71, 88
+  orig: 164, 165
+  offset: 43, 2
+  index: -1
+fire__0003
+  rotate: false
+  xy: 951, 3
+  size: 94, 100
+  orig: 164, 165
+  offset: 34, 3
+  index: -1
+fire__0004
+  rotate: true
+  xy: 927, 398
+  size: 140, 115
+  orig: 164, 165
+  offset: 10, 5
+  index: -1
+fire__0005
+  rotate: true
+  xy: 746, 221
+  size: 152, 116
+  orig: 164, 165
+  offset: 4, 7
+  index: -1
+fire__0006
+  rotate: true
+  xy: 640, 46
+  size: 153, 118
+  orig: 164, 165
+  offset: 4, 10
+  index: -1
+fire__0007
+  rotate: false
+  xy: 864, 244
+  size: 126, 142
+  orig: 164, 165
+  offset: 20, 4
+  index: -1
+fire__0008
+  rotate: false
+  xy: 904, 105
+  size: 131, 137
+  orig: 164, 165
+  offset: 17, 5
+  index: -1
+fire__0009
+  rotate: true
+  xy: 1037, 197
+  size: 119, 125
+  orig: 164, 165
+  offset: 21, 17
+  index: -1
+fire__0010
+  rotate: true
+  xy: 1037, 318
+  size: 78, 128
+  orig: 164, 165
+  offset: 40, 18
+  index: -1
+fire_y_0001
+  rotate: false
+  xy: 2, 126
+  size: 94, 193
+  orig: 175, 200
+  offset: 28, 0
+  index: -1
+fire_y_0002
+  rotate: true
+  xy: 1044, 408
+  size: 130, 118
+  orig: 175, 200
+  offset: 9, 0
+  index: -1
+fire_y_0003
+  rotate: false
+  xy: 760, 69
+  size: 142, 150
+  orig: 175, 200
+  offset: 4, 0
+  index: -1
+fire_y_0004
+  rotate: false
+  xy: 476, 368
+  size: 149, 170
+  orig: 175, 200
+  offset: 2, 0
+  index: -1
+fire_y_0005
+  rotate: false
+  xy: 325, 362
+  size: 149, 176
+  orig: 175, 200
+  offset: 3, 1
+  index: -1
+fire_y_0006
+  rotate: true
+  xy: 98, 19
+  size: 147, 180
+  orig: 175, 200
+  offset: 4, 3
+  index: -1
+shitou_yan0001
+  rotate: false
+  xy: 760, 10
+  size: 144, 57
+  orig: 210, 108
+  offset: 27, 5
+  index: -1
+shitou_yan0002
+  rotate: true
+  xy: 627, 375
+  size: 163, 84
+  orig: 210, 108
+  offset: 22, 7
+  index: -1
+shitou_yan0003
+  rotate: true
+  xy: 457, 18
+  size: 170, 88
+  orig: 210, 108
+  offset: 18, 7
+  index: -1
+shitou_yan0004
+  rotate: true
+  xy: 514, 197
+  size: 169, 90
+  orig: 210, 108
+  offset: 19, 8
+  index: -1
+shitou_yan0005
+  rotate: true
+  xy: 547, 27
+  size: 168, 91
+  orig: 210, 108
+  offset: 20, 8
+  index: -1
+shitou_yan0006
+  rotate: true
+  xy: 713, 375
+  size: 163, 90
+  orig: 210, 108
+  offset: 21, 11
+  index: -1
+shitou_yan0007
+  rotate: true
+  xy: 2, 22
+  size: 102, 77
+  orig: 210, 108
+  offset: 49, 24
+  index: -1

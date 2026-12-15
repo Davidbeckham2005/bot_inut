@@ -1,0 +1,384 @@
+
+effect_baitongzi.png
+size: 1841,479
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_baitongzi_baodian_01
+  rotate: false
+  xy: 627, 25
+  size: 80, 85
+  orig: 165, 127
+  offset: 44, 20
+  index: -1
+effect_baitongzi_baodian_02
+  rotate: true
+  xy: 770, 2
+  size: 118, 126
+  orig: 165, 127
+  offset: 30, 1
+  index: -1
+effect_baitongzi_baodian_03
+  rotate: true
+  xy: 773, 125
+  size: 124, 127
+  orig: 165, 127
+  offset: 29, 0
+  index: -1
+effect_baitongzi_baodian_04
+  rotate: false
+  xy: 902, 122
+  size: 127, 127
+  orig: 165, 127
+  offset: 27, 0
+  index: -1
+effect_baitongzi_baodian_05
+  rotate: false
+  xy: 1031, 122
+  size: 122, 127
+  orig: 165, 127
+  offset: 29, 0
+  index: -1
+effect_baitongzi_bd_0001
+  rotate: true
+  xy: 1503, 7
+  size: 61, 65
+  orig: 154, 151
+  offset: 50, 49
+  index: -1
+effect_baitongzi_bd_0002
+  rotate: false
+  xy: 528, 17
+  size: 97, 92
+  orig: 154, 151
+  offset: 28, 35
+  index: -1
+effect_baitongzi_bd_0003
+  rotate: false
+  xy: 1265, 21
+  size: 117, 110
+  orig: 154, 151
+  offset: 20, 27
+  index: -1
+effect_baitongzi_bd_0004
+  rotate: false
+  xy: 898, 5
+  size: 122, 115
+  orig: 154, 151
+  offset: 16, 23
+  index: -1
+effect_baitongzi_bd_0005
+  rotate: true
+  xy: 585, 112
+  size: 129, 125
+  orig: 154, 151
+  offset: 11, 18
+  index: -1
+effect_baitongzi_bd_0006
+  rotate: true
+  xy: 259, 44
+  size: 139, 133
+  orig: 154, 151
+  offset: 5, 14
+  index: -1
+effect_baitongzi_bd_0007
+  rotate: false
+  xy: 394, 107
+  size: 132, 132
+  orig: 154, 151
+  offset: 9, 15
+  index: -1
+effect_baitongzi_bd_h_0001
+  rotate: false
+  xy: 709, 52
+  size: 58, 58
+  orig: 175, 173
+  offset: 56, 60
+  index: -1
+effect_baitongzi_bd_h_0002
+  rotate: false
+  xy: 1740, 56
+  size: 99, 100
+  orig: 175, 173
+  offset: 36, 39
+  index: -1
+effect_baitongzi_bd_h_0003
+  rotate: false
+  xy: 1144, 2
+  size: 119, 118
+  orig: 175, 173
+  offset: 26, 30
+  index: -1
+effect_baitongzi_bd_h_0004
+  rotate: false
+  xy: 53, 34
+  size: 149, 149
+  orig: 175, 173
+  offset: 11, 14
+  index: -1
+effect_baitongzi_bd_h_0005
+  rotate: false
+  xy: 1417, 70
+  size: 161, 160
+  orig: 175, 173
+  offset: 5, 9
+  index: -1
+effect_baitongzi_bd_h_0006
+  rotate: false
+  xy: 1613, 158
+  size: 164, 142
+  orig: 175, 173
+  offset: 6, 12
+  index: -1
+effect_baitongzi_bd_h_0007
+  rotate: false
+  xy: 1252, 133
+  size: 163, 127
+  orig: 175, 173
+  offset: 6, 15
+  index: -1
+effect_baitongzi_daoguang_01
+  rotate: false
+  xy: 1252, 262
+  size: 167, 215
+  orig: 221, 273
+  offset: 33, 26
+  index: -1
+effect_baitongzi_daoguang_02
+  rotate: false
+  xy: 1613, 302
+  size: 134, 175
+  orig: 221, 273
+  offset: 39, 25
+  index: -1
+effect_baitongzi_daoguang_03
+  rotate: false
+  xy: 167, 239
+  size: 170, 238
+  orig: 221, 273
+  offset: 39, 24
+  index: -1
+effect_baitongzi_daoguang_04
+  rotate: false
+  xy: 1421, 269
+  size: 190, 208
+  orig: 221, 273
+  offset: 6, 37
+  index: -1
+effect_baitongzi_daoguang_05
+  rotate: false
+  xy: 339, 241
+  size: 163, 236
+  orig: 221, 273
+  offset: 21, 11
+  index: -1
+effect_baitongzi_daoguang_06
+  rotate: false
+  xy: 773, 251
+  size: 151, 226
+  orig: 221, 273
+  offset: 24, 26
+  index: -1
+effect_baitongzi_daoguang_07
+  rotate: false
+  xy: 926, 251
+  size: 169, 226
+  orig: 221, 273
+  offset: 35, 22
+  index: -1
+effect_baitongzi_daoguang_08
+  rotate: false
+  xy: 1097, 252
+  size: 153, 225
+  orig: 221, 273
+  offset: 40, 16
+  index: -1
+effect_baitongzi_daoguang_09
+  rotate: false
+  xy: 504, 243
+  size: 146, 234
+  orig: 221, 273
+  offset: 37, 18
+  index: -1
+effect_baitongzi_daoguang_10
+  rotate: false
+  xy: 652, 246
+  size: 119, 231
+  orig: 221, 273
+  offset: 50, 17
+  index: -1
+effect_baitongzi_dg_hu_010001
+  rotate: false
+  xy: 1789, 307
+  size: 43, 170
+  orig: 75, 233
+  offset: 16, 10
+  index: -1
+effect_baitongzi_dg_hu_010002
+  rotate: true
+  xy: 167, 185
+  size: 52, 165
+  orig: 75, 233
+  offset: 13, 49
+  index: -1
+effect_baitongzi_dg_hu_010003
+  rotate: true
+  xy: 1384, 15
+  size: 53, 117
+  orig: 75, 233
+  offset: 13, 110
+  index: -1
+effect_baitongzi_dg_hu_010004
+  rotate: true
+  xy: 394, 8
+  size: 41, 117
+  orig: 75, 233
+  offset: 26, 112
+  index: -1
+effect_baitongzi_dg_hu_010005
+  rotate: false
+  xy: 1022, 2
+  size: 12, 39
+  orig: 75, 233
+  offset: 50, 119
+  index: -1
+effect_baitongzi_dg_z_00001
+  rotate: true
+  xy: 53, 6
+  size: 26, 134
+  orig: 76, 340
+  offset: 28, 185
+  index: -1
+effect_baitongzi_dg_z_00002
+  rotate: false
+  xy: 1749, 302
+  size: 38, 175
+  orig: 76, 340
+  offset: 21, 138
+  index: -1
+effect_baitongzi_dg_z_00003
+  rotate: false
+  xy: 46, 190
+  size: 39, 287
+  orig: 76, 340
+  offset: 20, 49
+  index: -1
+effect_baitongzi_dg_z_00004
+  rotate: false
+  xy: 127, 198
+  size: 38, 279
+  orig: 76, 340
+  offset: 22, 42
+  index: -1
+effect_baitongzi_dg_z_00005
+  rotate: false
+  xy: 87, 191
+  size: 38, 286
+  orig: 76, 340
+  offset: 15, 33
+  index: -1
+effect_baitongzi_dg_z_00006
+  rotate: false
+  xy: 2, 159
+  size: 42, 318
+  orig: 76, 340
+  offset: 15, 4
+  index: -1
+effect_baitongzi_lz_0001
+  rotate: true
+  xy: 1022, 69
+  size: 51, 120
+  orig: 76, 260
+  offset: 16, 117
+  index: -1
+effect_baitongzi_lz_0002
+  rotate: false
+  xy: 1155, 126
+  size: 56, 124
+  orig: 76, 260
+  offset: 11, 106
+  index: -1
+effect_baitongzi_lz_0003
+  rotate: false
+  xy: 712, 116
+  size: 56, 128
+  orig: 76, 260
+  offset: 11, 95
+  index: -1
+effect_baitongzi_lz_0004
+  rotate: false
+  xy: 528, 111
+  size: 55, 130
+  orig: 76, 260
+  offset: 11, 84
+  index: -1
+effect_baitongzi_lz_0005
+  rotate: true
+  xy: 394, 51
+  size: 54, 132
+  orig: 76, 260
+  offset: 13, 70
+  index: -1
+effect_baitongzi_lz_0006
+  rotate: false
+  xy: 204, 37
+  size: 53, 146
+  orig: 76, 260
+  offset: 14, 54
+  index: -1
+effect_baitongzi_lz_0007
+  rotate: true
+  xy: 1580, 55
+  size: 52, 150
+  orig: 76, 260
+  offset: 15, 47
+  index: -1
+effect_baitongzi_lz_0008
+  rotate: false
+  xy: 2, 2
+  size: 49, 155
+  orig: 76, 260
+  offset: 16, 39
+  index: -1
+effect_baitongzi_lz_0009
+  rotate: true
+  xy: 1580, 109
+  size: 47, 158
+  orig: 76, 260
+  offset: 17, 33
+  index: -1
+effect_baitongzi_lz_0010
+  rotate: true
+  xy: 1421, 232
+  size: 35, 162
+  orig: 76, 260
+  offset: 19, 26
+  index: -1
+effect_baitongzi_lz_0011
+  rotate: true
+  xy: 189, 2
+  size: 30, 130
+  orig: 76, 260
+  offset: 21, 20
+  index: -1
+effect_baitongzi_lz_0012
+  rotate: false
+  xy: 1779, 167
+  size: 29, 133
+  orig: 76, 260
+  offset: 21, 14
+  index: -1
+effect_baitongzi_lz_0013
+  rotate: false
+  xy: 1213, 132
+  size: 26, 118
+  orig: 76, 260
+  offset: 22, 26
+  index: -1
+effect_baitongzi_lz_0014
+  rotate: true
+  xy: 1022, 43
+  size: 24, 118
+  orig: 76, 260
+  offset: 23, 22
+  index: -1

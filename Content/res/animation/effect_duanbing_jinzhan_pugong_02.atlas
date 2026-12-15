@@ -1,0 +1,118 @@
+
+effect_duanbing_jinzhan_pugong_02.png
+size: 1182,359
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+124
+  rotate: false
+  xy: 327, 198
+  size: 159, 159
+  orig: 205, 205
+  offset: 24, 22
+  index: -1
+effect_duanbing_jinzhan_pugong_02_bao_01
+  rotate: false
+  xy: 1037, 2
+  size: 116, 137
+  orig: 173, 138
+  offset: 34, 1
+  index: -1
+effect_duanbing_jinzhan_pugong_02_bao_02
+  rotate: true
+  xy: 771, 54
+  size: 150, 132
+  orig: 173, 138
+  offset: 3, 1
+  index: -1
+effect_duanbing_jinzhan_pugong_02_bao_03
+  rotate: true
+  xy: 905, 57
+  size: 148, 130
+  orig: 173, 138
+  offset: 4, 2
+  index: -1
+effect_duanbing_jinzhan_pugong_02_bao_04
+  rotate: true
+  xy: 912, 230
+  size: 127, 122
+  orig: 173, 138
+  offset: 20, 7
+  index: -1
+effect_duanbing_jinzhan_pugong_02_daoguang01
+  rotate: false
+  xy: 2, 109
+  size: 193, 248
+  orig: 208, 263
+  offset: 15, 8
+  index: -1
+effect_duanbing_jinzhan_pugong_02_daoguang02
+  rotate: false
+  xy: 197, 121
+  size: 128, 236
+  orig: 208, 263
+  offset: 14, 8
+  index: -1
+effect_duanbing_jinzhan_pugong_02_daoguang03
+  rotate: true
+  xy: 2, 2
+  size: 105, 218
+  orig: 208, 263
+  offset: 15, 8
+  index: -1
+effect_duanbing_jinzhan_pugong_02_daoguang04
+  rotate: true
+  xy: 1037, 141
+  size: 71, 138
+  orig: 208, 263
+  offset: 17, 11
+  index: -1
+tx1_0006
+  rotate: true
+  xy: 784, 207
+  size: 150, 126
+  orig: 157, 146
+  offset: 0, 10
+  index: -1
+tx1_0007
+  rotate: false
+  xy: 1037, 214
+  size: 143, 143
+  orig: 157, 146
+  offset: 9, 1
+  index: -1
+tx1_0008
+  rotate: true
+  xy: 636, 206
+  size: 151, 146
+  orig: 157, 146
+  offset: 6, 0
+  index: -1
+tx1_0009
+  rotate: true
+  xy: 623, 44
+  size: 155, 146
+  orig: 157, 146
+  offset: 2, 0
+  index: -1
+tx1_0010
+  rotate: true
+  xy: 488, 201
+  size: 156, 146
+  orig: 157, 146
+  offset: 1, 0
+  index: -1
+tx1_0011
+  rotate: true
+  xy: 327, 39
+  size: 157, 146
+  orig: 157, 146
+  offset: 0, 0
+  index: -1
+tx1_0012
+  rotate: true
+  xy: 475, 39
+  size: 157, 146
+  orig: 157, 146
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,48 @@
+
+changjing_youxidenglujiemian_bg.png
+size: 1770,942
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+youxidenglujiemian_01
+  rotate: true
+  xy: 2, 31
+  size: 909, 327
+  orig: 909, 327
+  offset: 0, 0
+  index: -1
+youxidenglujiemian_02
+  rotate: false
+  xy: 847, 556
+  size: 908, 384
+  orig: 909, 384
+  offset: 0, 0
+  index: -1
+youxidenglujiemian_03
+  rotate: true
+  xy: 331, 31
+  size: 909, 514
+  orig: 909, 514
+  offset: 0, 0
+  index: -1
+youxidenglujiemian_04
+  rotate: false
+  xy: 847, 2
+  size: 774, 552
+  orig: 774, 552
+  offset: 0, 0
+  index: -1
+youxidenglujiemian_05
+  rotate: true
+  xy: 1623, 95
+  size: 144, 145
+  orig: 144, 145
+  offset: 0, 0
+  index: -1
+youxidenglujiemian_07
+  rotate: true
+  xy: 1623, 241
+  size: 313, 143
+  orig: 560, 146
+  offset: 109, 3
+  index: -1

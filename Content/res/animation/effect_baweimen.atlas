@@ -1,0 +1,209 @@
+
+effect_baweimen.png
+size: 289,1035
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+C0001
+  rotate: false
+  xy: 120, 76
+  size: 110, 81
+  orig: 150, 100
+  offset: 32, 5
+  index: -1
+C0002
+  rotate: false
+  xy: 120, 76
+  size: 110, 81
+  orig: 150, 100
+  offset: 32, 5
+  index: -1
+C0003
+  rotate: false
+  xy: 121, 159
+  size: 116, 84
+  orig: 150, 100
+  offset: 27, 4
+  index: -1
+C0004
+  rotate: false
+  xy: 2, 125
+  size: 116, 84
+  orig: 150, 100
+  offset: 27, 4
+  index: -1
+C0005
+  rotate: false
+  xy: 131, 332
+  size: 120, 85
+  orig: 150, 100
+  offset: 24, 4
+  index: -1
+C0006
+  rotate: false
+  xy: 2, 273
+  size: 120, 84
+  orig: 150, 100
+  offset: 24, 5
+  index: -1
+C0007
+  rotate: false
+  xy: 124, 245
+  size: 120, 85
+  orig: 150, 100
+  offset: 24, 5
+  index: -1
+C0008
+  rotate: true
+  xy: 2, 64
+  size: 59, 85
+  orig: 150, 100
+  offset: 42, 5
+  index: -1
+C0009
+  rotate: true
+  xy: 89, 14
+  size: 60, 85
+  orig: 150, 100
+  offset: 41, 5
+  index: -1
+C0010
+  rotate: true
+  xy: 176, 14
+  size: 60, 85
+  orig: 150, 100
+  offset: 41, 5
+  index: -1
+C0011
+  rotate: true
+  xy: 2, 2
+  size: 60, 85
+  orig: 150, 100
+  offset: 41, 5
+  index: -1
+effect_baweimen_shitou
+  rotate: false
+  xy: 2, 359
+  size: 127, 75
+  orig: 127, 75
+  offset: 0, 0
+  index: -1
+feijian
+  rotate: true
+  xy: 2, 211
+  size: 60, 117
+  orig: 60, 117
+  offset: 0, 0
+  index: -1
+guang
+  rotate: true
+  xy: 239, 173
+  size: 70, 42
+  orig: 75, 50
+  offset: 2, 4
+  index: -1
+kuojain
+  rotate: false
+  xy: 232, 81
+  size: 55, 76
+  orig: 60, 76
+  offset: 0, 0
+  index: -1
+yanchen0001
+  rotate: false
+  xy: 2, 732
+  size: 166, 32
+  orig: 275, 50
+  offset: 55, 5
+  index: -1
+yanchen0002
+  rotate: false
+  xy: 2, 766
+  size: 185, 41
+  orig: 275, 50
+  offset: 45, 4
+  index: -1
+yanchen0003
+  rotate: false
+  xy: 2, 843
+  size: 267, 42
+  orig: 275, 50
+  offset: 4, 4
+  index: -1
+yanchen0004
+  rotate: false
+  xy: 2, 809
+  size: 265, 32
+  orig: 275, 50
+  offset: 2, 4
+  index: -1
+yanchen0005
+  rotate: false
+  xy: 2, 963
+  size: 272, 34
+  orig: 275, 50
+  offset: 2, 3
+  index: -1
+yanchen0006
+  rotate: false
+  xy: 2, 999
+  size: 275, 34
+  orig: 275, 50
+  offset: 0, 3
+  index: -1
+yanchen0007
+  rotate: false
+  xy: 2, 887
+  size: 270, 36
+  orig: 275, 50
+  offset: 3, 3
+  index: -1
+yanchen0008
+  rotate: false
+  xy: 2, 925
+  size: 272, 36
+  orig: 275, 50
+  offset: 2, 3
+  index: -1
+yanchen_01
+  rotate: false
+  xy: 2, 536
+  size: 143, 94
+  orig: 150, 105
+  offset: 5, 5
+  index: -1
+yanchen_02
+  rotate: true
+  xy: 189, 662
+  size: 145, 95
+  orig: 150, 105
+  offset: 4, 4
+  index: -1
+yanchen_03
+  rotate: false
+  xy: 146, 419
+  size: 139, 96
+  orig: 150, 105
+  offset: 5, 4
+  index: -1
+yanchen_04
+  rotate: false
+  xy: 2, 436
+  size: 142, 98
+  orig: 150, 105
+  offset: 4, 3
+  index: -1
+yanchen_05
+  rotate: true
+  xy: 148, 517
+  size: 143, 98
+  orig: 150, 105
+  offset: 3, 4
+  index: -1
+yanchen_06
+  rotate: false
+  xy: 2, 632
+  size: 144, 98
+  orig: 150, 105
+  offset: 3, 3
+  index: -1

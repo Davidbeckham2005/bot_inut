@@ -1,0 +1,209 @@
+
+effect_nifajieluo.png
+size: 1764,396
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biaoxue01
+  rotate: true
+  xy: 1537, 34
+  size: 173, 146
+  orig: 228, 194
+  offset: 24, 25
+  index: -1
+biaoxue02
+  rotate: false
+  xy: 1440, 209
+  size: 205, 185
+  orig: 228, 194
+  offset: 14, 0
+  index: -1
+biaoxue03
+  rotate: false
+  xy: 996, 203
+  size: 220, 191
+  orig: 228, 194
+  offset: 0, 0
+  index: -1
+biaoxue04
+  rotate: false
+  xy: 1218, 200
+  size: 220, 194
+  orig: 228, 194
+  offset: 0, 0
+  index: -1
+biaoxue05
+  rotate: false
+  xy: 996, 7
+  size: 201, 194
+  orig: 228, 194
+  offset: 25, 0
+  index: -1
+biaoxue06
+  rotate: false
+  xy: 1199, 17
+  size: 178, 181
+  orig: 228, 194
+  offset: 26, 0
+  index: -1
+effect_nifajieluo_guangmang
+  rotate: false
+  xy: 1379, 23
+  size: 156, 175
+  orig: 156, 175
+  offset: 0, 0
+  index: -1
+effect_nifajieluo_guangshu
+  rotate: false
+  xy: 2, 147
+  size: 357, 247
+  orig: 435, 286
+  offset: 50, 4
+  index: -1
+effect_nifajieluo_qi
+  rotate: true
+  xy: 1647, 229
+  size: 165, 56
+  orig: 178, 75
+  offset: 7, 10
+  index: -1
+effect_nifajieluo_qiu
+  rotate: false
+  xy: 1685, 143
+  size: 72, 84
+  orig: 81, 95
+  offset: 4, 6
+  index: -1
+effect_nifajieluo_qiujuan_01
+  rotate: false
+  xy: 1199, 9
+  size: 111, 6
+  orig: 370, 113
+  offset: 6, 13
+  index: -1
+effect_nifajieluo_qiujuan_02
+  rotate: false
+  xy: 210, 4
+  size: 144, 6
+  orig: 370, 113
+  offset: 6, 13
+  index: -1
+effect_nifajieluo_qiujuan_03
+  rotate: false
+  xy: 2, 2
+  size: 206, 8
+  orig: 370, 113
+  offset: 6, 11
+  index: -1
+effect_nifajieluo_qiujuan_04
+  rotate: false
+  xy: 2, 98
+  size: 357, 47
+  orig: 370, 113
+  offset: 6, 7
+  index: -1
+effect_nifajieluo_qiujuan_05
+  rotate: false
+  xy: 361, 331
+  size: 357, 63
+  orig: 370, 113
+  offset: 6, 6
+  index: -1
+effect_nifajieluo_qiujuan_06
+  rotate: false
+  xy: 2, 12
+  size: 357, 84
+  orig: 370, 113
+  offset: 6, 4
+  index: -1
+effect_nifajieluo_qiujuan_07
+  rotate: false
+  xy: 361, 225
+  size: 356, 104
+  orig: 370, 113
+  offset: 7, 4
+  index: -1
+effect_nifajieluo_qiujuan_08
+  rotate: false
+  xy: 361, 119
+  size: 341, 104
+  orig: 370, 113
+  offset: 22, 4
+  index: -1
+effect_nifajieluo_qiujuan_09
+  rotate: false
+  xy: 361, 16
+  size: 290, 101
+  orig: 370, 113
+  offset: 73, 4
+  index: -1
+effect_nifajieluo_xie_01
+  rotate: true
+  xy: 1732, 328
+  size: 66, 17
+  orig: 103, 33
+  offset: 17, 8
+  index: -1
+effect_nifajieluo_xie_02
+  rotate: true
+  xy: 1685, 59
+  size: 82, 21
+  orig: 103, 33
+  offset: 10, 6
+  index: -1
+effect_nifajieluo_xie_03
+  rotate: true
+  xy: 1705, 301
+  size: 93, 25
+  orig: 103, 33
+  offset: 5, 3
+  index: -1
+effect_nifajieluo_xie_04
+  rotate: false
+  xy: 1537, 2
+  size: 97, 30
+  orig: 103, 33
+  offset: 4, 2
+  index: -1
+effect_nifajieluo_xiebao_01
+  rotate: false
+  xy: 653, 5
+  size: 123, 112
+  orig: 142, 140
+  offset: 10, 16
+  index: -1
+effect_nifajieluo_xiebao_02
+  rotate: false
+  xy: 778, 17
+  size: 121, 101
+  orig: 142, 140
+  offset: 9, 22
+  index: -1
+effect_nifajieluo_xiebao_03
+  rotate: true
+  xy: 901, 14
+  size: 104, 76
+  orig: 142, 140
+  offset: 11, 20
+  index: -1
+effect_nifajieluo_xiebao_04
+  rotate: false
+  xy: 1705, 232
+  size: 52, 67
+  orig: 142, 140
+  offset: 43, 21
+  index: -1
+effect_nifajieluo_xiebao_05
+  rotate: false
+  xy: 1708, 65
+  size: 54, 76
+  orig: 142, 140
+  offset: 41, 16
+  index: -1
+lanshan
+  rotate: false
+  xy: 720, 120
+  size: 274, 274
+  orig: 276, 276
+  offset: 0, 2
+  index: -1

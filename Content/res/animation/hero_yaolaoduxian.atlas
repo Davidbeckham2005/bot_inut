@@ -1,0 +1,223 @@
+
+hero_yaolaoduxian.png
+size: 428,1034
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DG_01
+  rotate: false
+  xy: 2, 590
+  size: 291, 442
+  orig: 370, 474
+  offset: 29, 5
+  index: -1
+DG_02
+  rotate: true
+  xy: 2, 430
+  size: 158, 378
+  orig: 370, 474
+  offset: 158, 9
+  index: -1
+DG_03
+  rotate: true
+  xy: 2, 266
+  size: 162, 228
+  orig: 370, 474
+  offset: 157, 10
+  index: -1
+DG_04
+  rotate: false
+  xy: 242, 29
+  size: 102, 103
+  orig: 370, 474
+  offset: 218, 20
+  index: -1
+hero_yaolaoduxian_daoguang1
+  rotate: true
+  xy: 2, 115
+  size: 149, 153
+  orig: 172, 153
+  offset: 10, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 346, 170
+  size: 82, 76
+  orig: 82, 76
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: true
+  xy: 232, 254
+  size: 91, 172
+  orig: 91, 172
+  offset: 0, 0
+  index: -1
+root_hair_02
+  rotate: true
+  xy: 232, 347
+  size: 81, 176
+  orig: 81, 176
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 2, 5
+  size: 108, 118
+  orig: 108, 118
+  offset: 0, 0
+  index: -1
+root_head _die
+  rotate: true
+  xy: 122, 5
+  size: 108, 118
+  orig: 109, 118
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 295, 679
+  size: 108, 118
+  orig: 108, 118
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 157, 134
+  size: 108, 118
+  orig: 108, 118
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 295, 591
+  size: 86, 41
+  orig: 86, 41
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 267, 149
+  size: 53, 75
+  orig: 53, 75
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 382, 611
+  size: 42, 66
+  orig: 42, 70
+  offset: 0, 4
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 338, 621
+  size: 37, 56
+  orig: 37, 56
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 267, 204
+  size: 48, 76
+  orig: 48, 76
+  offset: 0, 0
+  index: -1
+root_l_eyebrow
+  rotate: true
+  xy: 346, 2
+  size: 32, 39
+  orig: 32, 39
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 407, 822
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 242, 3
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1
+root_l_mustache
+  rotate: true
+  xy: 382, 467
+  size: 27, 43
+  orig: 27, 43
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 382, 546
+  size: 43, 63
+  orig: 43, 63
+  offset: 0, 0
+  index: -1
+root_mustache_01
+  rotate: true
+  xy: 346, 101
+  size: 67, 69
+  orig: 67, 69
+  offset: 0, 0
+  index: -1
+root_mustache_02
+  rotate: true
+  xy: 346, 36
+  size: 63, 68
+  orig: 63, 68
+  offset: 0, 0
+  index: -1
+root_mustache_03
+  rotate: true
+  xy: 365, 958
+  size: 74, 57
+  orig: 74, 57
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 365, 893
+  size: 63, 58
+  orig: 63, 58
+  offset: 0, 0
+  index: -1
+root_r_eyebrow
+  rotate: false
+  xy: 382, 496
+  size: 41, 48
+  orig: 41, 48
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 406, 330
+  size: 15, 20
+  orig: 15, 20
+  offset: 0, 0
+  index: -1
+root_r_mustache
+  rotate: true
+  xy: 365, 846
+  size: 45, 52
+  orig: 45, 52
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 365, 803
+  size: 41, 40
+  orig: 41, 40
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: false
+  xy: 295, 789
+  size: 68, 243
+  orig: 68, 243
+  offset: 0, 0
+  index: -1

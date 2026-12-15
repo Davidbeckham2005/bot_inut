@@ -1,0 +1,265 @@
+
+hero_nvzhujue_3jie_new.png
+size: 1776,297
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_nvzhujue_01
+  rotate: true
+  xy: 2, 8
+  size: 287, 780
+  orig: 419, 818
+  offset: 67, 18
+  index: -1
+pugong_nvzhujue_02
+  rotate: true
+  xy: 784, 96
+  size: 199, 472
+  orig: 199, 570
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 1397, 8
+  size: 53, 57
+  orig: 53, 57
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 1455, 154
+  size: 141, 146
+  orig: 141, 148
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: true
+  xy: 1397, 67
+  size: 74, 52
+  orig: 74, 52
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 1149, 49
+  size: 72, 45
+  orig: 72, 45
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: true
+  xy: 832, 13
+  size: 30, 41
+  orig: 30, 41
+  offset: 0, 0
+  index: -1
+root_head_03_g
+  rotate: true
+  xy: 875, 3
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: false
+  xy: 1751, 116
+  size: 22, 37
+  orig: 22, 37
+  offset: 0, 0
+  index: -1
+root_head_04_g
+  rotate: true
+  xy: 950, 6
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+root_head_05
+  rotate: true
+  xy: 1258, 143
+  size: 152, 195
+  orig: 152, 195
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 1603, 155
+  size: 140, 146
+  orig: 140, 146
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 1603, 13
+  size: 140, 146
+  orig: 140, 146
+  offset: 0, 0
+  index: -1
+root_head_g
+  rotate: false
+  xy: 1258, 30
+  size: 137, 111
+  orig: 137, 111
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 1455, 12
+  size: 140, 146
+  orig: 140, 146
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 1149, 6
+  size: 41, 50
+  orig: 41, 50
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 1751, 17
+  size: 13, 29
+  orig: 13, 29
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 1251, 14
+  size: 22, 14
+  orig: 22, 14
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 1751, 48
+  size: 13, 30
+  orig: 13, 30
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 1107, 5
+  size: 29, 31
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+root_l_elbow_01
+  rotate: false
+  xy: 784, 8
+  size: 46, 35
+  orig: 46, 35
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 1333, 16
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 1298, 14
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 1071, 2
+  size: 32, 34
+  orig: 32, 34
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 1751, 196
+  size: 20, 39
+  orig: 20, 39
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 1751, 80
+  size: 21, 34
+  orig: 21, 34
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 1223, 51
+  size: 28, 43
+  orig: 28, 43
+  offset: 0, 0
+  index: -1
+root_r_elbow_01
+  rotate: false
+  xy: 1201, 5
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 1318, 17
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 1275, 8
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 1751, 155
+  size: 23, 39
+  orig: 23, 39
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 913, 8
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+root_tail
+  rotate: false
+  xy: 784, 45
+  size: 118, 49
+  orig: 118, 49
+  offset: 0, 0
+  index: -1
+root_tail_01
+  rotate: true
+  xy: 988, 24
+  size: 70, 81
+  orig: 70, 81
+  offset: 0, 0
+  index: -1
+root_tail_02
+  rotate: true
+  xy: 1071, 36
+  size: 58, 76
+  orig: 58, 76
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: true
+  xy: 1751, 237
+  size: 58, 16
+  orig: 58, 16
+  offset: 0, 0
+  index: -1
+root_weapon_01
+  rotate: true
+  xy: 904, 37
+  size: 57, 82
+  orig: 57, 82
+  offset: 0, 0
+  index: -1

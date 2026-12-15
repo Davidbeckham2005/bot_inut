@@ -1,0 +1,34 @@
+
+ui_xianshihuodong.png
+size: 168,85
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ui_xianshihuodong_01
+  rotate: false
+  xy: 2, 12
+  size: 81, 21
+  orig: 92, 27
+  offset: 5, 4
+  index: -1
+ui_xianshihuodong_02
+  rotate: true
+  xy: 122, 2
+  size: 81, 21
+  orig: 92, 27
+  offset: 5, 3
+  index: -1
+ui_xianshihuodong_03
+  rotate: true
+  xy: 145, 2
+  size: 81, 21
+  orig: 92, 27
+  offset: 5, 3
+  index: -1
+ui_xianshihuodong_04
+  rotate: false
+  xy: 2, 35
+  size: 118, 48
+  orig: 118, 48
+  offset: 0, 0
+  index: -1

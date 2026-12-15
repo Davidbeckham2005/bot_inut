@@ -1,0 +1,118 @@
+
+effect_ui_chongwu_hong.png
+size: 1804,462
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hong_0001
+  rotate: false
+  xy: 438, 230
+  size: 230, 230
+  orig: 250, 250
+  offset: 9, 13
+  index: -1
+hong_0003
+  rotate: true
+  xy: 1581, 237
+  size: 223, 221
+  orig: 250, 250
+  offset: 16, 13
+  index: -1
+hong_0005
+  rotate: false
+  xy: 670, 230
+  size: 230, 230
+  orig: 250, 250
+  offset: 9, 13
+  index: -1
+hong_0007
+  rotate: true
+  xy: 2, 2
+  size: 222, 230
+  orig: 250, 250
+  offset: 9, 13
+  index: -1
+hong_0009
+  rotate: false
+  xy: 902, 239
+  size: 230, 221
+  orig: 250, 250
+  offset: 9, 13
+  index: -1
+hong_0011
+  rotate: false
+  xy: 234, 4
+  size: 213, 222
+  orig: 250, 250
+  offset: 18, 13
+  index: -1
+hong_0013
+  rotate: false
+  xy: 1134, 230
+  size: 230, 230
+  orig: 250, 250
+  offset: 9, 13
+  index: -1
+hong_0015
+  rotate: false
+  xy: 1366, 230
+  size: 213, 230
+  orig: 250, 250
+  offset: 18, 13
+  index: -1
+hong_0017
+  rotate: false
+  xy: 2, 226
+  size: 222, 234
+  orig: 250, 250
+  offset: 9, 0
+  index: -1
+hong_0019
+  rotate: false
+  xy: 226, 228
+  size: 210, 232
+  orig: 250, 250
+  offset: 20, 5
+  index: -1
+hong_0021
+  rotate: false
+  xy: 1364, 2
+  size: 210, 226
+  orig: 250, 250
+  offset: 20, 11
+  index: -1
+hong_0023
+  rotate: false
+  xy: 449, 7
+  size: 211, 221
+  orig: 250, 250
+  offset: 20, 13
+  index: -1
+hong_0025
+  rotate: true
+  xy: 1581, 13
+  size: 222, 221
+  orig: 250, 250
+  offset: 9, 13
+  index: -1
+hong_0027
+  rotate: false
+  xy: 662, 9
+  size: 209, 219
+  orig: 250, 250
+  offset: 22, 15
+  index: -1
+hong_0029
+  rotate: false
+  xy: 902, 9
+  size: 230, 228
+  orig: 250, 250
+  offset: 9, 15
+  index: -1
+hong_0031
+  rotate: true
+  xy: 1134, 6
+  size: 222, 228
+  orig: 250, 250
+  offset: 9, 15
+  index: -1

@@ -1,0 +1,286 @@
+
+hero_eyao.png
+size: 1046,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_eyao_01
+  rotate: true
+  xy: 651, 3
+  size: 117, 120
+  orig: 135, 120
+  offset: 8, 0
+  index: -1
+pugong_eyao_02
+  rotate: false
+  xy: 2, 38
+  size: 205, 130
+  orig: 205, 130
+  offset: 0, 0
+  index: -1
+pugong_eyao_bo_0001
+  rotate: true
+  xy: 950, 219
+  size: 48, 94
+  orig: 85, 149
+  offset: 24, 34
+  index: -1
+pugong_eyao_bo_0002
+  rotate: true
+  xy: 773, 18
+  size: 47, 96
+  orig: 85, 149
+  offset: 18, 34
+  index: -1
+pugong_eyao_bo_0003
+  rotate: true
+  xy: 383, 12
+  size: 46, 105
+  orig: 85, 149
+  offset: 11, 26
+  index: -1
+pugong_eyao_bo_0004
+  rotate: false
+  xy: 227, 58
+  size: 42, 110
+  orig: 85, 149
+  offset: 11, 23
+  index: -1
+pugong_eyao_bo_0005
+  rotate: true
+  xy: 2, 2
+  size: 34, 111
+  orig: 85, 149
+  offset: 10, 21
+  index: -1
+pugong_eyao_bo_0006
+  rotate: true
+  xy: 227, 12
+  size: 30, 105
+  orig: 85, 149
+  offset: 10, 21
+  index: -1
+pugong_eyao_zhua_0001
+  rotate: true
+  xy: 603, 122
+  size: 145, 48
+  orig: 419, 186
+  offset: 246, 117
+  index: -1
+pugong_eyao_zhua_0002
+  rotate: false
+  xy: 2, 170
+  size: 272, 97
+  orig: 419, 186
+  offset: 48, 64
+  index: -1
+pugong_eyao_zhua_0003
+  rotate: true
+  xy: 276, 44
+  size: 223, 105
+  orig: 419, 186
+  offset: 35, 46
+  index: -1
+pugong_eyao_zhua_0004
+  rotate: true
+  xy: 383, 75
+  size: 192, 118
+  orig: 419, 186
+  offset: 29, 28
+  index: -1
+pugong_eyao_zhua_0005
+  rotate: true
+  xy: 503, 119
+  size: 148, 98
+  orig: 419, 186
+  offset: 23, 36
+  index: -1
+pugong_eyao_zhua_0006
+  rotate: false
+  xy: 950, 143
+  size: 85, 74
+  orig: 419, 186
+  offset: 21, 43
+  index: -1
+pugong_shashengwan_gensui0003
+  rotate: false
+  xy: 115, 21
+  size: 90, 15
+  orig: 219, 34
+  offset: 75, 9
+  index: -1
+pugong_shashengwan_gensui0005
+  rotate: true
+  xy: 209, 14
+  size: 154, 16
+  orig: 219, 34
+  offset: 16, 9
+  index: -1
+pugong_shashengwan_gensui0007
+  rotate: false
+  xy: 383, 60
+  size: 112, 13
+  orig: 219, 34
+  offset: 14, 10
+  index: -1
+pugong_shashengwan_gensui0009
+  rotate: false
+  xy: 773, 4
+  size: 74, 12
+  orig: 219, 34
+  offset: 31, 11
+  index: -1
+pugong_shashengwan_gensui0011
+  rotate: false
+  xy: 115, 3
+  size: 80, 9
+  orig: 219, 34
+  offset: 21, 13
+  index: -1
+root_chest
+  rotate: false
+  xy: 872, 83
+  size: 69, 83
+  orig: 69, 83
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 752, 168
+  size: 99, 97
+  orig: 99, 97
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 943, 97
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: true
+  xy: 334, 25
+  size: 17, 46
+  orig: 17, 46
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: false
+  xy: 497, 49
+  size: 4, 24
+  orig: 4, 24
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: true
+  xy: 717, 140
+  size: 22, 50
+  orig: 22, 50
+  offset: 0, 0
+  index: -1
+root_head_05
+  rotate: true
+  xy: 503, 11
+  size: 106, 146
+  orig: 106, 146
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 653, 164
+  size: 103, 97
+  orig: 117, 97
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 773, 67
+  size: 99, 97
+  orig: 99, 97
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 851, 168
+  size: 99, 97
+  orig: 99, 97
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 871, 13
+  size: 52, 68
+  orig: 52, 68
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 653, 136
+  size: 62, 26
+  orig: 62, 26
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 1000, 104
+  size: 38, 37
+  orig: 38, 37
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 1000, 14
+  size: 21, 28
+  orig: 21, 28
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 943, 118
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 1023, 19
+  size: 20, 23
+  orig: 20, 23
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 1000, 44
+  size: 25, 30
+  orig: 25, 30
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 334, 4
+  size: 19, 30
+  orig: 19, 30
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 973, 114
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 1000, 71
+  size: 31, 36
+  orig: 31, 36
+  offset: 0, 0
+  index: -1
+root_r_weapon
+  rotate: false
+  xy: 941, 16
+  size: 57, 65
+  orig: 57, 65
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,174 @@
+
+hero_bajiaoyao.png
+size: 447,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest_01
+  rotate: true
+  xy: 359, 215
+  size: 51, 58
+  orig: 51, 58
+  offset: 0, 0
+  index: -1
+root_chest_02
+  rotate: true
+  xy: 359, 159
+  size: 54, 49
+  orig: 54, 49
+  offset: 0, 0
+  index: -1
+root_chest_03
+  rotate: false
+  xy: 347, 103
+  size: 65, 48
+  orig: 65, 48
+  offset: 0, 0
+  index: -1
+root_chest_04
+  rotate: true
+  xy: 410, 162
+  size: 51, 34
+  orig: 51, 34
+  offset: 0, 0
+  index: -1
+root_chest_05
+  rotate: true
+  xy: 347, 69
+  size: 32, 43
+  orig: 32, 43
+  offset: 0, 0
+  index: -1
+root_chest_06
+  rotate: true
+  xy: 414, 115
+  size: 45, 28
+  orig: 45, 28
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 9
+  size: 113, 125
+  orig: 113, 125
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 117, 141
+  size: 113, 125
+  orig: 113, 125
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: false
+  xy: 117, 14
+  size: 113, 125
+  orig: 113, 125
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 232, 153
+  size: 113, 125
+  orig: 113, 125
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 136
+  size: 113, 130
+  orig: 113, 130
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 232, 26
+  size: 113, 125
+  orig: 113, 125
+  offset: 0, 0
+  index: -1
+root_l_elbow_01
+  rotate: true
+  xy: 347, 37
+  size: 30, 37
+  orig: 30, 37
+  offset: 0, 0
+  index: -1
+root_l_elbow_02
+  rotate: false
+  xy: 347, 2
+  size: 21, 33
+  orig: 21, 33
+  offset: 0, 0
+  index: -1
+root_l_elbow_03
+  rotate: false
+  xy: 370, 4
+  size: 19, 31
+  orig: 19, 31
+  offset: 0, 0
+  index: -1
+root_l_shoulder_01
+  rotate: true
+  xy: 410, 5
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+root_l_shoulder_02
+  rotate: true
+  xy: 232, 3
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+root_l_shoulder_03
+  rotate: true
+  xy: 433, 7
+  size: 22, 12
+  orig: 22, 12
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 392, 31
+  size: 41, 38
+  orig: 41, 38
+  offset: 0, 0
+  index: -1
+root_r_elbow_02
+  rotate: false
+  xy: 414, 71
+  size: 31, 42
+  orig: 31, 42
+  offset: 0, 0
+  index: -1
+root_r_elbow_03
+  rotate: false
+  xy: 419, 225
+  size: 21, 41
+  orig: 21, 41
+  offset: 0, 0
+  index: -1
+root_r_shoulder_01
+  rotate: true
+  xy: 391, 3
+  size: 26, 17
+  orig: 26, 17
+  offset: 0, 0
+  index: -1
+root_r_shoulder_02
+  rotate: true
+  xy: 392, 74
+  size: 27, 14
+  orig: 27, 14
+  offset: 0, 0
+  index: -1
+root_r_shoulder_03
+  rotate: false
+  xy: 419, 215
+  size: 21, 8
+  orig: 21, 8
+  offset: 0, 0
+  index: -1

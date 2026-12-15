@@ -1,0 +1,83 @@
+
+changjing_dixiaxiangrikui_jinjing.png
+size: 1112,181
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_dixiaxiangrikui__jinjing
+  rotate: false
+  xy: 2, 5
+  size: 909, 174
+  orig: 909, 174
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua1_1
+  rotate: true
+  xy: 1047, 109
+  size: 70, 60
+  orig: 70, 60
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua1_2
+  rotate: false
+  xy: 1072, 14
+  size: 31, 26
+  orig: 31, 26
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua1_3
+  rotate: false
+  xy: 968, 3
+  size: 22, 62
+  orig: 22, 62
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua1_4
+  rotate: true
+  xy: 992, 7
+  size: 58, 30
+  orig: 58, 30
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua2_1
+  rotate: true
+  xy: 968, 116
+  size: 63, 77
+  orig: 63, 77
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua2_2
+  rotate: false
+  xy: 968, 67
+  size: 70, 47
+  orig: 70, 47
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua3_1
+  rotate: false
+  xy: 1040, 42
+  size: 70, 65
+  orig: 70, 65
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua3_2
+  rotate: true
+  xy: 913, 9
+  size: 50, 52
+  orig: 50, 52
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua3_3
+  rotate: false
+  xy: 1024, 2
+  size: 46, 38
+  orig: 46, 38
+  offset: 0, 0
+  index: -1
+changjing_dixiaxiangrikui_hua3_4
+  rotate: false
+  xy: 913, 61
+  size: 53, 118
+  orig: 53, 118
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,174 @@
+
+hero_donglan.png
+size: 316,521
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 139, 10
+  size: 81, 60
+  orig: 81, 60
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 209
+  size: 147, 135
+  orig: 147, 135
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: true
+  xy: 243, 362
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: true
+  xy: 2, 346
+  size: 173, 176
+  orig: 173, 176
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 151, 209
+  size: 147, 135
+  orig: 147, 135
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 2, 60
+  size: 147, 135
+  orig: 147, 135
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 139, 72
+  size: 147, 135
+  orig: 147, 135
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 2, 8
+  size: 80, 50
+  orig: 80, 50
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 218, 375
+  size: 30, 22
+  orig: 30, 22
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 218, 407
+  size: 38, 67
+  orig: 38, 67
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 180, 374
+  size: 36, 71
+  orig: 36, 71
+  offset: 0, 0
+  index: -1
+root_hip_04
+  rotate: true
+  xy: 222, 31
+  size: 39, 77
+  orig: 39, 77
+  offset: 0, 0
+  index: -1
+root_hip_05
+  rotate: true
+  xy: 222, 2
+  size: 27, 74
+  orig: 27, 74
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 180, 348
+  size: 24, 61
+  orig: 24, 61
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 287, 408
+  size: 18, 9
+  orig: 18, 9
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 301, 103
+  size: 18, 13
+  orig: 18, 13
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 287, 419
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+root_l_shoulder_01
+  rotate: true
+  xy: 288, 175
+  size: 32, 24
+  orig: 32, 24
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 288, 144
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 301, 93
+  size: 13, 8
+  orig: 13, 8
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 288, 123
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 284, 363
+  size: 29, 42
+  orig: 29, 42
+  offset: 0, 0
+  index: -1
+root_tail
+  rotate: true
+  xy: 84, 12
+  size: 46, 49
+  orig: 46, 49
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: true
+  xy: 180, 447
+  size: 72, 117
+  orig: 72, 117
+  offset: 0, 0
+  index: -1

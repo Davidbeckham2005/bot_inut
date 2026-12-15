@@ -1,0 +1,83 @@
+
+effect_ui_gongxitongguan.png
+size: 630,530
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_gongxitongguan_lingdang_01
+  rotate: false
+  xy: 383, 24
+  size: 120, 118
+  orig: 206, 287
+  offset: 39, 163
+  index: -1
+effect_ui_gongxitongguan_lingdang_02
+  rotate: true
+  xy: 486, 405
+  size: 123, 142
+  orig: 206, 287
+  offset: 38, 139
+  index: -1
+effect_ui_gongxitongguan_lingdang_03
+  rotate: true
+  xy: 2, 179
+  size: 166, 210
+  orig: 206, 287
+  offset: 17, 71
+  index: -1
+effect_ui_gongxitongguan_lingdang_04
+  rotate: true
+  xy: 2, 347
+  size: 181, 269
+  orig: 206, 287
+  offset: 10, 11
+  index: -1
+effect_ui_gongxitongguan_zhi_01
+  rotate: false
+  xy: 486, 350
+  size: 103, 53
+  orig: 201, 214
+  offset: 46, 161
+  index: -1
+effect_ui_gongxitongguan_zhi_02
+  rotate: false
+  xy: 505, 42
+  size: 112, 100
+  orig: 201, 214
+  offset: 44, 114
+  index: -1
+effect_ui_gongxitongguan_zhi_03
+  rotate: true
+  xy: 203, 2
+  size: 154, 178
+  orig: 201, 214
+  offset: 26, 36
+  index: -1
+effect_ui_gongxitongguan_zhi_04
+  rotate: true
+  xy: 2, 5
+  size: 172, 199
+  orig: 201, 214
+  offset: 13, 15
+  index: -1
+effect_ui_gongxitongguan_zhi_05
+  rotate: true
+  xy: 214, 158
+  size: 177, 205
+  orig: 201, 214
+  offset: 14, 8
+  index: -1
+effect_ui_gongxitongguan_zhi_06
+  rotate: true
+  xy: 273, 337
+  size: 191, 211
+  orig: 201, 214
+  offset: 6, 2
+  index: -1
+effect_ui_gongxitongguan_zhi_07
+  rotate: false
+  xy: 421, 144
+  size: 201, 191
+  orig: 201, 214
+  offset: 0, 0
+  index: -1

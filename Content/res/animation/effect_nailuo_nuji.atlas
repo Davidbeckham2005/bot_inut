@@ -1,0 +1,174 @@
+
+effect_nailuo_nuji.png
+size: 1477,570
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huan0001
+  rotate: false
+  xy: 682, 99
+  size: 298, 161
+  orig: 367, 228
+  offset: 54, 55
+  index: -1
+huan0002
+  rotate: true
+  xy: 714, 283
+  size: 285, 173
+  orig: 367, 228
+  offset: 51, 40
+  index: -1
+huan0003
+  rotate: true
+  xy: 517, 262
+  size: 306, 195
+  orig: 367, 228
+  offset: 41, 27
+  index: -1
+huan0004
+  rotate: false
+  xy: 350, 33
+  size: 330, 200
+  orig: 367, 228
+  offset: 20, 15
+  index: -1
+huan0005
+  rotate: false
+  xy: 2, 4
+  size: 346, 205
+  orig: 367, 228
+  offset: 10, 9
+  index: -1
+huan0006
+  rotate: true
+  xy: 2, 211
+  size: 357, 178
+  orig: 367, 228
+  offset: 4, 13
+  index: -1
+liang
+  rotate: false
+  xy: 182, 235
+  size: 333, 333
+  orig: 335, 335
+  offset: 0, 2
+  index: -1
+long_01
+  rotate: false
+  xy: 835, 20
+  size: 125, 77
+  orig: 214, 129
+  offset: 35, 13
+  index: -1
+long_02
+  rotate: false
+  xy: 682, 20
+  size: 151, 77
+  orig: 214, 129
+  offset: 27, 13
+  index: -1
+long_03
+  rotate: true
+  xy: 889, 384
+  size: 184, 100
+  orig: 214, 129
+  offset: 13, 10
+  index: -1
+long_04
+  rotate: false
+  xy: 889, 282
+  size: 184, 100
+  orig: 214, 129
+  offset: 13, 10
+  index: -1
+long_05
+  rotate: true
+  xy: 991, 384
+  size: 184, 101
+  orig: 214, 129
+  offset: 13, 10
+  index: -1
+long_06
+  rotate: true
+  xy: 982, 96
+  size: 184, 101
+  orig: 214, 129
+  offset: 13, 10
+  index: -1
+long_07
+  rotate: false
+  xy: 1075, 282
+  size: 184, 100
+  orig: 214, 129
+  offset: 13, 10
+  index: -1
+long_08
+  rotate: true
+  xy: 1094, 384
+  size: 184, 100
+  orig: 214, 129
+  offset: 13, 10
+  index: -1
+long_09
+  rotate: true
+  xy: 1196, 384
+  size: 184, 100
+  orig: 214, 129
+  offset: 13, 10
+  index: -1
+long_10
+  rotate: false
+  xy: 1261, 282
+  size: 184, 100
+  orig: 214, 129
+  offset: 13, 10
+  index: -1
+pugongbaodian0001
+  rotate: true
+  xy: 1085, 31
+  size: 84, 77
+  orig: 173, 138
+  offset: 42, 20
+  index: -1
+pugongbaodian0002
+  rotate: true
+  xy: 1371, 129
+  size: 151, 104
+  orig: 173, 138
+  offset: 10, 20
+  index: -1
+pugongbaodian0003
+  rotate: true
+  xy: 1085, 117
+  size: 163, 120
+  orig: 173, 138
+  offset: 3, 12
+  index: -1
+pugongbaodian0004
+  rotate: false
+  xy: 1207, 156
+  size: 162, 124
+  orig: 173, 138
+  offset: 3, 8
+  index: -1
+pugongbaodian0005
+  rotate: false
+  xy: 1298, 434
+  size: 172, 134
+  orig: 173, 138
+  offset: 0, 4
+  index: -1
+pugongbaodian0006
+  rotate: true
+  xy: 1207, 4
+  size: 150, 131
+  orig: 173, 138
+  offset: 15, 1
+  index: -1
+pugongbaodian0007
+  rotate: false
+  xy: 1340, 2
+  size: 133, 125
+  orig: 173, 138
+  offset: 29, 9
+  index: -1

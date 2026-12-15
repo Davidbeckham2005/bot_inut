@@ -1,0 +1,125 @@
+
+effect_gewei.png
+size: 472,522
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_bao_01
+  rotate: true
+  xy: 345, 179
+  size: 112, 125
+  orig: 128, 143
+  offset: 5, 8
+  index: -1
+effect_bao_02
+  rotate: false
+  xy: 231, 126
+  size: 112, 126
+  orig: 128, 143
+  offset: 5, 8
+  index: -1
+effect_bao_03
+  rotate: false
+  xy: 231, 2
+  size: 112, 122
+  orig: 128, 143
+  offset: 5, 14
+  index: -1
+effect_bao_04
+  rotate: true
+  xy: 342, 293
+  size: 116, 128
+  orig: 128, 143
+  offset: 3, 7
+  index: -1
+effect_bao_05
+  rotate: true
+  xy: 205, 286
+  size: 123, 135
+  orig: 128, 143
+  offset: 0, 2
+  index: -1
+effect_bao_06
+  rotate: false
+  xy: 345, 55
+  size: 95, 122
+  orig: 128, 143
+  offset: 18, 21
+  index: -1
+effect_fashe_01
+  rotate: false
+  xy: 2, 9
+  size: 65, 171
+  orig: 75, 217
+  offset: 10, 46
+  index: -1
+effect_fashe_02
+  rotate: true
+  xy: 205, 411
+  size: 57, 178
+  orig: 75, 217
+  offset: 12, 23
+  index: -1
+effect_fashe_03
+  rotate: true
+  xy: 205, 470
+  size: 50, 195
+  orig: 75, 217
+  offset: 15, 0
+  index: -1
+effect_gongjian
+  rotate: true
+  xy: 187, 254
+  size: 30, 135
+  orig: 30, 135
+  offset: 0, 0
+  index: -1
+tuowei0001
+  rotate: true
+  xy: 345, 4
+  size: 49, 87
+  orig: 205, 123
+  offset: 21, 0
+  index: -1
+tuowei0004
+  rotate: true
+  xy: 106, 29
+  size: 151, 123
+  orig: 205, 123
+  offset: 17, 0
+  index: -1
+tuowei0007
+  rotate: false
+  xy: 2, 397
+  size: 201, 123
+  orig: 205, 123
+  offset: 0, 0
+  index: -1
+tuowei0010
+  rotate: false
+  xy: 2, 286
+  size: 200, 109
+  orig: 205, 123
+  offset: 5, 12
+  index: -1
+tuowei0013
+  rotate: false
+  xy: 2, 182
+  size: 183, 102
+  orig: 205, 123
+  offset: 5, 15
+  index: -1
+tuowei0016
+  rotate: true
+  xy: 69, 11
+  size: 169, 35
+  orig: 205, 123
+  offset: 18, 35
+  index: -1
+tuowei0019
+  rotate: true
+  xy: 442, 64
+  size: 113, 23
+  orig: 205, 123
+  offset: 69, 44
+  index: -1

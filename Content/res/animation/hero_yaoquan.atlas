@@ -1,0 +1,489 @@
+
+hero_yaoquan.png
+size: 2015,832
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_yaoquan_guang
+  rotate: true
+  xy: 1233, 4
+  size: 125, 72
+  orig: 125, 72
+  offset: 0, 0
+  index: -1
+effect_yaoquan_guangshu
+  rotate: true
+  xy: 2, 73
+  size: 346, 142
+  orig: 354, 142
+  offset: 4, 0
+  index: -1
+effect_yaoquan_hou_01
+  rotate: false
+  xy: 1759, 664
+  size: 196, 166
+  orig: 343, 191
+  offset: 140, 11
+  index: -1
+effect_yaoquan_hou_02
+  rotate: true
+  xy: 723, 592
+  size: 238, 179
+  orig: 343, 191
+  offset: 80, 8
+  index: -1
+effect_yaoquan_hou_03
+  rotate: true
+  xy: 529, 66
+  size: 242, 166
+  orig: 343, 191
+  offset: 33, 16
+  index: -1
+effect_yaoquan_hou_04
+  rotate: true
+  xy: 557, 586
+  size: 244, 164
+  orig: 343, 191
+  offset: 23, 18
+  index: -1
+effect_yaoquan_hou_05
+  rotate: false
+  xy: 1583, 45
+  size: 164, 164
+  orig: 343, 191
+  offset: 16, 20
+  index: -1
+effect_yaoquan_hou_06
+  rotate: true
+  xy: 369, 41
+  size: 96, 157
+  orig: 343, 191
+  offset: 14, 20
+  index: -1
+effect_yaoquan_hou_07
+  rotate: true
+  xy: 257, 6
+  size: 33, 102
+  orig: 343, 191
+  offset: 12, 47
+  index: -1
+liangguang0001
+  rotate: false
+  xy: 904, 595
+  size: 167, 235
+  orig: 192, 246
+  offset: 21, 3
+  index: -1
+liangguang0002
+  rotate: false
+  xy: 1036, 360
+  size: 171, 233
+  orig: 192, 246
+  offset: 18, 5
+  index: -1
+liangguang0003
+  rotate: false
+  xy: 697, 104
+  size: 176, 238
+  orig: 192, 246
+  offset: 16, 4
+  index: -1
+liangguang0004
+  rotate: false
+  xy: 679, 344
+  size: 178, 240
+  orig: 192, 246
+  offset: 13, 2
+  index: -1
+liangguang0005
+  rotate: false
+  xy: 875, 117
+  size: 178, 234
+  orig: 192, 246
+  offset: 14, 5
+  index: -1
+liangguang0006
+  rotate: false
+  xy: 859, 353
+  size: 175, 237
+  orig: 192, 246
+  offset: 12, 3
+  index: -1
+liangguang0007
+  rotate: false
+  xy: 1073, 597
+  size: 174, 233
+  orig: 192, 246
+  offset: 12, 5
+  index: -1
+liangguang0008
+  rotate: false
+  xy: 1209, 364
+  size: 164, 231
+  orig: 192, 246
+  offset: 9, 3
+  index: -1
+liangguang0009
+  rotate: false
+  xy: 1055, 126
+  size: 176, 232
+  orig: 192, 246
+  offset: 5, 3
+  index: -1
+liangguang0010
+  rotate: false
+  xy: 1375, 368
+  size: 178, 229
+  orig: 192, 246
+  offset: 1, 3
+  index: -1
+liangguang0011
+  rotate: false
+  xy: 1413, 604
+  size: 155, 226
+  orig: 192, 246
+  offset: 30, 4
+  index: -1
+liangguang0012
+  rotate: false
+  xy: 1400, 141
+  size: 159, 225
+  orig: 192, 246
+  offset: 26, 4
+  index: -1
+liangguang0013
+  rotate: false
+  xy: 1249, 599
+  size: 162, 231
+  orig: 192, 246
+  offset: 26, 2
+  index: -1
+liangguang0014
+  rotate: false
+  xy: 1233, 131
+  size: 165, 231
+  orig: 192, 246
+  offset: 23, 3
+  index: -1
+root_chest
+  rotate: false
+  xy: 2, 421
+  size: 375, 409
+  orig: 375, 409
+  offset: 0, 0
+  index: -1
+root_chest_01
+  rotate: true
+  xy: 1950, 91
+  size: 74, 60
+  orig: 74, 60
+  offset: 0, 0
+  index: -1
+root_chest_02
+  rotate: true
+  xy: 1855, 88
+  size: 77, 93
+  orig: 77, 93
+  offset: 0, 0
+  index: -1
+root_chest_03
+  rotate: false
+  xy: 369, 139
+  size: 158, 280
+  orig: 158, 280
+  offset: 0, 0
+  index: -1
+root_chest_04
+  rotate: false
+  xy: 529, 310
+  size: 148, 257
+  orig: 148, 257
+  offset: 0, 0
+  index: -1
+root_chest_05
+  rotate: false
+  xy: 1307, 4
+  size: 73, 125
+  orig: 73, 125
+  offset: 0, 0
+  index: -1
+root_chest_06
+  rotate: true
+  xy: 257, 47
+  size: 78, 102
+  orig: 78, 102
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 1862, 508
+  size: 139, 154
+  orig: 139, 154
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 1146, 22
+  size: 71, 102
+  orig: 71, 102
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: false
+  xy: 1656, 2
+  size: 57, 41
+  orig: 57, 41
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 1555, 379
+  size: 223, 186
+  orig: 223, 186
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 1862, 352
+  size: 139, 154
+  orig: 139, 154
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 1400, 5
+  size: 181, 134
+  orig: 181, 134
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 1957, 685
+  size: 70, 53
+  orig: 70, 53
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 1749, 71
+  size: 104, 141
+  orig: 104, 141
+  offset: 0, 0
+  index: -1
+root_l_elbow_01
+  rotate: false
+  xy: 420, 3
+  size: 52, 36
+  orig: 52, 36
+  offset: 0, 0
+  index: -1
+root_l_elbow_02
+  rotate: false
+  xy: 1933, 3
+  size: 34, 27
+  orig: 36, 27
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 471, 475
+  size: 55, 92
+  orig: 55, 92
+  offset: 0, 0
+  index: -1
+root_l_foot_01
+  rotate: false
+  xy: 361, 5
+  size: 57, 34
+  orig: 57, 34
+  offset: 0, 0
+  index: -1
+root_l_foot_02
+  rotate: false
+  xy: 1806, 379
+  size: 49, 43
+  orig: 49, 43
+  offset: 0, 0
+  index: -1
+root_l_foot_03
+  rotate: true
+  xy: 471, 441
+  size: 32, 55
+  orig: 32, 55
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 1583, 4
+  size: 71, 39
+  orig: 71, 39
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 1743, 536
+  size: 70, 116
+  orig: 70, 116
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 1743, 424
+  size: 112, 110
+  orig: 112, 110
+  offset: 0, 0
+  index: -1
+root_neck
+  rotate: false
+  xy: 1702, 214
+  size: 158, 163
+  orig: 158, 167
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 1855, 6
+  size: 80, 76
+  orig: 80, 76
+  offset: 0, 0
+  index: -1
+root_r_ear
+  rotate: false
+  xy: 1862, 262
+  size: 151, 88
+  orig: 151, 88
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 697, 12
+  size: 90, 172
+  orig: 90, 172
+  offset: 0, 0
+  index: -1
+root_r_elbow_01
+  rotate: false
+  xy: 1743, 380
+  size: 61, 42
+  orig: 61, 42
+  offset: 0, 0
+  index: -1
+root_r_elbow_02
+  rotate: false
+  xy: 1806, 37
+  size: 45, 32
+  orig: 45, 32
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 528, 2
+  size: 62, 97
+  orig: 62, 97
+  offset: 0, 0
+  index: -1
+root_r_foot_01
+  rotate: true
+  xy: 1957, 757
+  size: 73, 50
+  orig: 73, 50
+  offset: 0, 0
+  index: -1
+root_r_foot_02
+  rotate: false
+  xy: 1749, 12
+  size: 55, 57
+  orig: 55, 57
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 1759, 608
+  size: 82, 54
+  orig: 82, 54
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 379, 424
+  size: 90, 143
+  orig: 90, 143
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 1561, 211
+  size: 139, 166
+  orig: 139, 166
+  offset: 0, 0
+  index: -1
+root_tail_01
+  rotate: false
+  xy: 1950, 32
+  size: 63, 57
+  orig: 63, 57
+  offset: 0, 0
+  index: -1
+root_tail_02
+  rotate: false
+  xy: 1011, 13
+  size: 133, 102
+  orig: 133, 102
+  offset: 0, 0
+  index: -1
+root_tail_03
+  rotate: true
+  xy: 1570, 608
+  size: 222, 187
+  orig: 222, 187
+  offset: 0, 0
+  index: -1
+root_tail_04
+  rotate: false
+  xy: 871, 21
+  size: 138, 81
+  orig: 138, 81
+  offset: 0, 0
+  index: -1
+root_tail_05
+  rotate: false
+  xy: 2, 3
+  size: 89, 68
+  orig: 92, 68
+  offset: 0, 0
+  index: -1
+root_tongue
+  rotate: false
+  xy: 627, 2
+  size: 60, 62
+  orig: 60, 62
+  offset: 0, 0
+  index: -1
+rootl_l_ear
+  rotate: false
+  xy: 146, 16
+  size: 109, 109
+  orig: 109, 109
+  offset: 0, 0
+  index: -1
+shense
+  rotate: true
+  xy: 146, 127
+  size: 292, 221
+  orig: 301, 228
+  offset: 3, 5
+  index: -1
+zhongjianse
+  rotate: false
+  xy: 1862, 167
+  size: 150, 93
+  orig: 156, 101
+  offset: 1, 5
+  index: -1
+zhua
+  rotate: false
+  xy: 379, 569
+  size: 176, 261
+  orig: 183, 265
+  offset: 0, 0
+  index: -1

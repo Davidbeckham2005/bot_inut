@@ -1,0 +1,13 @@
+
+effect_ui_xingxing.png
+size: 53,52
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xing
+  rotate: false
+  xy: 2, 2
+  size: 49, 48
+  orig: 52, 57
+  offset: 3, 3
+  index: -1

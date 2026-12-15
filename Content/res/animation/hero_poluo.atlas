@@ -1,0 +1,174 @@
+
+hero_poluo.png
+size: 332,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 2, 137
+  size: 76, 72
+  orig: 76, 72
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 206, 405
+  size: 116, 122
+  orig: 116, 122
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 167, 21
+  size: 64, 78
+  orig: 64, 78
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: true
+  xy: 76, 174
+  size: 39, 69
+  orig: 39, 69
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: false
+  xy: 115, 16
+  size: 50, 83
+  orig: 50, 83
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: false
+  xy: 79, 14
+  size: 34, 85
+  orig: 34, 85
+  offset: 0, 0
+  index: -1
+root_head_06
+  rotate: false
+  xy: 233, 23
+  size: 33, 78
+  orig: 33, 78
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 162, 221
+  size: 131, 135
+  orig: 131, 135
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 215
+  size: 158, 137
+  orig: 158, 137
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 162, 103
+  size: 116, 122
+  orig: 116, 122
+  offset: 0, 0
+  index: -1
+root_hesad_07
+  rotate: true
+  xy: 2, 354
+  size: 167, 202
+  orig: 167, 202
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 299, 285
+  size: 67, 30
+  orig: 67, 30
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 2, 4
+  size: 95, 75
+  orig: 95, 78
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 299, 221
+  size: 29, 62
+  orig: 29, 62
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 268, 24
+  size: 62, 75
+  orig: 62, 75
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 286, 101
+  size: 43, 118
+  orig: 43, 118
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 167, 4
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 268, 2
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 102, 144
+  size: 28, 57
+  orig: 28, 57
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 206, 354
+  size: 49, 113
+  orig: 49, 113
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 147, 197
+  size: 16, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 57, 114
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 2, 101
+  size: 34, 53
+  orig: 34, 53
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: true
+  xy: 76, 103
+  size: 69, 24
+  orig: 69, 24
+  offset: 0, 0
+  index: -1

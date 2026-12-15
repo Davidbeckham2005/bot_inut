@@ -1,0 +1,146 @@
+
+hero_putongbianfu.png
+size: 408,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 358, 34
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 228, 2
+  size: 64, 62
+  orig: 64, 62
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 294, 78
+  size: 64, 62
+  orig: 64, 62
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 228, 66
+  size: 64, 74
+  orig: 64, 74
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 294, 12
+  size: 64, 62
+  orig: 64, 62
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 116, 2
+  size: 53, 20
+  orig: 53, 20
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 27, 2
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 95, 3
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 379, 2
+  size: 7, 10
+  orig: 7, 10
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 73, 4
+  size: 17, 20
+  orig: 17, 20
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 379, 14
+  size: 23, 18
+  orig: 23, 18
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 199, 4
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+root_l_wimgs
+  rotate: true
+  xy: 2, 23
+  size: 117, 112
+  orig: 117, 112
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 50, 2
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 2, 7
+  size: 14, 23
+  orig: 14, 23
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 388, 3
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 360, 122
+  size: 18, 20
+  orig: 19, 20
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 358, 8
+  size: 24, 19
+  orig: 24, 19
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 171, 9
+  size: 26, 13
+  orig: 26, 13
+  offset: 0, 0
+  index: -1
+root_r_wings
+  rotate: false
+  xy: 116, 24
+  size: 110, 116
+  orig: 110, 116
+  offset: 0, 0
+  index: -1

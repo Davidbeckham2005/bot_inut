@@ -1,0 +1,55 @@
+
+effect_ui_chouqian.png
+size: 349,105
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ui_effect_chouqian_hezi_hou
+  rotate: true
+  xy: 232, 11
+  size: 63, 98
+  orig: 63, 98
+  offset: 0, 0
+  index: -1
+ui_effect_chouqian_hezi_qian
+  rotate: true
+  xy: 2, 2
+  size: 78, 104
+  orig: 78, 104
+  offset: 0, 0
+  index: -1
+ui_effect_chouqian_qian_feng
+  rotate: true
+  xy: 118, 49
+  size: 34, 112
+  orig: 37, 112
+  offset: 0, 0
+  index: -1
+ui_effect_chouqian_qian_huo
+  rotate: true
+  xy: 2, 82
+  size: 21, 114
+  orig: 22, 114
+  offset: 0, 0
+  index: -1
+ui_effect_chouqian_qian_ling
+  rotate: true
+  xy: 234, 76
+  size: 27, 113
+  orig: 29, 113
+  offset: 2, 0
+  index: -1
+ui_effect_chouqian_qian_shan
+  rotate: true
+  xy: 118, 85
+  size: 18, 114
+  orig: 18, 114
+  offset: 0, 0
+  index: -1
+ui_effect_chouqian_yingyin
+  rotate: false
+  xy: 108, 5
+  size: 91, 42
+  orig: 94, 47
+  offset: 3, 3
+  index: -1

@@ -1,0 +1,62 @@
+
+effect_buff_shanghanjiangwei1.png
+size: 497,586
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_shanghanjiangwei1_a_01
+  rotate: false
+  xy: 2, 481
+  size: 247, 103
+  orig: 266, 198
+  offset: 10, 10
+  index: -1
+effect_buff_shanghanjiangwei1_a_02
+  rotate: false
+  xy: 2, 343
+  size: 238, 136
+  orig: 266, 198
+  offset: 13, 10
+  index: -1
+effect_buff_shanghanjiangwei1_b
+  rotate: false
+  xy: 228, 36
+  size: 222, 177
+  orig: 266, 198
+  offset: 22, 10
+  index: -1
+effect_buff_shanghanjiangwei1_c_01
+  rotate: false
+  xy: 2, 171
+  size: 224, 170
+  orig: 266, 198
+  offset: 21, 11
+  index: -1
+effect_buff_shanghanjiangwei1_c_02
+  rotate: false
+  xy: 2, 2
+  size: 224, 167
+  orig: 266, 198
+  offset: 20, 9
+  index: -1
+effect_buff_shanghanjiangwei1_c_03
+  rotate: false
+  xy: 242, 215
+  size: 235, 144
+  orig: 266, 198
+  offset: 14, 10
+  index: -1
+effect_buff_shanghanjiangwei1_c_04
+  rotate: false
+  xy: 251, 361
+  size: 243, 120
+  orig: 266, 198
+  offset: 10, 10
+  index: -1
+effect_buff_shanghanjiangwei1_c_05
+  rotate: false
+  xy: 251, 483
+  size: 244, 101
+  orig: 266, 198
+  offset: 10, 10
+  index: -1

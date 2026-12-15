@@ -1,0 +1,307 @@
+
+hero_niexiaoqian.png
+size: 2017,1698
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chest
+  rotate: false
+  xy: 1925, 2
+  size: 37, 45
+  orig: 37, 45
+  offset: 0, 0
+  index: -1
+chest_01
+  rotate: false
+  xy: 1857, 577
+  size: 22, 15
+  orig: 22, 15
+  offset: 0, 0
+  index: -1
+chest_02
+  rotate: false
+  xy: 1839, 548
+  size: 16, 44
+  orig: 16, 44
+  offset: 0, 0
+  index: -1
+chest_04
+  rotate: false
+  xy: 2001, 151
+  size: 14, 45
+  orig: 14, 45
+  offset: 0, 0
+  index: -1
+die
+  rotate: false
+  xy: 1427, 691
+  size: 80, 99
+  orig: 80, 100
+  offset: 0, 1
+  index: -1
+hair
+  rotate: false
+  xy: 555, 71
+  size: 141, 119
+  orig: 141, 119
+  offset: 0, 0
+  index: -1
+hair_02
+  rotate: false
+  xy: 736, 468
+  size: 20, 61
+  orig: 20, 61
+  offset: 0, 0
+  index: -1
+hare_01
+  rotate: false
+  xy: 787, 581
+  size: 18, 60
+  orig: 18, 60
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1919, 97
+  size: 80, 99
+  orig: 80, 100
+  offset: 0, 1
+  index: -1
+hip
+  rotate: false
+  xy: 555, 2
+  size: 70, 67
+  orig: 70, 67
+  offset: 0, 0
+  index: -1
+hip_01
+  rotate: false
+  xy: 698, 128
+  size: 35, 62
+  orig: 35, 62
+  offset: 0, 0
+  index: -1
+hip_02
+  rotate: false
+  xy: 1998, 1643
+  size: 17, 53
+  orig: 17, 53
+  offset: 0, 0
+  index: -1
+hip_03
+  rotate: false
+  xy: 1925, 49
+  size: 90, 46
+  orig: 90, 46
+  offset: 0, 0
+  index: -1
+ku
+  rotate: false
+  xy: 1513, 1116
+  size: 80, 100
+  orig: 80, 100
+  offset: 0, 0
+  index: -1
+l_elbow
+  rotate: false
+  xy: 465, 2
+  size: 51, 37
+  orig: 51, 37
+  offset: 0, 0
+  index: -1
+l_hand
+  rotate: true
+  xy: 810, 1141
+  size: 13, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+l_shoulder
+  rotate: false
+  xy: 627, 42
+  size: 20, 27
+  orig: 20, 27
+  offset: 0, 0
+  index: -1
+oiaodai_02
+  rotate: false
+  xy: 1823, 295
+  size: 54, 63
+  orig: 56, 63
+  offset: 2, 0
+  index: -1
+piaodai_01
+  rotate: false
+  xy: 1267, 362
+  size: 68, 50
+  orig: 68, 50
+  offset: 0, 0
+  index: -1
+piaodai_03
+  rotate: false
+  xy: 1823, 84
+  size: 94, 112
+  orig: 94, 112
+  offset: 0, 0
+  index: -1
+piaodai_04
+  rotate: false
+  xy: 1513, 1083
+  size: 80, 31
+  orig: 80, 31
+  offset: 0, 0
+  index: -1
+piaodai_05
+  rotate: false
+  xy: 465, 41
+  size: 88, 149
+  orig: 88, 149
+  offset: 0, 0
+  index: -1
+piaohua1
+  rotate: true
+  xy: 1513, 544
+  size: 506, 324
+  orig: 1024, 576
+  offset: 315, 125
+  index: -1
+piaohua2
+  rotate: false
+  xy: 736, 60
+  size: 529, 352
+  orig: 1024, 576
+  offset: 307, 114
+  index: -1
+piaohua3
+  rotate: false
+  xy: 810, 414
+  size: 615, 376
+  orig: 1024, 576
+  offset: 281, 106
+  index: -1
+piaohua4
+  rotate: true
+  xy: 1595, 1052
+  size: 644, 401
+  orig: 1024, 576
+  offset: 276, 99
+  index: -1
+piaohua5
+  rotate: false
+  xy: 822, 792
+  size: 689, 424
+  orig: 1024, 576
+  offset: 266, 92
+  index: -1
+piaohua6
+  rotate: false
+  xy: 2, 192
+  size: 732, 449
+  orig: 1024, 576
+  offset: 258, 81
+  index: -1
+piaohua7
+  rotate: false
+  xy: 822, 1218
+  size: 771, 478
+  orig: 1024, 576
+  offset: 233, 70
+  index: -1
+piaohua8
+  rotate: false
+  xy: 2, 643
+  size: 806, 511
+  orig: 1024, 576
+  offset: 218, 54
+  index: -1
+piaohua9
+  rotate: false
+  xy: 2, 1156
+  size: 818, 540
+  orig: 1024, 576
+  offset: 206, 36
+  index: -1
+r_elbow
+  rotate: false
+  xy: 1427, 650
+  size: 38, 39
+  orig: 38, 40
+  offset: 0, 1
+  index: -1
+r_hand
+  rotate: false
+  xy: 2001, 134
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+r_shoulder
+  rotate: true
+  xy: 1513, 1068
+  size: 13, 31
+  orig: 13, 31
+  offset: 0, 0
+  index: -1
+xian_0001
+  rotate: false
+  xy: 736, 531
+  size: 49, 110
+  orig: 200, 500
+  offset: 136, 145
+  index: -1
+xian_0002
+  rotate: false
+  xy: 1711, 36
+  size: 110, 322
+  orig: 200, 500
+  offset: 74, 3
+  index: -1
+xian_0003
+  rotate: false
+  xy: 1881, 198
+  size: 130, 394
+  orig: 200, 500
+  offset: 52, 5
+  index: -1
+xian_0004
+  rotate: true
+  xy: 1267, 192
+  size: 166, 442
+  orig: 200, 500
+  offset: 12, 7
+  index: -1
+xian_0005
+  rotate: false
+  xy: 1839, 594
+  size: 167, 456
+  orig: 200, 500
+  offset: 10, 10
+  index: -1
+xian_0006
+  rotate: true
+  xy: 2, 10
+  size: 180, 461
+  orig: 200, 500
+  offset: 12, 14
+  index: -1
+xian_0007
+  rotate: true
+  xy: 1427, 360
+  size: 182, 452
+  orig: 200, 500
+  offset: 13, 23
+  index: -1
+xian_0008
+  rotate: true
+  xy: 1267, 13
+  size: 177, 432
+  orig: 200, 500
+  offset: 18, 54
+  index: -1
+yun
+  rotate: true
+  xy: 1823, 2
+  size: 80, 100
+  orig: 80, 100
+  offset: 0, 0
+  index: -1

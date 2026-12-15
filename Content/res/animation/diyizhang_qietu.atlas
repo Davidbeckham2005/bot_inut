@@ -1,0 +1,90 @@
+
+diyizhang_qietu.png
+size: 1630,350
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 2, 79
+  size: 269, 427
+  orig: 269, 427
+  offset: 0, 0
+  index: -1
+ab_01
+  rotate: true
+  xy: 1501, 4
+  size: 156, 127
+  orig: 207, 127
+  offset: 36, 0
+  index: -1
+ab_02
+  rotate: true
+  xy: 1501, 162
+  size: 186, 124
+  orig: 207, 127
+  offset: 16, 0
+  index: -1
+ab_03
+  rotate: true
+  xy: 1384, 163
+  size: 185, 115
+  orig: 207, 127
+  offset: 18, 6
+  index: -1
+ab_04
+  rotate: false
+  xy: 1309, 28
+  size: 190, 111
+  orig: 207, 127
+  offset: 14, 15
+  index: -1
+b
+  rotate: true
+  xy: 1100, 135
+  size: 213, 125
+  orig: 215, 125
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 1100, 6
+  size: 207, 127
+  orig: 207, 127
+  offset: 0, 0
+  index: -1
+d
+  rotate: true
+  xy: 1227, 141
+  size: 207, 155
+  orig: 207, 155
+  offset: 0, 0
+  index: -1
+e
+  rotate: false
+  xy: 689, 62
+  size: 277, 286
+  orig: 277, 286
+  offset: 0, 0
+  index: -1
+e01
+  rotate: false
+  xy: 431, 15
+  size: 256, 333
+  orig: 256, 333
+  offset: 0, 0
+  index: -1
+f
+  rotate: true
+  xy: 968, 71
+  size: 277, 130
+  orig: 277, 130
+  offset: 0, 0
+  index: -1
+f01
+  rotate: true
+  xy: 2, 2
+  size: 75, 216
+  orig: 75, 216
+  offset: 0, 0
+  index: -1

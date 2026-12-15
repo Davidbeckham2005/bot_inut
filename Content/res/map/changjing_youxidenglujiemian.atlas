@@ -1,0 +1,27 @@
+
+changjing_youxidenglujiemian.png
+size: 46,19
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xing_01
+  rotate: false
+  xy: 2, 2
+  size: 16, 15
+  orig: 19, 18
+  offset: 0, 3
+  index: -1
+xing_02
+  rotate: false
+  xy: 20, 5
+  size: 12, 12
+  orig: 16, 15
+  offset: 0, 3
+  index: -1
+xing_03
+  rotate: false
+  xy: 34, 7
+  size: 10, 10
+  orig: 13, 12
+  offset: 0, 2
+  index: -1

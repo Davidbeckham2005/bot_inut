@@ -1,0 +1,139 @@
+
+effect_ui_shifang.png
+size: 427,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+NLguang
+  rotate: false
+  xy: 2, 137
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+boom
+  rotate: true
+  xy: 2, 18
+  size: 117, 109
+  orig: 128, 128
+  offset: 4, 11
+  index: -1
+guangbo
+  rotate: false
+  xy: 113, 52
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+guangdian
+  rotate: false
+  xy: 175, 177
+  size: 8, 8
+  orig: 16, 16
+  offset: 4, 4
+  index: -1
+huangmian
+  rotate: false
+  xy: 132, 144
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+paoguang_01
+  rotate: true
+  xy: 113, 20
+  size: 30, 76
+  orig: 38, 76
+  offset: 8, 0
+  index: -1
+paoguang_02
+  rotate: true
+  xy: 191, 18
+  size: 32, 76
+  orig: 38, 76
+  offset: 6, 0
+  index: -1
+paoguang_03
+  rotate: true
+  xy: 198, 75
+  size: 30, 76
+  orig: 38, 76
+  offset: 0, 0
+  index: -1
+paoguang_04
+  rotate: true
+  xy: 113, 2
+  size: 16, 76
+  orig: 38, 76
+  offset: 0, 0
+  index: -1
+shandianD_01
+  rotate: false
+  xy: 352, 42
+  size: 73, 68
+  orig: 74, 76
+  offset: 1, 7
+  index: -1
+shandianD_02
+  rotate: true
+  xy: 349, 193
+  size: 72, 75
+  orig: 74, 76
+  offset: 2, 1
+  index: -1
+shandianD_03
+  rotate: false
+  xy: 276, 36
+  size: 74, 74
+  orig: 74, 76
+  offset: 0, 2
+  index: -1
+shandianD_04
+  rotate: true
+  xy: 276, 112
+  size: 74, 76
+  orig: 74, 76
+  offset: 0, 0
+  index: -1
+shandianD_05
+  rotate: false
+  xy: 285, 189
+  size: 62, 76
+  orig: 74, 76
+  offset: 10, 0
+  index: -1
+shandianX_01
+  rotate: false
+  xy: 210, 188
+  size: 73, 77
+  orig: 76, 78
+  offset: 0, 0
+  index: -1
+shandianX_02
+  rotate: false
+  xy: 354, 120
+  size: 71, 71
+  orig: 76, 78
+  offset: 0, 6
+  index: -1
+shandianX_03
+  rotate: false
+  xy: 132, 187
+  size: 76, 78
+  orig: 76, 78
+  offset: 0, 0
+  index: -1
+shandianX_04
+  rotate: false
+  xy: 198, 107
+  size: 76, 78
+  orig: 76, 78
+  offset: 0, 0
+  index: -1
+zhuanquan
+  rotate: true
+  xy: 352, 8
+  size: 32, 71
+  orig: 102, 102
+  offset: 65, 20
+  index: -1

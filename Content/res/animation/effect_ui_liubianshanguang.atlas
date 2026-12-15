@@ -1,0 +1,27 @@
+
+effect_ui_liubianshanguang.png
+size: 191,82
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bai
+  rotate: false
+  xy: 79, 20
+  size: 58, 60
+  orig: 58, 60
+  offset: 0, 0
+  index: -1
+effect_ui_jinenganniu
+  rotate: false
+  xy: 139, 30
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+kuang
+  rotate: false
+  xy: 2, 2
+  size: 75, 78
+  orig: 75, 78
+  offset: 0, 0
+  index: -1

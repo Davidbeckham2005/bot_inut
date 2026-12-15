@@ -1,0 +1,62 @@
+
+effect_buff_zhongdu.png
+size: 214,304
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_zhongdu_di_01
+  rotate: false
+  xy: 2, 9
+  size: 98, 58
+  orig: 106, 87
+  offset: 5, 6
+  index: -1
+effect_buff_zhongdu_di_02
+  rotate: false
+  xy: 102, 2
+  size: 91, 60
+  orig: 106, 87
+  offset: 3, 6
+  index: -1
+effect_buff_zhongdu_di_03
+  rotate: false
+  xy: 108, 146
+  size: 96, 76
+  orig: 106, 87
+  offset: 4, 4
+  index: -1
+effect_buff_zhongdu_di_04
+  rotate: false
+  xy: 107, 64
+  size: 94, 80
+  orig: 106, 87
+  offset: 6, 5
+  index: -1
+effect_buff_zhongdu_di_05
+  rotate: false
+  xy: 110, 224
+  size: 102, 78
+  orig: 106, 87
+  offset: 1, 5
+  index: -1
+effect_buff_zhongdu_di_06
+  rotate: false
+  xy: 2, 69
+  size: 103, 79
+  orig: 106, 87
+  offset: 1, 5
+  index: -1
+effect_buff_zhongdu_di_07
+  rotate: false
+  xy: 2, 226
+  size: 106, 76
+  orig: 106, 87
+  offset: 0, 5
+  index: -1
+effect_buff_zhongdu_di_08
+  rotate: false
+  xy: 2, 150
+  size: 104, 74
+  orig: 106, 87
+  offset: 0, 5
+  index: -1

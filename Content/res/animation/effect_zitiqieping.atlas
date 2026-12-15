@@ -1,0 +1,83 @@
+
+effect_zitiqieping.png
+size: 1801,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BJliang
+  rotate: false
+  xy: 653, 5
+  size: 283, 509
+  orig: 284, 512
+  offset: 0, 3
+  index: -1
+GSdi
+  rotate: true
+  xy: 1642, 214
+  size: 300, 150
+  orig: 300, 150
+  offset: 0, 0
+  index: -1
+beijingLD
+  rotate: true
+  xy: 2, 2
+  size: 512, 363
+  orig: 512, 363
+  offset: 0, 0
+  index: -1
+beijing_02
+  rotate: false
+  xy: 367, 2
+  size: 284, 512
+  orig: 284, 512
+  offset: 0, 0
+  index: -1
+beijingse
+  rotate: false
+  xy: 938, 18
+  size: 362, 496
+  orig: 362, 496
+  offset: 0, 0
+  index: -1
+biankuang
+  rotate: false
+  xy: 1302, 314
+  size: 338, 200
+  orig: 350, 210
+  offset: 3, 5
+  index: -1
+guangsu
+  rotate: true
+  xy: 1302, 12
+  size: 300, 150
+  orig: 300, 150
+  offset: 0, 0
+  index: -1
+guangtiao
+  rotate: false
+  xy: 1493, 285
+  size: 143, 27
+  orig: 150, 38
+  offset: 3, 6
+  index: -1
+tainguang
+  rotate: true
+  xy: 1751, 25
+  size: 187, 48
+  orig: 200, 60
+  offset: 8, 5
+  index: -1
+zhezhao
+  rotate: true
+  xy: 1454, 46
+  size: 266, 37
+  orig: 275, 50
+  offset: 6, 5
+  index: -1
+zztou
+  rotate: false
+  xy: 1493, 28
+  size: 256, 184
+  orig: 288, 192
+  offset: 0, 0
+  index: -1

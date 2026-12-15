@@ -1,0 +1,146 @@
+
+effect_yd_zxgj_b.png
+size: 982,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao1
+  rotate: true
+  xy: 2, 2
+  size: 159, 198
+  orig: 198, 261
+  offset: 34, 0
+  index: -1
+bao2
+  rotate: false
+  xy: 608, 320
+  size: 156, 222
+  orig: 198, 261
+  offset: 28, 4
+  index: -1
+bao3
+  rotate: true
+  xy: 369, 26
+  size: 186, 164
+  orig: 198, 261
+  offset: 1, 77
+  index: -1
+dao1
+  rotate: false
+  xy: 2, 163
+  size: 74, 379
+  orig: 88, 402
+  offset: 5, 12
+  index: -1
+dao2
+  rotate: false
+  xy: 374, 315
+  size: 74, 227
+  orig: 88, 402
+  offset: 5, 164
+  index: -1
+effect_yd_zxgj_b
+  rotate: false
+  xy: 766, 500
+  size: 206, 42
+  orig: 206, 42
+  offset: 0, 0
+  index: -1
+guangshu1
+  rotate: false
+  xy: 164, 213
+  size: 104, 329
+  orig: 124, 359
+  offset: 14, 7
+  index: -1
+guangshu2
+  rotate: false
+  xy: 78, 211
+  size: 84, 331
+  orig: 124, 359
+  offset: 15, 13
+  index: -1
+guangshu3
+  rotate: false
+  xy: 270, 214
+  size: 102, 328
+  orig: 124, 359
+  offset: 7, 14
+  index: -1
+huo1
+  rotate: false
+  xy: 535, 136
+  size: 106, 181
+  orig: 174, 285
+  offset: 12, 92
+  index: -1
+huo2
+  rotate: false
+  xy: 450, 319
+  size: 156, 223
+  orig: 174, 285
+  offset: 8, 21
+  index: -1
+huo3
+  rotate: false
+  xy: 714, 4
+  size: 152, 172
+  orig: 174, 285
+  offset: 16, 11
+  index: -1
+huo4
+  rotate: false
+  xy: 643, 195
+  size: 98, 123
+  orig: 174, 285
+  offset: 65, 11
+  index: -1
+huo5
+  rotate: false
+  xy: 643, 136
+  size: 47, 57
+  orig: 174, 285
+  offset: 99, 55
+  index: -1
+yanchen1
+  rotate: false
+  xy: 374, 215
+  size: 154, 98
+  orig: 218, 199
+  offset: 28, 14
+  index: -1
+yanchen2
+  rotate: true
+  xy: 868, 16
+  size: 160, 112
+  orig: 218, 199
+  offset: 28, 14
+  index: -1
+yanchen3
+  rotate: false
+  xy: 535, 2
+  size: 177, 132
+  orig: 218, 199
+  offset: 21, 14
+  index: -1
+yanchen4
+  rotate: false
+  xy: 766, 178
+  size: 187, 148
+  orig: 218, 199
+  offset: 14, 14
+  index: -1
+yanchen5
+  rotate: true
+  xy: 202, 17
+  size: 194, 165
+  orig: 218, 199
+  offset: 10, 14
+  index: -1
+yanchen6
+  rotate: false
+  xy: 766, 328
+  size: 199, 170
+  orig: 218, 199
+  offset: 10, 14
+  index: -1

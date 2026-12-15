@@ -1,0 +1,384 @@
+
+hero_nvzhujue_yz.png
+size: 1206,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 137, 27
+  size: 117, 122
+  orig: 119, 130
+  offset: 1, 6
+  index: -1
+chest
+  rotate: false
+  xy: 1128, 160
+  size: 50, 69
+  orig: 50, 69
+  offset: 0, 0
+  index: -1
+cry
+  rotate: true
+  xy: 999, 217
+  size: 99, 111
+  orig: 99, 111
+  offset: 0, 0
+  index: -1
+diceng0001
+  rotate: true
+  xy: 330, 18
+  size: 39, 37
+  orig: 117, 116
+  offset: 35, 37
+  index: -1
+diceng0002
+  rotate: false
+  xy: 369, 15
+  size: 68, 63
+  orig: 117, 116
+  offset: 21, 23
+  index: -1
+diceng0003
+  rotate: true
+  xy: 1025, 113
+  size: 102, 101
+  orig: 117, 116
+  offset: 7, 6
+  index: -1
+diceng0004
+  rotate: false
+  xy: 921, 2
+  size: 103, 103
+  orig: 117, 116
+  offset: 4, 4
+  index: -1
+diceng0005
+  rotate: false
+  xy: 708, 54
+  size: 110, 105
+  orig: 117, 116
+  offset: 4, 4
+  index: -1
+diceng0006
+  rotate: true
+  xy: 256, 59
+  size: 113, 111
+  orig: 117, 116
+  offset: 2, 1
+  index: -1
+diceng0007
+  rotate: true
+  xy: 369, 80
+  size: 112, 111
+  orig: 117, 116
+  offset: 3, 2
+  index: -1
+diceng0008
+  rotate: false
+  xy: 254, 174
+  size: 109, 116
+  orig: 117, 116
+  offset: 4, 0
+  index: -1
+die
+  rotate: true
+  xy: 482, 71
+  size: 99, 111
+  orig: 99, 111
+  offset: 0, 0
+  index: -1
+diyun
+  rotate: false
+  xy: 2, 15
+  size: 133, 134
+  orig: 158, 159
+  offset: 11, 15
+  index: -1
+hair_01
+  rotate: true
+  xy: 137, 2
+  size: 23, 50
+  orig: 23, 50
+  offset: 0, 0
+  index: -1
+hair_02
+  rotate: false
+  xy: 1126, 2
+  size: 50, 22
+  orig: 50, 22
+  offset: 0, 0
+  index: -1
+hair_03
+  rotate: false
+  xy: 1179, 395
+  size: 25, 53
+  orig: 25, 53
+  offset: 0, 0
+  index: -1
+hair_04
+  rotate: true
+  xy: 1128, 128
+  size: 30, 49
+  orig: 30, 49
+  offset: 0, 0
+  index: -1
+hair_05
+  rotate: false
+  xy: 439, 19
+  size: 36, 59
+  orig: 36, 59
+  offset: 0, 0
+  index: -1
+hair_06
+  rotate: true
+  xy: 256, 19
+  size: 38, 72
+  orig: 38, 72
+  offset: 0, 0
+  index: -1
+hair_07
+  rotate: false
+  xy: 1179, 450
+  size: 25, 71
+  orig: 25, 71
+  offset: 0, 0
+  index: -1
+hair_08
+  rotate: false
+  xy: 482, 225
+  size: 30, 66
+  orig: 30, 66
+  offset: 0, 0
+  index: -1
+hair_09
+  rotate: false
+  xy: 708, 161
+  size: 188, 170
+  orig: 188, 170
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 820, 49
+  size: 99, 110
+  orig: 99, 110
+  offset: 0, 0
+  index: -1
+heiying
+  rotate: false
+  xy: 477, 14
+  size: 55, 55
+  orig: 60, 60
+  offset: 1, 4
+  index: -1
+hip_01
+  rotate: true
+  xy: 1179, 360
+  size: 33, 25
+  orig: 33, 25
+  offset: 0, 0
+  index: -1
+hip_02
+  rotate: true
+  xy: 1026, 2
+  size: 14, 37
+  orig: 14, 37
+  offset: 0, 0
+  index: -1
+l_calf
+  rotate: false
+  xy: 1179, 331
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+l_elbow
+  rotate: true
+  xy: 1178, 2
+  size: 22, 21
+  orig: 22, 21
+  offset: 0, 0
+  index: -1
+l_foot
+  rotate: false
+  xy: 1128, 113
+  size: 8, 13
+  orig: 8, 13
+  offset: 0, 0
+  index: -1
+l_hand
+  rotate: false
+  xy: 898, 161
+  size: 18, 12
+  orig: 19, 12
+  offset: 0, 0
+  index: -1
+l_leg
+  rotate: false
+  xy: 898, 175
+  size: 21, 44
+  orig: 21, 44
+  offset: 0, 0
+  index: -1
+l_shoulder
+  rotate: true
+  xy: 189, 4
+  size: 21, 30
+  orig: 21, 30
+  offset: 0, 0
+  index: -1
+pugongB_02.png
+  rotate: false
+  xy: 2, 151
+  size: 250, 139
+  orig: 397, 349
+  offset: 32, 152
+  index: -1
+pugongB_03.png
+  rotate: false
+  xy: 2, 292
+  size: 268, 229
+  orig: 397, 349
+  offset: 71, 45
+  index: -1
+pugongB_04.png
+  rotate: false
+  xy: 272, 293
+  size: 243, 228
+  orig: 397, 349
+  offset: 90, 45
+  index: -1
+pugongB_05.png
+  rotate: false
+  xy: 517, 333
+  size: 242, 188
+  orig: 397, 349
+  offset: 89, 52
+  index: -1
+pugongB_06.png
+  rotate: false
+  xy: 761, 335
+  size: 239, 186
+  orig: 397, 349
+  offset: 90, 47
+  index: -1
+pugongB_07.png
+  rotate: true
+  xy: 1002, 318
+  size: 203, 175
+  orig: 397, 349
+  offset: 129, 46
+  index: -1
+pugongB_08.png
+  rotate: false
+  xy: 517, 172
+  size: 189, 159
+  orig: 397, 349
+  offset: 143, 44
+  index: -1
+r_calf
+  rotate: false
+  xy: 439, 2
+  size: 31, 15
+  orig: 31, 15
+  offset: 0, 0
+  index: -1
+r_elbow
+  rotate: false
+  xy: 554, 49
+  size: 27, 20
+  orig: 27, 20
+  offset: 0, 0
+  index: -1
+r_foot
+  rotate: true
+  xy: 534, 2
+  size: 12, 18
+  orig: 12, 18
+  offset: 0, 0
+  index: -1
+r_hand
+  rotate: false
+  xy: 221, 7
+  size: 22, 18
+  orig: 22, 18
+  offset: 0, 0
+  index: -1
+r_leg
+  rotate: false
+  xy: 482, 184
+  size: 27, 39
+  orig: 27, 39
+  offset: 0, 0
+  index: -1
+r_shoulder
+  rotate: false
+  xy: 534, 37
+  size: 18, 32
+  orig: 18, 32
+  offset: 0, 0
+  index: -1
+youyongquan
+  rotate: true
+  xy: 1126, 26
+  size: 85, 78
+  orig: 85, 78
+  offset: 0, 0
+  index: -1
+yun
+  rotate: true
+  xy: 595, 71
+  size: 99, 111
+  orig: 99, 111
+  offset: 0, 0
+  index: -1
+zengjiaceng0001
+  rotate: true
+  xy: 534, 16
+  size: 19, 17
+  orig: 117, 109
+  offset: 42, 42
+  index: -1
+zengjiaceng0002
+  rotate: true
+  xy: 1179, 131
+  size: 27, 25
+  orig: 117, 109
+  offset: 35, 41
+  index: -1
+zengjiaceng0003
+  rotate: false
+  xy: 1112, 231
+  size: 83, 85
+  orig: 117, 109
+  offset: 7, 7
+  index: -1
+zengjiaceng0004
+  rotate: false
+  xy: 1026, 18
+  size: 98, 93
+  orig: 117, 109
+  offset: 6, 5
+  index: -1
+zengjiaceng0005
+  rotate: false
+  xy: 365, 194
+  size: 115, 97
+  orig: 117, 109
+  offset: 0, 5
+  index: -1
+zengjiaceng0006
+  rotate: true
+  xy: 898, 221
+  size: 112, 99
+  orig: 117, 109
+  offset: 2, 4
+  index: -1
+zengjiaceng0007
+  rotate: false
+  xy: 921, 107
+  size: 102, 108
+  orig: 117, 109
+  offset: 5, 0
+  index: -1

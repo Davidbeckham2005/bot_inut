@@ -1,0 +1,139 @@
+
+effect_sihunshenkan.png
+size: 921,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baiguang
+  rotate: true
+  xy: 701, 129
+  size: 143, 160
+  orig: 143, 160
+  offset: 0, 0
+  index: -1
+effect_sihunshenkan_guangsu_01
+  rotate: true
+  xy: 2, 119
+  size: 204, 192
+  orig: 237, 241
+  offset: 8, 37
+  index: -1
+effect_sihunshenkan_guangsu_02
+  rotate: true
+  xy: 2, 325
+  size: 209, 199
+  orig: 237, 241
+  offset: 0, 38
+  index: -1
+effect_sihunshenkan_guangsu_03
+  rotate: true
+  xy: 196, 120
+  size: 203, 191
+  orig: 237, 241
+  offset: 8, 37
+  index: -1
+effect_sihunshenkan_guangsu_04
+  rotate: true
+  xy: 203, 333
+  size: 201, 179
+  orig: 237, 241
+  offset: 9, 43
+  index: -1
+effect_sihunshenkan_guangsu_05
+  rotate: true
+  xy: 384, 345
+  size: 189, 180
+  orig: 237, 241
+  offset: 14, 41
+  index: -1
+effect_sihunshenkan_guangsu_06
+  rotate: true
+  xy: 389, 157
+  size: 186, 179
+  orig: 237, 241
+  offset: 15, 42
+  index: -1
+effect_sihunshenkan_guangsu_07
+  rotate: true
+  xy: 566, 355
+  size: 179, 165
+  orig: 237, 241
+  offset: 19, 49
+  index: -1
+effect_sihunshenkan_guangsu_08
+  rotate: false
+  xy: 196, 34
+  size: 161, 84
+  orig: 237, 241
+  offset: 28, 82
+  index: -1
+effect_sihunshenkan_shangsheng_01
+  rotate: true
+  xy: 863, 199
+  size: 73, 40
+  orig: 147, 192
+  offset: 31, 12
+  index: -1
+effect_sihunshenkan_shangsheng_02
+  rotate: true
+  xy: 2, 2
+  size: 115, 76
+  orig: 147, 192
+  offset: 8, 7
+  index: -1
+effect_sihunshenkan_shangsheng_03
+  rotate: true
+  xy: 826, 9
+  size: 118, 93
+  orig: 147, 192
+  offset: 8, 7
+  index: -1
+effect_sihunshenkan_shangsheng_04
+  rotate: true
+  xy: 700, 2
+  size: 125, 124
+  orig: 147, 192
+  offset: 8, 7
+  index: -1
+effect_sihunshenkan_shangsheng_05
+  rotate: false
+  xy: 570, 24
+  size: 128, 148
+  orig: 147, 192
+  offset: 8, 6
+  index: -1
+effect_sihunshenkan_shangsheng_06
+  rotate: true
+  xy: 389, 26
+  size: 129, 179
+  orig: 147, 192
+  offset: 8, 7
+  index: -1
+effect_sihunshenkan_shangsheng_07
+  rotate: true
+  xy: 733, 405
+  size: 129, 179
+  orig: 147, 192
+  offset: 8, 7
+  index: -1
+effect_sihunshenkan_shangsheng_08
+  rotate: true
+  xy: 733, 274
+  size: 129, 179
+  orig: 147, 192
+  offset: 8, 7
+  index: -1
+effect_sihunshenkan_shangsheng_09
+  rotate: false
+  xy: 570, 174
+  size: 129, 179
+  orig: 147, 192
+  offset: 8, 7
+  index: -1
+huangbai
+  rotate: true
+  xy: 80, 20
+  size: 97, 114
+  orig: 97, 114
+  offset: 0, 0
+  index: -1

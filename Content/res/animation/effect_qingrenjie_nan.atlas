@@ -1,0 +1,195 @@
+
+effect_qingrenjie_nan.png
+size: 1544,286
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+AiXin0001
+  rotate: false
+  xy: 978, 47
+  size: 87, 88
+  orig: 200, 200
+  offset: 66, 54
+  index: -1
+AiXin0002
+  rotate: false
+  xy: 886, 39
+  size: 90, 93
+  orig: 200, 200
+  offset: 65, 52
+  index: -1
+AiXin0003
+  rotate: true
+  xy: 1067, 49
+  size: 87, 88
+  orig: 200, 200
+  offset: 59, 50
+  index: -1
+AiXin0004
+  rotate: false
+  xy: 793, 35
+  size: 91, 97
+  orig: 200, 200
+  offset: 57, 42
+  index: -1
+AiXin0005
+  rotate: false
+  xy: 686, 19
+  size: 105, 111
+  orig: 200, 200
+  offset: 50, 33
+  index: -1
+AiXin0006
+  rotate: false
+  xy: 573, 10
+  size: 111, 113
+  orig: 200, 200
+  offset: 47, 31
+  index: -1
+AiXin0007
+  rotate: true
+  xy: 299, 3
+  size: 116, 119
+  orig: 200, 200
+  offset: 44, 28
+  index: -1
+AiXin0008
+  rotate: false
+  xy: 452, 2
+  size: 119, 121
+  orig: 200, 200
+  offset: 43, 27
+  index: -1
+AiXin0009
+  rotate: false
+  xy: 1416, 73
+  size: 124, 104
+  orig: 200, 200
+  offset: 48, 38
+  index: -1
+AiXin0010
+  rotate: false
+  xy: 1416, 179
+  size: 126, 105
+  orig: 200, 200
+  offset: 48, 38
+  index: -1
+AiXin0011
+  rotate: true
+  xy: 1304, 141
+  size: 143, 110
+  orig: 200, 200
+  offset: 43, 38
+  index: -1
+AiXin0012
+  rotate: false
+  xy: 150, 3
+  size: 147, 115
+  orig: 200, 200
+  offset: 41, 35
+  index: -1
+AiXin0013
+  rotate: false
+  xy: 1166, 139
+  size: 136, 145
+  orig: 200, 200
+  offset: 45, 29
+  index: -1
+AiXin0014
+  rotate: false
+  xy: 888, 137
+  size: 138, 147
+  orig: 200, 200
+  offset: 44, 28
+  index: -1
+AiXin0015
+  rotate: false
+  xy: 150, 120
+  size: 144, 164
+  orig: 200, 200
+  offset: 42, 24
+  index: -1
+AiXin0016
+  rotate: false
+  xy: 2, 117
+  size: 146, 167
+  orig: 200, 200
+  offset: 40, 22
+  index: -1
+AiXin0017
+  rotate: false
+  xy: 452, 125
+  size: 150, 159
+  orig: 200, 200
+  offset: 28, 27
+  index: -1
+AiXin0018
+  rotate: false
+  xy: 296, 121
+  size: 154, 163
+  orig: 200, 200
+  offset: 26, 26
+  index: -1
+AiXin0019
+  rotate: false
+  xy: 1166, 2
+  size: 145, 135
+  orig: 200, 200
+  offset: 35, 23
+  index: -1
+AiXin0020
+  rotate: true
+  xy: 1028, 138
+  size: 146, 136
+  orig: 200, 200
+  offset: 34, 24
+  index: -1
+AiXin0021
+  rotate: true
+  xy: 748, 134
+  size: 150, 138
+  orig: 200, 200
+  offset: 32, 23
+  index: -1
+AiXin0022
+  rotate: true
+  xy: 604, 132
+  size: 152, 142
+  orig: 200, 200
+  offset: 30, 21
+  index: -1
+AiXin0023
+  rotate: false
+  xy: 1313, 31
+  size: 82, 108
+  orig: 200, 200
+  offset: 100, 31
+  index: -1
+AiXin0024
+  rotate: false
+  xy: 1313, 31
+  size: 82, 108
+  orig: 200, 200
+  offset: 100, 31
+  index: -1
+Xin0001
+  rotate: false
+  xy: 2, 4
+  size: 116, 111
+  orig: 150, 150
+  offset: 20, 15
+  index: -1
+mask_158
+  rotate: true
+  xy: 886, 5
+  size: 32, 64
+  orig: 32, 64
+  offset: 0, 0
+  index: -1
+shanzi
+  rotate: true
+  xy: 1067, 2
+  size: 45, 34
+  orig: 45, 34
+  offset: 0, 0
+  index: -1

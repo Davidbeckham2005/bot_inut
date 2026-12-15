@@ -1,0 +1,167 @@
+
+effect_shouluo.png
+size: 1055,534
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+13
+  rotate: true
+  xy: 606, 125
+  size: 147, 150
+  orig: 158, 161
+  offset: 3, 8
+  index: -1
+GF_367
+  rotate: false
+  xy: 911, 47
+  size: 56, 56
+  orig: 64, 64
+  offset: 4, 4
+  index: -1
+banquan
+  rotate: false
+  xy: 908, 378
+  size: 105, 154
+  orig: 113, 161
+  offset: 1, 6
+  index: -1
+bao_01
+  rotate: false
+  xy: 2, 260
+  size: 300, 272
+  orig: 300, 272
+  offset: 0, 0
+  index: -1
+bao_02
+  rotate: false
+  xy: 304, 260
+  size: 300, 272
+  orig: 300, 272
+  offset: 0, 0
+  index: -1
+bao_03
+  rotate: false
+  xy: 304, 4
+  size: 289, 254
+  orig: 300, 272
+  offset: 11, 0
+  index: -1
+bao_04
+  rotate: false
+  xy: 2, 2
+  size: 300, 256
+  orig: 300, 272
+  offset: 0, 0
+  index: -1
+bao_05
+  rotate: false
+  xy: 606, 274
+  size: 300, 258
+  orig: 300, 272
+  offset: 0, 0
+  index: -1
+effect_shouluo_bao_01
+  rotate: false
+  xy: 758, 155
+  size: 117, 117
+  orig: 127, 117
+  offset: 10, 0
+  index: -1
+effect_shouluo_bao_02
+  rotate: false
+  xy: 595, 11
+  size: 112, 112
+  orig: 127, 117
+  offset: 10, 3
+  index: -1
+effect_shouluo_bao_03
+  rotate: false
+  xy: 908, 270
+  size: 106, 106
+  orig: 127, 117
+  offset: 15, 6
+  index: -1
+effect_shouluo_bao_04
+  rotate: false
+  xy: 877, 164
+  size: 103, 104
+  orig: 127, 117
+  offset: 17, 7
+  index: -1
+effect_shouluo_bao_05
+  rotate: false
+  xy: 709, 20
+  size: 103, 103
+  orig: 127, 117
+  offset: 16, 8
+  index: -1
+effect_shouluo_pao_01
+  rotate: true
+  xy: 1015, 419
+  size: 113, 29
+  orig: 113, 48
+  offset: 0, 9
+  index: -1
+effect_shouluo_pao_02
+  rotate: true
+  xy: 982, 166
+  size: 102, 29
+  orig: 113, 48
+  offset: 0, 9
+  index: -1
+effect_shouluo_pao_03
+  rotate: true
+  xy: 814, 63
+  size: 90, 46
+  orig: 113, 48
+  offset: 0, 0
+  index: -1
+effect_shouluo_pao_04
+  rotate: true
+  xy: 862, 63
+  size: 90, 47
+  orig: 113, 48
+  offset: 0, 0
+  index: -1
+effect_shouluo_paodan
+  rotate: false
+  xy: 873, 29
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1
+tongyi_paotong_01
+  rotate: false
+  xy: 1013, 226
+  size: 40, 42
+  orig: 53, 58
+  offset: 13, 16
+  index: -1
+tongyi_paotong_02
+  rotate: true
+  xy: 966, 110
+  size: 52, 46
+  orig: 53, 58
+  offset: 0, 11
+  index: -1
+tongyi_paotong_03
+  rotate: true
+  xy: 969, 56
+  size: 52, 51
+  orig: 53, 58
+  offset: 0, 6
+  index: -1
+tongyi_paotong_04
+  rotate: false
+  xy: 911, 105
+  size: 53, 57
+  orig: 53, 58
+  offset: 0, 0
+  index: -1
+tongyi_paotong_05
+  rotate: true
+  xy: 814, 8
+  size: 53, 57
+  orig: 53, 58
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,398 @@
+
+effect_zouji.png
+size: 1967,427
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_zouji_bao_01
+  rotate: false
+  xy: 1718, 29
+  size: 71, 151
+  orig: 185, 294
+  offset: 43, 128
+  index: -1
+effect_zouji_bao_02
+  rotate: true
+  xy: 255, 20
+  size: 78, 280
+  orig: 185, 294
+  offset: 50, 10
+  index: -1
+effect_zouji_bao_03
+  rotate: true
+  xy: 810, 4
+  size: 144, 258
+  orig: 185, 294
+  offset: 12, 9
+  index: -1
+effect_zouji_bao_04
+  rotate: false
+  xy: 810, 150
+  size: 164, 275
+  orig: 185, 294
+  offset: 10, 2
+  index: -1
+effect_zouji_bao_05
+  rotate: false
+  xy: 976, 164
+  size: 177, 261
+  orig: 185, 294
+  offset: 7, 9
+  index: -1
+effect_zouji_bao_06
+  rotate: true
+  xy: 1070, 6
+  size: 156, 256
+  orig: 185, 294
+  offset: 4, 9
+  index: -1
+effect_zouji_bao_07
+  rotate: false
+  xy: 1216, 201
+  size: 157, 224
+  orig: 185, 294
+  offset: 3, 9
+  index: -1
+effect_zouji_bao_08
+  rotate: true
+  xy: 1328, 2
+  size: 140, 193
+  orig: 185, 294
+  offset: 20, 9
+  index: -1
+effect_zouji_bao_09
+  rotate: true
+  xy: 1523, 2
+  size: 140, 193
+  orig: 185, 294
+  offset: 20, 9
+  index: -1
+effect_zouji_d__00000
+  rotate: false
+  xy: 1807, 205
+  size: 38, 90
+  orig: 72, 130
+  offset: 19, 11
+  index: -1
+effect_zouji_d__00003
+  rotate: false
+  xy: 1728, 336
+  size: 48, 89
+  orig: 72, 130
+  offset: 6, 12
+  index: -1
+effect_zouji_d__00005
+  rotate: false
+  xy: 1791, 111
+  size: 55, 89
+  orig: 72, 130
+  offset: 1, 14
+  index: -1
+effect_zouji_d__00006
+  rotate: true
+  xy: 1791, 52
+  size: 57, 85
+  orig: 72, 130
+  offset: 0, 18
+  index: -1
+effect_zouji_d__00007
+  rotate: true
+  xy: 1878, 126
+  size: 53, 77
+  orig: 72, 130
+  offset: 3, 27
+  index: -1
+effect_zouji_guangdian_0001
+  rotate: false
+  xy: 1619, 353
+  size: 101, 22
+  orig: 200, 60
+  offset: 60, 25
+  index: -1
+effect_zouji_guangdian_0002
+  rotate: false
+  xy: 1619, 397
+  size: 107, 28
+  orig: 200, 60
+  offset: 58, 19
+  index: -1
+effect_zouji_guangdian_0003
+  rotate: false
+  xy: 1848, 254
+  size: 117, 41
+  orig: 200, 60
+  offset: 53, 10
+  index: -1
+effect_zouji_guangdian_0004
+  rotate: false
+  xy: 1807, 297
+  size: 123, 37
+  orig: 200, 60
+  offset: 48, 17
+  index: -1
+effect_zouji_guangdian_0005
+  rotate: true
+  xy: 765, 5
+  size: 128, 36
+  orig: 200, 60
+  offset: 45, 19
+  index: -1
+effect_zouji_guangdian_0006
+  rotate: true
+  xy: 1769, 202
+  size: 132, 36
+  orig: 200, 60
+  offset: 44, 19
+  index: -1
+effect_zouji_guangdian_0007
+  rotate: false
+  xy: 1538, 144
+  size: 136, 36
+  orig: 200, 60
+  offset: 43, 19
+  index: -1
+effect_zouji_guangdian_0008
+  rotate: true
+  xy: 1729, 193
+  size: 141, 38
+  orig: 200, 60
+  offset: 41, 16
+  index: -1
+effect_zouji_guangdian_0009
+  rotate: false
+  xy: 537, 10
+  size: 149, 40
+  orig: 200, 60
+  offset: 37, 11
+  index: -1
+effect_zouji_guangdian_0010
+  rotate: false
+  xy: 1155, 166
+  size: 122, 29
+  orig: 200, 60
+  offset: 33, 16
+  index: -1
+effect_zouji_guangdian_0011
+  rotate: false
+  xy: 1718, 4
+  size: 128, 23
+  orig: 200, 60
+  offset: 31, 14
+  index: -1
+effect_zouji_guangdian_0012
+  rotate: false
+  xy: 1619, 243
+  size: 89, 13
+  orig: 200, 60
+  offset: 27, 28
+  index: -1
+effect_zouji_guangdian_0013
+  rotate: false
+  xy: 1619, 330
+  size: 98, 21
+  orig: 200, 60
+  offset: 22, 23
+  index: -1
+effect_zouji_guangdian_0014
+  rotate: false
+  xy: 1375, 202
+  size: 101, 16
+  orig: 200, 60
+  offset: 21, 28
+  index: -1
+effect_zouji_guangdian_0015
+  rotate: false
+  xy: 1619, 377
+  size: 104, 18
+  orig: 200, 60
+  offset: 19, 26
+  index: -1
+effect_zouji_guangdian_0016
+  rotate: false
+  xy: 484, 2
+  size: 111, 6
+  orig: 200, 60
+  offset: 16, 35
+  index: -1
+effect_zouji_guangdian_0017
+  rotate: false
+  xy: 366, 2
+  size: 116, 6
+  orig: 200, 60
+  offset: 13, 30
+  index: -1
+effect_zouji_guangdian_0018
+  rotate: false
+  xy: 242, 2
+  size: 122, 6
+  orig: 200, 60
+  offset: 10, 34
+  index: -1
+effect_zouji_guangdian_0019
+  rotate: true
+  xy: 757, 2
+  size: 131, 6
+  orig: 200, 60
+  offset: 6, 33
+  index: -1
+effect_zouji_ks_d__00000
+  rotate: false
+  xy: 1464, 235
+  size: 102, 190
+  orig: 229, 413
+  offset: 52, 41
+  index: -1
+effect_zouji_ks_d__00001
+  rotate: false
+  xy: 2, 67
+  size: 111, 358
+  orig: 229, 413
+  offset: 52, 41
+  index: -1
+effect_zouji_ks_d__00003
+  rotate: false
+  xy: 115, 76
+  size: 138, 349
+  orig: 229, 413
+  offset: 40, 46
+  index: -1
+effect_zouji_ks_d__00004
+  rotate: false
+  xy: 672, 135
+  size: 136, 290
+  orig: 229, 413
+  offset: 36, 53
+  index: -1
+effect_zouji_ks_d__00005
+  rotate: false
+  xy: 255, 100
+  size: 138, 325
+  orig: 229, 413
+  offset: 45, 72
+  index: -1
+effect_zouji_ks_d__00006
+  rotate: false
+  xy: 395, 103
+  size: 138, 322
+  orig: 229, 413
+  offset: 45, 72
+  index: -1
+effect_zouji_ks_d__00008
+  rotate: false
+  xy: 535, 111
+  size: 135, 314
+  orig: 229, 413
+  offset: 45, 72
+  index: -1
+effect_zouji_ks_d__00009
+  rotate: false
+  xy: 1375, 220
+  size: 87, 205
+  orig: 229, 413
+  offset: 93, 181
+  index: -1
+effect_zouji_quan_01
+  rotate: true
+  xy: 1568, 245
+  size: 180, 49
+  orig: 238, 60
+  offset: 27, 5
+  index: -1
+effect_zouji_quan_02
+  rotate: false
+  xy: 1538, 182
+  size: 189, 51
+  orig: 238, 60
+  offset: 23, 4
+  index: -1
+effect_zouji_quan_03
+  rotate: false
+  xy: 1328, 144
+  size: 208, 55
+  orig: 238, 60
+  offset: 15, 2
+  index: -1
+effect_zouji_quan_04
+  rotate: false
+  xy: 537, 52
+  size: 218, 57
+  orig: 238, 60
+  offset: 10, 1
+  index: -1
+effect_zouji_quan_05
+  rotate: true
+  xy: 1155, 197
+  size: 228, 59
+  orig: 238, 60
+  offset: 5, 0
+  index: -1
+effect_zouji_quan_06
+  rotate: false
+  xy: 2, 5
+  size: 238, 60
+  orig: 238, 60
+  offset: 0, 0
+  index: -1
+effect_zouji_shandian_0001
+  rotate: false
+  xy: 1478, 202
+  size: 38, 31
+  orig: 134, 80
+  offset: 28, 3
+  index: -1
+effect_zouji_shandian_0002
+  rotate: false
+  xy: 1478, 202
+  size: 38, 31
+  orig: 134, 80
+  offset: 28, 3
+  index: -1
+effect_zouji_shandian_0003
+  rotate: true
+  xy: 1878, 5
+  size: 50, 66
+  orig: 134, 80
+  offset: 15, 6
+  index: -1
+effect_zouji_shandian_0005
+  rotate: true
+  xy: 1878, 57
+  size: 67, 68
+  orig: 134, 80
+  offset: 8, 6
+  index: -1
+effect_zouji_shandian_0006
+  rotate: false
+  xy: 1619, 258
+  size: 98, 70
+  orig: 134, 80
+  offset: 3, 7
+  index: -1
+effect_zouji_shandian_0007
+  rotate: false
+  xy: 1619, 258
+  size: 98, 70
+  orig: 134, 80
+  offset: 3, 7
+  index: -1
+effect_zouji_shandian_0008
+  rotate: false
+  xy: 1848, 181
+  size: 117, 71
+  orig: 134, 80
+  offset: 3, 7
+  index: -1
+effect_zouji_shandian_0009
+  rotate: false
+  xy: 688, 2
+  size: 65, 48
+  orig: 134, 80
+  offset: 61, 6
+  index: -1
+guangyun
+  rotate: false
+  xy: 1791, 336
+  size: 143, 89
+  orig: 153, 101
+  offset: 5, 6
+  index: -1

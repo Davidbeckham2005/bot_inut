@@ -1,0 +1,125 @@
+
+hero_jileniao.png
+size: 348,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+empty
+  rotate: false
+  xy: 240, 151
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 111, 137
+  size: 101, 129
+  orig: 101, 129
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 140, 7
+  size: 101, 128
+  orig: 105, 133
+  offset: 4, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 124
+  size: 107, 142
+  orig: 107, 142
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 214, 154
+  size: 112, 102
+  orig: 112, 102
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 2, 21
+  size: 101, 136
+  orig: 101, 136
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 214, 137
+  size: 15, 24
+  orig: 15, 24
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 266, 3
+  size: 36, 19
+  orig: 36, 19
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 318, 203
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1
+root_l_wing
+  rotate: false
+  xy: 295, 18
+  size: 37, 35
+  orig: 39, 35
+  offset: 0, 0
+  index: -1
+root_l_wing_01
+  rotate: false
+  xy: 301, 102
+  size: 39, 50
+  orig: 39, 50
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 318, 183
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 243, 2
+  size: 37, 21
+  orig: 37, 21
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 318, 234
+  size: 32, 24
+  orig: 32, 24
+  offset: 0, 0
+  index: -1
+root_r_wing
+  rotate: false
+  xy: 295, 55
+  size: 51, 39
+  orig: 51, 39
+  offset: 0, 0
+  index: -1
+root_r_wing_01
+  rotate: false
+  xy: 243, 41
+  size: 50, 53
+  orig: 50, 53
+  offset: 0, 0
+  index: -1
+tool_tail_01
+  rotate: false
+  xy: 243, 96
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1

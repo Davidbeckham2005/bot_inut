@@ -1,0 +1,167 @@
+
+hero_xuenv.png
+size: 762,126
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hip_05
+  rotate: false
+  xy: 635, 8
+  size: 23, 55
+  orig: 25, 57
+  offset: 1, 1
+  index: -1
+root_chest
+  rotate: true
+  xy: 571, 57
+  size: 67, 43
+  orig: 67, 43
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 475, 26
+  size: 98, 94
+  orig: 98, 94
+  offset: 0, 0
+  index: -1
+root_head _01
+  rotate: true
+  xy: 571, 5
+  size: 50, 62
+  orig: 50, 62
+  offset: 0, 0
+  index: -1
+root_head _02
+  rotate: true
+  xy: 530, 7
+  size: 17, 39
+  orig: 17, 39
+  offset: 0, 0
+  index: -1
+root_head _03
+  rotate: false
+  xy: 720, 47
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+root_head _04
+  rotate: true
+  xy: 138, 3
+  size: 14, 42
+  orig: 14, 42
+  offset: 0, 0
+  index: -1
+root_head _05
+  rotate: true
+  xy: 2, 10
+  size: 114, 134
+  orig: 114, 134
+  offset: 0, 0
+  index: -1
+root_head _cry
+  rotate: true
+  xy: 138, 19
+  size: 105, 125
+  orig: 111, 125
+  offset: 0, 0
+  index: -1
+root_head _die
+  rotate: false
+  xy: 265, 5
+  size: 103, 119
+  orig: 103, 119
+  offset: 0, 0
+  index: -1
+root_head _yun
+  rotate: false
+  xy: 370, 5
+  size: 103, 119
+  orig: 103, 119
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 660, 21
+  size: 47, 28
+  orig: 47, 28
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 648, 70
+  size: 28, 54
+  orig: 28, 54
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 616, 65
+  size: 30, 59
+  orig: 30, 59
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: true
+  xy: 475, 4
+  size: 20, 53
+  orig: 20, 53
+  offset: 0, 0
+  index: -1
+root_hip_04
+  rotate: true
+  xy: 735, 89
+  size: 35, 25
+  orig: 35, 25
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 678, 83
+  size: 21, 41
+  orig: 21, 41
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 660, 2
+  size: 14, 17
+  orig: 14, 17
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 731, 16
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 701, 85
+  size: 32, 39
+  orig: 32, 39
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 676, 8
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 690, 41
+  size: 28, 40
+  orig: 28, 40
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: false
+  xy: 690, 8
+  size: 39, 31
+  orig: 39, 31
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,104 @@
+
+effect_ui_zhuangbeiqianghua.png
+size: 707,306
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_zhuangbeiqianghua__bao_01
+  rotate: false
+  xy: 639, 180
+  size: 65, 57
+  orig: 146, 154
+  offset: 42, 49
+  index: -1
+effect_ui_zhuangbeiqianghua__bao_02
+  rotate: false
+  xy: 602, 88
+  size: 81, 87
+  orig: 146, 154
+  offset: 33, 31
+  index: -1
+effect_ui_zhuangbeiqianghua__bao_03
+  rotate: false
+  xy: 407, 54
+  size: 97, 97
+  orig: 146, 154
+  offset: 25, 28
+  index: -1
+effect_ui_zhuangbeiqianghua__bao_04
+  rotate: false
+  xy: 308, 47
+  size: 97, 104
+  orig: 146, 154
+  offset: 24, 23
+  index: -1
+effect_ui_zhuangbeiqianghua__bao_05
+  rotate: true
+  xy: 2, 5
+  size: 122, 142
+  orig: 146, 154
+  offset: 13, 1
+  index: -1
+effect_ui_zhuangbeiqianghua_chuizi
+  rotate: false
+  xy: 486, 177
+  size: 151, 127
+  orig: 151, 127
+  offset: 0, 0
+  index: -1
+effect_ui_zhuangbeiqianghua_guang
+  rotate: false
+  xy: 602, 2
+  size: 84, 84
+  orig: 84, 84
+  offset: 0, 0
+  index: -1
+effect_ui_zhuangbeiqianghua_guangshu_01
+  rotate: false
+  xy: 2, 129
+  size: 174, 175
+  orig: 174, 175
+  offset: 0, 0
+  index: -1
+effect_ui_zhuangbeiqianghua_guangshu_02
+  rotate: false
+  xy: 178, 153
+  size: 152, 151
+  orig: 174, 175
+  offset: 11, 12
+  index: -1
+effect_ui_zhuangbeiqianghua_guangshu_03
+  rotate: false
+  xy: 332, 153
+  size: 152, 151
+  orig: 174, 175
+  offset: 11, 12
+  index: -1
+effect_ui_zhuangbeiqianghua_guangshu_04
+  rotate: false
+  xy: 178, 24
+  size: 128, 127
+  orig: 174, 175
+  offset: 23, 24
+  index: -1
+effect_ui_zhuangbeiqianghua_guangshu_05
+  rotate: false
+  xy: 506, 82
+  size: 94, 93
+  orig: 174, 175
+  offset: 40, 41
+  index: -1
+effect_ui_zhuangbeiqianghua_guangshu_06
+  rotate: false
+  xy: 639, 239
+  size: 66, 65
+  orig: 174, 175
+  offset: 54, 55
+  index: -1
+effect_ui_zhuangbeiqianghua_quan
+  rotate: false
+  xy: 506, 19
+  size: 61, 61
+  orig: 61, 61
+  offset: 0, 0
+  index: -1

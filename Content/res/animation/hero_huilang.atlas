@@ -1,0 +1,132 @@
+
+hero_huilang.png
+size: 756,130
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 458, 41
+  size: 74, 87
+  orig: 74, 87
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 350, 14
+  size: 114, 106
+  orig: 114, 106
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: true
+  xy: 616, 4
+  size: 46, 42
+  orig: 46, 42
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 6
+  size: 114, 122
+  orig: 114, 122
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 118, 6
+  size: 114, 122
+  orig: 114, 122
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 234, 6
+  size: 114, 122
+  orig: 114, 122
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 484, 18
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+root_l_chest
+  rotate: true
+  xy: 690, 55
+  size: 73, 64
+  orig: 73, 64
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 592, 19
+  size: 21, 23
+  orig: 21, 23
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 505, 20
+  size: 19, 20
+  orig: 19, 20
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 735, 19
+  size: 19, 34
+  orig: 19, 34
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 458, 12
+  size: 27, 24
+  orig: 27, 24
+  offset: 0, 0
+  index: -1
+root_r_chest
+  rotate: false
+  xy: 534, 44
+  size: 80, 84
+  orig: 80, 84
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 564, 10
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 660, 15
+  size: 25, 35
+  orig: 25, 35
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 690, 2
+  size: 51, 43
+  orig: 51, 43
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 534, 7
+  size: 28, 35
+  orig: 28, 35
+  offset: 0, 0
+  index: -1
+root_tail_01
+  rotate: true
+  xy: 616, 52
+  size: 76, 72
+  orig: 76, 72
+  offset: 0, 0
+  index: -1

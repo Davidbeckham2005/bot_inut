@@ -1,0 +1,307 @@
+
+effect_nanzhu_b.png
+size: 1102,1041
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+03
+  rotate: false
+  xy: 896, 6
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+CongJi0001
+  rotate: false
+  xy: 807, 653
+  size: 167, 191
+  orig: 190, 200
+  offset: 7, 5
+  index: -1
+CongJi0003
+  rotate: false
+  xy: 635, 649
+  size: 170, 193
+  orig: 190, 200
+  offset: 5, 4
+  index: -1
+CongJi0005
+  rotate: false
+  xy: 580, 844
+  size: 179, 195
+  orig: 190, 200
+  offset: 6, 1
+  index: -1
+CongJi0007
+  rotate: false
+  xy: 761, 846
+  size: 182, 193
+  orig: 190, 200
+  offset: 5, 2
+  index: -1
+CongJi0009
+  rotate: false
+  xy: 653, 455
+  size: 184, 192
+  orig: 190, 200
+  offset: 6, 2
+  index: -1
+CongJi0011
+  rotate: false
+  xy: 653, 262
+  size: 183, 191
+  orig: 190, 200
+  offset: 7, 3
+  index: -1
+DianSi0001
+  rotate: true
+  xy: 580, 700
+  size: 142, 36
+  orig: 150, 50
+  offset: 6, 7
+  index: -1
+DianSi0004
+  rotate: false
+  xy: 839, 459
+  size: 141, 43
+  orig: 150, 50
+  offset: 4, 3
+  index: -1
+DianSi0006
+  rotate: false
+  xy: 2, 48
+  size: 140, 43
+  orig: 150, 50
+  offset: 6, 2
+  index: -1
+DianSi0008
+  rotate: false
+  xy: 2, 3
+  size: 140, 43
+  orig: 150, 50
+  offset: 6, 2
+  index: -1
+DianSi0012
+  rotate: false
+  xy: 598, 2
+  size: 135, 44
+  orig: 150, 50
+  offset: 10, 1
+  index: -1
+DianSi0014
+  rotate: false
+  xy: 735, 2
+  size: 128, 44
+  orig: 150, 50
+  offset: 15, 1
+  index: -1
+DianSi0018
+  rotate: false
+  xy: 766, 61
+  size: 128, 45
+  orig: 150, 50
+  offset: 15, 0
+  index: -1
+DianSi0021
+  rotate: true
+  xy: 898, 200
+  size: 102, 44
+  orig: 150, 50
+  offset: 39, 1
+  index: -1
+GF_036
+  rotate: false
+  xy: 970, 196
+  size: 126, 126
+  orig: 128, 128
+  offset: 1, 0
+  index: -1
+bo
+  rotate: true
+  xy: 207, 465
+  size: 224, 192
+  orig: 224, 198
+  offset: 0, 0
+  index: -1
+effect_bao_01
+  rotate: false
+  xy: 322, 691
+  size: 219, 126
+  orig: 220, 164
+  offset: 1, 17
+  index: -1
+effect_bao_02
+  rotate: true
+  xy: 452, 820
+  size: 219, 126
+  orig: 220, 164
+  offset: 1, 17
+  index: -1
+effect_bao_03
+  rotate: true
+  xy: 378, 244
+  size: 219, 126
+  orig: 220, 164
+  offset: 1, 17
+  index: -1
+effect_bao_04
+  rotate: true
+  xy: 322, 819
+  size: 220, 128
+  orig: 220, 164
+  offset: 0, 17
+  index: -1
+effect_dian_01
+  rotate: false
+  xy: 598, 48
+  size: 166, 209
+  orig: 169, 233
+  offset: 0, 11
+  index: -1
+effect_dian_02
+  rotate: false
+  xy: 496, 472
+  size: 137, 217
+  orig: 169, 233
+  offset: 15, 0
+  index: -1
+effect_dian_03
+  rotate: false
+  xy: 506, 259
+  size: 145, 211
+  orig: 169, 233
+  offset: 11, 2
+  index: -1
+effect_dian_04
+  rotate: false
+  xy: 429, 28
+  size: 167, 214
+  orig: 169, 233
+  offset: 0, 6
+  index: -1
+effect_dian_05
+  rotate: false
+  xy: 207, 243
+  size: 169, 220
+  orig: 169, 233
+  offset: 0, 7
+  index: -1
+effect_dian_06
+  rotate: false
+  xy: 401, 471
+  size: 93, 218
+  orig: 169, 233
+  offset: 38, 7
+  index: -1
+effect_dian_07
+  rotate: false
+  xy: 217, 815
+  size: 103, 224
+  orig: 169, 233
+  offset: 35, 9
+  index: -1
+effect_dian_08
+  rotate: false
+  xy: 987, 470
+  size: 94, 57
+  orig: 169, 233
+  offset: 42, 11
+  index: -1
+effect_fashe_01
+  rotate: true
+  xy: 970, 324
+  size: 133, 130
+  orig: 180, 166
+  offset: 0, 36
+  index: -1
+effect_fashe_02
+  rotate: false
+  xy: 898, 72
+  size: 120, 122
+  orig: 180, 166
+  offset: 7, 37
+  index: -1
+effect_fashe_03
+  rotate: true
+  xy: 987, 630
+  size: 104, 105
+  orig: 180, 166
+  offset: 11, 48
+  index: -1
+effect_fashe_04
+  rotate: true
+  xy: 839, 504
+  size: 147, 146
+  orig: 180, 166
+  offset: 18, 0
+  index: -1
+effect_fashe_05
+  rotate: true
+  xy: 838, 304
+  size: 149, 130
+  orig: 180, 166
+  offset: 18, 17
+  index: -1
+effect_fashe_06
+  rotate: true
+  xy: 945, 877
+  size: 162, 139
+  orig: 180, 166
+  offset: 18, 7
+  index: -1
+effect_fashe_07
+  rotate: true
+  xy: 766, 108
+  size: 152, 130
+  orig: 180, 166
+  offset: 26, 8
+  index: -1
+effect_fashe_08
+  rotate: true
+  xy: 976, 736
+  size: 139, 117
+  orig: 180, 166
+  offset: 41, 8
+  index: -1
+effect_fashe_09
+  rotate: true
+  xy: 217, 697
+  size: 116, 99
+  orig: 180, 166
+  offset: 55, 16
+  index: -1
+xi_01
+  rotate: true
+  xy: 2, 361
+  size: 328, 203
+  orig: 354, 232
+  offset: 5, 17
+  index: -1
+xi_02
+  rotate: true
+  xy: 2, 93
+  size: 266, 203
+  orig: 354, 232
+  offset: 44, 18
+  index: -1
+xi_03
+  rotate: true
+  xy: 2, 691
+  size: 348, 213
+  orig: 354, 232
+  offset: 3, 13
+  index: -1
+xi_04
+  rotate: false
+  xy: 207, 21
+  size: 220, 220
+  orig: 354, 232
+  offset: 67, 7
+  index: -1
+xi_05
+  rotate: false
+  xy: 987, 529
+  size: 99, 99
+  orig: 354, 232
+  offset: 128, 67
+  index: -1

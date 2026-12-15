@@ -1,0 +1,153 @@
+
+hero_yanshiguai.png
+size: 450,270
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 2, 134
+  size: 134, 135
+  orig: 134, 135
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 139, 157
+  size: 111, 118
+  orig: 111, 123
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: true
+  xy: 230, 13
+  size: 29, 32
+  orig: 29, 32
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 259, 157
+  size: 111, 118
+  orig: 111, 123
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 139, 44
+  size: 111, 118
+  orig: 111, 123
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 259, 44
+  size: 111, 118
+  orig: 111, 123
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 298, 12
+  size: 31, 30
+  orig: 31, 30
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 131, 2
+  size: 48, 40
+  orig: 48, 40
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 264, 12
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 391, 5
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 419, 9
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 72, 13
+  size: 57, 45
+  orig: 57, 45
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 181, 5
+  size: 47, 37
+  orig: 47, 37
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 379, 107
+  size: 64, 78
+  orig: 64, 78
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 331, 19
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 2, 60
+  size: 72, 89
+  orig: 72, 89
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 361, 5
+  size: 25, 28
+  orig: 25, 28
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 379, 32
+  size: 73, 57
+  orig: 73, 57
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 93, 82
+  size: 43, 50
+  orig: 43, 50
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 379, 187
+  size: 69, 81
+  orig: 69, 81
+  offset: 0, 0
+  index: -1
+图层 12
+  rotate: true
+  xy: 2, 4
+  size: 54, 68
+  orig: 54, 68
+  offset: 0, 0
+  index: -1

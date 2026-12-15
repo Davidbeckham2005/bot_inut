@@ -1,0 +1,62 @@
+
+effect_ui_bao.png
+size: 404,329
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baibai
+  rotate: false
+  xy: 236, 15
+  size: 83, 83
+  orig: 83, 83
+  offset: 0, 0
+  index: -1
+cheng
+  rotate: true
+  xy: 172, 100
+  size: 123, 124
+  orig: 123, 124
+  offset: 0, 0
+  index: -1
+effect_ui_bao_01
+  rotate: false
+  xy: 2, 28
+  size: 112, 129
+  orig: 124, 136
+  offset: 6, 3
+  index: -1
+effect_ui_bao_02
+  rotate: true
+  xy: 298, 103
+  size: 108, 104
+  orig: 136, 124
+  offset: 15, 9
+  index: -1
+effect_ui_bao_03
+  rotate: true
+  xy: 300, 213
+  size: 114, 97
+  orig: 136, 124
+  offset: 12, 15
+  index: -1
+effect_ui_bao_04
+  rotate: false
+  xy: 116, 2
+  size: 118, 96
+  orig: 136, 124
+  offset: 12, 16
+  index: -1
+effect_ui_bao_05
+  rotate: false
+  xy: 172, 225
+  size: 126, 102
+  orig: 136, 124
+  offset: 5, 13
+  index: -1
+effect_ui_di
+  rotate: false
+  xy: 2, 159
+  size: 168, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1

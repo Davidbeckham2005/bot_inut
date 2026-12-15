@@ -1,0 +1,13 @@
+
+effect_buff_chenmo.png
+size: 27,50
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_chenmo_fu
+  rotate: false
+  xy: 2, 2
+  size: 23, 46
+  orig: 29, 50
+  offset: 3, 2
+  index: -1

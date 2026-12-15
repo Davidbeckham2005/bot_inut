@@ -1,0 +1,181 @@
+
+hero_wuxingui.png
+size: 703,531
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 576, 416
+  size: 113, 125
+  orig: 113, 125
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: false
+  xy: 578, 191
+  size: 79, 73
+  orig: 79, 73
+  offset: 0, 0
+  index: -1
+root_hair_02
+  rotate: false
+  xy: 519, 31
+  size: 99, 61
+  orig: 99, 61
+  offset: 0, 0
+  index: -1
+root_hair_03
+  rotate: false
+  xy: 409, 8
+  size: 108, 84
+  orig: 108, 84
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 391, 309
+  size: 183, 220
+  orig: 183, 220
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 2, 7
+  size: 183, 220
+  orig: 183, 220
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 409, 94
+  size: 167, 213
+  orig: 167, 213
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 224, 46
+  size: 183, 220
+  orig: 183, 220
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 307, 2
+  size: 58, 42
+  orig: 58, 42
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 667, 167
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 659, 194
+  size: 46, 42
+  orig: 46, 42
+  offset: 0, 0
+  index: -1
+root_l_elbow_01
+  rotate: true
+  xy: 616, 132
+  size: 57, 46
+  orig: 57, 46
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 550, 4
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 620, 33
+  size: 45, 45
+  orig: 45, 45
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 660, 242
+  size: 55, 32
+  orig: 55, 32
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 576, 358
+  size: 56, 112
+  orig: 56, 112
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 367, 5
+  size: 35, 39
+  orig: 35, 39
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 224, 9
+  size: 35, 81
+  orig: 35, 81
+  offset: 0, 0
+  index: -1
+root_r_elbow_01
+  rotate: false
+  xy: 578, 116
+  size: 36, 73
+  orig: 36, 73
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 519, 6
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 660, 299
+  size: 37, 57
+  orig: 37, 57
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 620, 80
+  size: 45, 50
+  orig: 45, 50
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 578, 266
+  size: 80, 90
+  orig: 80, 90
+  offset: 0, 0
+  index: -1
+悟心鬼1
+  rotate: false
+  xy: 2, 192
+  size: 209, 337
+  orig: 211, 340
+  offset: 2, 3
+  index: -1
+悟心鬼2
+  rotate: false
+  xy: 213, 268
+  size: 176, 261
+  orig: 183, 265
+  offset: 0, 0
+  index: -1

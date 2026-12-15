@@ -1,0 +1,69 @@
+
+changjing_shineiwuguan_qianjing.png
+size: 516,1027
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_shineiwuguan_qianjing
+  rotate: true
+  xy: 2, 116
+  size: 909, 512
+  orig: 909, 512
+  offset: 0, 0
+  index: -1
+changjing_shineiwuguan_qianjing_dengguang
+  rotate: false
+  xy: 2, 2
+  size: 108, 112
+  orig: 108, 118
+  offset: 0, 0
+  index: -1
+changjing_shineiwuguan_qianjing_yinghuochong
+  rotate: false
+  xy: 236, 93
+  size: 21, 21
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+changjing_shineiwuguan_qianjing_zhiwu02
+  rotate: false
+  xy: 112, 21
+  size: 18, 45
+  orig: 20, 45
+  offset: 2, 0
+  index: -1
+changjing_shineiwuguan_qianjing_zhiwu03
+  rotate: false
+  xy: 112, 68
+  size: 40, 46
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+changjing_shineiwuguan_qianjing_zhiwu04
+  rotate: false
+  xy: 206, 93
+  size: 28, 21
+  orig: 28, 21
+  offset: 0, 0
+  index: -1
+changjing_shineiwuguan_qianjing_zhiwu05
+  rotate: false
+  xy: 154, 75
+  size: 34, 39
+  orig: 34, 39
+  offset: 0, 0
+  index: -1
+changjing_shineiwuguan_qianjing_zhiwu06
+  rotate: false
+  xy: 132, 32
+  size: 14, 34
+  orig: 14, 34
+  offset: 0, 0
+  index: -1
+changjing_shineiwuguan_qianjing_zhiwu07
+  rotate: false
+  xy: 190, 80
+  size: 14, 34
+  orig: 14, 34
+  offset: 0, 0
+  index: -1

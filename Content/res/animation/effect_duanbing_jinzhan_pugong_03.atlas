@@ -1,0 +1,160 @@
+
+effect_duanbing_jinzhan_pugong_03.png
+size: 1984,809
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_duanbing_jinzhan_pugong_03__quan
+  rotate: false
+  xy: 1904, 438
+  size: 40, 152
+  orig: 59, 171
+  offset: 8, 11
+  index: -1
+effect_duanbing_jinzhan_pugong_03_bao_01
+  rotate: false
+  xy: 1341, 17
+  size: 114, 118
+  orig: 144, 157
+  offset: 21, 18
+  index: -1
+effect_duanbing_jinzhan_pugong_03_bao_02
+  rotate: false
+  xy: 1238, 13
+  size: 101, 122
+  orig: 144, 157
+  offset: 28, 17
+  index: -1
+effect_duanbing_jinzhan_pugong_03_bao_03
+  rotate: true
+  xy: 1090, 20
+  size: 115, 146
+  orig: 144, 157
+  offset: 26, 7
+  index: -1
+effect_duanbing_jinzhan_pugong_03_shandian-01
+  rotate: true
+  xy: 1904, 592
+  size: 215, 78
+  orig: 234, 97
+  offset: 2, 10
+  index: -1
+effect_duanbing_jinzhan_pugong_03_shandian-02
+  rotate: true
+  xy: 1808, 5
+  size: 195, 80
+  orig: 234, 97
+  offset: 15, 12
+  index: -1
+effect_duanbing_jinzhan_pugong_03_shandian-03
+  rotate: true
+  xy: 1890, 9
+  size: 191, 75
+  orig: 234, 97
+  offset: 36, 11
+  index: -1
+effect_duanbing_jinzhan_pugong_03_shandian-04
+  rotate: false
+  xy: 525, 17
+  size: 178, 78
+  orig: 234, 97
+  offset: 48, 9
+  index: -1
+effect_duanbing_jinzhan_pugong_03_shandian-05
+  rotate: true
+  xy: 679, 174
+  size: 173, 29
+  orig: 234, 97
+  offset: 54, 32
+  index: -1
+effect_duanbing_jinzhan_pugong_03_shandian-06
+  rotate: true
+  xy: 1090, 224
+  size: 144, 19
+  orig: 234, 97
+  offset: 57, 36
+  index: -1
+effect_zhixian_b_01
+  rotate: true
+  xy: 1561, 2
+  size: 198, 245
+  orig: 353, 642
+  offset: 47, 365
+  index: -1
+effect_zhixian_b_02
+  rotate: true
+  xy: 1146, 137
+  size: 253, 413
+  orig: 353, 642
+  offset: 100, 184
+  index: -1
+effect_zhixian_b_03
+  rotate: false
+  xy: 2, 281
+  size: 221, 526
+  orig: 353, 642
+  offset: 89, 39
+  index: -1
+effect_zhixian_b_04
+  rotate: true
+  xy: 2, 38
+  size: 241, 521
+  orig: 353, 642
+  offset: 82, 37
+  index: -1
+effect_zhixian_b_05
+  rotate: false
+  xy: 225, 299
+  size: 241, 508
+  orig: 353, 642
+  offset: 82, 37
+  index: -1
+effect_zhixian_b_06
+  rotate: false
+  xy: 468, 349
+  size: 242, 458
+  orig: 353, 642
+  offset: 82, 38
+  index: -1
+effect_zhixian_b_07
+  rotate: true
+  xy: 1561, 202
+  size: 232, 365
+  orig: 353, 642
+  offset: 92, 34
+  index: -1
+effect_zhixian_b_08
+  rotate: false
+  xy: 525, 97
+  size: 152, 250
+  orig: 353, 642
+  offset: 173, 37
+  index: -1
+effect_zhuzai_pugong_jinzhan_a_01
+  rotate: false
+  xy: 1548, 436
+  size: 354, 371
+  orig: 499, 466
+  offset: 71, 46
+  index: -1
+effect_zhuzai_pugong_jinzhan_a_02
+  rotate: true
+  xy: 712, 6
+  size: 362, 376
+  orig: 499, 466
+  offset: 66, 44
+  index: -1
+effect_zhuzai_pugong_jinzhan_a_03
+  rotate: false
+  xy: 1146, 392
+  size: 400, 415
+  orig: 499, 466
+  offset: 48, 24
+  index: -1
+effect_zhuzai_pugong_jinzhan_a_04
+  rotate: false
+  xy: 712, 370
+  size: 432, 437
+  orig: 499, 466
+  offset: 37, 13
+  index: -1

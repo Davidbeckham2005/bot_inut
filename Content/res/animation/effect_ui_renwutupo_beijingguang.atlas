@@ -1,0 +1,41 @@
+
+effect_ui_renwutupo_beijingguang.png
+size: 943,282
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baiguang
+  rotate: false
+  xy: 783, 122
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+guangshu
+  rotate: false
+  xy: 289, 2
+  size: 271, 278
+  orig: 271, 278
+  offset: 0, 0
+  index: -1
+guangshubai
+  rotate: true
+  xy: 562, 55
+  size: 225, 219
+  orig: 225, 219
+  offset: 0, 0
+  index: -1
+huangguang
+  rotate: false
+  xy: 2, 14
+  size: 285, 266
+  orig: 285, 266
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 783, 106
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+effect_changbing_jinzhan_pugong_02.png
+size: 517,571
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_changbing_jinzhan_pugong_02_bao_01
+  rotate: true
+  xy: 342, 143
+  size: 149, 150
+  orig: 170, 150
+  offset: 21, 0
+  index: -1
+effect_changbing_jinzhan_pugong_02_bao_02
+  rotate: false
+  xy: 179, 144
+  size: 161, 148
+  orig: 170, 150
+  offset: 5, 2
+  index: -1
+effect_changbing_jinzhan_pugong_02_bao_03
+  rotate: false
+  xy: 148, 2
+  size: 143, 140
+  orig: 170, 150
+  offset: 19, 10
+  index: -1
+effect_changbing_jinzhan_pugong_02_bao_04
+  rotate: true
+  xy: 2, 133
+  size: 143, 144
+  orig: 170, 150
+  offset: 20, 6
+  index: -1
+effect_changbing_jinzhan_pugong_02_bao_05
+  rotate: false
+  xy: 2, 3
+  size: 139, 128
+  orig: 170, 150
+  offset: 20, 11
+  index: -1
+effect_changbing_jinzhan_pugong_02_bao_06
+  rotate: false
+  xy: 293, 14
+  size: 140, 127
+  orig: 170, 150
+  offset: 20, 11
+  index: -1
+effect_changbing_jinzhan_pugong_02_daoguang01
+  rotate: true
+  xy: 2, 360
+  size: 209, 239
+  orig: 227, 248
+  offset: 10, 7
+  index: -1
+effect_changbing_jinzhan_pugong_02_daoguang02
+  rotate: true
+  xy: 243, 385
+  size: 184, 239
+  orig: 227, 248
+  offset: 10, 6
+  index: -1
+effect_changbing_jinzhan_pugong_02_daoguang03
+  rotate: true
+  xy: 243, 294
+  size: 89, 224
+  orig: 227, 248
+  offset: 10, 6
+  index: -1
+effect_changbing_jinzhan_pugong_02_daoguang04
+  rotate: true
+  xy: 2, 278
+  size: 80, 175
+  orig: 227, 248
+  offset: 10, 6
+  index: -1
+effect_huangugang
+  rotate: false
+  xy: 435, 61
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

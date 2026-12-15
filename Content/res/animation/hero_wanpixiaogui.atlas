@@ -1,0 +1,132 @@
+
+hero_wanpixiaogui.png
+size: 269,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 109, 94
+  size: 98, 86
+  orig: 98, 86
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 95
+  size: 105, 85
+  orig: 105, 85
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 182
+  size: 112, 85
+  orig: 112, 85
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 116, 182
+  size: 105, 85
+  orig: 105, 85
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 2, 8
+  size: 105, 85
+  orig: 105, 85
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 109, 63
+  size: 96, 29
+  orig: 96, 29
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 207, 60
+  size: 46, 26
+  orig: 46, 26
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 244, 168
+  size: 22, 35
+  orig: 22, 35
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 207, 7
+  size: 15, 7
+  orig: 15, 7
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 224, 2
+  size: 15, 12
+  orig: 15, 12
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 209, 88
+  size: 47, 39
+  orig: 47, 39
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 209, 129
+  size: 33, 51
+  orig: 33, 51
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 171, 7
+  size: 54, 34
+  orig: 54, 34
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 207, 16
+  size: 39, 42
+  orig: 39, 42
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 241, 2
+  size: 12, 8
+  orig: 12, 8
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 223, 183
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 109, 4
+  size: 60, 57
+  orig: 60, 57
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 223, 205
+  size: 44, 62
+  orig: 44, 62
+  offset: 0, 0
+  index: -1

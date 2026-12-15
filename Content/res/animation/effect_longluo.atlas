@@ -1,0 +1,223 @@
+
+effect_longluo.png
+size: 1968,343
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_longluo_bao_01
+  rotate: false
+  xy: 1327, 6
+  size: 192, 139
+  orig: 201, 159
+  offset: 6, 11
+  index: -1
+effect_longluo_bao_02
+  rotate: true
+  xy: 1483, 151
+  size: 190, 145
+  orig: 201, 159
+  offset: 0, 11
+  index: -1
+effect_longluo_bao_03
+  rotate: false
+  xy: 1630, 192
+  size: 189, 149
+  orig: 201, 159
+  offset: 8, 2
+  index: -1
+effect_longluo_bao_04
+  rotate: true
+  xy: 1327, 147
+  size: 194, 154
+  orig: 201, 159
+  offset: 7, 0
+  index: -1
+effect_longluo_dao_01
+  rotate: false
+  xy: 1147, 4
+  size: 83, 28
+  orig: 366, 222
+  offset: 209, 69
+  index: -1
+effect_longluo_dao_02
+  rotate: false
+  xy: 1598, 3
+  size: 125, 77
+  orig: 366, 222
+  offset: 209, 28
+  index: -1
+effect_longluo_dao_03
+  rotate: true
+  xy: 1521, 21
+  size: 128, 75
+  orig: 366, 222
+  offset: 220, 28
+  index: -1
+effect_longluo_dao_04
+  rotate: false
+  xy: 1862, 69
+  size: 86, 82
+  orig: 366, 222
+  offset: 264, 28
+  index: -1
+effect_longluo_dao_05
+  rotate: true
+  xy: 972, 25
+  size: 316, 173
+  orig: 366, 222
+  offset: 35, 10
+  index: -1
+effect_longluo_dao_06
+  rotate: true
+  xy: 1147, 34
+  size: 307, 178
+  orig: 366, 222
+  offset: 36, 10
+  index: -1
+effect_longluo_dao_07
+  rotate: true
+  xy: 353, 6
+  size: 335, 221
+  orig: 366, 222
+  offset: 31, 1
+  index: -1
+effect_longluo_dao_08
+  rotate: true
+  xy: 576, 9
+  size: 332, 220
+  orig: 366, 222
+  offset: 20, 2
+  index: -1
+effect_longluo_dao_09
+  rotate: false
+  xy: 2, 124
+  size: 349, 217
+  orig: 366, 222
+  offset: 3, 2
+  index: -1
+effect_longluo_dao_10
+  rotate: true
+  xy: 798, 20
+  size: 321, 172
+  orig: 366, 222
+  offset: 0, 35
+  index: -1
+effect_longluo_dao_11
+  rotate: false
+  xy: 2, 48
+  size: 183, 74
+  orig: 366, 222
+  offset: 97, 79
+  index: -1
+effect_longluo_dao_12
+  rotate: false
+  xy: 187, 55
+  size: 147, 67
+  orig: 366, 222
+  offset: 153, 85
+  index: -1
+effect_longluo_dao_13
+  rotate: false
+  xy: 187, 18
+  size: 90, 35
+  orig: 366, 222
+  offset: 175, 107
+  index: -1
+effect_longluo_za_01
+  rotate: false
+  xy: 1630, 82
+  size: 130, 108
+  orig: 145, 127
+  offset: 8, 0
+  index: -1
+effect_longluo_za_02
+  rotate: true
+  xy: 1762, 29
+  size: 122, 98
+  orig: 145, 127
+  offset: 3, 14
+  index: -1
+effect_longluo_za_03
+  rotate: false
+  xy: 1821, 153
+  size: 137, 100
+  orig: 145, 127
+  offset: 6, 27
+  index: -1
+effect_longluo_za_04
+  rotate: false
+  xy: 1821, 255
+  size: 145, 86
+  orig: 145, 127
+  offset: 0, 35
+  index: -1
+guangdian
+  rotate: false
+  xy: 1903, 19
+  size: 48, 48
+  orig: 50, 50
+  offset: 1, 1
+  index: -1
+tx1_0001
+  rotate: true
+  xy: 136, 7
+  size: 39, 36
+  orig: 43, 54
+  offset: 3, 9
+  index: -1
+tx1_0002
+  rotate: false
+  xy: 47, 3
+  size: 43, 43
+  orig: 43, 54
+  offset: 0, 5
+  index: -1
+tx1_0003
+  rotate: true
+  xy: 92, 3
+  size: 43, 42
+  orig: 43, 54
+  offset: 0, 5
+  index: -1
+tx1_0004
+  rotate: false
+  xy: 2, 2
+  size: 43, 44
+  orig: 43, 54
+  offset: 0, 4
+  index: -1
+tx1_0005
+  rotate: false
+  xy: 279, 2
+  size: 43, 51
+  orig: 43, 54
+  offset: 0, 1
+  index: -1
+tx1_0006
+  rotate: false
+  xy: 1862, 18
+  size: 39, 49
+  orig: 43, 54
+  offset: 3, 2
+  index: -1
+tx1_0007
+  rotate: true
+  xy: 1762, 155
+  size: 35, 50
+  orig: 43, 54
+  offset: 3, 1
+  index: -1
+tx1_0008
+  rotate: false
+  xy: 1725, 30
+  size: 32, 50
+  orig: 43, 54
+  offset: 4, 1
+  index: -1
+tx1_0009
+  rotate: false
+  xy: 1598, 100
+  size: 28, 49
+  orig: 43, 54
+  offset: 14, 3
+  index: -1

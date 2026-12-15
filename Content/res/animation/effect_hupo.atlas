@@ -1,0 +1,132 @@
+
+effect_hupo.png
+size: 472,535
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_hupo_daoguang_01
+  rotate: true
+  xy: 268, 94
+  size: 84, 100
+  orig: 141, 144
+  offset: 28, 18
+  index: -1
+effect_hupo_daoguang_02
+  rotate: false
+  xy: 135, 107
+  size: 131, 134
+  orig: 141, 144
+  offset: 7, 3
+  index: -1
+effect_hupo_daoguang_03
+  rotate: false
+  xy: 2, 243
+  size: 131, 138
+  orig: 141, 144
+  offset: 7, 0
+  index: -1
+effect_hupo_daoguang_04
+  rotate: false
+  xy: 2, 103
+  size: 131, 138
+  orig: 141, 144
+  offset: 7, 0
+  index: -1
+effect_hupo_daoguang_05
+  rotate: true
+  xy: 196, 402
+  size: 131, 138
+  orig: 141, 144
+  offset: 7, 0
+  index: -1
+effect_hupo_daoguang_06
+  rotate: false
+  xy: 336, 395
+  size: 131, 138
+  orig: 141, 144
+  offset: 7, 0
+  index: -1
+effect_hupo_daoguang_07
+  rotate: false
+  xy: 135, 243
+  size: 131, 138
+  orig: 141, 144
+  offset: 7, 0
+  index: -1
+effect_hupo_liandao_01
+  rotate: false
+  xy: 235, 18
+  size: 97, 74
+  orig: 192, 123
+  offset: 2, 49
+  index: -1
+effect_hupo_liandao_02
+  rotate: false
+  xy: 2, 383
+  size: 191, 72
+  orig: 192, 123
+  offset: 1, 0
+  index: -1
+effect_hupo_liandao_03
+  rotate: true
+  xy: 376, 292
+  size: 101, 50
+  orig: 192, 123
+  offset: 2, 29
+  index: -1
+effect_hupo_liandao_04
+  rotate: true
+  xy: 428, 323
+  size: 70, 35
+  orig: 192, 123
+  offset: 0, 39
+  index: -1
+effect_hupo_xiantiao
+  rotate: false
+  xy: 2, 457
+  size: 192, 76
+  orig: 194, 76
+  offset: 1, 0
+  index: -1
+effect_quanyecha_bao_01
+  rotate: false
+  xy: 334, 2
+  size: 74, 74
+  orig: 110, 110
+  offset: 18, 18
+  index: -1
+effect_quanyecha_bao_02
+  rotate: false
+  xy: 370, 78
+  size: 100, 100
+  orig: 110, 110
+  offset: 5, 5
+  index: -1
+effect_quanyecha_bao_03
+  rotate: false
+  xy: 268, 180
+  size: 105, 105
+  orig: 110, 110
+  offset: 3, 3
+  index: -1
+effect_quanyecha_bao_04
+  rotate: false
+  xy: 135, 7
+  size: 98, 98
+  orig: 110, 110
+  offset: 6, 6
+  index: -1
+effect_quanyecha_bao_05
+  rotate: false
+  xy: 268, 287
+  size: 106, 106
+  orig: 110, 110
+  offset: 2, 2
+  index: -1
+liuguang
+  rotate: false
+  xy: 2, 28
+  size: 115, 73
+  orig: 115, 75
+  offset: 0, 2
+  index: -1

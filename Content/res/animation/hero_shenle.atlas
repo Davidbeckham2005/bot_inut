@@ -1,0 +1,167 @@
+
+hero_shenle.png
+size: 583,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 426, 193
+  size: 93, 74
+  orig: 93, 74
+  offset: 0, 0
+  index: -1
+root_elbow
+  rotate: false
+  xy: 2, 4
+  size: 64, 51
+  orig: 64, 51
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 301, 137
+  size: 130, 123
+  orig: 130, 123
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 521, 195
+  size: 60, 72
+  orig: 60, 72
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 516, 117
+  size: 65, 74
+  orig: 65, 75
+  offset: 0, 1
+  index: -1
+root_head_03
+  rotate: true
+  xy: 134, 2
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: true
+  xy: 537, 5
+  size: 16, 27
+  orig: 16, 27
+  offset: 0, 0
+  index: -1
+root_head_05
+  rotate: false
+  xy: 426, 33
+  size: 75, 85
+  orig: 75, 85
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 176, 74
+  size: 193, 123
+  orig: 193, 123
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 2, 57
+  size: 210, 172
+  orig: 210, 172
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 301, 5
+  size: 130, 123
+  orig: 130, 123
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 426, 2
+  size: 75, 29
+  orig: 75, 29
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 68, 2
+  size: 53, 64
+  orig: 53, 64
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 503, 76
+  size: 39, 59
+  orig: 39, 59
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 176, 10
+  size: 34, 62
+  orig: 34, 62
+  offset: 0, 0
+  index: -1
+root_hip_04
+  rotate: false
+  xy: 503, 17
+  size: 32, 57
+  orig: 32, 57
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 264, 12
+  size: 34, 60
+  orig: 34, 60
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 156, 11
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 134, 26
+  size: 30, 29
+  orig: 30, 29
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 503, 2
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 537, 23
+  size: 41, 51
+  orig: 41, 51
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: false
+  xy: 212, 11
+  size: 50, 61
+  orig: 50, 61
+  offset: 0, 0
+  index: -1
+root_weapon_01
+  rotate: true
+  xy: 426, 120
+  size: 71, 88
+  orig: 71, 88
+  offset: 0, 0
+  index: -1

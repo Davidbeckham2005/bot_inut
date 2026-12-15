@@ -1,0 +1,55 @@
+
+hero_guihuo.png
+size: 342,301
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang
+  rotate: false
+  xy: 2, 193
+  size: 249, 106
+  orig: 249, 106
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 2, 2
+  size: 160, 53
+  orig: 160, 54
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 174, 79
+  size: 112, 81
+  orig: 112, 81
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 257, 187
+  size: 112, 83
+  orig: 112, 83
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 57
+  size: 170, 134
+  orig: 175, 138
+  offset: 5, 4
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 257, 73
+  size: 112, 81
+  orig: 112, 81
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 174, 14
+  size: 63, 69
+  orig: 63, 69
+  offset: 0, 0
+  index: -1

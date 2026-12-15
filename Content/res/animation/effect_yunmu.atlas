@@ -1,0 +1,216 @@
+
+effect_yunmu.png
+size: 448,1040
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+13
+  rotate: true
+  xy: 2, 635
+  size: 147, 150
+  orig: 158, 161
+  offset: 3, 8
+  index: -1
+dihuo_0001
+  rotate: true
+  xy: 145, 400
+  size: 86, 140
+  orig: 137, 220
+  offset: 11, 11
+  index: -1
+dihuo_0002
+  rotate: true
+  xy: 2, 330
+  size: 86, 139
+  orig: 137, 220
+  offset: 11, 12
+  index: -1
+dihuo_0003
+  rotate: true
+  xy: 151, 488
+  size: 96, 144
+  orig: 137, 220
+  offset: 6, 12
+  index: -1
+dihuo_0004
+  rotate: false
+  xy: 304, 496
+  size: 100, 147
+  orig: 137, 220
+  offset: 4, 12
+  index: -1
+dihuo_0005
+  rotate: true
+  xy: 2, 533
+  size: 100, 147
+  orig: 137, 220
+  offset: 4, 13
+  index: -1
+dihuo_0006
+  rotate: true
+  xy: 154, 586
+  size: 100, 148
+  orig: 137, 220
+  offset: 4, 13
+  index: -1
+dihuo_0007
+  rotate: false
+  xy: 339, 645
+  size: 102, 153
+  orig: 137, 220
+  offset: 3, 11
+  index: -1
+dihuo_0008
+  rotate: false
+  xy: 350, 79
+  size: 96, 96
+  orig: 137, 220
+  offset: 6, 12
+  index: -1
+dihuo_0009
+  rotate: true
+  xy: 123, 2
+  size: 90, 97
+  orig: 137, 220
+  offset: 8, 11
+  index: -1
+dihuo_0010
+  rotate: false
+  xy: 349, 803
+  size: 86, 107
+  orig: 137, 220
+  offset: 11, 12
+  index: -1
+dihuo_0011
+  rotate: true
+  xy: 2, 23
+  size: 91, 119
+  orig: 137, 220
+  offset: 11, 11
+  index: -1
+dihuo_0012
+  rotate: true
+  xy: 267, 177
+  size: 91, 126
+  orig: 137, 220
+  offset: 11, 12
+  index: -1
+dihuo_0013
+  rotate: true
+  xy: 143, 294
+  size: 104, 133
+  orig: 137, 220
+  offset: 11, 11
+  index: -1
+dihuo_0014
+  rotate: true
+  xy: 297, 390
+  size: 104, 143
+  orig: 137, 220
+  offset: 11, 12
+  index: -1
+dihuo_0015
+  rotate: true
+  xy: 182, 688
+  size: 110, 155
+  orig: 137, 220
+  offset: 11, 11
+  index: -1
+dihuo_0016
+  rotate: true
+  xy: 182, 800
+  size: 110, 165
+  orig: 137, 220
+  offset: 11, 12
+  index: -1
+dihuo_0017
+  rotate: true
+  xy: 2, 784
+  size: 126, 178
+  orig: 137, 220
+  offset: 11, 10
+  index: -1
+dihuo_0018
+  rotate: true
+  xy: 207, 912
+  size: 126, 190
+  orig: 137, 220
+  offset: 11, 10
+  index: -1
+dihuo_0019
+  rotate: true
+  xy: 2, 912
+  size: 126, 203
+  orig: 137, 220
+  offset: 11, 7
+  index: -1
+dihuo_0020
+  rotate: true
+  xy: 406, 517
+  size: 126, 33
+  orig: 137, 220
+  offset: 11, 8
+  index: -1
+effect_yunmu_baiguang
+  rotate: true
+  xy: 399, 933
+  size: 105, 39
+  orig: 129, 64
+  offset: 13, 12
+  index: -1
+effect_yunmu_bao_01
+  rotate: true
+  xy: 256, 62
+  size: 113, 92
+  orig: 126, 141
+  offset: 8, 2
+  index: -1
+effect_yunmu_bao_02
+  rotate: true
+  xy: 2, 418
+  size: 113, 141
+  orig: 126, 141
+  offset: 12, 0
+  index: -1
+effect_yunmu_bao_03
+  rotate: true
+  xy: 2, 202
+  size: 126, 133
+  orig: 126, 141
+  offset: 0, 1
+  index: -1
+effect_yunmu_bao_04
+  rotate: true
+  xy: 278, 270
+  size: 118, 131
+  orig: 126, 141
+  offset: 7, 2
+  index: -1
+effect_yunmu_bao_05
+  rotate: true
+  xy: 137, 180
+  size: 112, 128
+  orig: 126, 141
+  offset: 7, 0
+  index: -1
+effect_yunmu_bao_06
+  rotate: true
+  xy: 131, 94
+  size: 84, 123
+  orig: 126, 141
+  offset: 26, 6
+  index: -1
+effect_yunmu_bao_07
+  rotate: true
+  xy: 2, 116
+  size: 84, 127
+  orig: 126, 141
+  offset: 26, 9
+  index: -1
+effect_yunmu_quan
+  rotate: false
+  xy: 350, 9
+  size: 65, 68
+  orig: 83, 80
+  offset: 12, 6
+  index: -1

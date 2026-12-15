@@ -1,0 +1,125 @@
+
+ui_yaoling_03.png
+size: 369,87
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 2, 3
+  size: 69, 57
+  orig: 69, 57
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 103, 37
+  size: 61, 48
+  orig: 61, 48
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 153, 2
+  size: 25, 33
+  orig: 25, 33
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 166, 39
+  size: 58, 46
+  orig: 58, 46
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 329, 58
+  size: 37, 27
+  orig: 37, 27
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 270, 2
+  size: 29, 32
+  orig: 29, 32
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 180, 6
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 341, 36
+  size: 20, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 73, 7
+  size: 53, 26
+  orig: 53, 27
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 281, 60
+  size: 25, 46
+  orig: 25, 46
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 226, 27
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 270, 33
+  size: 25, 36
+  orig: 25, 36
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 308, 31
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 341, 8
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 101, 7
+  size: 50, 28
+  orig: 50, 28
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 226, 61
+  size: 24, 53
+  orig: 24, 53
+  offset: 0, 0
+  index: -1
+root_yingzi
+  rotate: false
+  xy: 2, 62
+  size: 99, 23
+  orig: 99, 23
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,41 @@
+
+effect_buff_busi.png
+size: 642,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_busi_chibang_01
+  rotate: true
+  xy: 527, 45
+  size: 117, 113
+  orig: 215, 163
+  offset: 49, 0
+  index: -1
+effect_buff_busi_chibang_02
+  rotate: true
+  xy: 412, 19
+  size: 143, 113
+  orig: 215, 163
+  offset: 36, 0
+  index: -1
+effect_buff_busi_chibang_03
+  rotate: false
+  xy: 2, 57
+  size: 215, 105
+  orig: 215, 163
+  offset: 0, 12
+  index: -1
+effect_buff_busi_chibang_04
+  rotate: false
+  xy: 219, 9
+  size: 191, 153
+  orig: 215, 163
+  offset: 12, 10
+  index: -1
+effect_buff_busi_guang
+  rotate: true
+  xy: 2, 2
+  size: 53, 178
+  orig: 53, 178
+  offset: 0, 0
+  index: -1

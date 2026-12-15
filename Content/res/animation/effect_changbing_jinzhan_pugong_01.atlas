@@ -1,0 +1,62 @@
+
+effect_changbing_jinzhan_pugong_01.png
+size: 441,342
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_changbing_jinzhan_pugong_01_bao_01
+  rotate: false
+  xy: 88, 18
+  size: 146, 146
+  orig: 160, 153
+  offset: 0, 4
+  index: -1
+effect_changbing_jinzhan_pugong_01_bao_02
+  rotate: false
+  xy: 350, 65
+  size: 89, 103
+  orig: 160, 153
+  offset: 30, 27
+  index: -1
+effect_changbing_jinzhan_pugong_01_bao_03
+  rotate: false
+  xy: 236, 54
+  size: 112, 112
+  orig: 160, 153
+  offset: 23, 20
+  index: -1
+effect_changbing_jinzhan_pugong_01_bao_04
+  rotate: false
+  xy: 310, 224
+  size: 116, 116
+  orig: 160, 153
+  offset: 22, 18
+  index: -1
+effect_changbing_jinzhan_pugong_01_daoguang01
+  rotate: false
+  xy: 2, 166
+  size: 159, 174
+  orig: 174, 194
+  offset: 15, 7
+  index: -1
+effect_changbing_jinzhan_pugong_01_daoguang02
+  rotate: false
+  xy: 163, 168
+  size: 145, 172
+  orig: 174, 194
+  offset: 15, 7
+  index: -1
+effect_changbing_jinzhan_pugong_01_daoguang03
+  rotate: false
+  xy: 2, 2
+  size: 84, 162
+  orig: 174, 194
+  offset: 16, 7
+  index: -1
+effect_changbing_jinzhan_pugong_01_daoguang04
+  rotate: true
+  xy: 310, 170
+  size: 52, 109
+  orig: 174, 194
+  offset: 16, 7
+  index: -1

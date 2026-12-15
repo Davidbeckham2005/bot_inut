@@ -1,0 +1,125 @@
+
+hero_yunmu.png
+size: 414,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 357, 26
+  size: 51, 50
+  orig: 51, 50
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 262, 8
+  size: 101, 93
+  orig: 101, 93
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 150, 63
+  size: 118, 110
+  orig: 118, 110
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 294, 222
+  size: 114, 133
+  orig: 114, 133
+  offset: 0, 0
+  index: -1
+root_head_ding
+  rotate: false
+  xy: 2, 388
+  size: 316, 134
+  orig: 316, 134
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 262, 111
+  size: 115, 109
+  orig: 115, 109
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 357, 2
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 294, 360
+  size: 20, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+root_l_hip
+  rotate: false
+  xy: 357, 78
+  size: 54, 31
+  orig: 54, 31
+  offset: 0, 0
+  index: -1
+root_neck
+  rotate: false
+  xy: 150, 5
+  size: 70, 56
+  orig: 70, 56
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 228, 222
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 203, 222
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+root_r_hip
+  rotate: false
+  xy: 379, 188
+  size: 33, 32
+  orig: 33, 32
+  offset: 0, 0
+  index: -1
+root_zhua
+  rotate: false
+  xy: 2, 4
+  size: 146, 177
+  orig: 146, 213
+  offset: 0, 0
+  index: -1
+wei
+  rotate: false
+  xy: 320, 357
+  size: 88, 165
+  orig: 88, 165
+  offset: 0, 0
+  index: -1
+wei2
+  rotate: false
+  xy: 203, 242
+  size: 89, 144
+  orig: 89, 144
+  offset: 0, 0
+  index: -1
+yunmu
+  rotate: false
+  xy: 2, 183
+  size: 199, 203
+  orig: 212, 207
+  offset: 0, 0
+  index: -1

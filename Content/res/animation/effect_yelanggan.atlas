@@ -1,0 +1,237 @@
+
+effect_yelanggan.png
+size: 1302,546
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_yelanggan_baodian2_01
+  rotate: false
+  xy: 993, 4
+  size: 101, 96
+  orig: 101, 96
+  offset: 0, 0
+  index: -1
+effect_yelanggan_baodian2_02
+  rotate: false
+  xy: 1096, 4
+  size: 101, 96
+  orig: 101, 96
+  offset: 0, 0
+  index: -1
+effect_yelanggan_baodian2_03
+  rotate: false
+  xy: 1199, 113
+  size: 101, 96
+  orig: 101, 96
+  offset: 0, 0
+  index: -1
+effect_yelanggan_bd_0001
+  rotate: true
+  xy: 1102, 130
+  size: 79, 84
+  orig: 216, 186
+  offset: 69, 54
+  index: -1
+effect_yelanggan_bd_0002
+  rotate: false
+  xy: 1166, 340
+  size: 128, 121
+  orig: 216, 186
+  offset: 39, 35
+  index: -1
+effect_yelanggan_bd_0003
+  rotate: true
+  xy: 932, 392
+  size: 152, 144
+  orig: 216, 186
+  offset: 30, 25
+  index: -1
+effect_yelanggan_bd_0004
+  rotate: true
+  xy: 734, 209
+  size: 160, 151
+  orig: 216, 186
+  offset: 24, 20
+  index: -1
+effect_yelanggan_bd_0005
+  rotate: true
+  xy: 566, 22
+  size: 169, 164
+  orig: 216, 186
+  offset: 17, 13
+  index: -1
+effect_yelanggan_bd_0006
+  rotate: true
+  xy: 266, 363
+  size: 181, 173
+  orig: 216, 186
+  offset: 10, 9
+  index: -1
+effect_yelanggan_bd_0007
+  rotate: true
+  xy: 560, 193
+  size: 173, 172
+  orig: 216, 186
+  offset: 15, 10
+  index: -1
+effect_yelanggan_bd_h_0001
+  rotate: false
+  xy: 1092, 341
+  size: 62, 62
+  orig: 216, 186
+  offset: 81, 62
+  index: -1
+effect_yelanggan_bd_h_0002
+  rotate: false
+  xy: 993, 102
+  size: 107, 107
+  orig: 216, 186
+  offset: 58, 39
+  index: -1
+effect_yelanggan_bd_h_0003
+  rotate: false
+  xy: 1092, 211
+  size: 128, 127
+  orig: 216, 186
+  offset: 48, 29
+  index: -1
+effect_yelanggan_bd_h_0004
+  rotate: false
+  xy: 770, 384
+  size: 160, 160
+  orig: 216, 186
+  offset: 32, 13
+  index: -1
+effect_yelanggan_bd_h_0005
+  rotate: false
+  xy: 596, 371
+  size: 172, 173
+  orig: 216, 186
+  offset: 26, 6
+  index: -1
+effect_yelanggan_bd_h_0006
+  rotate: true
+  xy: 441, 368
+  size: 176, 153
+  orig: 216, 186
+  offset: 26, 10
+  index: -1
+effect_yelanggan_bd_h_0007
+  rotate: true
+  xy: 447, 190
+  size: 176, 111
+  orig: 216, 186
+  offset: 26, 72
+  index: -1
+effect_yelanggan_daoguang_01
+  rotate: false
+  xy: 1166, 463
+  size: 134, 81
+  orig: 172, 186
+  offset: 13, 92
+  index: -1
+effect_yelanggan_daoguang_02
+  rotate: false
+  xy: 847, 48
+  size: 144, 159
+  orig: 172, 186
+  offset: 13, 13
+  index: -1
+effect_yelanggan_daoguang_03
+  rotate: false
+  xy: 982, 238
+  size: 108, 152
+  orig: 172, 186
+  offset: 49, 10
+  index: -1
+effect_yelanggan_daoguang_04
+  rotate: false
+  xy: 887, 229
+  size: 93, 153
+  orig: 172, 186
+  offset: 62, 9
+  index: -1
+effect_yelanggan_daoguang_05
+  rotate: true
+  xy: 118, 2
+  size: 91, 149
+  orig: 172, 186
+  offset: 61, 8
+  index: -1
+effect_yelanggan_daoguangxun_01
+  rotate: false
+  xy: 2, 37
+  size: 109, 45
+  orig: 229, 152
+  offset: 29, 75
+  index: -1
+effect_yelanggan_daoguangxun_02
+  rotate: true
+  xy: 1078, 405
+  size: 139, 86
+  orig: 229, 152
+  offset: 38, 53
+  index: -1
+effect_yelanggan_daoguangxun_03
+  rotate: true
+  xy: 118, 95
+  size: 185, 87
+  orig: 229, 152
+  offset: 36, 48
+  index: -1
+effect_yelanggan_daoguangxun_04
+  rotate: true
+  xy: 325, 183
+  size: 178, 120
+  orig: 229, 152
+  offset: 44, 11
+  index: -1
+effect_yelanggan_daoguangxun_05
+  rotate: true
+  xy: 325, 4
+  size: 177, 120
+  orig: 229, 152
+  offset: 39, 10
+  index: -1
+effect_yelanggan_daoguangxun_06
+  rotate: true
+  xy: 447, 12
+  size: 176, 117
+  orig: 229, 152
+  offset: 37, 11
+  index: -1
+effect_yelanggan_daoguangxun_07
+  rotate: true
+  xy: 207, 98
+  size: 182, 116
+  orig: 229, 152
+  offset: 39, 13
+  index: -1
+effect_yelanggan_daoguangxun_08
+  rotate: true
+  xy: 2, 84
+  size: 196, 114
+  orig: 229, 152
+  offset: 20, 13
+  index: -1
+effect_yelanggan_daoguangxun_09
+  rotate: true
+  xy: 732, 28
+  size: 163, 113
+  orig: 229, 152
+  offset: 13, 14
+  index: -1
+effect_yelanggan_daoguangxun_10
+  rotate: true
+  xy: 1222, 251
+  size: 87, 76
+  orig: 229, 152
+  offset: 10, 51
+  index: -1
+huiguang
+  rotate: false
+  xy: 2, 282
+  size: 262, 262
+  orig: 350, 350
+  offset: 52, 51
+  index: -1

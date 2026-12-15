@@ -1,0 +1,118 @@
+
+effect_gongjian_pugong.png
+size: 1984,359
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_chunlan_bao_01
+  rotate: false
+  xy: 1473, 168
+  size: 159, 189
+  orig: 225, 224
+  offset: 40, 32
+  index: -1
+effect_chunlan_bao_02
+  rotate: true
+  xy: 1111, 155
+  size: 202, 178
+  orig: 225, 224
+  offset: 1, 32
+  index: -1
+effect_chunlan_bao_03
+  rotate: true
+  xy: 1291, 157
+  size: 200, 180
+  orig: 225, 224
+  offset: 2, 29
+  index: -1
+effect_chunlan_bao_04
+  rotate: true
+  xy: 1662, 2
+  size: 173, 170
+  orig: 225, 224
+  offset: 22, 36
+  index: -1
+effect_chunlan_bao_05
+  rotate: false
+  xy: 1834, 10
+  size: 148, 166
+  orig: 225, 224
+  offset: 43, 33
+  index: -1
+effect_gongjian_pugong_bao_01
+  rotate: true
+  xy: 1277, 12
+  size: 141, 140
+  orig: 191, 210
+  offset: 29, 36
+  index: -1
+effect_gongjian_pugong_bao_02
+  rotate: false
+  xy: 1111, 3
+  size: 164, 150
+  orig: 191, 210
+  offset: 18, 32
+  index: -1
+effect_gongjian_pugong_bao_03
+  rotate: true
+  xy: 1814, 178
+  size: 179, 158
+  orig: 191, 210
+  offset: 10, 27
+  index: -1
+effect_gongjian_pugong_bao_04
+  rotate: false
+  xy: 1473, 2
+  size: 187, 164
+  orig: 191, 210
+  offset: 4, 25
+  index: -1
+effect_gongjian_pugong_jian
+  rotate: true
+  xy: 2, 14
+  size: 13, 110
+  orig: 13, 110
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 584, 83
+  size: 274, 274
+  orig: 278, 278
+  offset: 0, 4
+  index: -1
+xx0001
+  rotate: true
+  xy: 319, 5
+  size: 72, 64
+  orig: 328, 354
+  offset: 127, 139
+  index: -1
+xx0002
+  rotate: true
+  xy: 1634, 177
+  size: 180, 178
+  orig: 328, 354
+  offset: 65, 79
+  index: -1
+xx0003
+  rotate: false
+  xy: 860, 95
+  size: 249, 262
+  orig: 328, 354
+  offset: 39, 52
+  index: -1
+xx0004
+  rotate: false
+  xy: 319, 79
+  size: 263, 278
+  orig: 328, 354
+  offset: 32, 44
+  index: -1
+xx0005
+  rotate: false
+  xy: 2, 29
+  size: 315, 328
+  orig: 328, 354
+  offset: 4, 17
+  index: -1

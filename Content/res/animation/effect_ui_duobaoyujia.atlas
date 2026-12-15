@@ -1,0 +1,153 @@
+
+effect_ui_duobaoyujia.png
+size: 492,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_duobaoyujia_bao_01
+  rotate: false
+  xy: 368, 160
+  size: 117, 119
+  orig: 137, 144
+  offset: 10, 11
+  index: -1
+effect_ui_duobaoyujia_bao_02
+  rotate: true
+  xy: 246, 159
+  size: 118, 120
+  orig: 137, 144
+  offset: 9, 11
+  index: -1
+effect_ui_duobaoyujia_bao_03
+  rotate: false
+  xy: 124, 51
+  size: 119, 121
+  orig: 137, 144
+  offset: 9, 11
+  index: -1
+effect_ui_duobaoyujia_bao_04
+  rotate: false
+  xy: 246, 279
+  size: 120, 121
+  orig: 137, 144
+  offset: 8, 11
+  index: -1
+effect_ui_duobaoyujia_bao_05
+  rotate: false
+  xy: 368, 281
+  size: 120, 121
+  orig: 137, 144
+  offset: 8, 12
+  index: -1
+effect_ui_duobaoyujia_bao_06
+  rotate: false
+  xy: 356, 404
+  size: 120, 122
+  orig: 137, 144
+  offset: 8, 11
+  index: -1
+effect_ui_duobaoyujia_bao_07
+  rotate: false
+  xy: 124, 174
+  size: 120, 122
+  orig: 137, 144
+  offset: 8, 11
+  index: -1
+effect_ui_duobaoyujia_bao_08
+  rotate: false
+  xy: 2, 47
+  size: 120, 123
+  orig: 137, 144
+  offset: 8, 10
+  index: -1
+effect_ui_duobaoyujia_bao_09
+  rotate: false
+  xy: 2, 172
+  size: 120, 124
+  orig: 137, 144
+  offset: 8, 9
+  index: -1
+effect_ui_duobaoyujia_bao_10
+  rotate: false
+  xy: 234, 402
+  size: 120, 124
+  orig: 137, 144
+  offset: 8, 9
+  index: -1
+effect_ui_duobaoyujia_guang
+  rotate: false
+  xy: 2, 298
+  size: 230, 228
+  orig: 287, 264
+  offset: 30, 19
+  index: -1
+effect_ui_duobaoyujia_juji_01
+  rotate: false
+  xy: 320, 88
+  size: 62, 69
+  orig: 80, 80
+  offset: 14, 5
+  index: -1
+effect_ui_duobaoyujia_juji_02
+  rotate: true
+  xy: 245, 21
+  size: 61, 63
+  orig: 80, 80
+  offset: 14, 11
+  index: -1
+effect_ui_duobaoyujia_juji_03
+  rotate: false
+  xy: 384, 94
+  size: 63, 64
+  orig: 80, 80
+  offset: 7, 11
+  index: -1
+effect_ui_duobaoyujia_juji_04
+  rotate: false
+  xy: 310, 20
+  size: 60, 62
+  orig: 80, 80
+  offset: 7, 13
+  index: -1
+effect_ui_duobaoyujia_juji_05
+  rotate: false
+  xy: 429, 31
+  size: 61, 61
+  orig: 80, 80
+  offset: 6, 14
+  index: -1
+effect_ui_duobaoyujia_juji_06
+  rotate: true
+  xy: 372, 24
+  size: 62, 55
+  orig: 80, 80
+  offset: 6, 18
+  index: -1
+effect_ui_duobaoyujia_juji_07
+  rotate: false
+  xy: 2, 7
+  size: 62, 38
+  orig: 80, 80
+  offset: 6, 24
+  index: -1
+effect_ui_duobaoyujia_juji_08
+  rotate: false
+  xy: 66, 6
+  size: 54, 39
+  orig: 80, 80
+  offset: 11, 24
+  index: -1
+effect_ui_duobaoyujia_juji_09
+  rotate: false
+  xy: 372, 2
+  size: 21, 20
+  orig: 80, 80
+  offset: 30, 29
+  index: -1
+effect_ui_duobaoyujia_kuang
+  rotate: false
+  xy: 245, 84
+  size: 73, 73
+  orig: 73, 73
+  offset: 0, 0
+  index: -1

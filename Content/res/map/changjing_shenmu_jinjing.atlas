@@ -1,0 +1,90 @@
+
+changjing_shenmu_jinjing.png
+size: 1167,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_shenmu_jinjing
+  rotate: false
+  xy: 2, 5
+  size: 909, 157
+  orig: 909, 512
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_01
+  rotate: false
+  xy: 986, 102
+  size: 62, 60
+  orig: 62, 60
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_02
+  rotate: false
+  xy: 1095, 55
+  size: 42, 45
+  orig: 42, 45
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_03
+  rotate: false
+  xy: 913, 35
+  size: 57, 65
+  orig: 57, 65
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_04
+  rotate: false
+  xy: 972, 48
+  size: 61, 52
+  orig: 61, 52
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_05
+  rotate: false
+  xy: 913, 102
+  size: 71, 60
+  orig: 71, 60
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_06
+  rotate: true
+  xy: 1090, 2
+  size: 46, 38
+  orig: 46, 38
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_07
+  rotate: false
+  xy: 1035, 2
+  size: 53, 46
+  orig: 53, 46
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_08
+  rotate: true
+  xy: 1112, 103
+  size: 59, 53
+  orig: 59, 53
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_09
+  rotate: false
+  xy: 972, 2
+  size: 52, 44
+  orig: 52, 44
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_10
+  rotate: false
+  xy: 1050, 102
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+changjing_shenmu_yezi_11
+  rotate: true
+  xy: 1035, 50
+  size: 50, 58
+  orig: 50, 58
+  offset: 0, 0
+  index: -1

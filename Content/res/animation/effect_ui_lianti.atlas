@@ -1,0 +1,118 @@
+
+effect_ui_lianti.png
+size: 524,139
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bai
+  rotate: false
+  xy: 2, 11
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+bao_01
+  rotate: false
+  xy: 2, 51
+  size: 72, 72
+  orig: 78, 77
+  offset: 3, 4
+  index: -1
+bao_02
+  rotate: false
+  xy: 425, 63
+  size: 73, 74
+  orig: 78, 77
+  offset: 3, 3
+  index: -1
+bao_03
+  rotate: false
+  xy: 265, 60
+  size: 78, 77
+  orig: 78, 77
+  offset: 0, 0
+  index: -1
+bao_04
+  rotate: true
+  xy: 76, 57
+  size: 66, 71
+  orig: 78, 77
+  offset: 7, 3
+  index: -1
+bao_05
+  rotate: false
+  xy: 345, 63
+  size: 78, 74
+  orig: 78, 77
+  offset: 0, 3
+  index: -1
+guangtiao
+  rotate: false
+  xy: 2, 125
+  size: 261, 12
+  orig: 261, 12
+  offset: 0, 0
+  index: -1
+huo_01
+  rotate: true
+  xy: 76, 4
+  size: 51, 57
+  orig: 64, 69
+  offset: 8, 3
+  index: -1
+huo_02
+  rotate: false
+  xy: 472, 2
+  size: 50, 59
+  orig: 64, 69
+  offset: 8, 3
+  index: -1
+huo_03
+  rotate: true
+  xy: 254, 7
+  size: 51, 61
+  orig: 64, 69
+  offset: 7, 3
+  index: -1
+huo_04
+  rotate: false
+  xy: 149, 57
+  size: 51, 66
+  orig: 64, 69
+  offset: 6, 3
+  index: -1
+huo_05
+  rotate: true
+  xy: 194, 3
+  size: 52, 56
+  orig: 64, 69
+  offset: 8, 3
+  index: -1
+huo_06
+  rotate: true
+  xy: 135, 3
+  size: 52, 57
+  orig: 64, 69
+  offset: 7, 3
+  index: -1
+huo_07
+  rotate: true
+  xy: 410, 9
+  size: 52, 60
+  orig: 64, 69
+  offset: 6, 3
+  index: -1
+huo_08
+  rotate: true
+  xy: 345, 10
+  size: 51, 63
+  orig: 64, 69
+  offset: 7, 3
+  index: -1
+huo_09
+  rotate: false
+  xy: 202, 57
+  size: 50, 66
+  orig: 64, 69
+  offset: 7, 3
+  index: -1

@@ -1,0 +1,48 @@
+
+effect_ui_yangguangzhishe.png
+size: 845,302
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2
+  rotate: true
+  xy: 385, 171
+  size: 129, 277
+  orig: 129, 277
+  offset: 0, 0
+  index: -1
+5
+  rotate: true
+  xy: 385, 21
+  size: 148, 277
+  orig: 148, 277
+  offset: 0, 0
+  index: -1
+6
+  rotate: true
+  xy: 2, 2
+  size: 149, 303
+  orig: 149, 303
+  offset: 0, 0
+  index: -1
+7
+  rotate: false
+  xy: 709, 45
+  size: 134, 255
+  orig: 134, 255
+  offset: 0, 0
+  index: -1
+8
+  rotate: true
+  xy: 2, 153
+  size: 147, 381
+  orig: 147, 381
+  offset: 0, 0
+  index: -1
+9
+  rotate: false
+  xy: 664, 42
+  size: 43, 258
+  orig: 43, 258
+  offset: 0, 0
+  index: -1

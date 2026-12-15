@@ -1,0 +1,90 @@
+
+effect_ui_shenyuzhengbachuansong_1.png
+size: 739,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guanghuan
+  rotate: false
+  xy: 677, 193
+  size: 41, 14
+  orig: 47, 15
+  offset: 3, 0
+  index: -1
+guanghuanhong
+  rotate: false
+  xy: 677, 177
+  size: 41, 14
+  orig: 47, 15
+  offset: 3, 0
+  index: -1
+guanghuanlv
+  rotate: false
+  xy: 677, 209
+  size: 50, 17
+  orig: 50, 17
+  offset: 0, 0
+  index: -1
+guangxianhong
+  rotate: false
+  xy: 677, 135
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+guangxianlan
+  rotate: false
+  xy: 702, 14
+  size: 35, 35
+  orig: 40, 40
+  offset: 3, 2
+  index: -1
+guangxianlv
+  rotate: false
+  xy: 677, 93
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+guangyunlanb
+  rotate: false
+  xy: 227, 3
+  size: 223, 223
+  orig: 225, 225
+  offset: 0, 1
+  index: -1
+guangyunlang
+  rotate: false
+  xy: 452, 3
+  size: 223, 223
+  orig: 225, 225
+  offset: 0, 1
+  index: -1
+guangyunlanr
+  rotate: false
+  xy: 2, 2
+  size: 223, 224
+  orig: 225, 225
+  offset: 0, 0
+  index: -1
+lanshuijinghong
+  rotate: false
+  xy: 677, 51
+  size: 23, 40
+  orig: 23, 43
+  offset: 0, 1
+  index: -1
+lanshuijinglan
+  rotate: false
+  xy: 677, 9
+  size: 23, 40
+  orig: 23, 43
+  offset: 0, 1
+  index: -1
+lanshuijinglv
+  rotate: false
+  xy: 702, 51
+  size: 23, 40
+  orig: 23, 43
+  offset: 0, 1
+  index: -1

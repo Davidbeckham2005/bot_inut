@@ -1,0 +1,132 @@
+
+changjing_senlinyewan_qianjing.png
+size: 1057,527
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_senlinyewan-dashu1
+  rotate: true
+  xy: 913, 2
+  size: 39, 24
+  orig: 39, 24
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_dashu2
+  rotate: false
+  xy: 1008, 107
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_dashu3
+  rotate: false
+  xy: 939, 7
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_dashu4
+  rotate: false
+  xy: 966, 8
+  size: 33, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_dashu5
+  rotate: false
+  xy: 913, 88
+  size: 44, 52
+  orig: 44, 52
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_dashu6
+  rotate: false
+  xy: 913, 142
+  size: 53, 43
+  orig: 53, 43
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_dashu7
+  rotate: false
+  xy: 2, 13
+  size: 909, 512
+  orig: 909, 512
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye1
+  rotate: false
+  xy: 959, 103
+  size: 23, 37
+  orig: 23, 37
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye10
+  rotate: false
+  xy: 996, 72
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye11
+  rotate: false
+  xy: 913, 187
+  size: 138, 338
+  orig: 138, 338
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye2
+  rotate: false
+  xy: 1016, 143
+  size: 29, 42
+  orig: 29, 42
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye3
+  rotate: true
+  xy: 942, 44
+  size: 42, 26
+  orig: 42, 26
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye4
+  rotate: false
+  xy: 984, 112
+  size: 22, 35
+  orig: 22, 35
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye5
+  rotate: false
+  xy: 968, 149
+  size: 46, 36
+  orig: 46, 36
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye6
+  rotate: false
+  xy: 996, 44
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye7
+  rotate: false
+  xy: 970, 67
+  size: 24, 34
+  orig: 24, 34
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye8
+  rotate: false
+  xy: 1028, 73
+  size: 27, 32
+  orig: 27, 33
+  offset: 0, 0
+  index: -1
+changjing_senlinyewan_shuye9
+  rotate: false
+  xy: 913, 43
+  size: 27, 43
+  orig: 27, 43
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,174 @@
+
+effect_shegu.png
+size: 853,1036
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_12012302daofang_jizhong_0001
+  rotate: true
+  xy: 548, 2
+  size: 158, 123
+  orig: 290, 200
+  offset: 53, 36
+  index: -1
+effect_12012302daofang_jizhong_0002
+  rotate: true
+  xy: 695, 160
+  size: 177, 147
+  orig: 290, 200
+  offset: 40, 33
+  index: -1
+effect_12012302daofang_jizhong_0003
+  rotate: true
+  xy: 390, 35
+  size: 208, 156
+  orig: 290, 200
+  offset: 26, 29
+  index: -1
+effect_12012302daofang_jizhong_0004
+  rotate: true
+  xy: 226, 7
+  size: 212, 162
+  orig: 290, 200
+  offset: 22, 28
+  index: -1
+effect_12012302daofang_jizhong_0005
+  rotate: false
+  xy: 2, 10
+  size: 222, 161
+  orig: 290, 200
+  offset: 18, 27
+  index: -1
+effect_12012302daofang_jizhong_0006
+  rotate: true
+  xy: 341, 245
+  size: 231, 134
+  orig: 290, 200
+  offset: 12, 25
+  index: -1
+effect_12012302daofang_jizhong_0007
+  rotate: true
+  xy: 196, 221
+  size: 243, 143
+  orig: 290, 200
+  offset: 6, 24
+  index: -1
+effect_12012302daofang_jizhong_0008
+  rotate: true
+  xy: 176, 466
+  size: 268, 148
+  orig: 290, 200
+  offset: 5, 24
+  index: -1
+effect_12012302daofang_jizhong_0009
+  rotate: true
+  xy: 326, 478
+  size: 260, 153
+  orig: 290, 200
+  offset: 0, 21
+  index: -1
+effect_12012302daofang_jizhong_0010
+  rotate: true
+  xy: 703, 545
+  size: 204, 138
+  orig: 290, 200
+  offset: 37, 37
+  index: -1
+effect_12012302daofang_jizhong_0011
+  rotate: false
+  xy: 481, 368
+  size: 204, 140
+  orig: 290, 200
+  offset: 37, 36
+  index: -1
+effect_12012302daofang_jizhong_0012
+  rotate: true
+  xy: 548, 162
+  size: 204, 145
+  orig: 290, 200
+  offset: 37, 33
+  index: -1
+effect_12012302daofang_jizhong_0013
+  rotate: true
+  xy: 703, 339
+  size: 204, 148
+  orig: 290, 200
+  offset: 26, 29
+  index: -1
+effect_12012302daofang_jizhong_0014
+  rotate: true
+  xy: 754, 823
+  size: 211, 96
+  orig: 290, 200
+  offset: 22, 28
+  index: -1
+effect_12012302daofang_jizhong_0015
+  rotate: false
+  xy: 754, 782
+  size: 83, 39
+  orig: 290, 200
+  offset: 96, 55
+  index: -1
+effect_12012302daofang_jizhong_0016
+  rotate: false
+  xy: 477, 327
+  size: 44, 39
+  orig: 290, 200
+  offset: 135, 55
+  index: -1
+effect_12012302daofang_jizhong_0017
+  rotate: false
+  xy: 477, 292
+  size: 34, 33
+  orig: 290, 200
+  offset: 140, 55
+  index: -1
+effect_shegu_bao_01
+  rotate: false
+  xy: 144, 736
+  size: 180, 298
+  orig: 220, 299
+  offset: 20, 1
+  index: -1
+effect_shegu_bao_02
+  rotate: false
+  xy: 2, 451
+  size: 172, 276
+  orig: 220, 299
+  offset: 24, 10
+  index: -1
+effect_shegu_bao_03
+  rotate: false
+  xy: 2, 173
+  size: 192, 276
+  orig: 220, 299
+  offset: 14, 10
+  index: -1
+effect_shegu_bao_04
+  rotate: false
+  xy: 326, 740
+  size: 208, 294
+  orig: 220, 299
+  offset: 6, 0
+  index: -1
+effect_shegu_bao_05
+  rotate: false
+  xy: 536, 751
+  size: 216, 283
+  orig: 220, 299
+  offset: 2, 0
+  index: -1
+effect_shegu_bao_06
+  rotate: false
+  xy: 481, 510
+  size: 220, 228
+  orig: 220, 299
+  offset: 0, 16
+  index: -1
+guangzhu
+  rotate: false
+  xy: 2, 729
+  size: 140, 305
+  orig: 157, 343
+  offset: 5, 12
+  index: -1

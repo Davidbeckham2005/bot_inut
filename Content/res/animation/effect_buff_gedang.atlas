@@ -1,0 +1,13 @@
+
+effect_buff_gedang.png
+size: 158,186
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_gedang
+  rotate: false
+  xy: 2, 2
+  size: 154, 182
+  orig: 154, 182
+  offset: 0, 0
+  index: -1

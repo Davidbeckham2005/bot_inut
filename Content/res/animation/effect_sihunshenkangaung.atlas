@@ -1,0 +1,27 @@
+
+effect_sihunshenkangaung.png
+size: 145,368
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shsk_7
+  rotate: true
+  xy: 2, 244
+  size: 122, 141
+  orig: 122, 141
+  offset: 0, 0
+  index: -1
+shsk_8
+  rotate: true
+  xy: 2, 2
+  size: 120, 136
+  orig: 120, 136
+  offset: 0, 0
+  index: -1
+shsk_9
+  rotate: true
+  xy: 2, 124
+  size: 118, 138
+  orig: 118, 138
+  offset: 0, 0
+  index: -1

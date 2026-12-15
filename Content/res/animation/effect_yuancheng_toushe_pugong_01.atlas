@@ -1,0 +1,111 @@
+
+effect_yuancheng_toushe_pugong_01.png
+size: 2005,436
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_jinzhan_a_01
+  rotate: false
+  xy: 340, 64
+  size: 296, 370
+  orig: 371, 386
+  offset: 30, 16
+  index: -1
+effect_jinzhan_a_02
+  rotate: true
+  xy: 1592, 145
+  size: 289, 292
+  orig: 371, 386
+  offset: 44, 44
+  index: -1
+effect_jinzhan_a_03
+  rotate: false
+  xy: 1272, 114
+  size: 318, 320
+  orig: 371, 386
+  offset: 28, 29
+  index: -1
+effect_jinzhan_a_04
+  rotate: true
+  xy: 638, 82
+  size: 352, 309
+  orig: 371, 386
+  offset: 0, 31
+  index: -1
+effect_jinzhan_a_05
+  rotate: false
+  xy: 949, 109
+  size: 321, 325
+  orig: 371, 386
+  offset: 16, 23
+  index: -1
+effect_jinzhan_a_06
+  rotate: true
+  xy: 2, 63
+  size: 371, 336
+  orig: 371, 386
+  offset: 0, 18
+  index: -1
+effect_yuancheng_toushe_01_pugong_bao_01
+  rotate: true
+  xy: 1756, 34
+  size: 109, 115
+  orig: 221, 150
+  offset: 53, 16
+  index: -1
+effect_yuancheng_toushe_01_pugong_bao_02.png
+  rotate: false
+  xy: 1592, 26
+  size: 162, 117
+  orig: 221, 150
+  offset: 26, 16
+  index: -1
+effect_yuancheng_toushe_01_pugong_bao_03.png
+  rotate: true
+  xy: 1886, 257
+  size: 177, 117
+  orig: 221, 150
+  offset: 19, 19
+  index: -1
+effect_yuancheng_toushe_01_pugong_bao_04.png
+  rotate: true
+  xy: 1886, 78
+  size: 177, 115
+  orig: 221, 150
+  offset: 19, 20
+  index: -1
+effect_yuancheng_toushe_01_pugong_jijunengliang_01
+  rotate: true
+  xy: 1272, 4
+  size: 108, 113
+  orig: 120, 129
+  offset: 5, 10
+  index: -1
+effect_yuancheng_toushe_01_pugong_jijunengliang_02
+  rotate: true
+  xy: 949, 6
+  size: 101, 108
+  orig: 120, 129
+  offset: 9, 12
+  index: -1
+effect_yuancheng_toushe_01_pugong_jijunengliang_03
+  rotate: false
+  xy: 1059, 2
+  size: 105, 105
+  orig: 120, 129
+  offset: 8, 14
+  index: -1
+effect_yuancheng_toushe_01_pugong_jijunengliang_04
+  rotate: false
+  xy: 1387, 3
+  size: 108, 109
+  orig: 120, 129
+  offset: 5, 10
+  index: -1
+effect_yuancheng_toushe_01_pugong_qiu.png
+  rotate: true
+  xy: 1497, 68
+  size: 44, 45
+  orig: 52, 53
+  offset: 4, 4
+  index: -1

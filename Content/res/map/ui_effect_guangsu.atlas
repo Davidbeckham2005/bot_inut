@@ -1,0 +1,55 @@
+
+ui_effect_guangsu.png
+size: 647,364
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangsu
+  rotate: false
+  xy: 2, 2
+  size: 402, 360
+  orig: 402, 360
+  offset: 0, 0
+  index: -1
+guangyun2
+  rotate: false
+  xy: 406, 20
+  size: 106, 106
+  orig: 128, 123
+  offset: 11, 8
+  index: -1
+guangyun_D
+  rotate: false
+  xy: 406, 128
+  size: 239, 234
+  orig: 267, 278
+  offset: 14, 20
+  index: -1
+huang
+  rotate: false
+  xy: 589, 112
+  size: 13, 14
+  orig: 17, 18
+  offset: 2, 2
+  index: -1
+huang_D
+  rotate: false
+  xy: 514, 25
+  size: 28, 27
+  orig: 34, 34
+  offset: 3, 3
+  index: -1
+qing
+  rotate: false
+  xy: 514, 54
+  size: 73, 72
+  orig: 80, 77
+  offset: 4, 3
+  index: -1
+qing_X
+  rotate: false
+  xy: 514, 2
+  size: 21, 21
+  orig: 27, 28
+  offset: 3, 3
+  index: -1

@@ -1,0 +1,62 @@
+
+effect_duanbing_jinzhan_pugong_04.png
+size: 720,622
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_duanbing_jinzhan_pugong_04_daoguang_01
+  rotate: true
+  xy: 549, 193
+  size: 207, 157
+  orig: 216, 183
+  offset: 1, 9
+  index: -1
+effect_duanbing_jinzhan_pugong_04_daoguang_02
+  rotate: false
+  xy: 339, 236
+  size: 208, 164
+  orig: 216, 183
+  offset: 1, 8
+  index: -1
+effect_duanbing_jinzhan_pugong_04_daoguang_03
+  rotate: false
+  xy: 339, 66
+  size: 208, 168
+  orig: 216, 183
+  offset: 1, 8
+  index: -1
+effect_duanbing_jinzhan_pugong_04_daoguang_04
+  rotate: false
+  xy: 549, 26
+  size: 169, 165
+  orig: 216, 183
+  offset: 11, 11
+  index: -1
+qibo_01
+  rotate: false
+  xy: 2, 442
+  size: 335, 178
+  orig: 335, 218
+  offset: 0, 0
+  index: -1
+qibo_02
+  rotate: false
+  xy: 2, 222
+  size: 335, 218
+  orig: 335, 218
+  offset: 0, 0
+  index: -1
+qibo_03
+  rotate: false
+  xy: 339, 402
+  size: 335, 218
+  orig: 335, 218
+  offset: 0, 0
+  index: -1
+qibo_04
+  rotate: false
+  xy: 2, 2
+  size: 335, 218
+  orig: 335, 218
+  offset: 0, 0
+  index: -1

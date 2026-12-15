@@ -1,0 +1,167 @@
+
+effect_shashengwanyaohuadaidao_pugong.png
+size: 1985,385
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao
+  rotate: false
+  xy: 1869, 115
+  size: 114, 110
+  orig: 147, 138
+  offset: 16, 14
+  index: -1
+bao0001
+  rotate: true
+  xy: 871, 27
+  size: 121, 55
+  orig: 231, 254
+  offset: 0, 147
+  index: -1
+bao0003
+  rotate: true
+  xy: 1730, 223
+  size: 160, 137
+  orig: 231, 254
+  offset: 0, 66
+  index: -1
+bao0004
+  rotate: false
+  xy: 1721, 15
+  size: 142, 170
+  orig: 231, 254
+  offset: 21, 30
+  index: -1
+bao0005
+  rotate: true
+  xy: 1153, 2
+  size: 158, 170
+  orig: 231, 254
+  offset: 21, 30
+  index: -1
+bao0006
+  rotate: false
+  xy: 1371, 187
+  size: 165, 196
+  orig: 231, 254
+  offset: 24, 37
+  index: -1
+bao0007
+  rotate: false
+  xy: 1538, 187
+  size: 190, 196
+  orig: 231, 254
+  offset: 18, 37
+  index: -1
+bao0008
+  rotate: false
+  xy: 978, 162
+  size: 190, 221
+  orig: 231, 254
+  offset: 18, 21
+  index: -1
+bao0009
+  rotate: false
+  xy: 1170, 162
+  size: 199, 221
+  orig: 231, 254
+  offset: 13, 21
+  index: -1
+bao0010
+  rotate: false
+  xy: 184, 150
+  size: 199, 233
+  orig: 231, 254
+  offset: 13, 14
+  index: -1
+bao0011
+  rotate: false
+  xy: 385, 150
+  size: 204, 233
+  orig: 231, 254
+  offset: 10, 14
+  index: -1
+bao0012
+  rotate: false
+  xy: 591, 150
+  size: 204, 233
+  orig: 231, 254
+  offset: 10, 16
+  index: -1
+bao0013
+  rotate: false
+  xy: 797, 150
+  size: 179, 233
+  orig: 231, 254
+  offset: 38, 16
+  index: -1
+bao0014
+  rotate: false
+  xy: 2, 143
+  size: 180, 240
+  orig: 231, 254
+  offset: 38, 11
+  index: -1
+bao0015
+  rotate: true
+  xy: 1371, 4
+  size: 181, 173
+  orig: 231, 254
+  offset: 37, 48
+  index: -1
+bao0016
+  rotate: true
+  xy: 1546, 4
+  size: 181, 173
+  orig: 231, 254
+  offset: 37, 48
+  index: -1
+bao0017
+  rotate: false
+  xy: 978, 7
+  size: 173, 153
+  orig: 231, 254
+  offset: 34, 48
+  index: -1
+xian0001
+  rotate: true
+  xy: 1325, 67
+  size: 93, 44
+  orig: 231, 151
+  offset: 15, 91
+  index: -1
+xian0002
+  rotate: true
+  xy: 1869, 227
+  size: 156, 89
+  orig: 231, 151
+  offset: 5, 56
+  index: -1
+xian0003
+  rotate: false
+  xy: 223, 13
+  size: 218, 135
+  orig: 231, 151
+  offset: 5, 11
+  index: -1
+xian0004
+  rotate: false
+  xy: 2, 7
+  size: 219, 134
+  orig: 231, 151
+  offset: 5, 12
+  index: -1
+xian0005
+  rotate: false
+  xy: 658, 18
+  size: 211, 130
+  orig: 231, 151
+  offset: 5, 15
+  index: -1
+xian0006
+  rotate: false
+  xy: 443, 16
+  size: 213, 132
+  orig: 231, 151
+  offset: 5, 12
+  index: -1

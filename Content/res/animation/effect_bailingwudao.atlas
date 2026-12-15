@@ -1,0 +1,167 @@
+
+effect_bailingwudao.png
+size: 1671,391
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: true
+  xy: 1250, 36
+  size: 175, 128
+  orig: 312, 237
+  offset: 73, 14
+  index: -1
+bao_02
+  rotate: true
+  xy: 330, 145
+  size: 244, 152
+  orig: 312, 237
+  offset: 37, 29
+  index: -1
+bao_03
+  rotate: true
+  xy: 166, 138
+  size: 251, 162
+  orig: 312, 237
+  offset: 31, 35
+  index: -1
+bao_04
+  rotate: true
+  xy: 2, 136
+  size: 253, 162
+  orig: 312, 237
+  offset: 29, 43
+  index: -1
+bao_05
+  rotate: false
+  xy: 166, 22
+  size: 250, 114
+  orig: 312, 237
+  offset: 30, 92
+  index: -1
+effect_ui_bailingwudao_guang
+  rotate: true
+  xy: 484, 168
+  size: 221, 204
+  orig: 221, 204
+  offset: 0, 0
+  index: -1
+effect_ui_bailingwudao_quan
+  rotate: true
+  xy: 1551, 92
+  size: 87, 88
+  orig: 90, 92
+  offset: 2, 2
+  index: -1
+effect_ui_bailingwudao_shangsheng_01
+  rotate: true
+  xy: 1524, 279
+  size: 110, 127
+  orig: 144, 207
+  offset: 22, 28
+  index: -1
+effect_ui_bailingwudao_shangsheng_02
+  rotate: false
+  xy: 1397, 231
+  size: 125, 158
+  orig: 144, 207
+  offset: 11, 11
+  index: -1
+effect_ui_bailingwudao_shangsheng_03
+  rotate: true
+  xy: 2, 8
+  size: 126, 159
+  orig: 144, 207
+  offset: 11, 13
+  index: -1
+effect_ui_bailingwudao_shangsheng_04
+  rotate: false
+  xy: 876, 204
+  size: 129, 185
+  orig: 144, 207
+  offset: 8, 7
+  index: -1
+effect_ui_bailingwudao_shangsheng_05
+  rotate: false
+  xy: 935, 18
+  size: 129, 184
+  orig: 144, 207
+  offset: 8, 13
+  index: -1
+effect_ui_bailingwudao_shangsheng_06
+  rotate: false
+  xy: 1135, 213
+  size: 129, 176
+  orig: 144, 207
+  offset: 8, 24
+  index: -1
+effect_ui_bailingwudao_shangsheng_07
+  rotate: false
+  xy: 1266, 217
+  size: 129, 172
+  orig: 144, 207
+  offset: 8, 29
+  index: -1
+effect_ui_bailingwudao_shangsheng_08
+  rotate: false
+  xy: 1007, 206
+  size: 126, 183
+  orig: 144, 207
+  offset: 6, 21
+  index: -1
+effect_ui_bailingwudao_yuan
+  rotate: false
+  xy: 1551, 2
+  size: 87, 88
+  orig: 90, 92
+  offset: 2, 2
+  index: -1
+shangsheng_01
+  rotate: false
+  xy: 1380, 43
+  size: 169, 172
+  orig: 207, 229
+  offset: 17, 22
+  index: -1
+shangsheng_02
+  rotate: false
+  xy: 1066, 21
+  size: 182, 183
+  orig: 207, 229
+  offset: 11, 19
+  index: -1
+shangsheng_03
+  rotate: false
+  xy: 690, 196
+  size: 184, 193
+  orig: 207, 229
+  offset: 11, 20
+  index: -1
+shangsheng_04
+  rotate: true
+  xy: 623, 15
+  size: 151, 198
+  orig: 207, 229
+  offset: 26, 17
+  index: -1
+shangsheng_05
+  rotate: true
+  xy: 418, 23
+  size: 120, 203
+  orig: 207, 229
+  offset: 43, 16
+  index: -1
+shangsheng_06
+  rotate: false
+  xy: 823, 6
+  size: 110, 188
+  orig: 207, 229
+  offset: 43, 11
+  index: -1
+shangsheng_07
+  rotate: true
+  xy: 1551, 181
+  size: 96, 118
+  orig: 207, 229
+  offset: 51, 58
+  index: -1

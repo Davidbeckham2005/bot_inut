@@ -1,0 +1,202 @@
+
+hero_etianwan.png
+size: 570,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 442, 90
+  size: 72, 50
+  orig: 72, 50
+  offset: 0, 0
+  index: -1
+root_chest_01
+  rotate: false
+  xy: 304, 3
+  size: 39, 40
+  orig: 39, 40
+  offset: 0, 0
+  index: -1
+root_chest_02
+  rotate: true
+  xy: 543, 109
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 353, 49
+  size: 87, 91
+  orig: 87, 91
+  offset: 0, 0
+  index: -1
+root_head _01
+  rotate: false
+  xy: 2, 7
+  size: 68, 133
+  orig: 70, 135
+  offset: 0, 2
+  index: -1
+root_head _03
+  rotate: true
+  xy: 209, 4
+  size: 28, 35
+  orig: 28, 35
+  offset: 0, 0
+  index: -1
+root_head _04
+  rotate: false
+  xy: 474, 6
+  size: 31, 37
+  orig: 31, 37
+  offset: 0, 0
+  index: -1
+root_head _cry
+  rotate: true
+  xy: 72, 31
+  size: 109, 93
+  orig: 110, 93
+  offset: 0, 0
+  index: -1
+root_head _die
+  rotate: true
+  xy: 260, 45
+  size: 95, 91
+  orig: 95, 91
+  offset: 0, 0
+  index: -1
+root_head _yun
+  rotate: true
+  xy: 167, 34
+  size: 106, 91
+  orig: 106, 91
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 516, 81
+  size: 59, 25
+  orig: 59, 25
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 167, 2
+  size: 30, 40
+  orig: 30, 40
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 401, 5
+  size: 42, 37
+  orig: 42, 40
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: true
+  xy: 533, 62
+  size: 17, 32
+  orig: 17, 32
+  offset: 0, 0
+  index: -1
+root_hip_04
+  rotate: true
+  xy: 440, 4
+  size: 39, 32
+  orig: 39, 32
+  offset: 0, 0
+  index: -1
+root_hip_05
+  rotate: true
+  xy: 541, 45
+  size: 15, 23
+  orig: 15, 23
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 353, 12
+  size: 35, 46
+  orig: 35, 46
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 541, 3
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 494, 82
+  size: 13, 6
+  orig: 13, 6
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 246, 5
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 507, 11
+  size: 32, 35
+  orig: 32, 35
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 543, 83
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 442, 45
+  size: 43, 50
+  orig: 43, 50
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 541, 25
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 345, 2
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 246, 19
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 260, 4
+  size: 39, 42
+  orig: 39, 42
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 494, 48
+  size: 31, 37
+  orig: 31, 37
+  offset: 0, 0
+  index: -1

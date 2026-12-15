@@ -1,0 +1,259 @@
+GuildShopModel = {
+desc = {
+ID = "#序号ID",
+typeID = "商品资源类型",
+modelID = "商品模型ID",
+num = "商品数量",
+needCoin = "售卖贡献",
+perMaxNum = "每日限购",
+totalMaxNum = "总限购",
+needBuildingLV = "需要商店建筑等级",
+order = "排序"
+},
+key = {"ID"},
+items_count = 22,
+items = {
+[1] = {
+ID = 1,
+typeID = 1605,
+modelID = 16050001,
+num = 10,
+needCoin = 200,
+perMaxNum = 20,
+totalMaxNum = 0,
+needBuildingLV = 1,
+order = 1
+},
+[2] = {
+ID = 2,
+typeID = 1605,
+modelID = 16050016,
+num = 1,
+needCoin = 300,
+perMaxNum = 1,
+totalMaxNum = 0,
+needBuildingLV = 2,
+order = 2
+},
+[3] = {
+ID = 3,
+typeID = 1501,
+modelID = 15010005,
+num = 1,
+needCoin = 600,
+perMaxNum = 20,
+totalMaxNum = 0,
+needBuildingLV = 4,
+order = 5
+},
+[4] = {
+ID = 4,
+typeID = 1501,
+modelID = 15010013,
+num = 1,
+needCoin = 600,
+perMaxNum = 20,
+totalMaxNum = 0,
+needBuildingLV = 4,
+order = 6
+},
+[5] = {
+ID = 5,
+typeID = 1501,
+modelID = 15010021,
+num = 1,
+needCoin = 600,
+perMaxNum = 20,
+totalMaxNum = 0,
+needBuildingLV = 4,
+order = 7
+},
+[6] = {
+ID = 6,
+typeID = 1501,
+modelID = 15010036,
+num = 1,
+needCoin = 600,
+perMaxNum = 20,
+totalMaxNum = 0,
+needBuildingLV = 5,
+order = 8
+},
+[7] = {
+ID = 7,
+typeID = 1501,
+modelID = 15010020,
+num = 1,
+needCoin = 600,
+perMaxNum = 20,
+totalMaxNum = 0,
+needBuildingLV = 5,
+order = 9
+},
+[8] = {
+ID = 8,
+typeID = 1501,
+modelID = 15010015,
+num = 1,
+needCoin = 600,
+perMaxNum = 20,
+totalMaxNum = 0,
+needBuildingLV = 5,
+order = 10
+},
+[9] = {
+ID = 9,
+typeID = 1302,
+modelID = 13020507,
+num = 1,
+needCoin = 6000,
+perMaxNum = 0,
+totalMaxNum = 1,
+needBuildingLV = 6,
+order = 11
+},
+[10] = {
+ID = 10,
+typeID = 1602,
+modelID = 16020011,
+num = 1,
+needCoin = 6000,
+perMaxNum = 1,
+totalMaxNum = 0,
+needBuildingLV = 7,
+order = 12
+},
+[11] = {
+ID = 11,
+typeID = 1602,
+modelID = 16020012,
+num = 1,
+needCoin = 6000,
+perMaxNum = 1,
+totalMaxNum = 0,
+needBuildingLV = 7,
+order = 13
+},
+[12] = {
+ID = 12,
+typeID = 1605,
+modelID = 16050066,
+num = 1,
+needCoin = 10000,
+perMaxNum = 0,
+totalMaxNum = 3,
+needBuildingLV = 9,
+order = 14
+},
+[13] = {
+ID = 13,
+typeID = 1501,
+modelID = 15010001,
+num = 1,
+needCoin = 3000,
+perMaxNum = 10,
+totalMaxNum = 0,
+needBuildingLV = 10,
+order = 15
+},
+[14] = {
+ID = 14,
+typeID = 1501,
+modelID = 15010010,
+num = 1,
+needCoin = 3000,
+perMaxNum = 10,
+totalMaxNum = 0,
+needBuildingLV = 10,
+order = 16
+},
+[15] = {
+ID = 15,
+typeID = 1501,
+modelID = 15010017,
+num = 1,
+needCoin = 3000,
+perMaxNum = 10,
+totalMaxNum = 0,
+needBuildingLV = 10,
+order = 17
+},
+[16] = {
+ID = 16,
+typeID = 1605,
+modelID = 16050020,
+num = 1,
+needCoin = 10000,
+perMaxNum = 0,
+totalMaxNum = 3,
+needBuildingLV = 12,
+order = 18
+},
+[17] = {
+ID = 17,
+typeID = 1606,
+modelID = 16060003,
+num = 1,
+needCoin = 30000,
+perMaxNum = 0,
+totalMaxNum = 1,
+needBuildingLV = 16,
+order = 19
+},
+[18] = {
+ID = 18,
+typeID = 1606,
+modelID = 16060004,
+num = 1,
+needCoin = 30000,
+perMaxNum = 0,
+totalMaxNum = 1,
+needBuildingLV = 18,
+order = 20
+},
+[19] = {
+ID = 19,
+typeID = 1301,
+modelID = 13010608,
+num = 1,
+needCoin = 50000,
+perMaxNum = 0,
+totalMaxNum = 1,
+needBuildingLV = 20,
+order = 21
+},
+[20] = {
+ID = 20,
+typeID = 1605,
+modelID = 16050067,
+num = 1,
+needCoin = 50000,
+perMaxNum = 0,
+totalMaxNum = 3,
+needBuildingLV = 22,
+order = 22
+},
+[21] = {
+ID = 21,
+typeID = 1605,
+modelID = 16050068,
+num = 1,
+needCoin = 100000,
+perMaxNum = 0,
+totalMaxNum = 1,
+needBuildingLV = 28,
+order = 23
+},
+[22] = {
+ID = 22,
+typeID = 1301,
+modelID = 13010705,
+num = 1,
+needCoin = 200000,
+perMaxNum = 0,
+totalMaxNum = 1,
+needBuildingLV = 30,
+order = 24
+}
+}
+}

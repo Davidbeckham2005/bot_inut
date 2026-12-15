@@ -1,0 +1,69 @@
+
+effect_boss_wanyaozhiwang.png
+size: 1619,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_bao_01
+  rotate: true
+  xy: 473, 15
+  size: 111, 227
+  orig: 125, 245
+  offset: 6, 7
+  index: -1
+effect_bao_02
+  rotate: true
+  xy: 238, 26
+  size: 100, 233
+  orig: 125, 245
+  offset: 19, 9
+  index: -1
+effect_bao_03
+  rotate: true
+  xy: 2, 37
+  size: 89, 234
+  orig: 125, 245
+  offset: 21, 11
+  index: -1
+effect_bao_04
+  rotate: true
+  xy: 1294, 17
+  size: 109, 185
+  orig: 125, 245
+  offset: 13, 13
+  index: -1
+effect_bao_05
+  rotate: true
+  xy: 1104, 8
+  size: 118, 188
+  orig: 125, 245
+  offset: 4, 13
+  index: -1
+effect_bao_06
+  rotate: true
+  xy: 905, 3
+  size: 123, 197
+  orig: 125, 245
+  offset: 1, 13
+  index: -1
+effect_bao_07
+  rotate: true
+  xy: 702, 2
+  size: 124, 201
+  orig: 125, 245
+  offset: 0, 13
+  index: -1
+effect_bao_08
+  rotate: false
+  xy: 1481, 44
+  size: 122, 35
+  orig: 125, 245
+  offset: 1, 21
+  index: -1
+effect_qi
+  rotate: false
+  xy: 1481, 81
+  size: 136, 45
+  orig: 136, 45
+  offset: 0, 0
+  index: -1

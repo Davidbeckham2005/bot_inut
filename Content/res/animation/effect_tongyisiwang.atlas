@@ -1,0 +1,160 @@
+
+effect_tongyisiwang.png
+size: 2020,1167
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+die0001
+  rotate: false
+  xy: 996, 2
+  size: 98, 46
+  orig: 350, 394
+  offset: 133, 40
+  index: -1
+die0003
+  rotate: false
+  xy: 1598, 18
+  size: 228, 311
+  orig: 350, 394
+  offset: 51, 25
+  index: -1
+die0005
+  rotate: false
+  xy: 1726, 525
+  size: 266, 317
+  orig: 350, 394
+  offset: 14, 21
+  index: -1
+die0007
+  rotate: false
+  xy: 1726, 844
+  size: 261, 321
+  orig: 350, 394
+  offset: 19, 18
+  index: -1
+die0009
+  rotate: false
+  xy: 1284, 76
+  size: 312, 349
+  orig: 350, 394
+  offset: 20, 20
+  index: -1
+die0011
+  rotate: false
+  xy: 1267, 427
+  size: 320, 366
+  orig: 350, 394
+  offset: 17, 11
+  index: -1
+die0013
+  rotate: false
+  xy: 335, 400
+  size: 323, 377
+  orig: 350, 394
+  offset: 11, 7
+  index: -1
+die0015
+  rotate: false
+  xy: 2, 394
+  size: 331, 383
+  orig: 350, 394
+  offset: 2, 1
+  index: -1
+die0017
+  rotate: false
+  xy: 345, 22
+  size: 319, 376
+  orig: 350, 394
+  offset: 6, 4
+  index: -1
+die0019
+  rotate: false
+  xy: 660, 412
+  size: 312, 374
+  orig: 350, 394
+  offset: 19, 8
+  index: -1
+die0021
+  rotate: false
+  xy: 347, 788
+  size: 323, 377
+  orig: 350, 394
+  offset: 23, 11
+  index: -1
+die0023
+  rotate: false
+  xy: 666, 40
+  size: 328, 370
+  orig: 350, 394
+  offset: 22, 15
+  index: -1
+die0025
+  rotate: false
+  xy: 2, 11
+  size: 341, 381
+  orig: 350, 394
+  offset: 8, 6
+  index: -1
+die0027
+  rotate: false
+  xy: 2, 779
+  size: 343, 386
+  orig: 350, 394
+  offset: 6, 2
+  index: -1
+die0029
+  rotate: false
+  xy: 672, 792
+  size: 333, 373
+  orig: 350, 394
+  offset: 6, 7
+  index: -1
+die0031
+  rotate: false
+  xy: 974, 420
+  size: 291, 370
+  orig: 350, 394
+  offset: 49, 10
+  index: -1
+die0033
+  rotate: false
+  xy: 1007, 795
+  size: 328, 370
+  orig: 350, 394
+  offset: 10, 15
+  index: -1
+die0035
+  rotate: false
+  xy: 996, 50
+  size: 286, 368
+  orig: 350, 394
+  offset: 18, 20
+  index: -1
+die0037
+  rotate: false
+  xy: 1337, 799
+  size: 193, 366
+  orig: 350, 394
+  offset: 87, 22
+  index: -1
+die0039
+  rotate: false
+  xy: 1532, 803
+  size: 192, 362
+  orig: 350, 394
+  offset: 88, 23
+  index: -1
+die0041
+  rotate: true
+  xy: 1598, 331
+  size: 192, 315
+  orig: 350, 394
+  offset: 88, 23
+  index: -1
+die0043
+  rotate: false
+  xy: 1828, 18
+  size: 190, 311
+  orig: 350, 394
+  offset: 89, 25
+  index: -1

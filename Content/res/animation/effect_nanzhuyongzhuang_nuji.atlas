@@ -1,0 +1,125 @@
+
+effect_nanzhuyongzhuang_nuji.png
+size: 813,271
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baobao0001
+  rotate: false
+  xy: 401, 175
+  size: 43, 39
+  orig: 146, 149
+  offset: 45, 56
+  index: -1
+baobao0002
+  rotate: false
+  xy: 238, 28
+  size: 54, 54
+  orig: 146, 149
+  offset: 43, 52
+  index: -1
+baobao0003
+  rotate: false
+  xy: 688, 183
+  size: 85, 86
+  orig: 146, 149
+  offset: 28, 29
+  index: -1
+baobao0004
+  rotate: false
+  xy: 126, 3
+  size: 110, 112
+  orig: 146, 149
+  offset: 21, 15
+  index: -1
+baobao0005
+  rotate: false
+  xy: 2, 117
+  size: 133, 132
+  orig: 146, 149
+  offset: 4, 12
+  index: -1
+baobao0006
+  rotate: false
+  xy: 137, 117
+  size: 133, 132
+  orig: 146, 149
+  offset: 4, 12
+  index: -1
+baobao0007
+  rotate: false
+  xy: 272, 84
+  size: 127, 130
+  orig: 146, 149
+  offset: 4, 12
+  index: -1
+baobao0008
+  rotate: false
+  xy: 401, 7
+  size: 126, 124
+  orig: 146, 149
+  offset: 5, 12
+  index: -1
+baobao0009
+  rotate: false
+  xy: 529, 10
+  size: 100, 121
+  orig: 146, 149
+  offset: 21, 15
+  index: -1
+baobao0010
+  rotate: false
+  xy: 586, 148
+  size: 100, 121
+  orig: 146, 149
+  offset: 21, 15
+  index: -1
+baobao0011
+  rotate: false
+  xy: 731, 2
+  size: 65, 94
+  orig: 146, 149
+  offset: 36, 35
+  index: -1
+baobao0012
+  rotate: false
+  xy: 2, 7
+  size: 122, 108
+  orig: 146, 149
+  offset: 15, 26
+  index: -1
+baobao0013
+  rotate: false
+  xy: 631, 36
+  size: 98, 110
+  orig: 146, 149
+  offset: 22, 20
+  index: -1
+guangtiao
+  rotate: false
+  xy: 2, 251
+  size: 296, 18
+  orig: 396, 24
+  offset: 46, 4
+  index: -1
+hong
+  rotate: false
+  xy: 731, 98
+  size: 80, 83
+  orig: 106, 106
+  offset: 12, 12
+  index: -1
+huabna
+  rotate: false
+  xy: 300, 216
+  size: 150, 53
+  orig: 160, 145
+  offset: 7, 45
+  index: -1
+huang
+  rotate: false
+  xy: 452, 133
+  size: 132, 136
+  orig: 161, 161
+  offset: 14, 13
+  index: -1

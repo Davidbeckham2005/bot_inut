@@ -1,0 +1,516 @@
+HeroRebornCheer = {
+desc = {
+ID = "#总转生阶数",
+APADD = "攻击加成",
+HPADD = "血量加成",
+DEFADD = "防御加成"
+},
+key = {"ID"},
+items_count = 84,
+items = {
+[1] = {
+ID = 1,
+APADD = 89,
+HPADD = 623,
+DEFADD = 30
+},
+[2] = {
+ID = 2,
+APADD = 178,
+HPADD = 1246,
+DEFADD = 59
+},
+[3] = {
+ID = 3,
+APADD = 267,
+HPADD = 1869,
+DEFADD = 89
+},
+[4] = {
+ID = 4,
+APADD = 356,
+HPADD = 2492,
+DEFADD = 119
+},
+[5] = {
+ID = 5,
+APADD = 445,
+HPADD = 3115,
+DEFADD = 148
+},
+[6] = {
+ID = 6,
+APADD = 534,
+HPADD = 3738,
+DEFADD = 178
+},
+[7] = {
+ID = 7,
+APADD = 623,
+HPADD = 4361,
+DEFADD = 208
+},
+[8] = {
+ID = 8,
+APADD = 712,
+HPADD = 4984,
+DEFADD = 237
+},
+[9] = {
+ID = 9,
+APADD = 801,
+HPADD = 5607,
+DEFADD = 267
+},
+[10] = {
+ID = 10,
+APADD = 890,
+HPADD = 6230,
+DEFADD = 297
+},
+[11] = {
+ID = 11,
+APADD = 979,
+HPADD = 6853,
+DEFADD = 326
+},
+[12] = {
+ID = 12,
+APADD = 1068,
+HPADD = 7476,
+DEFADD = 356
+},
+[13] = {
+ID = 13,
+APADD = 1157,
+HPADD = 8099,
+DEFADD = 386
+},
+[14] = {
+ID = 14,
+APADD = 1246,
+HPADD = 8722,
+DEFADD = 415
+},
+[15] = {
+ID = 15,
+APADD = 1335,
+HPADD = 9345,
+DEFADD = 445
+},
+[16] = {
+ID = 16,
+APADD = 1424,
+HPADD = 9968,
+DEFADD = 475
+},
+[17] = {
+ID = 17,
+APADD = 1513,
+HPADD = 10591,
+DEFADD = 504
+},
+[18] = {
+ID = 18,
+APADD = 1602,
+HPADD = 11214,
+DEFADD = 534
+},
+[19] = {
+ID = 19,
+APADD = 1691,
+HPADD = 11837,
+DEFADD = 564
+},
+[20] = {
+ID = 20,
+APADD = 1780,
+HPADD = 12460,
+DEFADD = 593
+},
+[21] = {
+ID = 21,
+APADD = 1869,
+HPADD = 13083,
+DEFADD = 623
+},
+[22] = {
+ID = 22,
+APADD = 1958,
+HPADD = 13706,
+DEFADD = 653
+},
+[23] = {
+ID = 23,
+APADD = 2047,
+HPADD = 14329,
+DEFADD = 682
+},
+[24] = {
+ID = 24,
+APADD = 2136,
+HPADD = 14952,
+DEFADD = 712
+},
+[25] = {
+ID = 25,
+APADD = 2225,
+HPADD = 15575,
+DEFADD = 742
+},
+[26] = {
+ID = 26,
+APADD = 2314,
+HPADD = 16198,
+DEFADD = 771
+},
+[27] = {
+ID = 27,
+APADD = 2403,
+HPADD = 16821,
+DEFADD = 801
+},
+[28] = {
+ID = 28,
+APADD = 2492,
+HPADD = 17444,
+DEFADD = 831
+},
+[29] = {
+ID = 29,
+APADD = 2581,
+HPADD = 18067,
+DEFADD = 860
+},
+[30] = {
+ID = 30,
+APADD = 2670,
+HPADD = 18690,
+DEFADD = 890
+},
+[31] = {
+ID = 31,
+APADD = 2759,
+HPADD = 19313,
+DEFADD = 920
+},
+[32] = {
+ID = 32,
+APADD = 2848,
+HPADD = 19936,
+DEFADD = 949
+},
+[33] = {
+ID = 33,
+APADD = 2937,
+HPADD = 20559,
+DEFADD = 979
+},
+[34] = {
+ID = 34,
+APADD = 3026,
+HPADD = 21182,
+DEFADD = 1009
+},
+[35] = {
+ID = 35,
+APADD = 3115,
+HPADD = 21805,
+DEFADD = 1038
+},
+[36] = {
+ID = 36,
+APADD = 3204,
+HPADD = 22428,
+DEFADD = 1068
+},
+[37] = {
+ID = 37,
+APADD = 3383,
+HPADD = 23681,
+DEFADD = 1128
+},
+[38] = {
+ID = 38,
+APADD = 3562,
+HPADD = 24934,
+DEFADD = 1187
+},
+[39] = {
+ID = 39,
+APADD = 3741,
+HPADD = 26187,
+DEFADD = 1247
+},
+[40] = {
+ID = 40,
+APADD = 3920,
+HPADD = 27440,
+DEFADD = 1307
+},
+[41] = {
+ID = 41,
+APADD = 4099,
+HPADD = 28693,
+DEFADD = 1366
+},
+[42] = {
+ID = 42,
+APADD = 4278,
+HPADD = 29946,
+DEFADD = 1426
+},
+[43] = {
+ID = 43,
+APADD = 4457,
+HPADD = 31199,
+DEFADD = 1486
+},
+[44] = {
+ID = 44,
+APADD = 4636,
+HPADD = 32452,
+DEFADD = 1545
+},
+[45] = {
+ID = 45,
+APADD = 4815,
+HPADD = 33705,
+DEFADD = 1605
+},
+[46] = {
+ID = 46,
+APADD = 4994,
+HPADD = 34958,
+DEFADD = 1665
+},
+[47] = {
+ID = 47,
+APADD = 5173,
+HPADD = 36211,
+DEFADD = 1724
+},
+[48] = {
+ID = 48,
+APADD = 5352,
+HPADD = 37464,
+DEFADD = 1784
+},
+[49] = {
+ID = 49,
+APADD = 5531,
+HPADD = 38717,
+DEFADD = 1844
+},
+[50] = {
+ID = 50,
+APADD = 5710,
+HPADD = 39970,
+DEFADD = 1903
+},
+[51] = {
+ID = 51,
+APADD = 5889,
+HPADD = 41223,
+DEFADD = 1963
+},
+[52] = {
+ID = 52,
+APADD = 6068,
+HPADD = 42476,
+DEFADD = 2023
+},
+[53] = {
+ID = 53,
+APADD = 6247,
+HPADD = 43729,
+DEFADD = 2082
+},
+[54] = {
+ID = 54,
+APADD = 6426,
+HPADD = 44982,
+DEFADD = 2142
+},
+[55] = {
+ID = 55,
+APADD = 6605,
+HPADD = 46235,
+DEFADD = 2202
+},
+[56] = {
+ID = 56,
+APADD = 6784,
+HPADD = 47488,
+DEFADD = 2261
+},
+[57] = {
+ID = 57,
+APADD = 6963,
+HPADD = 48741,
+DEFADD = 2321
+},
+[58] = {
+ID = 58,
+APADD = 7142,
+HPADD = 49994,
+DEFADD = 2381
+},
+[59] = {
+ID = 59,
+APADD = 7321,
+HPADD = 51247,
+DEFADD = 2440
+},
+[60] = {
+ID = 60,
+APADD = 7500,
+HPADD = 52500,
+DEFADD = 2500
+},
+[61] = {
+ID = 61,
+APADD = 7768,
+HPADD = 54376,
+DEFADD = 2589
+},
+[62] = {
+ID = 62,
+APADD = 8036,
+HPADD = 56252,
+DEFADD = 2679
+},
+[63] = {
+ID = 63,
+APADD = 8304,
+HPADD = 58128,
+DEFADD = 2768
+},
+[64] = {
+ID = 64,
+APADD = 8572,
+HPADD = 60004,
+DEFADD = 2857
+},
+[65] = {
+ID = 65,
+APADD = 8840,
+HPADD = 61880,
+DEFADD = 2947
+},
+[66] = {
+ID = 66,
+APADD = 9108,
+HPADD = 63756,
+DEFADD = 3036
+},
+[67] = {
+ID = 67,
+APADD = 9376,
+HPADD = 65632,
+DEFADD = 3125
+},
+[68] = {
+ID = 68,
+APADD = 9644,
+HPADD = 67508,
+DEFADD = 3215
+},
+[69] = {
+ID = 69,
+APADD = 9912,
+HPADD = 69384,
+DEFADD = 3304
+},
+[70] = {
+ID = 70,
+APADD = 10180,
+HPADD = 71260,
+DEFADD = 3393
+},
+[71] = {
+ID = 71,
+APADD = 10448,
+HPADD = 73136,
+DEFADD = 3483
+},
+[72] = {
+ID = 72,
+APADD = 10716,
+HPADD = 75012,
+DEFADD = 3572
+},
+[73] = {
+ID = 73,
+APADD = 11073,
+HPADD = 77511,
+DEFADD = 3691
+},
+[74] = {
+ID = 74,
+APADD = 11430,
+HPADD = 80010,
+DEFADD = 3810
+},
+[75] = {
+ID = 75,
+APADD = 11787,
+HPADD = 82509,
+DEFADD = 3929
+},
+[76] = {
+ID = 76,
+APADD = 12144,
+HPADD = 85008,
+DEFADD = 4048
+},
+[77] = {
+ID = 77,
+APADD = 12501,
+HPADD = 87507,
+DEFADD = 4167
+},
+[78] = {
+ID = 78,
+APADD = 12858,
+HPADD = 90006,
+DEFADD = 4286
+},
+[79] = {
+ID = 79,
+APADD = 13215,
+HPADD = 92505,
+DEFADD = 4405
+},
+[80] = {
+ID = 80,
+APADD = 13572,
+HPADD = 95004,
+DEFADD = 4524
+},
+[81] = {
+ID = 81,
+APADD = 13929,
+HPADD = 97503,
+DEFADD = 4643
+},
+[82] = {
+ID = 82,
+APADD = 14286,
+HPADD = 100002,
+DEFADD = 4762
+},
+[83] = {
+ID = 83,
+APADD = 14643,
+HPADD = 102501,
+DEFADD = 4881
+},
+[84] = {
+ID = 84,
+APADD = 15000,
+HPADD = 105000,
+DEFADD = 5000
+}
+}
+}

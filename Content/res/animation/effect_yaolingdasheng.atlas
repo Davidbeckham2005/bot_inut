@@ -1,0 +1,139 @@
+
+effect_yaolingdasheng.png
+size: 952,302
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+03
+  rotate: false
+  xy: 196, 76
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+GF_014
+  rotate: true
+  xy: 262, 78
+  size: 62, 58
+  orig: 64, 64
+  offset: 1, 4
+  index: -1
+GF_444
+  rotate: false
+  xy: 667, 42
+  size: 124, 124
+  orig: 128, 128
+  offset: 2, 2
+  index: -1
+bao_01
+  rotate: false
+  xy: 732, 179
+  size: 112, 121
+  orig: 163, 186
+  offset: 42, 5
+  index: -1
+bao_02
+  rotate: false
+  xy: 610, 168
+  size: 120, 132
+  orig: 163, 186
+  offset: 33, 15
+  index: -1
+bao_03
+  rotate: false
+  xy: 272, 152
+  size: 135, 148
+  orig: 163, 186
+  offset: 15, 20
+  index: -1
+bao_04
+  rotate: false
+  xy: 322, 2
+  size: 143, 148
+  orig: 163, 186
+  offset: 5, 30
+  index: -1
+bao_05
+  rotate: true
+  xy: 409, 153
+  size: 147, 143
+  orig: 163, 186
+  offset: 2, 39
+  index: -1
+bao_06
+  rotate: true
+  xy: 467, 4
+  size: 147, 135
+  orig: 163, 186
+  offset: 0, 51
+  index: -1
+bo
+  rotate: true
+  xy: 2, 76
+  size: 224, 192
+  orig: 224, 198
+  offset: 0, 0
+  index: -1
+gongjianshou_huangzhong_gongjian
+  rotate: false
+  xy: 554, 153
+  size: 54, 147
+  orig: 54, 147
+  offset: 0, 0
+  index: -1
+gongjianshou_huangzhong_gongjianbao_01
+  rotate: false
+  xy: 604, 14
+  size: 61, 137
+  orig: 74, 158
+  offset: 6, 21
+  index: -1
+gongjianshou_huangzhong_gongjianbao_02
+  rotate: true
+  xy: 2, 11
+  size: 63, 158
+  orig: 74, 158
+  offset: 5, 0
+  index: -1
+gongjianshou_huangzhong_gongjianbao_03
+  rotate: true
+  xy: 162, 6
+  size: 68, 158
+  orig: 74, 158
+  offset: 3, 0
+  index: -1
+gongjianshou_huangzhong_gongjianbao_04
+  rotate: false
+  xy: 196, 142
+  size: 74, 158
+  orig: 74, 158
+  offset: 0, 0
+  index: -1
+gongjianshou_huangzhong_qi_01
+  rotate: false
+  xy: 846, 180
+  size: 102, 53
+  orig: 104, 65
+  offset: 0, 0
+  index: -1
+gongjianshou_huangzhong_qi_02
+  rotate: true
+  xy: 793, 8
+  size: 102, 65
+  orig: 104, 65
+  offset: 0, 0
+  index: -1
+gongjianshou_huangzhong_qi_03
+  rotate: false
+  xy: 793, 112
+  size: 104, 65
+  orig: 104, 65
+  offset: 0, 0
+  index: -1
+gongjianshou_huangzhong_qi_04
+  rotate: false
+  xy: 846, 235
+  size: 104, 65
+  orig: 104, 65
+  offset: 0, 0
+  index: -1

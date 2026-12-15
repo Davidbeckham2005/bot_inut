@@ -1,0 +1,146 @@
+
+hero_chuyun.png
+size: 491,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_chuyun
+  rotate: false
+  xy: 2, 129
+  size: 149, 121
+  orig: 149, 133
+  offset: 0, 6
+  index: -1
+root_chest
+  rotate: false
+  xy: 290, 47
+  size: 81, 78
+  orig: 81, 78
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 153, 127
+  size: 123, 142
+  orig: 123, 142
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 297, 127
+  size: 123, 142
+  orig: 123, 142
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 2, 4
+  size: 123, 142
+  orig: 123, 142
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 146, 2
+  size: 123, 142
+  orig: 123, 142
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 441, 176
+  size: 74, 18
+  orig: 74, 18
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 426, 33
+  size: 49, 35
+  orig: 49, 35
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 461, 202
+  size: 48, 28
+  orig: 48, 28
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 441, 120
+  size: 54, 46
+  orig: 54, 49
+  offset: 0, 3
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 461, 177
+  size: 19, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 477, 55
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 373, 17
+  size: 43, 34
+  orig: 43, 34
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 335, 4
+  size: 35, 41
+  orig: 35, 41
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 373, 95
+  size: 53, 30
+  orig: 53, 30
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 428, 70
+  size: 52, 48
+  orig: 52, 48
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 461, 189
+  size: 21, 11
+  orig: 21, 11
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 418, 14
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 373, 53
+  size: 51, 40
+  orig: 51, 40
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 290, 10
+  size: 35, 43
+  orig: 35, 43
+  offset: 0, 0
+  index: -1

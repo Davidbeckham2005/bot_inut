@@ -1,0 +1,97 @@
+
+hero_fuhuodeyaoguailinghun.png
+size: 883,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 600, 18
+  size: 92, 111
+  orig: 92, 111
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 159, 7
+  size: 103, 145
+  orig: 103, 145
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 306, 6
+  size: 104, 145
+  orig: 104, 145
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 2, 6
+  size: 104, 155
+  orig: 104, 155
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 453, 7
+  size: 103, 145
+  orig: 103, 145
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 833, 75
+  size: 48, 35
+  orig: 48, 35
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 751, 2
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 793, 3
+  size: 38, 35
+  orig: 38, 35
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 713, 29
+  size: 36, 81
+  orig: 36, 81
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 806, 51
+  size: 25, 59
+  orig: 25, 59
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 833, 42
+  size: 31, 46
+  orig: 31, 46
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 751, 40
+  size: 53, 70
+  orig: 53, 70
+  offset: 0, 0
+  index: -1
+root_tail
+  rotate: false
+  xy: 833, 3
+  size: 24, 37
+  orig: 24, 37
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,34 @@
+
+ui_yaoling_1.png
+size: 176,71
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_eye
+  rotate: false
+  xy: 2, 7
+  size: 64, 37
+  orig: 64, 37
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 103, 3
+  size: 71, 66
+  orig: 71, 66
+  offset: 0, 0
+  index: -1
+root_tail
+  rotate: true
+  xy: 2, 2
+  size: 3, 32
+  orig: 3, 32
+  offset: 0, 0
+  index: -1
+root_yingzi
+  rotate: false
+  xy: 2, 46
+  size: 99, 23
+  orig: 99, 23
+  offset: 0, 0
+  index: -1

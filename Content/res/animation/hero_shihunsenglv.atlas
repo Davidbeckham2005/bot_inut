@@ -1,0 +1,174 @@
+
+hero_shihunsenglv.png
+size: 761,238
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_kuileirenou_01
+  rotate: true
+  xy: 2, 10
+  size: 226, 340
+  orig: 226, 340
+  offset: 0, 0
+  index: -1
+pugong_kuileirenou_02
+  rotate: false
+  xy: 424, 86
+  size: 77, 150
+  orig: 82, 156
+  offset: 3, 3
+  index: -1
+root_chest
+  rotate: false
+  xy: 665, 83
+  size: 66, 60
+  orig: 66, 60
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 582, 145
+  size: 79, 91
+  orig: 79, 91
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 663, 145
+  size: 90, 91
+  orig: 90, 91
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 503, 45
+  size: 79, 91
+  orig: 79, 91
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 584, 52
+  size: 79, 91
+  orig: 79, 91
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 344, 11
+  size: 68, 32
+  orig: 68, 32
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 414, 2
+  size: 41, 60
+  orig: 41, 60
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 665, 47
+  size: 34, 56
+  orig: 34, 56
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: true
+  xy: 528, 15
+  size: 28, 46
+  orig: 28, 46
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 424, 47
+  size: 37, 60
+  orig: 37, 60
+  offset: 0, 0
+  index: -1
+root_l_eyebrow
+  rotate: false
+  xy: 732, 20
+  size: 25, 21
+  orig: 25, 21
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 486, 66
+  size: 18, 15
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 733, 122
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+root_l_mustache
+  rotate: false
+  xy: 636, 16
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 476, 9
+  size: 34, 50
+  orig: 34, 50
+  offset: 0, 0
+  index: -1
+root_mustache_a
+  rotate: false
+  xy: 503, 138
+  size: 77, 98
+  orig: 79, 100
+  offset: 2, 2
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 584, 4
+  size: 50, 46
+  orig: 50, 46
+  offset: 0, 0
+  index: -1
+root_r_eyebrow
+  rotate: false
+  xy: 699, 13
+  size: 31, 28
+  orig: 31, 28
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 636, 2
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+root_r_mustache
+  rotate: false
+  xy: 723, 43
+  size: 36, 38
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 663, 13
+  size: 32, 34
+  orig: 32, 34
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: false
+  xy: 344, 45
+  size: 78, 191
+  orig: 78, 191
+  offset: 0, 0
+  index: -1

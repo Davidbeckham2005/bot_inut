@@ -1,0 +1,55 @@
+
+effect_tongyi_gongjiyanchen.png
+size: 802,110
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_tongyi_gongjiyanchen_01
+  rotate: true
+  xy: 766, 53
+  size: 55, 34
+  orig: 146, 113
+  offset: 79, 2
+  index: -1
+effect_tongyi_gongjiyanchen_02
+  rotate: false
+  xy: 654, 22
+  size: 110, 86
+  orig: 146, 113
+  offset: 29, 2
+  index: -1
+effect_tongyi_gongjiyanchen_03
+  rotate: false
+  xy: 529, 12
+  size: 123, 96
+  orig: 146, 113
+  offset: 16, 2
+  index: -1
+effect_tongyi_gongjiyanchen_04
+  rotate: false
+  xy: 399, 6
+  size: 128, 102
+  orig: 146, 113
+  offset: 11, 2
+  index: -1
+effect_tongyi_gongjiyanchen_05
+  rotate: false
+  xy: 135, 3
+  size: 130, 105
+  orig: 146, 113
+  offset: 9, 2
+  index: -1
+effect_tongyi_gongjiyanchen_06
+  rotate: false
+  xy: 267, 3
+  size: 130, 105
+  orig: 146, 113
+  offset: 9, 2
+  index: -1
+effect_tongyi_gongjiyanchen_07
+  rotate: false
+  xy: 2, 2
+  size: 131, 106
+  orig: 146, 113
+  offset: 8, 2
+  index: -1

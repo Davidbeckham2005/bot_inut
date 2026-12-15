@@ -1,0 +1,139 @@
+
+hero_lingyuexianji.png
+size: 668,265
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 216, 138
+  size: 155, 125
+  orig: 155, 125
+  offset: 0, 0
+  index: -1
+root_hari_01
+  rotate: true
+  xy: 545, 30
+  size: 40, 60
+  orig: 40, 60
+  offset: 0, 0
+  index: -1
+root_hari_02
+  rotate: true
+  xy: 607, 12
+  size: 58, 59
+  orig: 58, 59
+  offset: 0, 0
+  index: -1
+root_hari_03
+  rotate: false
+  xy: 504, 49
+  size: 39, 85
+  orig: 39, 85
+  offset: 0, 0
+  index: -1
+root_hari_04
+  rotate: true
+  xy: 111, 22
+  size: 23, 78
+  orig: 23, 78
+  offset: 0, 0
+  index: -1
+root_hari_05
+  rotate: false
+  xy: 2, 47
+  size: 106, 216
+  orig: 106, 216
+  offset: 0, 0
+  index: -1
+root_hari_06
+  rotate: false
+  xy: 110, 47
+  size: 104, 216
+  orig: 104, 216
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 373, 136
+  size: 127, 142
+  orig: 127, 142
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 517, 136
+  size: 127, 142
+  orig: 127, 142
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 216, 9
+  size: 127, 142
+  orig: 127, 142
+  offset: 0, 0
+  index: -1
+root_head_eye
+  rotate: true
+  xy: 360, 7
+  size: 127, 142
+  orig: 127, 142
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 504, 4
+  size: 43, 29
+  orig: 43, 29
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 2, 6
+  size: 107, 39
+  orig: 107, 39
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 611, 73
+  size: 50, 61
+  orig: 50, 61
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 191, 19
+  size: 26, 12
+  orig: 26, 12
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 535, 4
+  size: 21, 24
+  orig: 21, 24
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 545, 72
+  size: 64, 62
+  orig: 64, 62
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 111, 5
+  size: 29, 15
+  orig: 29, 15
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 142, 2
+  size: 18, 29
+  orig: 18, 29
+  offset: 0, 0
+  index: -1

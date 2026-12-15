@@ -1,0 +1,34 @@
+
+changjing_pingyuan_jinjing.png
+size: 497,170
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_pingyuan_jinjing_qianchengzhiwu_01
+  rotate: true
+  xy: 2, 41
+  size: 51, 210
+  orig: 51, 210
+  offset: 0, 0
+  index: -1
+changjing_pingyuan_jinjing_qianchengzhiwu_02
+  rotate: true
+  xy: 2, 94
+  size: 74, 406
+  orig: 74, 406
+  offset: 0, 0
+  index: -1
+changjing_pingyuan_jinjing_qianchengzhiwu_03
+  rotate: false
+  xy: 410, 27
+  size: 85, 141
+  orig: 85, 141
+  offset: 0, 0
+  index: -1
+changjing_pingyuan_jinjing_qianchengzhiwu_04
+  rotate: true
+  xy: 214, 2
+  size: 90, 189
+  orig: 90, 189
+  offset: 0, 0
+  index: -1

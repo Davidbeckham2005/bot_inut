@@ -1,0 +1,167 @@
+
+effect_laodongjienan_pugong.png
+size: 1608,310
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_20160407menghao_jizhong_0001
+  rotate: false
+  xy: 1498, 186
+  size: 108, 122
+  orig: 150, 200
+  offset: 24, 0
+  index: -1
+effect_20160407menghao_jizhong_0002
+  rotate: true
+  xy: 1374, 181
+  size: 127, 122
+  orig: 150, 200
+  offset: 14, 0
+  index: -1
+effect_20160407menghao_jizhong_0003
+  rotate: false
+  xy: 2, 108
+  size: 130, 200
+  orig: 150, 200
+  offset: 13, 0
+  index: -1
+effect_20160407menghao_jizhong_0004
+  rotate: false
+  xy: 134, 108
+  size: 135, 200
+  orig: 150, 200
+  offset: 10, 0
+  index: -1
+effect_20160407menghao_jizhong_0005
+  rotate: false
+  xy: 271, 108
+  size: 141, 200
+  orig: 150, 200
+  offset: 7, 0
+  index: -1
+effect_20160407menghao_jizhong_0006
+  rotate: false
+  xy: 414, 108
+  size: 141, 200
+  orig: 150, 200
+  offset: 8, 0
+  index: -1
+effect_20160407menghao_jizhong_0007
+  rotate: false
+  xy: 557, 112
+  size: 139, 196
+  orig: 150, 200
+  offset: 9, 0
+  index: -1
+effect_20160407menghao_jizhong_0008
+  rotate: false
+  xy: 698, 112
+  size: 135, 196
+  orig: 150, 200
+  offset: 11, 0
+  index: -1
+effect_20160407menghao_jizhong_0009
+  rotate: false
+  xy: 944, 117
+  size: 143, 191
+  orig: 150, 200
+  offset: 4, 6
+  index: -1
+effect_20160407menghao_jizhong_0010
+  rotate: false
+  xy: 1089, 117
+  size: 137, 191
+  orig: 150, 200
+  offset: 6, 6
+  index: -1
+effect_20160407menghao_jizhong_0011
+  rotate: false
+  xy: 1228, 117
+  size: 144, 191
+  orig: 150, 200
+  offset: 3, 6
+  index: -1
+effect_20160407menghao_jizhong_0012
+  rotate: true
+  xy: 947, 11
+  size: 104, 191
+  orig: 150, 200
+  offset: 22, 6
+  index: -1
+effect_20160407menghao_jizhong_0013
+  rotate: true
+  xy: 2, 2
+  size: 104, 192
+  orig: 150, 200
+  offset: 22, 5
+  index: -1
+effect_20160407menghao_jizhong_0014
+  rotate: true
+  xy: 196, 2
+  size: 104, 192
+  orig: 150, 200
+  offset: 22, 5
+  index: -1
+effect_20160407menghao_jizhong_0015
+  rotate: true
+  xy: 557, 5
+  size: 105, 193
+  orig: 150, 200
+  offset: 21, 4
+  index: -1
+effect_20160407menghao_jizhong_0016
+  rotate: true
+  xy: 752, 5
+  size: 105, 193
+  orig: 150, 200
+  offset: 21, 4
+  index: -1
+effect_20160407menghao_jizhong_0017
+  rotate: false
+  xy: 835, 115
+  size: 107, 193
+  orig: 150, 200
+  offset: 20, 4
+  index: -1
+effect_20160407menghao_jizhong_0018
+  rotate: true
+  xy: 1277, 9
+  size: 106, 134
+  orig: 150, 200
+  offset: 20, 4
+  index: -1
+effect_20160407menghao_jizhong_0019
+  rotate: true
+  xy: 1140, 11
+  size: 104, 135
+  orig: 150, 200
+  offset: 20, 5
+  index: -1
+effect_20160407menghao_jizhong_0020
+  rotate: false
+  xy: 1498, 117
+  size: 104, 67
+  orig: 150, 200
+  offset: 20, 5
+  index: -1
+effect_20160407menghao_jizhong_0021
+  rotate: false
+  xy: 1374, 118
+  size: 70, 61
+  orig: 148, 225
+  offset: 26, 31
+  index: -1
+effect_20160407menghao_jizhong_0022
+  rotate: false
+  xy: 1413, 55
+  size: 70, 61
+  orig: 148, 225
+  offset: 26, 31
+  index: -1
+jianqi
+  rotate: true
+  xy: 390, 60
+  size: 46, 155
+  orig: 49, 160
+  offset: 1, 0
+  index: -1

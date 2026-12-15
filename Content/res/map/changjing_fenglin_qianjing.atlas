@@ -1,0 +1,83 @@
+
+changjing_fenglin_qianjing.png
+size: 1189,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_fenglin_zhiwu_01
+  rotate: false
+  xy: 1044, 113
+  size: 70, 110
+  orig: 70, 110
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_02
+  rotate: true
+  xy: 1117, 9
+  size: 54, 70
+  orig: 54, 70
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_03
+  rotate: true
+  xy: 913, 225
+  size: 89, 162
+  orig: 89, 162
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_04
+  rotate: false
+  xy: 913, 89
+  size: 129, 134
+  orig: 129, 134
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_05
+  rotate: false
+  xy: 1117, 65
+  size: 66, 77
+  orig: 66, 77
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_06
+  rotate: true
+  xy: 913, 2
+  size: 85, 131
+  orig: 85, 131
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_07
+  rotate: false
+  xy: 1077, 229
+  size: 108, 85
+  orig: 108, 85
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_08
+  rotate: false
+  xy: 1046, 21
+  size: 69, 90
+  orig: 69, 90
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_09
+  rotate: false
+  xy: 1116, 144
+  size: 63, 83
+  orig: 63, 83
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_1
+  rotate: false
+  xy: 2, 160
+  size: 909, 154
+  orig: 909, 154
+  offset: 0, 0
+  index: -1
+changjing_fenglin_zhiwu_2
+  rotate: false
+  xy: 2, 16
+  size: 909, 142
+  orig: 909, 142
+  offset: 0, 0
+  index: -1

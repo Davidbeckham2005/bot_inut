@@ -1,0 +1,55 @@
+
+effect_wangliangwan.png
+size: 521,217
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_wangliangwan_01
+  rotate: false
+  xy: 417, 12
+  size: 94, 94
+  orig: 124, 106
+  offset: 1, 12
+  index: -1
+effect_wangliangwan_02
+  rotate: true
+  xy: 422, 108
+  size: 107, 97
+  orig: 124, 106
+  offset: 1, 9
+  index: -1
+effect_wangliangwan_03
+  rotate: false
+  xy: 302, 112
+  size: 118, 103
+  orig: 124, 106
+  offset: 1, 3
+  index: -1
+effect_wangliangwan_04
+  rotate: false
+  xy: 176, 2
+  size: 123, 106
+  orig: 124, 106
+  offset: 1, 0
+  index: -1
+effect_wangliangwan_05
+  rotate: false
+  xy: 176, 110
+  size: 124, 105
+  orig: 124, 106
+  offset: 0, 0
+  index: -1
+effect_wangliangwan_06
+  rotate: false
+  xy: 302, 7
+  size: 113, 103
+  orig: 124, 106
+  offset: 11, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 2, 43
+  size: 172, 172
+  orig: 174, 174
+  offset: 0, 2
+  index: -1

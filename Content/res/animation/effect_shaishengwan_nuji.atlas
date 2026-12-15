@@ -1,0 +1,111 @@
+
+effect_shaishengwan_nuji.png
+size: 874,538
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangyun
+  rotate: false
+  xy: 700, 248
+  size: 172, 172
+  orig: 174, 174
+  offset: 0, 2
+  index: -1
+xue_01
+  rotate: false
+  xy: 503, 3
+  size: 122, 115
+  orig: 181, 159
+  offset: 28, 22
+  index: -1
+xue_02
+  rotate: false
+  xy: 354, 12
+  size: 147, 121
+  orig: 181, 159
+  offset: 17, 19
+  index: -1
+xue_03
+  rotate: false
+  xy: 700, 105
+  size: 167, 141
+  orig: 181, 159
+  offset: 4, 9
+  index: -1
+xue_04
+  rotate: true
+  xy: 545, 120
+  size: 174, 153
+  orig: 181, 159
+  offset: 3, 3
+  index: -1
+xue_05
+  rotate: false
+  xy: 362, 135
+  size: 181, 159
+  orig: 181, 159
+  offset: 0, 0
+  index: -1
+zhua_01
+  rotate: false
+  xy: 2, 394
+  size: 404, 142
+  orig: 406, 147
+  offset: 0, 5
+  index: -1
+zhua_02
+  rotate: false
+  xy: 408, 422
+  size: 366, 114
+  orig: 406, 147
+  offset: 39, 5
+  index: -1
+zhua_03
+  rotate: false
+  xy: 2, 22
+  size: 319, 95
+  orig: 406, 147
+  offset: 86, 0
+  index: -1
+zhua_04
+  rotate: false
+  xy: 408, 350
+  size: 263, 70
+  orig: 406, 147
+  offset: 142, 1
+  index: -1
+zhua_05
+  rotate: false
+  xy: 397, 296
+  size: 225, 52
+  orig: 406, 147
+  offset: 180, 5
+  index: -1
+zhua_06
+  rotate: true
+  xy: 627, 2
+  size: 116, 43
+  orig: 406, 147
+  offset: 290, 10
+  index: -1
+zhuzhua_01
+  rotate: false
+  xy: 2, 218
+  size: 358, 84
+  orig: 514, 101
+  offset: 0, 5
+  index: -1
+zhuzhua_02
+  rotate: false
+  xy: 2, 304
+  size: 393, 88
+  orig: 514, 101
+  offset: 64, 9
+  index: -1
+zhuzhua_03
+  rotate: false
+  xy: 2, 119
+  size: 350, 97
+  orig: 514, 101
+  offset: 164, 4
+  index: -1

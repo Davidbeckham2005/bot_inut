@@ -1,0 +1,258 @@
+
+effcet_shengjiangpopo.png
+size: 1796,411
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_baoliang
+  rotate: false
+  xy: 2, 117
+  size: 286, 292
+  orig: 286, 292
+  offset: 0, 0
+  index: -1
+effect_di
+  rotate: false
+  xy: 581, 40
+  size: 142, 32
+  orig: 146, 32
+  offset: 4, 0
+  index: -1
+effect_di_01
+  rotate: false
+  xy: 1678, 92
+  size: 73, 69
+  orig: 130, 93
+  offset: 25, 24
+  index: -1
+effect_di_02
+  rotate: false
+  xy: 1494, 7
+  size: 92, 82
+  orig: 130, 93
+  offset: 18, 8
+  index: -1
+effect_di_03
+  rotate: true
+  xy: 726, 75
+  size: 130, 90
+  orig: 130, 93
+  offset: 0, 0
+  index: -1
+effect_guang_01
+  rotate: false
+  xy: 1321, 246
+  size: 163, 163
+  orig: 163, 163
+  offset: 0, 0
+  index: -1
+effect_guang_02
+  rotate: false
+  xy: 290, 169
+  size: 239, 240
+  orig: 239, 240
+  offset: 0, 0
+  index: -1
+effect_liang
+  rotate: false
+  xy: 1643, 263
+  size: 151, 146
+  orig: 151, 146
+  offset: 0, 0
+  index: -1
+effect_liebao_01
+  rotate: false
+  xy: 1102, 132
+  size: 123, 112
+  orig: 143, 131
+  offset: 12, 5
+  index: -1
+effect_liebao_02
+  rotate: false
+  xy: 818, 95
+  size: 129, 124
+  orig: 143, 131
+  offset: 9, 0
+  index: -1
+effect_liebao_03
+  rotate: false
+  xy: 581, 74
+  size: 143, 131
+  orig: 143, 131
+  offset: 0, 0
+  index: -1
+effect_neibao_01
+  rotate: false
+  xy: 1591, 76
+  size: 85, 85
+  orig: 218, 202
+  offset: 76, 35
+  index: -1
+effect_neibao_02
+  rotate: false
+  xy: 1227, 126
+  size: 121, 118
+  orig: 218, 202
+  offset: 56, 19
+  index: -1
+effect_neibao_03
+  rotate: false
+  xy: 290, 2
+  size: 189, 165
+  orig: 218, 202
+  offset: 13, 9
+  index: -1
+effect_neibao_04
+  rotate: false
+  xy: 750, 221
+  size: 206, 188
+  orig: 218, 202
+  offset: 8, 5
+  index: -1
+effect_neibao_05
+  rotate: false
+  xy: 531, 207
+  size: 217, 202
+  orig: 218, 202
+  offset: 1, 0
+  index: -1
+effect_shengjiang_01
+  rotate: false
+  xy: 531, 173
+  size: 46, 32
+  orig: 122, 110
+  offset: 42, 5
+  index: -1
+effect_shengjiang_02
+  rotate: true
+  xy: 1659, 16
+  size: 58, 56
+  orig: 122, 110
+  offset: 37, 6
+  index: -1
+effect_shengjiang_03
+  rotate: false
+  xy: 1588, 5
+  size: 69, 69
+  orig: 122, 110
+  offset: 29, 5
+  index: -1
+effect_shengjiang_04
+  rotate: false
+  xy: 1302, 29
+  size: 99, 95
+  orig: 122, 110
+  offset: 16, 5
+  index: -1
+effect_shengjiang_05
+  rotate: false
+  xy: 1075, 29
+  size: 122, 101
+  orig: 122, 110
+  offset: 0, 6
+  index: -1
+effect_shengjiang_06
+  rotate: false
+  xy: 818, 2
+  size: 107, 91
+  orig: 122, 110
+  offset: 11, 6
+  index: -1
+effect_shengjiang_07
+  rotate: true
+  xy: 1403, 34
+  size: 98, 89
+  orig: 122, 110
+  offset: 18, 5
+  index: -1
+effect_shengjiang_08
+  rotate: false
+  xy: 1494, 91
+  size: 95, 86
+  orig: 122, 110
+  offset: 18, 5
+  index: -1
+effect_shengjiang_09
+  rotate: false
+  xy: 1350, 134
+  size: 116, 110
+  orig: 122, 110
+  offset: 6, 0
+  index: -1
+effect_waibao_01
+  rotate: false
+  xy: 1199, 33
+  size: 101, 91
+  orig: 184, 168
+  offset: 39, 15
+  index: -1
+effect_waibao_02
+  rotate: false
+  xy: 949, 32
+  size: 124, 112
+  orig: 184, 168
+  offset: 26, 6
+  index: -1
+effect_waibao_03
+  rotate: false
+  xy: 1486, 275
+  size: 155, 134
+  orig: 184, 168
+  offset: 11, 1
+  index: -1
+effect_waibao_04
+  rotate: false
+  xy: 1143, 254
+  size: 176, 155
+  orig: 184, 168
+  offset: 5, 3
+  index: -1
+effect_waibao_05
+  rotate: false
+  xy: 958, 246
+  size: 183, 163
+  orig: 184, 168
+  offset: 1, 5
+  index: -1
+yanchen0001
+  rotate: false
+  xy: 1486, 179
+  size: 143, 94
+  orig: 150, 105
+  offset: 5, 5
+  index: -1
+yanchen0002
+  rotate: false
+  xy: 2, 20
+  size: 145, 95
+  orig: 150, 105
+  offset: 4, 4
+  index: -1
+yanchen0003
+  rotate: false
+  xy: 149, 19
+  size: 139, 96
+  orig: 150, 105
+  offset: 5, 4
+  index: -1
+yanchen0004
+  rotate: false
+  xy: 958, 146
+  size: 142, 98
+  orig: 150, 105
+  offset: 4, 3
+  index: -1
+yanchen0005
+  rotate: false
+  xy: 1631, 163
+  size: 143, 98
+  orig: 150, 105
+  offset: 3, 4
+  index: -1
+yanchen0006
+  rotate: true
+  xy: 481, 23
+  size: 144, 98
+  orig: 150, 105
+  offset: 3, 3
+  index: -1

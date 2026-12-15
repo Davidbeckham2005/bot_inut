@@ -1,0 +1,27 @@
+
+effect_buff_wudi.png
+size: 495,189
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian
+  rotate: false
+  xy: 2, 2
+  size: 203, 185
+  orig: 203, 185
+  offset: 0, 0
+  index: -1
+quan
+  rotate: false
+  xy: 207, 38
+  size: 149, 149
+  orig: 149, 149
+  offset: 0, 0
+  index: -1
+xian
+  rotate: true
+  xy: 358, 49
+  size: 138, 135
+  orig: 138, 135
+  offset: 0, 0
+  index: -1

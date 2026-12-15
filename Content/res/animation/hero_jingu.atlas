@@ -1,0 +1,139 @@
+
+hero_jingu.png
+size: 283,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_jingu
+  rotate: true
+  xy: 133, 272
+  size: 249, 106
+  orig: 249, 106
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 108, 2
+  size: 72, 87
+  orig: 72, 87
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 133, 174
+  size: 96, 104
+  orig: 96, 104
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 2, 130
+  size: 97, 104
+  orig: 97, 104
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 108, 76
+  size: 96, 104
+  orig: 96, 104
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 2, 32
+  size: 96, 104
+  orig: 96, 104
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 214, 121
+  size: 51, 64
+  orig: 51, 64
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 241, 435
+  size: 86, 31
+  orig: 86, 31
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 241, 328
+  size: 50, 35
+  orig: 50, 35
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: true
+  xy: 239, 240
+  size: 20, 34
+  orig: 20, 34
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 239, 217
+  size: 21, 25
+  orig: 21, 25
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 239, 201
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 241, 262
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+root_l_weapon
+  rotate: true
+  xy: 241, 380
+  size: 53, 27
+  orig: 53, 27
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 266, 214
+  size: 15, 24
+  orig: 15, 24
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 108, 212
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 241, 291
+  size: 36, 35
+  orig: 36, 35
+  offset: 0, 0
+  index: -1
+root_r_weapon
+  rotate: true
+  xy: 214, 62
+  size: 57, 64
+  orig: 57, 64
+  offset: 0, 0
+  index: -1
+刀光2
+  rotate: false
+  xy: 2, 229
+  size: 129, 292
+  orig: 226, 340
+  offset: 67, 18
+  index: -1

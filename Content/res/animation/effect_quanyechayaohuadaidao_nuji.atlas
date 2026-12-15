@@ -1,0 +1,188 @@
+
+effect_quanyechayaohuadaidao_nuji.png
+size: 1823,332
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+AT20001
+  rotate: false
+  xy: 200, 3
+  size: 192, 47
+  orig: 251, 64
+  offset: 12, 14
+  index: -1
+AT20003
+  rotate: false
+  xy: 505, 5
+  size: 243, 58
+  orig: 251, 64
+  offset: 3, 5
+  index: -1
+AT20006
+  rotate: false
+  xy: 2, 3
+  size: 196, 47
+  orig: 251, 64
+  offset: 37, 11
+  index: -1
+AT20008
+  rotate: false
+  xy: 1500, 153
+  size: 177, 43
+  orig: 251, 64
+  offset: 60, 14
+  index: -1
+AT20010
+  rotate: false
+  xy: 1682, 116
+  size: 126, 33
+  orig: 251, 64
+  offset: 111, 17
+  index: -1
+AT20012
+  rotate: true
+  xy: 1810, 84
+  size: 65, 11
+  orig: 251, 64
+  offset: 167, 31
+  index: -1
+BaoAN0001
+  rotate: true
+  xy: 273, 56
+  size: 274, 230
+  orig: 275, 230
+  offset: 0, 0
+  index: -1
+Daoa0001
+  rotate: true
+  xy: 1581, 12
+  size: 139, 99
+  orig: 180, 125
+  offset: 17, 18
+  index: -1
+Daoa0002
+  rotate: false
+  xy: 1110, 4
+  size: 162, 107
+  orig: 180, 125
+  offset: 2, 12
+  index: -1
+Daoa0005
+  rotate: true
+  xy: 1500, 3
+  size: 146, 79
+  orig: 180, 125
+  offset: 29, 10
+  index: -1
+Daoa0007
+  rotate: true
+  xy: 1447, 7
+  size: 117, 47
+  orig: 180, 125
+  offset: 62, 7
+  index: -1
+Daoa0009
+  rotate: false
+  xy: 394, 12
+  size: 106, 42
+  orig: 180, 125
+  offset: 73, 7
+  index: -1
+Daoa0010
+  rotate: true
+  xy: 1274, 55
+  size: 66, 26
+  orig: 180, 125
+  offset: 113, 7
+  index: -1
+item_eff_auto_zdsr_fs_04
+  rotate: false
+  xy: 1682, 18
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+mask_21
+  rotate: false
+  xy: 1322, 2
+  size: 123, 122
+  orig: 128, 128
+  offset: 3, 3
+  index: -1
+pu_add0001
+  rotate: false
+  xy: 750, 4
+  size: 189, 86
+  orig: 288, 273
+  offset: 48, 51
+  index: -1
+pu_add0002
+  rotate: true
+  xy: 1149, 123
+  size: 207, 171
+  orig: 288, 273
+  offset: 64, 32
+  index: -1
+pu_add0004
+  rotate: false
+  xy: 1685, 151
+  size: 133, 179
+  orig: 288, 273
+  offset: 135, 43
+  index: -1
+pu_add0006
+  rotate: true
+  xy: 1748, 72
+  size: 42, 55
+  orig: 288, 273
+  offset: 172, 172
+  index: -1
+pu_an0001
+  rotate: true
+  xy: 1322, 126
+  size: 204, 176
+  orig: 288, 273
+  offset: 26, 33
+  index: -1
+pu_an0002
+  rotate: true
+  xy: 2, 52
+  size: 278, 269
+  orig: 288, 273
+  offset: 0, 4
+  index: -1
+pu_an0004
+  rotate: true
+  xy: 505, 65
+  size: 265, 235
+  orig: 288, 273
+  offset: 9, 16
+  index: -1
+pu_an0006
+  rotate: true
+  xy: 742, 92
+  size: 238, 205
+  orig: 288, 273
+  offset: 28, 31
+  index: -1
+pu_an0007
+  rotate: true
+  xy: 949, 113
+  size: 217, 198
+  orig: 288, 273
+  offset: 48, 43
+  index: -1
+pu_an0009
+  rotate: true
+  xy: 1500, 198
+  size: 132, 183
+  orig: 288, 273
+  offset: 132, 52
+  index: -1
+pu_an0011
+  rotate: true
+  xy: 941, 2
+  size: 88, 167
+  orig: 288, 273
+  offset: 170, 61
+  index: -1

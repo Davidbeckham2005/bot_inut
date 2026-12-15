@@ -1,0 +1,76 @@
+
+effect_ui_zhanyijiedian.png
+size: 118,138
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangmang
+  rotate: false
+  xy: 2, 87
+  size: 64, 28
+  orig: 64, 28
+  offset: 0, 0
+  index: -1
+quan
+  rotate: false
+  xy: 2, 117
+  size: 72, 19
+  orig: 72, 19
+  offset: 0, 0
+  index: -1
+xuanzhuan_01
+  rotate: false
+  xy: 2, 45
+  size: 60, 19
+  orig: 69, 28
+  offset: 4, 4
+  index: -1
+xuanzhuan_02
+  rotate: true
+  xy: 98, 81
+  size: 55, 18
+  orig: 69, 28
+  offset: 4, 4
+  index: -1
+xuanzhuan_03
+  rotate: false
+  xy: 2, 2
+  size: 57, 19
+  orig: 69, 28
+  offset: 4, 4
+  index: -1
+xuanzhuan_04
+  rotate: true
+  xy: 87, 14
+  size: 59, 19
+  orig: 69, 28
+  offset: 4, 4
+  index: -1
+xuanzhuan_05
+  rotate: true
+  xy: 76, 75
+  size: 61, 20
+  orig: 69, 28
+  offset: 4, 4
+  index: -1
+xuanzhuan_06
+  rotate: false
+  xy: 2, 66
+  size: 61, 19
+  orig: 69, 28
+  offset: 4, 4
+  index: -1
+xuanzhuan_07
+  rotate: false
+  xy: 2, 23
+  size: 60, 20
+  orig: 69, 28
+  offset: 4, 4
+  index: -1
+xuanzhuan_08
+  rotate: true
+  xy: 65, 13
+  size: 60, 20
+  orig: 69, 28
+  offset: 4, 4
+  index: -1

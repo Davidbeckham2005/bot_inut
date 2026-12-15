@@ -1,0 +1,118 @@
+
+hero_yinhuo.png
+size: 646,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang
+  rotate: true
+  xy: 2, 112
+  size: 155, 368
+  orig: 155, 375
+  offset: 0, 7
+  index: -1
+daoguang2
+  rotate: true
+  xy: 372, 17
+  size: 250, 136
+  orig: 251, 136
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 241, 25
+  size: 70, 85
+  orig: 70, 85
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 510, 102
+  size: 94, 106
+  orig: 94, 106
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 510, 6
+  size: 94, 106
+  orig: 94, 106
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 4
+  size: 97, 106
+  orig: 97, 106
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 101, 4
+  size: 94, 106
+  orig: 94, 106
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 510, 198
+  size: 111, 69
+  orig: 111, 69
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 241, 5
+  size: 26, 18
+  orig: 26, 18
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 215, 4
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 618, 164
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+root_l_weapon
+  rotate: false
+  xy: 197, 21
+  size: 42, 89
+  orig: 42, 89
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 350, 15
+  size: 18, 28
+  orig: 18, 28
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 197, 2
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 313, 6
+  size: 37, 35
+  orig: 37, 35
+  offset: 0, 0
+  index: -1
+root_r_weapon
+  rotate: false
+  xy: 313, 45
+  size: 57, 65
+  orig: 57, 65
+  offset: 0, 0
+  index: -1

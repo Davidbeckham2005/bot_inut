@@ -1,0 +1,48 @@
+
+c_qietu.png
+size: 1520,270
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+C_01
+  rotate: false
+  xy: 295, 115
+  size: 278, 153
+  orig: 278, 153
+  offset: 0, 0
+  index: -1
+C_03
+  rotate: false
+  xy: 854, 3
+  size: 228, 265
+  orig: 228, 265
+  offset: 0, 0
+  index: -1
+C_04
+  rotate: false
+  xy: 575, 116
+  size: 277, 152
+  orig: 281, 152
+  offset: 4, 0
+  index: -1
+C_05
+  rotate: false
+  xy: 2, 2
+  size: 291, 266
+  orig: 294, 266
+  offset: 3, 0
+  index: -1
+C_06
+  rotate: true
+  xy: 1328, 10
+  size: 258, 190
+  orig: 258, 190
+  offset: 0, 0
+  index: -1
+C_07
+  rotate: true
+  xy: 1084, 9
+  size: 259, 242
+  orig: 259, 242
+  offset: 0, 0
+  index: -1

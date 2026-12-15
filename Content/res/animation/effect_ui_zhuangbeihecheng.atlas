@@ -1,0 +1,188 @@
+
+effect_ui_zhuangbeihecheng.png
+size: 1007,534
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_zhuangbeihecheng_bao_01
+  rotate: true
+  xy: 642, 24
+  size: 120, 117
+  orig: 288, 274
+  offset: 83, 89
+  index: -1
+effect_ui_zhuangbeihecheng_bao_02
+  rotate: true
+  xy: 827, 11
+  size: 152, 163
+  orig: 288, 274
+  offset: 68, 62
+  index: -1
+effect_ui_zhuangbeihecheng_bao_03
+  rotate: true
+  xy: 827, 165
+  size: 169, 178
+  orig: 288, 274
+  offset: 59, 53
+  index: -1
+effect_ui_zhuangbeihecheng_bao_04
+  rotate: false
+  xy: 642, 146
+  size: 183, 188
+  orig: 288, 274
+  offset: 49, 48
+  index: -1
+effect_ui_zhuangbeihecheng_bao_05
+  rotate: false
+  xy: 633, 336
+  size: 196, 196
+  orig: 288, 274
+  offset: 43, 44
+  index: -1
+effect_ui_zhuangbeihecheng_bao_06
+  rotate: true
+  xy: 438, 108
+  size: 207, 202
+  orig: 288, 274
+  offset: 38, 41
+  index: -1
+effect_ui_zhuangbeihecheng_bao_07
+  rotate: true
+  xy: 232, 317
+  size: 215, 211
+  orig: 288, 274
+  offset: 34, 33
+  index: -1
+effect_ui_zhuangbeihecheng_bao_08
+  rotate: true
+  xy: 223, 59
+  size: 228, 213
+  orig: 288, 274
+  offset: 30, 26
+  index: -1
+effect_ui_zhuangbeihecheng_bao_09
+  rotate: true
+  xy: 2, 54
+  size: 233, 219
+  orig: 288, 274
+  offset: 32, 20
+  index: -1
+effect_ui_zhuangbeihecheng_bao_10
+  rotate: true
+  xy: 2, 289
+  size: 243, 228
+  orig: 288, 274
+  offset: 29, 14
+  index: -1
+effect_ui_zhuangbeihecheng_huo_01
+  rotate: true
+  xy: 795, 40
+  size: 104, 30
+  orig: 119, 48
+  offset: 8, 7
+  index: -1
+effect_ui_zhuangbeihecheng_huo_02
+  rotate: true
+  xy: 761, 37
+  size: 107, 32
+  orig: 119, 48
+  offset: 6, 7
+  index: -1
+effect_ui_zhuangbeihecheng_huo_03
+  rotate: true
+  xy: 438, 2
+  size: 104, 33
+  orig: 119, 48
+  offset: 8, 7
+  index: -1
+effect_ui_zhuangbeihecheng_huo_04
+  rotate: false
+  xy: 223, 23
+  size: 104, 34
+  orig: 119, 48
+  offset: 9, 7
+  index: -1
+effect_ui_zhuangbeihecheng_huo_05
+  rotate: false
+  xy: 108, 17
+  size: 102, 35
+  orig: 119, 48
+  offset: 9, 7
+  index: -1
+effect_ui_zhuangbeihecheng_huo_06
+  rotate: false
+  xy: 329, 25
+  size: 104, 32
+  orig: 119, 48
+  offset: 9, 7
+  index: -1
+effect_ui_zhuangbeihecheng_huo_07
+  rotate: false
+  xy: 2, 20
+  size: 104, 32
+  orig: 119, 48
+  offset: 8, 7
+  index: -1
+effect_ui_zhuangbeihecheng_huo_08
+  rotate: true
+  xy: 473, 6
+  size: 100, 34
+  orig: 119, 48
+  offset: 10, 7
+  index: -1
+effect_ui_zhuangbeihecheng_kuang
+  rotate: false
+  xy: 831, 391
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+effect_ui_zhuangbeihecheng_shangguang
+  rotate: true
+  xy: 445, 329
+  size: 203, 186
+  orig: 203, 186
+  offset: 0, 0
+  index: -1
+effect_ui_zhuangbeihecheng_xishou_01
+  rotate: true
+  xy: 509, 19
+  size: 87, 86
+  orig: 104, 99
+  offset: 8, 5
+  index: -1
+effect_ui_zhuangbeihecheng_xishou_02
+  rotate: false
+  xy: 831, 455
+  size: 80, 77
+  orig: 104, 99
+  offset: 12, 12
+  index: -1
+effect_ui_zhuangbeihecheng_xishou_03
+  rotate: false
+  xy: 913, 460
+  size: 76, 72
+  orig: 104, 99
+  offset: 14, 17
+  index: -1
+effect_ui_zhuangbeihecheng_xishou_04
+  rotate: false
+  xy: 913, 393
+  size: 72, 65
+  orig: 104, 99
+  offset: 18, 17
+  index: -1
+effect_ui_zhuangbeihecheng_xishou_05
+  rotate: true
+  xy: 597, 59
+  size: 47, 41
+  orig: 104, 99
+  offset: 31, 30
+  index: -1
+effect_ui_zhuangbeihecheng_xishou_06
+  rotate: true
+  xy: 597, 22
+  size: 35, 36
+  orig: 104, 99
+  offset: 34, 32
+  index: -1

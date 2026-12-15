@@ -1,0 +1,398 @@
+
+hero_nvzhuxinnianzhuang.png
+size: 1969,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+112
+  rotate: true
+  xy: 1673, 19
+  size: 111, 129
+  orig: 117, 139
+  offset: 1, 2
+  index: -1
+3
+  rotate: true
+  xy: 1288, 2
+  size: 97, 126
+  orig: 245, 385
+  offset: 28, 28
+  index: -1
+4
+  rotate: true
+  xy: 2, 43
+  size: 129, 199
+  orig: 245, 385
+  offset: 21, 21
+  index: -1
+5
+  rotate: false
+  xy: 675, 255
+  size: 148, 266
+  orig: 245, 385
+  offset: 14, 17
+  index: -1
+6
+  rotate: false
+  xy: 506, 200
+  size: 167, 321
+  orig: 245, 385
+  offset: 7, 19
+  index: -1
+7
+  rotate: false
+  xy: 2, 174
+  size: 184, 347
+  orig: 245, 385
+  offset: 3, 16
+  index: -1
+8
+  rotate: false
+  xy: 188, 176
+  size: 165, 345
+  orig: 245, 385
+  offset: 32, 28
+  index: -1
+9
+  rotate: false
+  xy: 355, 199
+  size: 149, 322
+  orig: 245, 385
+  offset: 30, 44
+  index: -1
+baodian0005
+  rotate: false
+  xy: 1491, 105
+  size: 180, 198
+  orig: 278, 262
+  offset: 44, 28
+  index: -1
+baodian0006
+  rotate: false
+  xy: 1288, 101
+  size: 201, 203
+  orig: 278, 262
+  offset: 33, 23
+  index: -1
+baodian0007
+  rotate: true
+  xy: 915, 46
+  size: 235, 218
+  orig: 278, 262
+  offset: 18, 16
+  index: -1
+baodian0008
+  rotate: true
+  xy: 675, 2
+  size: 251, 238
+  orig: 278, 262
+  offset: 12, 16
+  index: -1
+baodian0009
+  rotate: false
+  xy: 825, 283
+  size: 261, 238
+  orig: 278, 262
+  offset: 6, 13
+  index: -1
+baodian0010
+  rotate: false
+  xy: 1088, 306
+  size: 259, 215
+  orig: 278, 262
+  offset: 11, 15
+  index: -1
+baodian0011
+  rotate: false
+  xy: 1349, 308
+  size: 258, 213
+  orig: 278, 262
+  offset: 13, 15
+  index: -1
+baodian0012
+  rotate: false
+  xy: 1609, 305
+  size: 256, 216
+  orig: 278, 262
+  offset: 11, 14
+  index: -1
+feixing_01
+  rotate: false
+  xy: 1135, 74
+  size: 151, 230
+  orig: 196, 230
+  offset: 24, 0
+  index: -1
+root_chest_gj
+  rotate: false
+  xy: 1524, 29
+  size: 68, 74
+  orig: 70, 74
+  offset: 0, 0
+  index: -1
+root_head_01_gj
+  rotate: false
+  xy: 1863, 163
+  size: 57, 59
+  orig: 57, 59
+  offset: 0, 0
+  index: -1
+root_head_02_gj
+  rotate: true
+  xy: 250, 2
+  size: 50, 36
+  orig: 50, 36
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: false
+  xy: 1938, 306
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+root_head_03_gj
+  rotate: false
+  xy: 1673, 132
+  size: 188, 171
+  orig: 188, 171
+  offset: 0, 0
+  index: -1
+root_head_04_gj
+  rotate: false
+  xy: 337, 18
+  size: 24, 34
+  orig: 24, 34
+  offset: 0, 0
+  index: -1
+root_head_05
+  rotate: false
+  xy: 968, 8
+  size: 23, 36
+  orig: 23, 36
+  offset: 0, 0
+  index: -1
+root_head_05_gj
+  rotate: true
+  xy: 1863, 132
+  size: 29, 41
+  orig: 29, 41
+  offset: 0, 0
+  index: -1
+root_head_06
+  rotate: false
+  xy: 1196, 20
+  size: 53, 52
+  orig: 53, 52
+  offset: 0, 0
+  index: -1
+root_head_07
+  rotate: false
+  xy: 2, 2
+  size: 23, 39
+  orig: 23, 39
+  offset: 0, 0
+  index: -1
+root_head_09
+  rotate: false
+  xy: 203, 2
+  size: 45, 50
+  orig: 45, 50
+  offset: 0, 0
+  index: -1
+root_head_cry_gj
+  rotate: false
+  xy: 203, 54
+  size: 182, 120
+  orig: 182, 120
+  offset: 0, 0
+  index: -1
+root_head_die_gj
+  rotate: true
+  xy: 387, 15
+  size: 182, 120
+  orig: 182, 120
+  offset: 0, 0
+  index: -1
+root_head_gj
+  rotate: false
+  xy: 1804, 16
+  size: 127, 114
+  orig: 127, 114
+  offset: 0, 0
+  index: -1
+root_head_yun_gj
+  rotate: true
+  xy: 509, 16
+  size: 182, 120
+  orig: 182, 120
+  offset: 0, 0
+  index: -1
+root_hip_01_gj
+  rotate: false
+  xy: 631, 100
+  size: 40, 43
+  orig: 40, 43
+  offset: 0, 0
+  index: -1
+root_hip_02_gj
+  rotate: true
+  xy: 825, 258
+  size: 23, 38
+  orig: 23, 38
+  offset: 0, 0
+  index: -1
+root_jiji
+  rotate: true
+  xy: 1251, 27
+  size: 45, 34
+  orig: 45, 34
+  offset: 0, 0
+  index: -1
+root_l_calf_gj
+  rotate: true
+  xy: 355, 178
+  size: 19, 30
+  orig: 19, 30
+  offset: 0, 0
+  index: -1
+root_l_elbow_01_gj
+  rotate: true
+  xy: 915, 2
+  size: 42, 51
+  orig: 42, 51
+  offset: 0, 0
+  index: -1
+root_l_elbow_gj
+  rotate: true
+  xy: 288, 2
+  size: 50, 47
+  orig: 50, 47
+  offset: 0, 0
+  index: -1
+root_l_foot_gj
+  rotate: false
+  xy: 1656, 90
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+root_l_hand_gj
+  rotate: false
+  xy: 363, 32
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+root_l_leg_gj
+  rotate: true
+  xy: 1524, 2
+  size: 25, 46
+  orig: 25, 46
+  offset: 0, 0
+  index: -1
+root_l_shoulder_gj
+  rotate: false
+  xy: 631, 64
+  size: 28, 34
+  orig: 28, 34
+  offset: 0, 0
+  index: -1
+root_r_calf_gj
+  rotate: false
+  xy: 53, 9
+  size: 27, 32
+  orig: 27, 32
+  offset: 0, 0
+  index: -1
+root_r_elbow_01_gj
+  rotate: false
+  xy: 1135, 25
+  size: 59, 47
+  orig: 59, 47
+  offset: 0, 0
+  index: -1
+root_r_elbow_gj
+  rotate: false
+  xy: 631, 145
+  size: 41, 53
+  orig: 41, 53
+  offset: 0, 0
+  index: -1
+root_r_foot_gj
+  rotate: false
+  xy: 337, 2
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+root_r_hand_gj
+  rotate: false
+  xy: 1088, 284
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+root_r_leg_gj
+  rotate: false
+  xy: 27, 2
+  size: 24, 39
+  orig: 24, 39
+  offset: 0, 0
+  index: -1
+root_r_shoulder_gj
+  rotate: true
+  xy: 1251, 2
+  size: 23, 34
+  orig: 23, 34
+  offset: 0, 0
+  index: -1
+root_tail_01_gj
+  rotate: false
+  xy: 1863, 224
+  size: 53, 65
+  orig: 53, 65
+  offset: 0, 0
+  index: -1
+root_tail_02_gj
+  rotate: false
+  xy: 1594, 34
+  size: 60, 69
+  orig: 60, 69
+  offset: 0, 0
+  index: -1
+root_tail_03_gj
+  rotate: true
+  xy: 865, 255
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+root_tail_04_gj
+  rotate: false
+  xy: 1572, 2
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+root_tail_gj
+  rotate: false
+  xy: 1867, 291
+  size: 69, 49
+  orig: 69, 49
+  offset: 0, 0
+  index: -1
+root_weapon_01_gj
+  rotate: true
+  xy: 1416, 2
+  size: 97, 106
+  orig: 97, 106
+  offset: 0, 0
+  index: -1
+tt
+  rotate: true
+  xy: 1867, 342
+  size: 179, 90
+  orig: 179, 90
+  offset: 0, 0
+  index: -1

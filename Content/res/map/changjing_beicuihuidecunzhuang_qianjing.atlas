@@ -1,0 +1,62 @@
+
+changjing_beicuihuidecunzhuang_qianjing.png
+size: 1212,163
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_beicuihuidecunzhuang_qianjing
+  rotate: false
+  xy: 2, 6
+  size: 909, 155
+  orig: 909, 155
+  offset: 0, 0
+  index: -1
+changjing_beicuihuidecunzhuang_qianjing_zhiwu01
+  rotate: false
+  xy: 956, 61
+  size: 77, 100
+  orig: 77, 100
+  offset: 0, 0
+  index: -1
+changjing_beicuihuidecunzhuang_qianjing_zhiwu02
+  rotate: false
+  xy: 913, 49
+  size: 41, 112
+  orig: 41, 112
+  offset: 0, 0
+  index: -1
+changjing_beicuihuidecunzhuang_qianjing_zhiwu03
+  rotate: true
+  xy: 913, 18
+  size: 29, 110
+  orig: 29, 110
+  offset: 0, 0
+  index: -1
+changjing_beicuihuidecunzhuang_qianjing_zhiwu04
+  rotate: false
+  xy: 1035, 61
+  size: 88, 100
+  orig: 88, 100
+  offset: 0, 0
+  index: -1
+changjing_beicuihuidecunzhuang_qianjing_zhiwu05
+  rotate: true
+  xy: 1025, 2
+  size: 57, 98
+  orig: 57, 98
+  offset: 0, 0
+  index: -1
+changjing_beicuihuidecunzhuang_qianjing_zhiwu06
+  rotate: false
+  xy: 1125, 87
+  size: 85, 74
+  orig: 85, 74
+  offset: 0, 0
+  index: -1
+changjing_beicuihuidecunzhuang_qianjing_zhiwu07
+  rotate: true
+  xy: 1125, 39
+  size: 46, 74
+  orig: 46, 74
+  offset: 0, 0
+  index: -1

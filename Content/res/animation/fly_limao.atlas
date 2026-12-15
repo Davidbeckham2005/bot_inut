@@ -1,0 +1,139 @@
+
+fly_limao.png
+size: 488,1017
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beihouguang0001
+  rotate: false
+  xy: 164, 180
+  size: 160, 162
+  orig: 240, 234
+  offset: 38, 29
+  index: -1
+beihouguang0002
+  rotate: false
+  xy: 2, 2
+  size: 162, 164
+  orig: 240, 234
+  offset: 37, 27
+  index: -1
+beihouguang0003
+  rotate: false
+  xy: 160, 509
+  size: 163, 163
+  orig: 240, 234
+  offset: 36, 28
+  index: -1
+beihouguang0004
+  rotate: false
+  xy: 160, 344
+  size: 163, 163
+  orig: 240, 234
+  offset: 36, 28
+  index: -1
+beihouguang0005
+  rotate: false
+  xy: 326, 185
+  size: 160, 162
+  orig: 240, 234
+  offset: 38, 29
+  index: -1
+beihouguang0006
+  rotate: false
+  xy: 166, 16
+  size: 159, 162
+  orig: 240, 234
+  offset: 37, 29
+  index: -1
+beihouguang0007
+  rotate: false
+  xy: 325, 349
+  size: 158, 163
+  orig: 240, 234
+  offset: 36, 28
+  index: -1
+beihouguang0008
+  rotate: false
+  xy: 2, 168
+  size: 160, 165
+  orig: 240, 234
+  offset: 36, 27
+  index: -1
+beihouguang0009
+  rotate: false
+  xy: 165, 676
+  size: 161, 168
+  orig: 240, 234
+  offset: 36, 26
+  index: -1
+beihouguang0010
+  rotate: false
+  xy: 162, 846
+  size: 162, 169
+  orig: 240, 234
+  offset: 36, 26
+  index: -1
+beihouguang0011
+  rotate: false
+  xy: 2, 674
+  size: 161, 169
+  orig: 240, 234
+  offset: 37, 27
+  index: -1
+beihouguang0012
+  rotate: false
+  xy: 326, 846
+  size: 160, 169
+  orig: 240, 234
+  offset: 37, 28
+  index: -1
+beihouguang0013
+  rotate: false
+  xy: 2, 845
+  size: 158, 170
+  orig: 240, 234
+  offset: 39, 28
+  index: -1
+beihouguang0014
+  rotate: false
+  xy: 2, 503
+  size: 156, 169
+  orig: 240, 234
+  offset: 41, 28
+  index: -1
+beihouguang0015
+  rotate: false
+  xy: 2, 335
+  size: 155, 166
+  orig: 240, 234
+  offset: 42, 28
+  index: -1
+beihouguang0016
+  rotate: false
+  xy: 328, 680
+  size: 156, 164
+  orig: 240, 234
+  offset: 40, 29
+  index: -1
+beihouguang0017
+  rotate: false
+  xy: 328, 514
+  size: 158, 164
+  orig: 240, 234
+  offset: 39, 28
+  index: -1
+chest
+  rotate: false
+  xy: 327, 138
+  size: 148, 45
+  orig: 148, 45
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 327, 90
+  size: 51, 46
+  orig: 51, 46
+  offset: 0, 0
+  index: -1

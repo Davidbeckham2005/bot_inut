@@ -1,0 +1,83 @@
+
+effect_qingmingboy_pugong.png
+size: 1949,274
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha_01
+  rotate: false
+  xy: 1801, 73
+  size: 39, 39
+  orig: 419, 291
+  offset: 191, 125
+  index: -1
+baozha_02
+  rotate: true
+  xy: 1801, 114
+  size: 158, 146
+  orig: 419, 291
+  offset: 130, 67
+  index: -1
+baozha_03
+  rotate: false
+  xy: 1605, 78
+  size: 194, 194
+  orig: 419, 291
+  offset: 114, 44
+  index: -1
+baozha_04
+  rotate: false
+  xy: 1400, 68
+  size: 203, 204
+  orig: 419, 291
+  offset: 110, 39
+  index: -1
+baozha_05
+  rotate: true
+  xy: 889, 23
+  size: 249, 215
+  orig: 419, 291
+  offset: 98, 39
+  index: -1
+baozha_06
+  rotate: true
+  xy: 1106, 23
+  size: 249, 215
+  orig: 419, 291
+  offset: 98, 39
+  index: -1
+baozha_07
+  rotate: true
+  xy: 447, 5
+  size: 267, 219
+  orig: 419, 291
+  offset: 90, 39
+  index: -1
+baozha_08
+  rotate: true
+  xy: 668, 5
+  size: 267, 219
+  orig: 419, 291
+  offset: 90, 39
+  index: -1
+baozha_09
+  rotate: true
+  xy: 2, 2
+  size: 270, 222
+  orig: 419, 291
+  offset: 90, 41
+  index: -1
+baozha_10
+  rotate: true
+  xy: 226, 2
+  size: 270, 219
+  orig: 419, 291
+  offset: 90, 44
+  index: -1
+jian
+  rotate: true
+  xy: 1323, 52
+  size: 220, 75
+  orig: 225, 75
+  offset: 5, 0
+  index: -1

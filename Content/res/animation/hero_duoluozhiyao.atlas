@@ -1,0 +1,139 @@
+
+hero_duoluozhiyao.png
+size: 416,270
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_duoluozhiyao
+  rotate: true
+  xy: 2, 8
+  size: 124, 120
+  orig: 135, 120
+  offset: 1, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 247, 64
+  size: 99, 93
+  orig: 99, 93
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 263, 159
+  size: 109, 118
+  orig: 109, 118
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 134
+  size: 123, 134
+  orig: 123, 134
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 127, 159
+  size: 134, 109
+  orig: 134, 109
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 127, 48
+  size: 109, 118
+  orig: 109, 118
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 383, 193
+  size: 75, 25
+  orig: 75, 25
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 124, 13
+  size: 45, 33
+  orig: 45, 33
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 383, 168
+  size: 31, 23
+  orig: 31, 23
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 382, 128
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 383, 145
+  size: 21, 29
+  orig: 21, 29
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 171, 2
+  size: 45, 44
+  orig: 45, 44
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 348, 94
+  size: 32, 63
+  orig: 32, 63
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 362, 48
+  size: 44, 35
+  orig: 44, 35
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 362, 11
+  size: 28, 35
+  orig: 28, 35
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 382, 111
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 218, 16
+  size: 27, 30
+  orig: 27, 30
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 311, 8
+  size: 54, 49
+  orig: 54, 49
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 247, 10
+  size: 62, 52
+  orig: 62, 52
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,76 @@
+
+effect_buff_tongyichufa.png
+size: 592,1061
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_tongyichufa_guang
+  rotate: true
+  xy: 2, 945
+  size: 114, 324
+  orig: 137, 368
+  offset: 20, 11
+  index: -1
+effect_buff_tongyichufa_guangsu_01
+  rotate: false
+  xy: 328, 774
+  size: 259, 285
+  orig: 282, 325
+  offset: 0, 40
+  index: -1
+effect_buff_tongyichufa_guangsu_02
+  rotate: true
+  xy: 288, 516
+  size: 256, 283
+  orig: 282, 325
+  offset: 0, 42
+  index: -1
+effect_buff_tongyichufa_guangsu_03
+  rotate: true
+  xy: 2, 686
+  size: 257, 284
+  orig: 282, 325
+  offset: 0, 40
+  index: -1
+effect_buff_tongyichufa_guangsu_04
+  rotate: true
+  xy: 270, 259
+  size: 255, 264
+  orig: 282, 325
+  offset: 1, 51
+  index: -1
+effect_buff_tongyichufa_guangsu_05
+  rotate: true
+  xy: 2, 444
+  size: 240, 266
+  orig: 282, 325
+  offset: 7, 48
+  index: -1
+effect_buff_tongyichufa_guangsu_06
+  rotate: true
+  xy: 2, 206
+  size: 236, 263
+  orig: 282, 325
+  offset: 9, 50
+  index: -1
+effect_buff_tongyichufa_guangsu_07
+  rotate: false
+  xy: 267, 14
+  size: 228, 243
+  orig: 282, 325
+  offset: 13, 59
+  index: -1
+effect_buff_tongyichufa_guangsu_08
+  rotate: true
+  xy: 2, 2
+  size: 202, 126
+  orig: 282, 325
+  offset: 27, 107
+  index: -1
+effect_buff_tongyichufa_quan
+  rotate: true
+  xy: 497, 165
+  size: 92, 93
+  orig: 110, 103
+  offset: 9, 5
+  index: -1

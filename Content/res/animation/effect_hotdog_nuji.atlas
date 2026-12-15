@@ -1,0 +1,237 @@
+
+effect_hotdog_nuji.png
+size: 1552,404
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_hotdog_nj_dian0001
+  rotate: false
+  xy: 880, 267
+  size: 123, 135
+  orig: 138, 135
+  offset: 14, 0
+  index: -1
+effect_hotdog_nj_dian0003
+  rotate: false
+  xy: 1166, 74
+  size: 82, 127
+  orig: 138, 135
+  offset: 12, 8
+  index: -1
+effect_hotdog_nj_dian0005
+  rotate: false
+  xy: 1025, 14
+  size: 115, 68
+  orig: 138, 135
+  offset: 23, 38
+  index: -1
+effect_hotdog_nj_dian0007
+  rotate: false
+  xy: 1005, 295
+  size: 115, 107
+  orig: 138, 135
+  offset: 2, 2
+  index: -1
+effect_hotdog_nj_dian0009
+  rotate: false
+  xy: 1032, 184
+  size: 108, 109
+  orig: 138, 135
+  offset: 0, 0
+  index: -1
+effect_hotdog_nj_dian0011
+  rotate: false
+  xy: 1142, 203
+  size: 85, 89
+  orig: 138, 135
+  offset: 23, 19
+  index: -1
+effect_hotdog_nj_dian0013
+  rotate: false
+  xy: 1239, 297
+  size: 66, 105
+  orig: 138, 135
+  offset: 0, 0
+  index: -1
+effect_hotdog_nj_dian0015
+  rotate: false
+  xy: 1142, 294
+  size: 95, 108
+  orig: 138, 135
+  offset: 0, 0
+  index: -1
+effect_hotdog_nj_dian0017
+  rotate: false
+  xy: 1229, 205
+  size: 73, 87
+  orig: 138, 135
+  offset: 21, 21
+  index: -1
+effect_hotdog_nj_dian0019
+  rotate: false
+  xy: 1214, 38
+  size: 30, 34
+  orig: 138, 135
+  offset: 26, 20
+  index: -1
+effect_hotdog_nj_dian10002
+  rotate: false
+  xy: 1390, 9
+  size: 65, 193
+  orig: 75, 200
+  offset: 10, 1
+  index: -1
+effect_hotdog_nj_dian10004
+  rotate: false
+  xy: 1449, 210
+  size: 52, 192
+  orig: 75, 200
+  offset: 14, 2
+  index: -1
+effect_hotdog_nj_dian10006
+  rotate: false
+  xy: 1503, 233
+  size: 47, 169
+  orig: 75, 200
+  offset: 10, 1
+  index: -1
+effect_hotdog_nj_dian10008
+  rotate: false
+  xy: 1392, 207
+  size: 55, 195
+  orig: 75, 200
+  offset: 11, 1
+  index: -1
+effect_hotdog_nj_dian10010
+  rotate: false
+  xy: 1457, 18
+  size: 49, 190
+  orig: 75, 200
+  offset: 9, 0
+  index: -1
+effect_hotdog_nj_dian10012
+  rotate: false
+  xy: 1322, 204
+  size: 68, 198
+  orig: 75, 200
+  offset: 7, 2
+  index: -1
+effect_hotdog_nj_dian10014
+  rotate: false
+  xy: 1250, 13
+  size: 70, 190
+  orig: 75, 200
+  offset: 0, 4
+  index: -1
+effect_hotdog_nj_dian10016
+  rotate: false
+  xy: 1322, 18
+  size: 66, 184
+  orig: 75, 200
+  offset: 0, 0
+  index: -1
+effect_hotdog_nj_dian10019
+  rotate: false
+  xy: 880, 225
+  size: 43, 40
+  orig: 75, 200
+  offset: 14, 0
+  index: -1
+effect_hotdog_nj_guangdian0018
+  rotate: false
+  xy: 1214, 8
+  size: 26, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+effect_hotdog_nj_quan0001
+  rotate: false
+  xy: 1142, 2
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+effect_hotdog_njbao0016
+  rotate: false
+  xy: 671, 4
+  size: 188, 109
+  orig: 224, 209
+  offset: 19, 4
+  index: -1
+effect_hotdog_njbao0017
+  rotate: false
+  xy: 452, 238
+  size: 207, 164
+  orig: 224, 209
+  offset: 9, 4
+  index: -1
+effect_hotdog_njbao0018
+  rotate: false
+  xy: 671, 218
+  size: 207, 184
+  orig: 224, 209
+  offset: 9, 4
+  index: -1
+effect_hotdog_njbao0019
+  rotate: false
+  xy: 227, 32
+  size: 220, 191
+  orig: 224, 209
+  offset: 0, 4
+  index: -1
+effect_hotdog_njbao0020
+  rotate: false
+  xy: 449, 29
+  size: 220, 194
+  orig: 224, 209
+  offset: 0, 4
+  index: -1
+effect_hotdog_njbao0021
+  rotate: false
+  xy: 2, 202
+  size: 223, 200
+  orig: 224, 209
+  offset: 0, 7
+  index: -1
+effect_hotdog_njbao0022
+  rotate: false
+  xy: 2, 26
+  size: 223, 174
+  orig: 224, 209
+  offset: 0, 4
+  index: -1
+effect_hotdog_njbao0023
+  rotate: false
+  xy: 227, 225
+  size: 223, 177
+  orig: 224, 209
+  offset: 0, 1
+  index: -1
+effect_hotdog_njbao0025
+  rotate: false
+  xy: 671, 115
+  size: 206, 101
+  orig: 224, 209
+  offset: 6, 11
+  index: -1
+effect_hotdog_njbao0029
+  rotate: false
+  xy: 1025, 84
+  size: 139, 65
+  orig: 224, 209
+  offset: 53, 24
+  index: -1
+effect_hotdog_njbao0033
+  rotate: false
+  xy: 879, 151
+  size: 151, 65
+  orig: 224, 209
+  offset: 47, 29
+  index: -1
+effect_hotdog_njbao0037
+  rotate: false
+  xy: 861, 47
+  size: 162, 66
+  orig: 224, 209
+  offset: 41, 31
+  index: -1

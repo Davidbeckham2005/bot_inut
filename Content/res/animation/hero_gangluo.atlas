@@ -1,0 +1,160 @@
+
+hero_gangluo.png
+size: 316,522
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+empty
+  rotate: false
+  xy: 145, 336
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+root_chest_01
+  rotate: false
+  xy: 66, 29
+  size: 81, 83
+  orig: 81, 83
+  offset: 0, 0
+  index: -1
+root_chest_02
+  rotate: true
+  xy: 134, 128
+  size: 71, 56
+  orig: 71, 56
+  offset: 0, 0
+  index: -1
+root_chest_03
+  rotate: true
+  xy: 192, 69
+  size: 64, 67
+  orig: 64, 67
+  offset: 0, 0
+  index: -1
+root_chest_04
+  rotate: true
+  xy: 2, 9
+  size: 103, 62
+  orig: 103, 62
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 114
+  size: 130, 110
+  orig: 130, 110
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 339
+  size: 144, 119
+  orig: 144, 119
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 148, 333
+  size: 144, 125
+  orig: 144, 125
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 145, 201
+  size: 130, 134
+  orig: 130, 134
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 2, 226
+  size: 141, 111
+  orig: 141, 111
+  offset: 0, 0
+  index: -1
+root_jawbone
+  rotate: false
+  xy: 264, 139
+  size: 50, 60
+  orig: 50, 60
+  offset: 0, 0
+  index: -1
+root_l_ear_01
+  rotate: false
+  xy: 281, 270
+  size: 30, 61
+  orig: 30, 61
+  offset: 0, 0
+  index: -1
+root_l_ear_02
+  rotate: true
+  xy: 261, 54
+  size: 21, 50
+  orig: 21, 50
+  offset: 0, 0
+  index: -1
+root_l_ear_03
+  rotate: true
+  xy: 267, 25
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+root_r_ear_01
+  rotate: false
+  xy: 192, 135
+  size: 70, 64
+  orig: 70, 64
+  offset: 0, 0
+  index: -1
+root_r_ear_02
+  rotate: true
+  xy: 149, 59
+  size: 67, 41
+  orig: 67, 41
+  offset: 0, 0
+  index: -1
+root_r_ear_03
+  rotate: true
+  xy: 281, 220
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+root_tail_01
+  rotate: true
+  xy: 185, 5
+  size: 47, 42
+  orig: 47, 42
+  offset: 0, 0
+  index: -1
+root_tail_02
+  rotate: false
+  xy: 229, 6
+  size: 36, 46
+  orig: 36, 46
+  offset: 0, 0
+  index: -1
+root_tail_03
+  rotate: false
+  xy: 149, 2
+  size: 34, 50
+  orig: 36, 50
+  offset: 0, 0
+  index: -1
+root_tail_04
+  rotate: false
+  xy: 264, 77
+  size: 46, 60
+  orig: 46, 60
+  offset: 0, 0
+  index: -1
+图层15
+  rotate: false
+  xy: 2, 460
+  size: 298, 60
+  orig: 298, 60
+  offset: 0, 0
+  index: -1

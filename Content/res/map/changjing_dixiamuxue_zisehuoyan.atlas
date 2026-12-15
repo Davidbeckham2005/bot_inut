@@ -1,0 +1,69 @@
+
+changjing_dixiamuxue_zisehuoyan.png
+size: 250,319
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangmang
+  rotate: false
+  xy: 2, 138
+  size: 179, 179
+  orig: 179, 179
+  offset: 0, 0
+  index: -1
+huoyan1
+  rotate: true
+  xy: 162, 2
+  size: 66, 73
+  orig: 78, 94
+  offset: 6, 6
+  index: -1
+huoyan2
+  rotate: true
+  xy: 169, 70
+  size: 66, 79
+  orig: 78, 94
+  offset: 6, 5
+  index: -1
+huoyan3
+  rotate: true
+  xy: 87, 70
+  size: 66, 80
+  orig: 78, 94
+  offset: 6, 5
+  index: -1
+huoyan4
+  rotate: true
+  xy: 2, 70
+  size: 66, 83
+  orig: 78, 94
+  offset: 7, 5
+  index: -1
+huoyan5
+  rotate: false
+  xy: 183, 233
+  size: 63, 84
+  orig: 78, 94
+  offset: 8, 5
+  index: -1
+huoyan6
+  rotate: true
+  xy: 83, 3
+  size: 65, 77
+  orig: 78, 94
+  offset: 7, 6
+  index: -1
+huoyan7
+  rotate: true
+  xy: 2, 3
+  size: 65, 79
+  orig: 78, 94
+  offset: 6, 5
+  index: -1
+huoyan8
+  rotate: false
+  xy: 183, 149
+  size: 64, 82
+  orig: 78, 94
+  offset: 7, 5
+  index: -1

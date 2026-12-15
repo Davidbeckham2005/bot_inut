@@ -1,0 +1,27 @@
+
+effect_ui_duobaoyujia_xuanzhuan.png
+size: 606,234
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_duobaoyujia_languang
+  rotate: false
+  xy: 238, 52
+  size: 184, 180
+  orig: 191, 180
+  offset: 7, 0
+  index: -1
+effect_ui_duobaoyujia_lviguang
+  rotate: true
+  xy: 424, 48
+  size: 184, 180
+  orig: 191, 180
+  offset: 7, 0
+  index: -1
+effect_ui_duobaoyujia_ziguang
+  rotate: false
+  xy: 2, 2
+  size: 234, 230
+  orig: 234, 230
+  offset: 0, 0
+  index: -1

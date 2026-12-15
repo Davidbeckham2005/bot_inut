@@ -1,0 +1,139 @@
+
+effect_m_dtgj_a.png
+size: 329,1039
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_m_dtgj_a_bao_01
+  rotate: true
+  xy: 174, 618
+  size: 121, 153
+  orig: 182, 176
+  offset: 26, 17
+  index: -1
+effect_m_dtgj_a_bao_02
+  rotate: false
+  xy: 2, 425
+  size: 150, 142
+  orig: 182, 176
+  offset: 10, 22
+  index: -1
+effect_m_dtgj_a_bao_03
+  rotate: false
+  xy: 174, 474
+  size: 151, 142
+  orig: 182, 176
+  offset: 10, 21
+  index: -1
+effect_m_dtgj_a_bao_04
+  rotate: false
+  xy: 154, 335
+  size: 150, 137
+  orig: 182, 176
+  offset: 10, 23
+  index: -1
+effect_m_dtgj_a_bao_05
+  rotate: false
+  xy: 2, 291
+  size: 148, 132
+  orig: 182, 176
+  offset: 10, 30
+  index: -1
+effect_m_dtgj_a_bao_06
+  rotate: false
+  xy: 152, 203
+  size: 141, 130
+  orig: 182, 176
+  offset: 13, 29
+  index: -1
+effect_m_dtgj_a_guangman_01
+  rotate: false
+  xy: 2, 569
+  size: 170, 170
+  orig: 216, 210
+  offset: 24, 20
+  index: -1
+effect_m_dtgj_a_guangman_02
+  rotate: false
+  xy: 2, 741
+  size: 175, 174
+  orig: 216, 210
+  offset: 21, 18
+  index: -1
+effect_m_dtgj_a_huangguang_01
+  rotate: true
+  xy: 285, 5
+  size: 51, 30
+  orig: 202, 129
+  offset: 26, 92
+  index: -1
+effect_m_dtgj_a_huangguang_02
+  rotate: false
+  xy: 215, 149
+  size: 110, 52
+  orig: 202, 129
+  offset: 19, 66
+  index: -1
+effect_m_dtgj_a_huangguang_03
+  rotate: false
+  xy: 2, 917
+  size: 194, 120
+  orig: 202, 129
+  offset: 0, 2
+  index: -1
+effect_m_dtgj_a_huangguang_04
+  rotate: true
+  xy: 198, 879
+  size: 158, 118
+  orig: 202, 129
+  offset: 30, 7
+  index: -1
+effect_m_dtgj_a_huangguang_05
+  rotate: true
+  xy: 215, 2
+  size: 54, 68
+  orig: 202, 129
+  offset: 137, 3
+  index: -1
+effect_m_dtgj_a_lvguang_01
+  rotate: true
+  xy: 2, 3
+  size: 32, 29
+  orig: 155, 152
+  offset: 106, 102
+  index: -1
+effect_m_dtgj_a_lvguang_02
+  rotate: true
+  xy: 2, 37
+  size: 121, 95
+  orig: 155, 152
+  offset: 34, 47
+  index: -1
+effect_m_dtgj_a_lvguang_03
+  rotate: false
+  xy: 179, 747
+  size: 147, 130
+  orig: 155, 152
+  offset: 8, 12
+  index: -1
+effect_m_dtgj_a_lvguang_04
+  rotate: true
+  xy: 2, 160
+  size: 129, 133
+  orig: 155, 152
+  offset: 6, 0
+  index: -1
+effect_m_dtgj_a_lvguang_05
+  rotate: true
+  xy: 99, 39
+  size: 119, 114
+  orig: 155, 152
+  offset: 14, 19
+  index: -1
+effect_m_dtgj_a_quan
+  rotate: false
+  xy: 215, 58
+  size: 90, 89
+  orig: 104, 110
+  offset: 6, 9
+  index: -1

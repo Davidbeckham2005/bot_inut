@@ -1,0 +1,251 @@
+
+effect_niexiaoqian_nv_pugong.png
+size: 1762,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_add_0001
+  rotate: true
+  xy: 511, 3
+  size: 100, 187
+  orig: 210, 250
+  offset: 61, 8
+  index: -1
+bao_add_0002
+  rotate: false
+  xy: 984, 327
+  size: 136, 194
+  orig: 210, 250
+  offset: 43, 15
+  index: -1
+bao_add_0003
+  rotate: false
+  xy: 687, 112
+  size: 150, 201
+  orig: 210, 250
+  offset: 38, 14
+  index: -1
+bao_add_0004
+  rotate: false
+  xy: 496, 313
+  size: 160, 208
+  orig: 210, 250
+  offset: 35, 17
+  index: -1
+bao_add_0005
+  rotate: false
+  xy: 839, 120
+  size: 167, 198
+  orig: 210, 250
+  offset: 28, 30
+  index: -1
+bao_add_0006
+  rotate: false
+  xy: 511, 105
+  size: 174, 206
+  orig: 210, 250
+  offset: 20, 26
+  index: -1
+bao_add_0007
+  rotate: true
+  xy: 1328, 170
+  size: 174, 154
+  orig: 210, 250
+  offset: 21, 36
+  index: -1
+bao_add_0008
+  rotate: false
+  xy: 839, 8
+  size: 175, 110
+  orig: 210, 250
+  offset: 21, 40
+  index: -1
+bao_add_0009
+  rotate: true
+  xy: 1288, 346
+  size: 175, 70
+  orig: 210, 250
+  offset: 21, 59
+  index: -1
+bao_add_0010
+  rotate: false
+  xy: 345, 31
+  size: 164, 52
+  orig: 210, 250
+  offset: 20, 79
+  index: -1
+bao_add_0011
+  rotate: true
+  xy: 1668, 419
+  size: 47, 39
+  orig: 210, 250
+  offset: 20, 95
+  index: -1
+bao_add_0012
+  rotate: false
+  xy: 306, 61
+  size: 37, 8
+  orig: 210, 250
+  offset: 34, 126
+  index: -1
+bao_alpha_0002
+  rotate: true
+  xy: 1668, 468
+  size: 53, 88
+  orig: 210, 250
+  offset: 84, 13
+  index: -1
+bao_alpha_0003
+  rotate: false
+  xy: 1008, 136
+  size: 165, 189
+  orig: 210, 250
+  offset: 18, 7
+  index: -1
+bao_alpha_0004
+  rotate: false
+  xy: 816, 320
+  size: 166, 201
+  orig: 210, 250
+  offset: 16, 8
+  index: -1
+bao_alpha_0005
+  rotate: false
+  xy: 658, 315
+  size: 156, 206
+  orig: 210, 250
+  offset: 32, 10
+  index: -1
+bao_alpha_0006
+  rotate: false
+  xy: 345, 85
+  size: 164, 214
+  orig: 210, 250
+  offset: 29, 11
+  index: -1
+bao_alpha_0007
+  rotate: false
+  xy: 327, 301
+  size: 167, 220
+  orig: 210, 250
+  offset: 28, 8
+  index: -1
+bao_alpha_0008
+  rotate: false
+  xy: 175, 297
+  size: 150, 224
+  orig: 210, 250
+  offset: 26, 8
+  index: -1
+bao_alpha_0009
+  rotate: false
+  xy: 1175, 149
+  size: 151, 182
+  orig: 210, 250
+  offset: 24, 9
+  index: -1
+bao_alpha_0010
+  rotate: false
+  xy: 1479, 10
+  size: 147, 158
+  orig: 210, 250
+  offset: 29, 12
+  index: -1
+bao_alpha_0011
+  rotate: false
+  xy: 1328, 8
+  size: 149, 160
+  orig: 210, 250
+  offset: 29, 13
+  index: -1
+bao_alpha_0012
+  rotate: true
+  xy: 1520, 373
+  size: 148, 146
+  orig: 210, 250
+  offset: 30, 13
+  index: -1
+bao_alpha_0013
+  rotate: true
+  xy: 1016, 6
+  size: 128, 142
+  orig: 210, 250
+  offset: 47, 10
+  index: -1
+qiu
+  rotate: false
+  xy: 175, 17
+  size: 71, 52
+  orig: 75, 55
+  offset: 2, 1
+  index: -1
+xian_0001
+  rotate: true
+  xy: 2, 276
+  size: 245, 171
+  orig: 250, 175
+  offset: 0, 3
+  index: -1
+xian_0002
+  rotate: true
+  xy: 2, 36
+  size: 238, 171
+  orig: 250, 175
+  offset: 5, 1
+  index: -1
+xian_0003
+  rotate: true
+  xy: 175, 71
+  size: 224, 168
+  orig: 250, 175
+  offset: 15, 3
+  index: -1
+xian_0004
+  rotate: true
+  xy: 1122, 333
+  size: 188, 164
+  orig: 250, 175
+  offset: 25, 4
+  index: -1
+xian_0005
+  rotate: true
+  xy: 1360, 353
+  size: 168, 158
+  orig: 250, 175
+  offset: 25, 5
+  index: -1
+xian_0006
+  rotate: false
+  xy: 1484, 196
+  size: 151, 155
+  orig: 250, 175
+  offset: 26, 7
+  index: -1
+xian_0007
+  rotate: true
+  xy: 1175, 7
+  size: 140, 150
+  orig: 250, 175
+  offset: 30, 9
+  index: -1
+xian_0008
+  rotate: false
+  xy: 1637, 249
+  size: 123, 122
+  orig: 250, 175
+  offset: 32, 18
+  index: -1
+xian_0009
+  rotate: false
+  xy: 1637, 179
+  size: 120, 68
+  orig: 250, 175
+  offset: 33, 34
+  index: -1
+xian_0010
+  rotate: true
+  xy: 248, 2
+  size: 67, 56
+  orig: 250, 175
+  offset: 80, 46
+  index: -1

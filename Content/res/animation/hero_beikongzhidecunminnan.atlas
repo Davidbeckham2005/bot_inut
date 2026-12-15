@@ -1,0 +1,153 @@
+
+hero_beikongzhidecunminnan.png
+size: 300,270
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_beikongzhidecunmingnan
+  rotate: false
+  xy: 2, 96
+  size: 66, 172
+  orig: 86, 197
+  offset: 20, 8
+  index: -1
+root_calf
+  rotate: true
+  xy: 97, 138
+  size: 39, 24
+  orig: 39, 24
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 127, 19
+  size: 77, 70
+  orig: 77, 70
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: true
+  xy: 97, 97
+  size: 39, 24
+  orig: 39, 24
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 127, 91
+  size: 94, 86
+  orig: 94, 86
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 2
+  size: 123, 92
+  orig: 123, 92
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 70, 179
+  size: 113, 89
+  orig: 113, 89
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 185, 179
+  size: 113, 89
+  orig: 113, 89
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 70, 101
+  size: 76, 25
+  orig: 76, 25
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 206, 30
+  size: 36, 20
+  orig: 36, 20
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 265, 100
+  size: 34, 25
+  orig: 34, 25
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 223, 92
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 127, 2
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+root_l_hand_01
+  rotate: true
+  xy: 277, 136
+  size: 41, 21
+  orig: 41, 21
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 206, 52
+  size: 37, 35
+  orig: 37, 35
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 243, 67
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 223, 106
+  size: 40, 30
+  orig: 40, 30
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 147, 2
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 270, 80
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 223, 138
+  size: 52, 39
+  orig: 52, 39
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 206, 3
+  size: 25, 36
+  orig: 25, 36
+  offset: 0, 0
+  index: -1

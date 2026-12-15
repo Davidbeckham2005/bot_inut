@@ -1,0 +1,104 @@
+
+changjing_xueling_jinjing.png
+size: 300,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_xueling_jinjing
+  rotate: true
+  xy: 2, 113
+  size: 909, 175
+  orig: 909, 175
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye01
+  rotate: false
+  xy: 28, 21
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye02
+  rotate: false
+  xy: 183, 96
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye03
+  rotate: false
+  xy: 2, 73
+  size: 45, 38
+  orig: 45, 38
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye04
+  rotate: false
+  xy: 112, 93
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye05
+  rotate: false
+  xy: 2, 2
+  size: 24, 29
+  orig: 24, 29
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye06
+  rotate: false
+  xy: 2, 33
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye07
+  rotate: false
+  xy: 85, 93
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye08
+  rotate: true
+  xy: 161, 92
+  size: 19, 20
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye09
+  rotate: false
+  xy: 42, 59
+  size: 9, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye10
+  rotate: true
+  xy: 138, 92
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye11
+  rotate: false
+  xy: 49, 89
+  size: 34, 22
+  orig: 34, 22
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_kuye12
+  rotate: false
+  xy: 49, 73
+  size: 11, 14
+  orig: 11, 14
+  offset: 0, 0
+  index: -1
+changjing_xueling_jinjing_qiancengliba
+  rotate: true
+  xy: 179, 113
+  size: 909, 119
+  orig: 909, 119
+  offset: 0, 0
+  index: -1

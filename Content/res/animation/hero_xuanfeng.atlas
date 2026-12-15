@@ -1,0 +1,55 @@
+
+hero_xuanfeng.png
+size: 353,307
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 138, 2
+  size: 59, 58
+  orig: 59, 58
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 138, 63
+  size: 134, 77
+  orig: 134, 77
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 253, 171
+  size: 134, 77
+  orig: 134, 77
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 30
+  size: 134, 167
+  orig: 134, 167
+  offset: 0, 0
+  index: -1
+root_head_ding
+  rotate: false
+  xy: 2, 199
+  size: 249, 106
+  orig: 249, 106
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 217, 77
+  size: 134, 92
+  orig: 134, 92
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 217, 10
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1

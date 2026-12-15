@@ -1,0 +1,146 @@
+
+hero_mengxindashi.png
+size: 604,393
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hero_mengxindashi_daoguang
+  rotate: true
+  xy: 2, 119
+  size: 272, 418
+  orig: 288, 433
+  offset: 9, 0
+  index: -1
+rool_weapon
+  rotate: false
+  xy: 550, 130
+  size: 34, 62
+  orig: 34, 62
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 422, 57
+  size: 125, 108
+  orig: 125, 108
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 245, 2
+  size: 115, 118
+  orig: 115, 118
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 422, 167
+  size: 117, 126
+  orig: 117, 126
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 124, 8
+  size: 109, 119
+  orig: 109, 119
+  offset: 0, 0
+  index: -1
+root_head_guang
+  rotate: true
+  xy: 422, 286
+  size: 105, 128
+  orig: 117, 154
+  offset: 0, 10
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 2, 8
+  size: 109, 120
+  orig: 109, 120
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 549, 18
+  size: 50, 53
+  orig: 50, 53
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 480, 26
+  size: 29, 55
+  orig: 29, 55
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 480, 3
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 586, 155
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 549, 70
+  size: 46, 58
+  orig: 46, 58
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 421, 14
+  size: 41, 57
+  orig: 41, 57
+  offset: 0, 0
+  index: -1
+root_pelvis
+  rotate: true
+  xy: 552, 269
+  size: 122, 39
+  orig: 122, 39
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 365, 52
+  size: 54, 65
+  orig: 54, 65
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 505, 6
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 586, 174
+  size: 18, 13
+  orig: 18, 13
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 365, 4
+  size: 46, 51
+  orig: 46, 51
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 550, 194
+  size: 48, 73
+  orig: 48, 73
+  offset: 0, 0
+  index: -1

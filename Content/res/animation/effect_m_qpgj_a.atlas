@@ -1,0 +1,55 @@
+
+effect_m_qpgj_a.png
+size: 635,372
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_m_qpgj_a_bao_01
+  rotate: true
+  xy: 129, 8
+  size: 85, 134
+  orig: 148, 304
+  offset: 38, 28
+  index: -1
+effect_m_qpgj_a_bao_02
+  rotate: true
+  xy: 383, 2
+  size: 103, 193
+  orig: 148, 304
+  offset: 26, 27
+  index: -1
+effect_m_qpgj_a_bao_03
+  rotate: true
+  xy: 383, 107
+  size: 124, 234
+  orig: 148, 304
+  offset: 16, 20
+  index: -1
+effect_m_qpgj_a_bao_04
+  rotate: true
+  xy: 383, 233
+  size: 137, 250
+  orig: 148, 304
+  offset: 9, 20
+  index: -1
+effect_m_qpgj_a_bao_05
+  rotate: false
+  xy: 129, 95
+  size: 130, 275
+  orig: 148, 304
+  offset: 14, 11
+  index: -1
+effect_m_qpgj_a_bao_06
+  rotate: false
+  xy: 2, 73
+  size: 125, 297
+  orig: 148, 304
+  offset: 15, 7
+  index: -1
+effect_m_qpgj_a_bao_07
+  rotate: false
+  xy: 261, 96
+  size: 120, 274
+  orig: 148, 304
+  offset: 18, 10
+  index: -1

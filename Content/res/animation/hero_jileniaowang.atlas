@@ -1,0 +1,125 @@
+
+hero_jileniaowang.png
+size: 568,146
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_head
+  rotate: false
+  xy: 214, 16
+  size: 101, 128
+  orig: 101, 128
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 425, 102
+  size: 84, 42
+  orig: 84, 42
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 2
+  size: 107, 142
+  orig: 107, 142
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 317, 42
+  size: 106, 102
+  orig: 112, 102
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 111, 8
+  size: 101, 136
+  orig: 101, 136
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 499, 4
+  size: 15, 24
+  orig: 15, 24
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 478, 6
+  size: 36, 19
+  orig: 36, 19
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 535, 40
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1
+root_l_wing
+  rotate: false
+  xy: 317, 2
+  size: 45, 38
+  orig: 45, 38
+  offset: 0, 0
+  index: -1
+root_l_wing_01
+  rotate: true
+  xy: 364, 3
+  size: 37, 45
+  orig: 37, 45
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 533, 20
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 535, 63
+  size: 37, 21
+  orig: 37, 21
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 499, 21
+  size: 32, 24
+  orig: 32, 24
+  offset: 0, 0
+  index: -1
+root_r_wing
+  rotate: false
+  xy: 425, 3
+  size: 51, 39
+  orig: 51, 39
+  offset: 0, 0
+  index: -1
+root_r_wing_01
+  rotate: false
+  xy: 483, 47
+  size: 50, 53
+  orig: 50, 53
+  offset: 0, 0
+  index: -1
+tool_tail
+  rotate: false
+  xy: 425, 44
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1
+tool_tail_01
+  rotate: false
+  xy: 511, 102
+  size: 55, 42
+  orig: 55, 42
+  offset: 0, 0
+  index: -1

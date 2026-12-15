@@ -1,0 +1,251 @@
+
+hero_xianshishenbing.png
+size: 1959,306
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gagoago_01
+  rotate: false
+  xy: 450, 70
+  size: 93, 93
+  orig: 568, 400
+  offset: 322, 182
+  index: -1
+gagoago_02
+  rotate: false
+  xy: 1749, 5
+  size: 94, 92
+  orig: 568, 400
+  offset: 300, 171
+  index: -1
+gagoago_03
+  rotate: false
+  xy: 1626, 2
+  size: 121, 95
+  orig: 568, 400
+  offset: 277, 160
+  index: -1
+gagoago_04
+  rotate: false
+  xy: 1337, 22
+  size: 144, 105
+  orig: 568, 400
+  offset: 254, 148
+  index: -1
+gagoago_05
+  rotate: false
+  xy: 1005, 66
+  size: 165, 113
+  orig: 568, 400
+  offset: 232, 137
+  index: -1
+gagoago_06
+  rotate: false
+  xy: 1521, 178
+  size: 193, 126
+  orig: 568, 400
+  offset: 198, 120
+  index: -1
+gagoago_07
+  rotate: false
+  xy: 2, 10
+  size: 279, 152
+  orig: 568, 400
+  offset: 109, 91
+  index: -1
+gagoago_08
+  rotate: false
+  xy: 2, 164
+  size: 283, 140
+  orig: 568, 400
+  offset: 101, 99
+  index: -1
+gagoago_09
+  rotate: false
+  xy: 287, 165
+  size: 276, 139
+  orig: 568, 400
+  offset: 94, 93
+  index: -1
+gagoago_10
+  rotate: false
+  xy: 565, 176
+  size: 260, 128
+  orig: 568, 400
+  offset: 89, 93
+  index: -1
+gagoago_11
+  rotate: false
+  xy: 827, 183
+  size: 244, 121
+  orig: 568, 400
+  offset: 69, 96
+  index: -1
+gagoago_12
+  rotate: false
+  xy: 1073, 181
+  size: 234, 123
+  orig: 568, 400
+  offset: 58, 98
+  index: -1
+gagoago_13
+  rotate: false
+  xy: 1309, 185
+  size: 210, 119
+  orig: 568, 400
+  offset: 59, 102
+  index: -1
+gagoago_14
+  rotate: false
+  xy: 1716, 187
+  size: 183, 117
+  orig: 568, 400
+  offset: 59, 105
+  index: -1
+gagoago_15
+  rotate: false
+  xy: 565, 58
+  size: 176, 116
+  orig: 568, 400
+  offset: 60, 108
+  index: -1
+gagoago_16
+  rotate: true
+  xy: 743, 2
+  size: 172, 112
+  orig: 568, 400
+  offset: 64, 114
+  index: -1
+huo_01
+  rotate: false
+  xy: 599, 4
+  size: 141, 52
+  orig: 155, 72
+  offset: 8, 7
+  index: -1
+huo_02
+  rotate: false
+  xy: 450, 2
+  size: 147, 54
+  orig: 155, 72
+  offset: 5, 7
+  index: -1
+huo_03
+  rotate: false
+  xy: 1337, 129
+  size: 147, 54
+  orig: 155, 72
+  offset: 5, 7
+  index: -1
+huo_04
+  rotate: false
+  xy: 1005, 7
+  size: 143, 57
+  orig: 155, 72
+  offset: 7, 7
+  index: -1
+huo_05
+  rotate: true
+  xy: 1901, 161
+  size: 143, 56
+  orig: 155, 72
+  offset: 7, 9
+  index: -1
+huo_06
+  rotate: false
+  xy: 1483, 69
+  size: 141, 53
+  orig: 155, 72
+  offset: 8, 8
+  index: -1
+huo_07
+  rotate: false
+  xy: 1486, 124
+  size: 143, 52
+  orig: 155, 72
+  offset: 7, 8
+  index: -1
+huo_08
+  rotate: false
+  xy: 1483, 12
+  size: 139, 55
+  orig: 155, 72
+  offset: 9, 9
+  index: -1
+luzi_shang
+  rotate: false
+  xy: 1172, 49
+  size: 163, 130
+  orig: 163, 130
+  offset: 0, 0
+  index: -1
+luzi_xia
+  rotate: false
+  xy: 1716, 99
+  size: 176, 86
+  orig: 176, 86
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 1894, 33
+  size: 60, 126
+  orig: 60, 126
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 283, 2
+  size: 165, 160
+  orig: 165, 160
+  offset: 0, 0
+  index: -1
+root_head_tuhuo
+  rotate: false
+  xy: 857, 14
+  size: 146, 167
+  orig: 146, 167
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 1212, 6
+  size: 58, 41
+  orig: 58, 41
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 1631, 128
+  size: 69, 48
+  orig: 69, 48
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 1150, 8
+  size: 39, 60
+  orig: 39, 60
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 1272, 2
+  size: 40, 45
+  orig: 40, 45
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 1845, 31
+  size: 66, 47
+  orig: 66, 47
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 1894, 2
+  size: 29, 39
+  orig: 29, 39
+  offset: 0, 0
+  index: -1

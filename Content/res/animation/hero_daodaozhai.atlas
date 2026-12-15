@@ -1,0 +1,167 @@
+
+hero_daodaozhai.png
+size: 842,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daodaozhai_dg
+  rotate: false
+  xy: 2, 157
+  size: 285, 364
+  orig: 293, 364
+  offset: 0, 0
+  index: -1
+daoguang_01
+  rotate: true
+  xy: 289, 3
+  size: 204, 220
+  orig: 258, 255
+  offset: 33, 12
+  index: -1
+hero_daodaozhai_daoguang
+  rotate: false
+  xy: 289, 209
+  size: 305, 312
+  orig: 315, 327
+  offset: 0, 4
+  index: -1
+hero_daodaozhaidaoguang
+  rotate: false
+  xy: 2, 2
+  size: 149, 153
+  orig: 172, 153
+  offset: 10, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 153, 58
+  size: 97, 104
+  orig: 97, 104
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 640, 394
+  size: 127, 183
+  orig: 127, 183
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 596, 211
+  size: 132, 181
+  orig: 132, 181
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 511, 16
+  size: 127, 191
+  orig: 127, 191
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 640, 82
+  size: 127, 181
+  orig: 127, 181
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 764, 39
+  size: 49, 41
+  orig: 49, 41
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 153, 5
+  size: 51, 62
+  orig: 51, 62
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 217, 2
+  size: 22, 13
+  orig: 22, 13
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 259, 117
+  size: 27, 19
+  orig: 27, 19
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 259, 138
+  size: 17, 28
+  orig: 17, 28
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 640, 6
+  size: 43, 74
+  orig: 43, 74
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 685, 20
+  size: 60, 44
+  orig: 60, 44
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 731, 21
+  size: 31, 59
+  orig: 31, 59
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 241, 2
+  size: 16, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 825, 495
+  size: 26, 15
+  orig: 26, 15
+  offset: 0, 0
+  index: -1
+root_r_hip
+  rotate: true
+  xy: 596, 427
+  size: 94, 29
+  orig: 94, 29
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 259, 97
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 217, 17
+  size: 39, 62
+  orig: 39, 62
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: false
+  xy: 730, 218
+  size: 98, 174
+  orig: 98, 174
+  offset: 0, 0
+  index: -1

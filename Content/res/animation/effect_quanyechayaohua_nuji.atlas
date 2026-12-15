@@ -1,0 +1,272 @@
+
+effect_quanyechayaohua_nuji.png
+size: 1653,527
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+JingMian0001
+  rotate: true
+  xy: 1330, 2
+  size: 159, 80
+  orig: 210, 210
+  offset: 22, 81
+  index: -1
+JingMian0002
+  rotate: true
+  xy: 1412, 2
+  size: 159, 80
+  orig: 210, 210
+  offset: 22, 81
+  index: -1
+JingMian0003
+  rotate: true
+  xy: 1494, 2
+  size: 159, 80
+  orig: 210, 210
+  offset: 22, 81
+  index: -1
+JingMian0004
+  rotate: true
+  xy: 1512, 184
+  size: 159, 80
+  orig: 210, 210
+  offset: 22, 81
+  index: -1
+JingMian0005
+  rotate: false
+  xy: 1164, 38
+  size: 163, 86
+  orig: 210, 210
+  offset: 21, 78
+  index: -1
+JingMian0006
+  rotate: true
+  xy: 1015, 326
+  size: 199, 110
+  orig: 210, 210
+  offset: 4, 66
+  index: -1
+JingMian0007
+  rotate: true
+  xy: 899, 322
+  size: 203, 114
+  orig: 210, 210
+  offset: 2, 64
+  index: -1
+JingMian0008
+  rotate: true
+  xy: 781, 321
+  size: 204, 116
+  orig: 210, 210
+  offset: 1, 63
+  index: -1
+JingMian0009
+  rotate: true
+  xy: 1073, 126
+  size: 198, 124
+  orig: 210, 210
+  offset: 4, 53
+  index: -1
+JingMian0010
+  rotate: true
+  xy: 1199, 141
+  size: 188, 129
+  orig: 210, 210
+  offset: 9, 45
+  index: -1
+JingMian0011
+  rotate: true
+  xy: 1479, 345
+  size: 180, 145
+  orig: 210, 210
+  offset: 15, 37
+  index: -1
+JingMian0012
+  rotate: true
+  xy: 1314, 344
+  size: 181, 163
+  orig: 210, 210
+  offset: 14, 29
+  index: -1
+JingMian0013
+  rotate: false
+  xy: 1330, 163
+  size: 180, 179
+  orig: 210, 210
+  offset: 17, 20
+  index: -1
+JingMian0014
+  rotate: false
+  xy: 1127, 331
+  size: 185, 194
+  orig: 210, 210
+  offset: 13, 11
+  index: -1
+JingMian0015
+  rotate: false
+  xy: 888, 71
+  size: 183, 202
+  orig: 210, 210
+  offset: 15, 6
+  index: -1
+bao0001
+  rotate: true
+  xy: 519, 308
+  size: 217, 54
+  orig: 227, 81
+  offset: 2, 15
+  index: -1
+bao0003
+  rotate: true
+  xy: 756, 70
+  size: 203, 54
+  orig: 227, 81
+  offset: 10, 15
+  index: -1
+bao0005
+  rotate: false
+  xy: 756, 12
+  size: 203, 56
+  orig: 227, 81
+  offset: 15, 14
+  index: -1
+bao0007
+  rotate: false
+  xy: 961, 13
+  size: 201, 56
+  orig: 227, 81
+  offset: 18, 14
+  index: -1
+bao0009
+  rotate: true
+  xy: 714, 320
+  size: 205, 65
+  orig: 227, 81
+  offset: 16, 9
+  index: -1
+bao0011
+  rotate: true
+  xy: 647, 319
+  size: 206, 65
+  orig: 227, 81
+  offset: 14, 9
+  index: -1
+bao0013
+  rotate: true
+  xy: 575, 317
+  size: 208, 70
+  orig: 227, 81
+  offset: 12, 7
+  index: -1
+bao0015
+  rotate: false
+  xy: 519, 236
+  size: 211, 70
+  orig: 227, 81
+  offset: 9, 7
+  index: -1
+bao0017
+  rotate: true
+  xy: 812, 70
+  size: 203, 74
+  orig: 227, 81
+  offset: 7, 5
+  index: -1
+dian0001
+  rotate: true
+  xy: 732, 242
+  size: 31, 22
+  orig: 114, 85
+  offset: 44, 15
+  index: -1
+dian0002
+  rotate: false
+  xy: 1164, 7
+  size: 37, 29
+  orig: 114, 85
+  offset: 41, 17
+  index: -1
+dian0003
+  rotate: true
+  xy: 939, 276
+  size: 44, 31
+  orig: 114, 85
+  offset: 38, 19
+  index: -1
+dian0004
+  rotate: false
+  xy: 1594, 306
+  size: 57, 37
+  orig: 114, 85
+  offset: 29, 19
+  index: -1
+nujizhua0001
+  rotate: true
+  xy: 2, 131
+  size: 394, 137
+  orig: 397, 143
+  offset: 3, 4
+  index: -1
+nujizhua0002
+  rotate: true
+  xy: 141, 131
+  size: 394, 137
+  orig: 397, 143
+  offset: 3, 4
+  index: -1
+nujizhua0004
+  rotate: true
+  xy: 280, 132
+  size: 393, 136
+  orig: 397, 143
+  offset: 4, 4
+  index: -1
+nujizhua0006
+  rotate: false
+  xy: 2, 6
+  size: 375, 123
+  orig: 397, 143
+  offset: 22, 3
+  index: -1
+nujizhua0008
+  rotate: false
+  xy: 379, 24
+  size: 330, 106
+  orig: 397, 143
+  offset: 67, 2
+  index: -1
+nujizhua0010
+  rotate: true
+  xy: 418, 211
+  size: 314, 99
+  orig: 397, 143
+  offset: 83, 3
+  index: -1
+nujizhua0012
+  rotate: false
+  xy: 418, 140
+  size: 275, 69
+  orig: 397, 143
+  offset: 122, 6
+  index: -1
+nujizhua0013
+  rotate: true
+  xy: 711, 29
+  size: 205, 43
+  orig: 397, 143
+  offset: 192, 10
+  index: -1
+nujizhua0014
+  rotate: false
+  xy: 732, 275
+  size: 205, 43
+  orig: 397, 143
+  offset: 192, 10
+  index: -1
+sn_zxb_texiao _015
+  rotate: false
+  xy: 1576, 118
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

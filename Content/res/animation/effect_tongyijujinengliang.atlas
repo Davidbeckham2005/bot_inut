@@ -1,0 +1,62 @@
+
+effect_tongyijujinengliang.png
+size: 142,993
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_tongyijujinengliang_01
+  rotate: false
+  xy: 2, 498
+  size: 135, 150
+  orig: 162, 185
+  offset: 4, 5
+  index: -1
+effect_tongyijujinengliang_02
+  rotate: false
+  xy: 2, 357
+  size: 135, 139
+  orig: 162, 185
+  offset: 4, 18
+  index: -1
+effect_tongyijujinengliang_03
+  rotate: false
+  xy: 2, 850
+  size: 138, 141
+  orig: 162, 185
+  offset: 18, 18
+  index: -1
+effect_tongyijujinengliang_04
+  rotate: false
+  xy: 2, 220
+  size: 133, 135
+  orig: 162, 185
+  offset: 24, 24
+  index: -1
+effect_tongyijujinengliang_05
+  rotate: false
+  xy: 2, 84
+  size: 133, 134
+  orig: 162, 185
+  offset: 24, 25
+  index: -1
+effect_tongyijujinengliang_06
+  rotate: false
+  xy: 2, 729
+  size: 136, 119
+  orig: 162, 185
+  offset: 22, 34
+  index: -1
+effect_tongyijujinengliang_07
+  rotate: false
+  xy: 2, 650
+  size: 136, 77
+  orig: 162, 185
+  offset: 22, 51
+  index: -1
+effect_tongyijujinengliang_08
+  rotate: false
+  xy: 2, 2
+  size: 116, 80
+  orig: 162, 185
+  offset: 30, 49
+  index: -1

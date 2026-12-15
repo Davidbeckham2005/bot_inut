@@ -1,0 +1,181 @@
+
+hero_shengjiangpopo.png
+size: 300,522
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+empty
+  rotate: false
+  xy: 297, 519
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 210, 25
+  size: 79, 49
+  orig: 79, 49
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: false
+  xy: 138, 36
+  size: 70, 86
+  orig: 70, 86
+  offset: 0, 0
+  index: -1
+root_hair_02
+  rotate: true
+  xy: 210, 76
+  size: 46, 81
+  orig: 46, 81
+  offset: 0, 0
+  index: -1
+root_hair_03
+  rotate: false
+  xy: 232, 447
+  size: 56, 73
+  orig: 58, 73
+  offset: 2, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 181, 257
+  size: 134, 109
+  orig: 134, 109
+  offset: 0, 0
+  index: -1
+root_head _cry
+  rotate: true
+  xy: 126, 124
+  size: 131, 130
+  orig: 131, 130
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 393
+  size: 228, 127
+  orig: 229, 127
+  offset: 1, 0
+  index: -1
+root_head_die_02
+  rotate: false
+  xy: 2, 286
+  size: 177, 105
+  orig: 177, 105
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 2, 12
+  size: 134, 109
+  orig: 134, 109
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 258, 181
+  size: 74, 24
+  orig: 74, 24
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 232, 411
+  size: 34, 29
+  orig: 34, 29
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 138, 6
+  size: 43, 28
+  orig: 45, 28
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 258, 154
+  size: 39, 25
+  orig: 39, 25
+  offset: 0, 0
+  index: -1
+root_l_elbow_01
+  rotate: true
+  xy: 234, 3
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+root_l_elbow_02
+  rotate: false
+  xy: 254, 393
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 284, 237
+  size: 18, 11
+  orig: 18, 11
+  offset: 0, 0
+  index: -1
+root_l_shouler_01
+  rotate: false
+  xy: 253, 5
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+root_l_shouler_02
+  rotate: false
+  xy: 272, 7
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+root_r_elbow_01
+  rotate: false
+  xy: 183, 2
+  size: 29, 21
+  orig: 29, 23
+  offset: 0, 0
+  index: -1
+root_r_elbow_02
+  rotate: true
+  xy: 214, 2
+  size: 21, 18
+  orig: 21, 18
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 284, 224
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+root_r_shoulder_01
+  rotate: false
+  xy: 126, 258
+  size: 21, 26
+  orig: 21, 26
+  offset: 0, 0
+  index: -1
+root_r_shoulder_02
+  rotate: true
+  xy: 232, 394
+  size: 15, 20
+  orig: 15, 20
+  offset: 0, 0
+  index: -1
+root_shnegjiangpopo_die_01
+  rotate: true
+  xy: 2, 123
+  size: 161, 122
+  orig: 166, 127
+  offset: 3, 3
+  index: -1

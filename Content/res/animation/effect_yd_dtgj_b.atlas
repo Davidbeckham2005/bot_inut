@@ -1,0 +1,104 @@
+
+effect_yd_dtgj_b.png
+size: 1118,551
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_bao_01
+  rotate: true
+  xy: 693, 41
+  size: 158, 150
+  orig: 289, 301
+  offset: 60, 65
+  index: -1
+effect_bao_02
+  rotate: true
+  xy: 253, 2
+  size: 241, 227
+  orig: 289, 301
+  offset: 19, 32
+  index: -1
+effect_bao_03
+  rotate: false
+  xy: 308, 248
+  size: 289, 301
+  orig: 289, 301
+  offset: 0, 0
+  index: -1
+effect_guang
+  rotate: false
+  xy: 2, 245
+  size: 304, 304
+  orig: 304, 304
+  offset: 0, 0
+  index: -1
+effect_qi_01
+  rotate: true
+  xy: 845, 65
+  size: 134, 129
+  orig: 181, 170
+  offset: 26, 9
+  index: -1
+effect_qi_02
+  rotate: true
+  xy: 957, 201
+  size: 169, 154
+  orig: 181, 170
+  offset: 6, 0
+  index: -1
+effect_qi_03
+  rotate: true
+  xy: 958, 372
+  size: 177, 158
+  orig: 181, 170
+  offset: 0, 0
+  index: -1
+effect_qi_04
+  rotate: false
+  xy: 775, 215
+  size: 180, 162
+  orig: 181, 170
+  offset: 0, 0
+  index: -1
+effect_qi_05
+  rotate: false
+  xy: 775, 379
+  size: 181, 170
+  orig: 181, 170
+  offset: 0, 0
+  index: -1
+effect_shibao_01
+  rotate: true
+  xy: 599, 345
+  size: 204, 174
+  orig: 249, 234
+  offset: 20, 24
+  index: -1
+effect_shibao_02
+  rotate: true
+  xy: 482, 11
+  size: 235, 209
+  orig: 249, 234
+  offset: 2, 10
+  index: -1
+effect_shibao_03
+  rotate: false
+  xy: 2, 9
+  size: 249, 234
+  orig: 249, 234
+  offset: 0, 0
+  index: -1
+effect_shitou
+  rotate: true
+  xy: 976, 73
+  size: 126, 132
+  orig: 126, 132
+  offset: 0, 0
+  index: -1
+effect_yinying
+  rotate: false
+  xy: 599, 289
+  size: 146, 54
+  orig: 146, 54
+  offset: 0, 0
+  index: -1

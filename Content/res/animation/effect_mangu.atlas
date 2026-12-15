@@ -1,0 +1,111 @@
+
+effect_mangu.png
+size: 632,531
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+GF_367
+  rotate: false
+  xy: 552, 30
+  size: 56, 56
+  orig: 64, 64
+  offset: 4, 4
+  index: -1
+dao_01
+  rotate: true
+  xy: 252, 345
+  size: 184, 189
+  orig: 238, 236
+  offset: 10, 16
+  index: -1
+dao_02
+  rotate: false
+  xy: 2, 2
+  size: 173, 193
+  orig: 238, 236
+  offset: 43, 11
+  index: -1
+dao_03
+  rotate: true
+  xy: 443, 217
+  size: 153, 154
+  orig: 238, 236
+  offset: 65, 31
+  index: -1
+dao_04
+  rotate: false
+  xy: 2, 197
+  size: 196, 152
+  orig: 238, 236
+  offset: 28, 37
+  index: -1
+dao_05
+  rotate: true
+  xy: 200, 68
+  size: 164, 167
+  orig: 238, 236
+  offset: 37, 23
+  index: -1
+dao_06
+  rotate: true
+  xy: 443, 372
+  size: 157, 187
+  orig: 238, 236
+  offset: 39, 23
+  index: -1
+effect_mangu_bao_01
+  rotate: false
+  xy: 471, 2
+  size: 79, 77
+  orig: 100, 86
+  offset: 14, 0
+  index: -1
+effect_mangu_bao_02
+  rotate: false
+  xy: 369, 3
+  size: 100, 76
+  orig: 100, 86
+  offset: 0, 10
+  index: -1
+effect_mangu_daoguang_01
+  rotate: false
+  xy: 369, 81
+  size: 131, 134
+  orig: 266, 147
+  offset: 100, 0
+  index: -1
+effect_mangu_daoguang_02
+  rotate: false
+  xy: 200, 234
+  size: 178, 109
+  orig: 266, 147
+  offset: 49, 9
+  index: -1
+effect_mangu_daoguang_03
+  rotate: false
+  xy: 2, 404
+  size: 248, 125
+  orig: 266, 147
+  offset: 17, 4
+  index: -1
+effect_mangu_daoguang_04
+  rotate: false
+  xy: 2, 351
+  size: 217, 51
+  orig: 266, 147
+  offset: 49, 41
+  index: -1
+effect_mangu_daoguang_05
+  rotate: true
+  xy: 380, 244
+  size: 99, 39
+  orig: 266, 147
+  offset: 108, 47
+  index: -1
+effect_mangu_liang
+  rotate: true
+  xy: 502, 88
+  size: 127, 123
+  orig: 127, 123
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,20 @@
+
+effect_bailingwudao_quan.png
+size: 180,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_bailingwudao_quan
+  rotate: false
+  xy: 2, 2
+  size: 87, 88
+  orig: 90, 92
+  offset: 2, 2
+  index: -1
+effect_ui_bailingwudao_yuan
+  rotate: false
+  xy: 91, 2
+  size: 87, 88
+  orig: 90, 92
+  offset: 2, 2
+  index: -1

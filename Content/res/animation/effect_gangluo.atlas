@@ -1,0 +1,321 @@
+
+effect_gangluo.png
+size: 747,527
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian2_0001
+  rotate: true
+  xy: 597, 17
+  size: 78, 76
+  orig: 131, 169
+  offset: 26, 0
+  index: -1
+baodian2_0002
+  rotate: false
+  xy: 462, 139
+  size: 85, 98
+  orig: 131, 169
+  offset: 20, 0
+  index: -1
+baodian2_0003
+  rotate: true
+  xy: 627, 428
+  size: 97, 113
+  orig: 131, 169
+  offset: 17, 0
+  index: -1
+baodian2_0004
+  rotate: false
+  xy: 89, 231
+  size: 116, 140
+  orig: 131, 169
+  offset: 9, 0
+  index: -1
+baodian2_0005
+  rotate: false
+  xy: 179, 385
+  size: 120, 140
+  orig: 131, 169
+  offset: 7, 0
+  index: -1
+baodian2_0006
+  rotate: true
+  xy: 161, 49
+  size: 131, 129
+  orig: 131, 169
+  offset: 0, 0
+  index: -1
+baodian2_0007
+  rotate: true
+  xy: 248, 252
+  size: 131, 99
+  orig: 131, 169
+  offset: 0, 4
+  index: -1
+baodian2_0008
+  rotate: true
+  xy: 445, 239
+  size: 97, 104
+  orig: 131, 169
+  offset: 15, 5
+  index: -1
+baodian2_0009
+  rotate: true
+  xy: 621, 274
+  size: 96, 105
+  orig: 131, 169
+  offset: 15, 4
+  index: -1
+baodian2_0010
+  rotate: false
+  xy: 656, 170
+  size: 84, 102
+  orig: 131, 169
+  offset: 15, 6
+  index: -1
+baodian2_0011
+  rotate: true
+  xy: 551, 188
+  size: 84, 103
+  orig: 131, 169
+  offset: 15, 5
+  index: -1
+baodian2_0012
+  rotate: true
+  xy: 397, 125
+  size: 78, 53
+  orig: 131, 169
+  offset: 16, 56
+  index: -1
+baodian2_0013
+  rotate: true
+  xy: 397, 125
+  size: 78, 53
+  orig: 131, 169
+  offset: 16, 56
+  index: -1
+baodian2_0014
+  rotate: false
+  xy: 452, 98
+  size: 54, 39
+  orig: 131, 169
+  offset: 35, 66
+  index: -1
+baodian2_0015
+  rotate: false
+  xy: 452, 98
+  size: 54, 39
+  orig: 131, 169
+  offset: 35, 66
+  index: -1
+baodian2_0016
+  rotate: false
+  xy: 675, 10
+  size: 45, 33
+  orig: 131, 169
+  offset: 42, 73
+  index: -1
+baodian2_0017
+  rotate: false
+  xy: 675, 10
+  size: 45, 33
+  orig: 131, 169
+  offset: 42, 73
+  index: -1
+effect_gangluo_guang_01
+  rotate: false
+  xy: 549, 105
+  size: 98, 81
+  orig: 119, 96
+  offset: 15, 6
+  index: -1
+effect_gangluo_guang_02
+  rotate: false
+  xy: 397, 6
+  size: 89, 89
+  orig: 119, 96
+  offset: 21, 5
+  index: -1
+effect_gangluo_guang_03
+  rotate: false
+  xy: 649, 97
+  size: 96, 71
+  orig: 119, 96
+  offset: 18, 6
+  index: -1
+effect_gangluo_guang_04
+  rotate: false
+  xy: 511, 338
+  size: 108, 84
+  orig: 119, 96
+  offset: 5, 2
+  index: -1
+effect_gangluo_guang_05
+  rotate: true
+  xy: 488, 8
+  size: 87, 76
+  orig: 119, 96
+  offset: 26, 3
+  index: -1
+effect_gangluo_huo_01
+  rotate: false
+  xy: 292, 67
+  size: 103, 122
+  orig: 155, 141
+  offset: 22, 8
+  index: -1
+effect_gangluo_huo_02
+  rotate: false
+  xy: 627, 372
+  size: 112, 54
+  orig: 155, 141
+  offset: 18, 10
+  index: -1
+effect_gangluo_huo_03
+  rotate: false
+  xy: 231, 191
+  size: 127, 51
+  orig: 155, 141
+  offset: 10, 19
+  index: -1
+effect_gangluo_huo_04
+  rotate: false
+  xy: 89, 182
+  size: 140, 47
+  orig: 155, 141
+  offset: 7, 27
+  index: -1
+effect_gangluo_huobao_01
+  rotate: true
+  xy: 349, 272
+  size: 125, 94
+  orig: 203, 141
+  offset: 45, 5
+  index: -1
+effect_gangluo_huobao_02
+  rotate: true
+  xy: 88, 373
+  size: 152, 89
+  orig: 203, 141
+  offset: 28, 20
+  index: -1
+effect_gangluo_huobao_03
+  rotate: true
+  xy: 2, 166
+  size: 170, 85
+  orig: 203, 141
+  offset: 15, 36
+  index: -1
+effect_gangluo_huobao_04
+  rotate: true
+  xy: 2, 338
+  size: 187, 84
+  orig: 203, 141
+  offset: 7, 45
+  index: -1
+effect_gangluo_huoqiu
+  rotate: false
+  xy: 551, 274
+  size: 62, 62
+  orig: 75, 70
+  offset: 7, 2
+  index: -1
+effect_gangluo_nengliangbo
+  rotate: true
+  xy: 2, 3
+  size: 161, 27
+  orig: 169, 40
+  offset: 5, 6
+  index: -1
+effect_gangluo_qiu
+  rotate: false
+  xy: 445, 344
+  size: 52, 54
+  orig: 61, 60
+  offset: 5, 2
+  index: -1
+effect_gangluo_suishi_01
+  rotate: false
+  xy: 110, 4
+  size: 123, 35
+  orig: 161, 61
+  offset: 21, 6
+  index: -1
+effect_gangluo_suishi_02
+  rotate: true
+  xy: 207, 244
+  size: 139, 39
+  orig: 161, 61
+  offset: 11, 6
+  index: -1
+effect_gangluo_suishi_03
+  rotate: true
+  xy: 110, 41
+  size: 139, 49
+  orig: 161, 61
+  offset: 11, 6
+  index: -1
+effect_gangluo_yanchen_01
+  rotate: true
+  xy: 343, 2
+  size: 63, 20
+  orig: 121, 43
+  offset: 31, 7
+  index: -1
+effect_gangluo_yanchen_02
+  rotate: true
+  xy: 566, 10
+  size: 85, 29
+  orig: 121, 43
+  offset: 17, 6
+  index: -1
+effect_gangluo_yanchen_03
+  rotate: false
+  xy: 360, 205
+  size: 100, 32
+  orig: 121, 43
+  offset: 11, 6
+  index: -1
+effect_gangluo_yanchen_04
+  rotate: false
+  xy: 235, 13
+  size: 106, 34
+  orig: 121, 43
+  offset: 6, 6
+  index: -1
+effect_gangluo_yanhuoqiu
+  rotate: false
+  xy: 31, 4
+  size: 77, 160
+  orig: 87, 179
+  offset: 6, 6
+  index: -1
+effect_gangluo_yanwu_01
+  rotate: false
+  xy: 511, 424
+  size: 114, 101
+  orig: 139, 122
+  offset: 15, 6
+  index: -1
+effect_gangluo_yanwu_02
+  rotate: true
+  xy: 403, 400
+  size: 125, 106
+  orig: 139, 122
+  offset: 7, 9
+  index: -1
+effect_gangluo_yanwu_03
+  rotate: true
+  xy: 301, 399
+  size: 126, 100
+  orig: 139, 122
+  offset: 7, 15
+  index: -1
+guangdan
+  rotate: false
+  xy: 675, 45
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

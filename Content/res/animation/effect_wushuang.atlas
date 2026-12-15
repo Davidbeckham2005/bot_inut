@@ -1,0 +1,265 @@
+
+effect_wushuang.png
+size: 462,1028
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_shupang_01
+  rotate: false
+  xy: 374, 173
+  size: 33, 52
+  orig: 40, 85
+  offset: 0, 2
+  index: -1
+effect_shupang_02
+  rotate: false
+  xy: 253, 536
+  size: 32, 84
+  orig: 40, 85
+  offset: 5, 0
+  index: -1
+effect_shuzhi_c
+  rotate: true
+  xy: 248, 83
+  size: 72, 159
+  orig: 72, 159
+  offset: 0, 0
+  index: -1
+effect_shuzhong_01
+  rotate: false
+  xy: 409, 79
+  size: 42, 67
+  orig: 43, 102
+  offset: 1, 1
+  index: -1
+effect_shuzhong_02
+  rotate: false
+  xy: 196, 40
+  size: 42, 98
+  orig: 43, 102
+  offset: 1, 0
+  index: -1
+effect_xian_01
+  rotate: false
+  xy: 100, 335
+  size: 98, 195
+  orig: 98, 211
+  offset: 0, 16
+  index: -1
+effect_xian_02
+  rotate: false
+  xy: 2, 324
+  size: 96, 205
+  orig: 98, 211
+  offset: 2, 5
+  index: -1
+effect_xian_03
+  rotate: false
+  xy: 157, 536
+  size: 94, 210
+  orig: 98, 211
+  offset: 3, 0
+  index: -1
+effect_xian_04
+  rotate: false
+  xy: 200, 345
+  size: 91, 189
+  orig: 98, 211
+  offset: 5, 0
+  index: -1
+effect_xue_01
+  rotate: true
+  xy: 244, 859
+  size: 23, 20
+  orig: 70, 65
+  offset: 27, 18
+  index: -1
+effect_xue_02
+  rotate: false
+  xy: 419, 490
+  size: 30, 27
+  orig: 70, 65
+  offset: 25, 15
+  index: -1
+effect_xue_03
+  rotate: true
+  xy: 404, 739
+  size: 46, 45
+  orig: 70, 65
+  offset: 14, 9
+  index: -1
+effect_xue_04
+  rotate: false
+  xy: 382, 16
+  size: 61, 61
+  orig: 70, 65
+  offset: 6, 2
+  index: -1
+effect_xue_05
+  rotate: false
+  xy: 240, 16
+  size: 70, 65
+  orig: 70, 65
+  offset: 0, 0
+  index: -1
+effect_xuebao_01
+  rotate: false
+  xy: 303, 519
+  size: 154, 103
+  orig: 283, 143
+  offset: 65, 17
+  index: -1
+effect_xuebao_02
+  rotate: true
+  xy: 303, 624
+  size: 161, 99
+  orig: 283, 143
+  offset: 58, 35
+  index: -1
+effect_xuebao_03
+  rotate: true
+  xy: 76, 532
+  size: 214, 79
+  orig: 283, 143
+  offset: 32, 58
+  index: -1
+effect_xuebao_04
+  rotate: false
+  xy: 2, 748
+  size: 229, 65
+  orig: 283, 143
+  offset: 34, 72
+  index: -1
+effect_xuebao_05
+  rotate: false
+  xy: 2, 815
+  size: 240, 67
+  orig: 283, 143
+  offset: 19, 63
+  index: -1
+effect_xuebao_06
+  rotate: false
+  xy: 2, 884
+  size: 263, 74
+  orig: 283, 143
+  offset: 8, 31
+  index: -1
+effect_xuebao_07
+  rotate: false
+  xy: 2, 960
+  size: 283, 66
+  orig: 283, 143
+  offset: 0, 3
+  index: -1
+tianjia0001
+  rotate: true
+  xy: 378, 298
+  size: 81, 82
+  orig: 107, 267
+  offset: 11, 140
+  index: -1
+tianjia0002
+  rotate: false
+  xy: 374, 227
+  size: 79, 69
+  orig: 107, 267
+  offset: 11, 145
+  index: -1
+tianjia0003
+  rotate: true
+  xy: 312, 16
+  size: 65, 68
+  orig: 107, 267
+  offset: 17, 139
+  index: -1
+tianjia0004
+  rotate: false
+  xy: 2, 531
+  size: 72, 215
+  orig: 107, 267
+  offset: 9, 45
+  index: -1
+tianjia0005
+  rotate: true
+  xy: 244, 787
+  size: 61, 170
+  orig: 107, 267
+  offset: 21, 28
+  index: -1
+tianjia0006
+  rotate: false
+  xy: 406, 862
+  size: 51, 164
+  orig: 107, 267
+  offset: 27, 7
+  index: -1
+tianjia0007
+  rotate: false
+  xy: 253, 622
+  size: 48, 163
+  orig: 107, 267
+  offset: 23, 8
+  index: -1
+tianjia0008
+  rotate: true
+  xy: 293, 360
+  size: 19, 83
+  orig: 107, 267
+  offset: 44, 38
+  index: -1
+tianjia0009
+  rotate: false
+  xy: 267, 905
+  size: 18, 53
+  orig: 107, 267
+  offset: 43, 40
+  index: -1
+tx7_0001
+  rotate: true
+  xy: 409, 148
+  size: 77, 51
+  orig: 133, 223
+  offset: 43, 8
+  index: -1
+tx7_0002
+  rotate: false
+  xy: 293, 381
+  size: 124, 136
+  orig: 133, 223
+  offset: 9, 6
+  index: -1
+tx7_0003
+  rotate: false
+  xy: 248, 157
+  size: 124, 186
+  orig: 133, 223
+  offset: 9, 4
+  index: -1
+tx7_0004
+  rotate: true
+  xy: 2, 2
+  size: 120, 192
+  orig: 133, 223
+  offset: 3, 5
+  index: -1
+tx7_0005
+  rotate: false
+  xy: 2, 124
+  size: 121, 198
+  orig: 133, 223
+  offset: 0, 5
+  index: -1
+tx7_0006
+  rotate: false
+  xy: 125, 140
+  size: 121, 193
+  orig: 133, 223
+  offset: 0, 5
+  index: -1
+tx7_0007
+  rotate: false
+  xy: 287, 850
+  size: 117, 176
+  orig: 133, 223
+  offset: 3, 5
+  index: -1

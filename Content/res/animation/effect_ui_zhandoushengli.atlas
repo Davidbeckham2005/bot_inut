@@ -1,0 +1,48 @@
+
+effect_ui_zhandoushengli.png
+size: 740,271
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baiguang
+  rotate: false
+  xy: 558, 88
+  size: 180, 181
+  orig: 180, 181
+  offset: 0, 0
+  index: -1
+guangshu
+  rotate: false
+  xy: 289, 7
+  size: 267, 262
+  orig: 267, 262
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 613, 17
+  size: 38, 37
+  orig: 38, 37
+  offset: 0, 0
+  index: -1
+huangguang
+  rotate: false
+  xy: 2, 3
+  size: 285, 266
+  orig: 285, 266
+  offset: 0, 0
+  index: -1
+zdjs_10
+  rotate: true
+  xy: 558, 2
+  size: 52, 53
+  orig: 52, 53
+  offset: 0, 0
+  index: -1
+zdjs_2
+  rotate: false
+  xy: 558, 56
+  size: 114, 30
+  orig: 114, 33
+  offset: 0, 2
+  index: -1

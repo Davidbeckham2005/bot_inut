@@ -1,0 +1,167 @@
+
+hero_xuanwu.png
+size: 617,205
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_xuanwu
+  rotate: false
+  xy: 179, 83
+  size: 120, 120
+  orig: 135, 120
+  offset: 8, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 399, 107
+  size: 96, 89
+  orig: 96, 89
+  offset: 0, 0
+  index: -1
+root_guike
+  rotate: false
+  xy: 2, 6
+  size: 175, 197
+  orig: 175, 197
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 404, 10
+  size: 92, 95
+  orig: 92, 95
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 301, 100
+  size: 103, 96
+  orig: 103, 97
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 301, 3
+  size: 95, 101
+  orig: 95, 101
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 490, 108
+  size: 92, 95
+  orig: 92, 95
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 584, 133
+  size: 70, 31
+  orig: 70, 31
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 235, 5
+  size: 45, 35
+  orig: 45, 35
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 498, 48
+  size: 58, 50
+  orig: 58, 50
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 581, 65
+  size: 33, 25
+  orig: 35, 25
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 520, 16
+  size: 22, 30
+  orig: 22, 30
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 567, 4
+  size: 28, 24
+  orig: 28, 24
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 520, 2
+  size: 20, 12
+  orig: 20, 12
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 544, 4
+  size: 21, 29
+  orig: 21, 29
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 550, 70
+  size: 29, 36
+  orig: 32, 36
+  offset: 3, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 235, 42
+  size: 39, 59
+  orig: 39, 59
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 498, 14
+  size: 20, 32
+  orig: 20, 32
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 578, 34
+  size: 29, 32
+  orig: 29, 32
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 282, 20
+  size: 20, 14
+  orig: 20, 14
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 550, 35
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 584, 92
+  size: 30, 39
+  orig: 30, 39
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 179, 17
+  size: 64, 54
+  orig: 64, 54
+  offset: 0, 0
+  index: -1

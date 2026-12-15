@@ -1,0 +1,97 @@
+
+hero_shuangyizhiyao.png
+size: 363,265
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+empty
+  rotate: false
+  xy: 2, 2
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 120, 15
+  size: 87, 51
+  orig: 87, 51
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 222, 181
+  size: 82, 100
+  orig: 82, 100
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 278, 86
+  size: 83, 93
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 189, 72
+  size: 87, 94
+  orig: 90, 94
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 36, 29
+  size: 82, 100
+  orig: 82, 100
+  offset: 0, 0
+  index: -1
+root_l_wing_01
+  rotate: false
+  xy: 120, 68
+  size: 67, 98
+  orig: 67, 98
+  offset: 0, 0
+  index: -1
+root_l_wing_02
+  rotate: true
+  xy: 209, 8
+  size: 62, 73
+  orig: 62, 73
+  offset: 0, 0
+  index: -1
+root_l_wing_03
+  rotate: true
+  xy: 324, 183
+  size: 80, 34
+  orig: 80, 34
+  offset: 0, 0
+  index: -1
+root_r_wing_01
+  rotate: false
+  xy: 118, 168
+  size: 102, 95
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+root_r_wing_02
+  rotate: true
+  xy: 2, 5
+  size: 124, 32
+  orig: 124, 32
+  offset: 0, 0
+  index: -1
+root_r_wing_03
+  rotate: false
+  xy: 2, 131
+  size: 114, 132
+  orig: 114, 132
+  offset: 0, 0
+  index: -1
+root_tail
+  rotate: false
+  xy: 284, 12
+  size: 53, 72
+  orig: 53, 72
+  offset: 0, 0
+  index: -1

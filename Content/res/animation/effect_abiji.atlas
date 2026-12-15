@@ -1,0 +1,104 @@
+
+effect_abiji.png
+size: 1813,166
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao1
+  rotate: false
+  xy: 1389, 16
+  size: 126, 148
+  orig: 179, 181
+  offset: 23, 12
+  index: -1
+bao2
+  rotate: false
+  xy: 1246, 14
+  size: 141, 150
+  orig: 179, 181
+  offset: 16, 11
+  index: -1
+bao3
+  rotate: true
+  xy: 1090, 9
+  size: 155, 154
+  orig: 179, 181
+  offset: 7, 6
+  index: -1
+bao4
+  rotate: false
+  xy: 914, 16
+  size: 174, 148
+  orig: 179, 181
+  offset: 4, 5
+  index: -1
+bao5
+  rotate: false
+  xy: 1517, 36
+  size: 122, 128
+  orig: 179, 181
+  offset: 20, 20
+  index: -1
+bao6
+  rotate: false
+  xy: 1727, 40
+  size: 84, 124
+  orig: 179, 181
+  offset: 41, 25
+  index: -1
+bao7
+  rotate: false
+  xy: 1641, 37
+  size: 84, 127
+  orig: 179, 181
+  offset: 41, 29
+  index: -1
+dilie0001
+  rotate: true
+  xy: 689, 57
+  size: 107, 223
+  orig: 121, 239
+  offset: 5, 6
+  index: -1
+dilie0003
+  rotate: true
+  xy: 2, 68
+  size: 96, 227
+  orig: 121, 239
+  offset: 11, 2
+  index: -1
+dilie0005
+  rotate: true
+  xy: 231, 79
+  size: 85, 227
+  orig: 121, 239
+  offset: 17, 2
+  index: -1
+dilie0007
+  rotate: true
+  xy: 460, 84
+  size: 80, 227
+  orig: 121, 239
+  offset: 20, 2
+  index: -1
+dilie0009
+  rotate: true
+  xy: 460, 9
+  size: 73, 227
+  orig: 121, 239
+  offset: 24, 2
+  index: -1
+dilie0010
+  rotate: true
+  xy: 231, 7
+  size: 70, 226
+  orig: 121, 239
+  offset: 26, 2
+  index: -1
+dilie0012
+  rotate: true
+  xy: 2, 2
+  size: 64, 214
+  orig: 121, 239
+  offset: 29, 9
+  index: -1

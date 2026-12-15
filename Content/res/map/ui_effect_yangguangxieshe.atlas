@@ -1,0 +1,62 @@
+
+ui_effect_yangguangxieshe.png
+size: 1935,406
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+D_1
+  rotate: false
+  xy: 2, 7
+  size: 414, 397
+  orig: 414, 397
+  offset: 0, 0
+  index: -1
+D_2
+  rotate: false
+  xy: 1402, 55
+  size: 277, 349
+  orig: 277, 349
+  offset: 0, 0
+  index: -1
+D_3
+  rotate: false
+  xy: 467, 19
+  size: 246, 385
+  orig: 246, 385
+  offset: 0, 0
+  index: -1
+D_4
+  rotate: true
+  xy: 1681, 57
+  size: 347, 252
+  orig: 347, 252
+  offset: 0, 0
+  index: -1
+xiao_1
+  rotate: true
+  xy: 835, 27
+  size: 377, 332
+  orig: 377, 332
+  offset: 0, 0
+  index: -1
+xiao_2
+  rotate: false
+  xy: 1169, 34
+  size: 231, 370
+  orig: 231, 370
+  offset: 0, 0
+  index: -1
+xiao_3
+  rotate: false
+  xy: 715, 25
+  size: 118, 379
+  orig: 118, 379
+  offset: 0, 0
+  index: -1
+xiao_4
+  rotate: false
+  xy: 418, 2
+  size: 47, 402
+  orig: 47, 402
+  offset: 0, 0
+  index: -1

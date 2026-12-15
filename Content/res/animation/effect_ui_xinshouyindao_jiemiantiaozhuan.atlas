@@ -1,0 +1,27 @@
+
+effect_ui_xinshouyindao_jiemiantiaozhuan.png
+size: 1405,324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_xinshouyindao_jiemiantiaozhuan_baiguang
+  rotate: false
+  xy: 2, 2
+  size: 568, 320
+  orig: 568, 320
+  offset: 0, 0
+  index: -1
+effect_ui_xinshouyindao_jiemiantiaozhuan_biankuan
+  rotate: false
+  xy: 572, 2
+  size: 568, 320
+  orig: 568, 320
+  offset: 0, 0
+  index: -1
+effect_ui_xinshouyindao_jiemiantiaozhuan_zhuang
+  rotate: false
+  xy: 1142, 65
+  size: 261, 257
+  orig: 262, 259
+  offset: 1, 2
+  index: -1

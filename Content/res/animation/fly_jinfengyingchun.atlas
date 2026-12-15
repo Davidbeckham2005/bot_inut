@@ -1,0 +1,195 @@
+
+fly_jinfengyingchun.png
+size: 1058,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1xunhuan_00000
+  rotate: true
+  xy: 907, 130
+  size: 100, 133
+  orig: 320, 240
+  offset: 108, 89
+  index: -1
+1xunhuan_00002
+  rotate: false
+  xy: 827, 232
+  size: 107, 142
+  orig: 320, 240
+  offset: 105, 86
+  index: -1
+1xunhuan_00004
+  rotate: false
+  xy: 852, 384
+  size: 110, 142
+  orig: 320, 240
+  offset: 103, 86
+  index: -1
+1xunhuan_00006
+  rotate: false
+  xy: 796, 70
+  size: 109, 144
+  orig: 320, 240
+  offset: 105, 84
+  index: -1
+1xunhuan_00008
+  rotate: false
+  xy: 738, 376
+  size: 112, 150
+  orig: 320, 240
+  offset: 103, 79
+  index: -1
+1xunhuan_00010
+  rotate: false
+  xy: 621, 372
+  size: 115, 154
+  orig: 320, 240
+  offset: 102, 75
+  index: -1
+1xunhuan_00012
+  rotate: true
+  xy: 551, 246
+  size: 117, 157
+  orig: 320, 240
+  offset: 101, 71
+  index: -1
+guangdian_00000
+  rotate: true
+  xy: 551, 246
+  size: 117, 157
+  orig: 320, 240
+  offset: 101, 71
+  index: -1
+1xunhuan_00014
+  rotate: true
+  xy: 633, 12
+  size: 120, 161
+  orig: 320, 240
+  offset: 99, 67
+  index: -1
+1xunhuan_00016
+  rotate: true
+  xy: 490, 134
+  size: 109, 163
+  orig: 320, 240
+  offset: 98, 64
+  index: -1
+1xunhuan_00018
+  rotate: false
+  xy: 385, 362
+  size: 112, 164
+  orig: 320, 240
+  offset: 97, 61
+  index: -1
+1xunhuan_00020
+  rotate: true
+  xy: 295, 13
+  size: 113, 167
+  orig: 320, 240
+  offset: 97, 57
+  index: -1
+1xunhuan_00022
+  rotate: true
+  xy: 122, 20
+  size: 106, 171
+  orig: 320, 240
+  offset: 107, 52
+  index: -1
+1xunhuan_00024
+  rotate: false
+  xy: 936, 251
+  size: 111, 131
+  orig: 320, 240
+  offset: 104, 91
+  index: -1
+all
+  rotate: true
+  xy: 2, 176
+  size: 350, 164
+  orig: 350, 164
+  offset: 0, 0
+  index: -1
+guangdian_00001
+  rotate: false
+  xy: 499, 365
+  size: 120, 161
+  orig: 320, 240
+  offset: 99, 67
+  index: -1
+guangdian_00002
+  rotate: true
+  xy: 385, 245
+  size: 115, 164
+  orig: 320, 240
+  offset: 98, 64
+  index: -1
+guangdian_00003
+  rotate: true
+  xy: 464, 9
+  size: 117, 167
+  orig: 320, 240
+  offset: 97, 61
+  index: -1
+guangdian_00004
+  rotate: false
+  xy: 2, 2
+  size: 118, 172
+  orig: 320, 240
+  offset: 97, 57
+  index: -1
+guangdian_00005
+  rotate: false
+  xy: 710, 216
+  size: 115, 154
+  orig: 320, 240
+  offset: 102, 75
+  index: -1
+head
+  rotate: false
+  xy: 385, 207
+  size: 77, 36
+  orig: 77, 36
+  offset: 0, 0
+  index: -1
+hip_01
+  rotate: false
+  xy: 964, 435
+  size: 92, 91
+  orig: 92, 91
+  offset: 0, 0
+  index: -1
+hip_02
+  rotate: false
+  xy: 168, 128
+  size: 320, 70
+  orig: 320, 70
+  offset: 0, 0
+  index: -1
+hip_03
+  rotate: false
+  xy: 655, 180
+  size: 135, 34
+  orig: 135, 34
+  offset: 0, 0
+  index: -1
+hip_04
+  rotate: false
+  xy: 655, 158
+  size: 127, 20
+  orig: 127, 20
+  offset: 0, 0
+  index: -1
+hip_05
+  rotate: false
+  xy: 907, 3
+  size: 130, 125
+  orig: 130, 125
+  offset: 0, 0
+  index: -1
+texiao
+  rotate: true
+  xy: 168, 200
+  size: 326, 215
+  orig: 327, 289
+  offset: 0, 74
+  index: -1

@@ -1,0 +1,160 @@
+
+effect_xiejian.png
+size: 1298,291
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_huo
+  rotate: true
+  xy: 88, 6
+  size: 75, 46
+  orig: 75, 46
+  offset: 0, 0
+  index: -1
+effect_huo_01
+  rotate: false
+  xy: 400, 46
+  size: 97, 68
+  orig: 114, 87
+  offset: 14, 8
+  index: -1
+effect_huo_02
+  rotate: false
+  xy: 1180, 3
+  size: 111, 82
+  orig: 114, 87
+  offset: 2, 0
+  index: -1
+effect_huo_03
+  rotate: true
+  xy: 1091, 24
+  size: 113, 87
+  orig: 114, 87
+  offset: 1, 0
+  index: -1
+effect_huo_04
+  rotate: false
+  xy: 844, 38
+  size: 114, 87
+  orig: 114, 87
+  offset: 0, 0
+  index: -1
+effect_huo_05
+  rotate: true
+  xy: 1096, 176
+  size: 113, 87
+  orig: 114, 87
+  offset: 0, 0
+  index: -1
+effect_huo_06
+  rotate: false
+  xy: 1180, 87
+  size: 112, 87
+  orig: 114, 87
+  offset: 0, 0
+  index: -1
+effect_huo_07
+  rotate: false
+  xy: 1185, 204
+  size: 111, 85
+  orig: 114, 87
+  offset: 1, 1
+  index: -1
+effect_huo_08
+  rotate: true
+  xy: 315, 4
+  size: 110, 83
+  orig: 114, 87
+  offset: 2, 2
+  index: -1
+guangyun
+  rotate: false
+  xy: 505, 117
+  size: 172, 172
+  orig: 174, 174
+  offset: 0, 2
+  index: -1
+huoqiang_0001
+  rotate: false
+  xy: 2, 4
+  size: 84, 77
+  orig: 185, 145
+  offset: 49, 24
+  index: -1
+huoqiang_0002
+  rotate: false
+  xy: 505, 11
+  size: 151, 104
+  orig: 185, 145
+  offset: 18, 24
+  index: -1
+huoqiang_0003
+  rotate: false
+  xy: 679, 2
+  size: 163, 121
+  orig: 185, 145
+  offset: 10, 15
+  index: -1
+huoqiang_0004
+  rotate: true
+  xy: 837, 127
+  size: 162, 124
+  orig: 185, 145
+  offset: 11, 12
+  index: -1
+huoqiang_0005
+  rotate: true
+  xy: 201, 116
+  size: 173, 135
+  orig: 185, 145
+  offset: 7, 7
+  index: -1
+huoqiang_0006
+  rotate: true
+  xy: 963, 139
+  size: 150, 131
+  orig: 185, 145
+  offset: 23, 5
+  index: -1
+huoqiang_0007
+  rotate: true
+  xy: 963, 4
+  size: 133, 126
+  orig: 185, 145
+  offset: 37, 12
+  index: -1
+xx0001
+  rotate: false
+  xy: 400, 3
+  size: 46, 41
+  orig: 205, 221
+  offset: 79, 86
+  index: -1
+xx0002
+  rotate: false
+  xy: 201, 2
+  size: 112, 112
+  orig: 205, 221
+  offset: 41, 49
+  index: -1
+xx0003
+  rotate: false
+  xy: 679, 125
+  size: 156, 164
+  orig: 205, 221
+  offset: 24, 32
+  index: -1
+xx0004
+  rotate: false
+  xy: 338, 116
+  size: 165, 173
+  orig: 205, 221
+  offset: 20, 28
+  index: -1
+xx0005
+  rotate: false
+  xy: 2, 83
+  size: 197, 206
+  orig: 205, 221
+  offset: 3, 10
+  index: -1

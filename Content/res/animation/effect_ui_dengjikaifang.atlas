@@ -1,0 +1,20 @@
+
+effect_ui_dengjikaifang.png
+size: 70,38
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bai
+  rotate: false
+  xy: 2, 2
+  size: 39, 12
+  orig: 39, 12
+  offset: 0, 0
+  index: -1
+di
+  rotate: false
+  xy: 2, 16
+  size: 66, 20
+  orig: 66, 20
+  offset: 0, 0
+  index: -1

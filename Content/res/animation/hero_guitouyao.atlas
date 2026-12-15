@@ -1,0 +1,76 @@
+
+hero_guitouyao.png
+size: 481,545
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_erduo
+  rotate: false
+  xy: 369, 10
+  size: 53, 59
+  orig: 53, 59
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: true
+  xy: 371, 240
+  size: 123, 108
+  orig: 123, 108
+  offset: 0, 0
+  index: -1
+root_hair_02
+  rotate: false
+  xy: 216, 235
+  size: 153, 128
+  orig: 153, 128
+  offset: 0, 0
+  index: -1
+root_hair_03
+  rotate: false
+  xy: 371, 119
+  size: 91, 119
+  orig: 91, 119
+  offset: 0, 0
+  index: -1
+root_hair_04
+  rotate: true
+  xy: 369, 71
+  size: 46, 74
+  orig: 46, 74
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 2, 216
+  size: 164, 212
+  orig: 164, 212
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: true
+  xy: 2, 382
+  size: 161, 229
+  orig: 161, 229
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 2
+  size: 185, 212
+  orig: 185, 212
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 233, 365
+  size: 178, 220
+  orig: 178, 220
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 189, 2
+  size: 178, 212
+  orig: 178, 212
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,48 @@
+
+effect_ui_dianjitishi.png
+size: 280,93
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baidi
+  rotate: false
+  xy: 2, 2
+  size: 85, 89
+  orig: 105, 105
+  offset: 9, 9
+  index: -1
+daquan
+  rotate: false
+  xy: 89, 2
+  size: 88, 89
+  orig: 88, 91
+  offset: 0, 1
+  index: -1
+shouzhi1
+  rotate: false
+  xy: 237, 49
+  size: 38, 42
+  orig: 48, 49
+  offset: 7, 2
+  index: -1
+shouzhi2
+  rotate: false
+  xy: 237, 13
+  size: 41, 34
+  orig: 48, 49
+  offset: 3, 5
+  index: -1
+shouzhi3
+  rotate: false
+  xy: 179, 2
+  size: 40, 31
+  orig: 48, 49
+  offset: 2, 3
+  index: -1
+xiaoquanquan
+  rotate: false
+  xy: 179, 35
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+effect_ui_zhandoushibai.png
+size: 594,270
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangshu
+  rotate: false
+  xy: 289, 6
+  size: 267, 262
+  orig: 267, 262
+  offset: 0, 0
+  index: -1
+huangguang
+  rotate: false
+  xy: 2, 2
+  size: 285, 266
+  orig: 285, 266
+  offset: 0, 0
+  index: -1
+zdjs_3
+  rotate: true
+  xy: 558, 183
+  size: 85, 34
+  orig: 120, 36
+  offset: 18, 0
+  index: -1

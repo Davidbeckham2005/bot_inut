@@ -1,0 +1,104 @@
+
+effect_ui_renwuxuanzejiemian.png
+size: 1965,1760
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 2, 1298
+  size: 875, 460
+  orig: 875, 460
+  offset: 0, 0
+  index: -1
+kuo_01
+  rotate: true
+  xy: 498, 97
+  size: 309, 186
+  orig: 781, 525
+  offset: 221, 170
+  index: -1
+kuo_02
+  rotate: true
+  xy: 1607, 1237
+  size: 521, 313
+  orig: 781, 525
+  offset: 103, 114
+  index: -1
+kuo_03
+  rotate: false
+  xy: 879, 1323
+  size: 726, 435
+  orig: 781, 525
+  offset: 11, 47
+  index: -1
+kuo_04
+  rotate: false
+  xy: 2, 846
+  size: 751, 450
+  orig: 781, 525
+  offset: 27, 22
+  index: -1
+kuo_05
+  rotate: false
+  xy: 2, 408
+  size: 726, 436
+  orig: 781, 525
+  offset: 15, 44
+  index: -1
+kuo_06
+  rotate: false
+  xy: 755, 449
+  size: 721, 433
+  orig: 781, 525
+  offset: 19, 45
+  index: -1
+kuo_07
+  rotate: false
+  xy: 879, 884
+  size: 726, 437
+  orig: 781, 525
+  offset: 4, 50
+  index: -1
+quan
+  rotate: false
+  xy: 1623, 118
+  size: 242, 242
+  orig: 242, 242
+  offset: 0, 0
+  index: -1
+shandian_01
+  rotate: false
+  xy: 730, 6
+  size: 502, 441
+  orig: 547, 476
+  offset: 20, 19
+  index: -1
+shandian_02
+  rotate: true
+  xy: 1478, 362
+  size: 520, 429
+  orig: 547, 476
+  offset: 22, 31
+  index: -1
+shandian_03
+  rotate: false
+  xy: 2, 2
+  size: 494, 404
+  orig: 547, 476
+  offset: 38, 38
+  index: -1
+shandian_04
+  rotate: false
+  xy: 1607, 897
+  size: 356, 338
+  orig: 547, 476
+  offset: 64, 73
+  index: -1
+shandian_05
+  rotate: false
+  xy: 1234, 50
+  size: 387, 310
+  orig: 547, 476
+  offset: 58, 80
+  index: -1

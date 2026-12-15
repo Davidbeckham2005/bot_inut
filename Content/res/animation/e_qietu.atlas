@@ -1,0 +1,27 @@
+
+e_qietu.png
+size: 833,441
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+E_01
+  rotate: false
+  xy: 2, 9
+  size: 786, 430
+  orig: 795, 448
+  offset: 9, 9
+  index: -1
+liuxingguang
+  rotate: false
+  xy: 790, 396
+  size: 41, 43
+  orig: 41, 43
+  offset: 0, 0
+  index: -1
+liuxingwai
+  rotate: false
+  xy: 2, 2
+  size: 134, 5
+  orig: 134, 5
+  offset: 0, 0
+  index: -1

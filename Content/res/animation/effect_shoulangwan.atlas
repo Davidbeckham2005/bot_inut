@@ -1,0 +1,132 @@
+
+effect_shoulangwan.png
+size: 690,581
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_shoulangwan_bao_01
+  rotate: false
+  xy: 488, 18
+  size: 121, 133
+  orig: 151, 159
+  offset: 9, 12
+  index: -1
+effect_shoulangwan_bao_02
+  rotate: false
+  xy: 556, 295
+  size: 127, 144
+  orig: 151, 159
+  offset: 10, 8
+  index: -1
+effect_shoulangwan_bao_03
+  rotate: false
+  xy: 352, 114
+  size: 113, 136
+  orig: 151, 159
+  offset: 27, 13
+  index: -1
+effect_shoulangwan_bao_04
+  rotate: true
+  xy: 352, 9
+  size: 103, 134
+  orig: 151, 159
+  offset: 26, 12
+  index: -1
+effect_shoulangwan_bao_05
+  rotate: false
+  xy: 435, 261
+  size: 119, 147
+  orig: 151, 159
+  offset: 18, 6
+  index: -1
+effect_shoulangwan_bao_06
+  rotate: false
+  xy: 556, 153
+  size: 113, 140
+  orig: 151, 159
+  offset: 27, 11
+  index: -1
+effect_shoulangwan_guangquan_01
+  rotate: false
+  xy: 2, 455
+  size: 291, 124
+  orig: 317, 136
+  offset: 10, 7
+  index: -1
+effect_shoulangwan_guangquan_02
+  rotate: false
+  xy: 2, 344
+  size: 248, 109
+  orig: 317, 136
+  offset: 60, 15
+  index: -1
+effect_shoulangwan_guangquan_03
+  rotate: false
+  xy: 295, 468
+  size: 220, 111
+  orig: 317, 136
+  offset: 78, 13
+  index: -1
+effect_shoulangwan_guangquan_04
+  rotate: true
+  xy: 206, 173
+  size: 169, 91
+  orig: 317, 136
+  offset: 134, 15
+  index: -1
+effect_shoulangwan_quan
+  rotate: true
+  xy: 295, 410
+  size: 56, 159
+  orig: 70, 168
+  offset: 8, 4
+  index: -1
+effect_shoulangwan_xiaobaodian_01
+  rotate: false
+  xy: 2, 160
+  size: 66, 182
+  orig: 83, 196
+  offset: 7, 6
+  index: -1
+effect_shoulangwan_xiaobaodian_02
+  rotate: false
+  xy: 138, 161
+  size: 66, 181
+  orig: 83, 196
+  offset: 7, 6
+  index: -1
+effect_shoulangwan_xiaobaodian_03
+  rotate: false
+  xy: 70, 160
+  size: 66, 182
+  orig: 83, 196
+  offset: 7, 6
+  index: -1
+shuangshoujian_nuji_xuchu_bao_01
+  rotate: false
+  xy: 517, 441
+  size: 171, 138
+  orig: 214, 202
+  offset: 18, 34
+  index: -1
+shuangshoujian_nuji_xuchu_bao_02
+  rotate: false
+  xy: 2, 12
+  size: 176, 146
+  orig: 214, 202
+  offset: 13, 41
+  index: -1
+shuangshoujian_nuji_xuchu_bao_03
+  rotate: true
+  xy: 206, 2
+  size: 169, 144
+  orig: 214, 202
+  offset: 18, 43
+  index: -1
+shuangshoujian_nuji_xuchu_bao_04
+  rotate: true
+  xy: 299, 252
+  size: 156, 134
+  orig: 214, 202
+  offset: 20, 45
+  index: -1

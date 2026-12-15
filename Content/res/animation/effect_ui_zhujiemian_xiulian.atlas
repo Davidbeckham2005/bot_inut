@@ -1,0 +1,27 @@
+
+effect_ui_zhujiemian_xiulian.png
+size: 232,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_zhujiemian_xiulian_guang_01
+  rotate: false
+  xy: 77, 6
+  size: 74, 86
+  orig: 88, 100
+  offset: 8, 5
+  index: -1
+effect_ui_zhujiemian_xiulian_guang_02
+  rotate: false
+  xy: 153, 11
+  size: 77, 81
+  orig: 88, 100
+  offset: 6, 5
+  index: -1
+effect_ui_zhujiemian_xiulian_guang_03
+  rotate: false
+  xy: 2, 2
+  size: 73, 90
+  orig: 88, 100
+  offset: 8, 5
+  index: -1

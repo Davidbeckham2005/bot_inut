@@ -1,0 +1,167 @@
+
+hero_erguxian.png
+size: 1014,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+empty
+  rotate: false
+  xy: 680, 25
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 589, 28
+  size: 112, 92
+  orig: 112, 92
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 151, 2
+  size: 144, 138
+  orig: 144, 138
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 969, 5
+  size: 19, 41
+  orig: 19, 41
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 946, 3
+  size: 21, 43
+  orig: 21, 43
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 297, 2
+  size: 144, 138
+  orig: 144, 138
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 17
+  size: 147, 123
+  orig: 147, 123
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 443, 2
+  size: 144, 138
+  orig: 144, 138
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 643, 2
+  size: 24, 35
+  orig: 24, 35
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 903, 14
+  size: 61, 41
+  orig: 61, 41
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 683, 4
+  size: 56, 31
+  orig: 56, 31
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 990, 17
+  size: 20, 29
+  orig: 20, 29
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 741, 6
+  size: 29, 35
+  orig: 29, 35
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 960, 48
+  size: 48, 49
+  orig: 48, 49
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 782, 68
+  size: 72, 41
+  orig: 72, 41
+  offset: 0, 0
+  index: -1
+root_r_hip
+  rotate: true
+  xy: 885, 77
+  size: 63, 52
+  orig: 63, 52
+  offset: 0, 0
+  index: -1
+root_r_hip_01
+  rotate: true
+  xy: 683, 37
+  size: 103, 97
+  orig: 103, 97
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 849, 9
+  size: 52, 64
+  orig: 52, 64
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 782, 22
+  size: 65, 44
+  orig: 65, 44
+  offset: 0, 0
+  index: -1
+root_tail_01
+  rotate: true
+  xy: 589, 2
+  size: 24, 52
+  orig: 24, 52
+  offset: 0, 0
+  index: -1
+root_tail_02
+  rotate: true
+  xy: 939, 79
+  size: 61, 19
+  orig: 61, 19
+  offset: 0, 0
+  index: -1
+root_tail_03
+  rotate: false
+  xy: 960, 98
+  size: 52, 42
+  orig: 52, 42
+  offset: 0, 0
+  index: -1
+root_tail_04
+  rotate: false
+  xy: 825, 75
+  size: 58, 65
+  orig: 58, 65
+  offset: 0, 0
+  index: -1

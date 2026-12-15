@@ -1,0 +1,55 @@
+
+effect_ui_wanyaozhiwang.png
+size: 1927,331
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_wanyaozhiwang_bao_01
+  rotate: false
+  xy: 2, 121
+  size: 448, 208
+  orig: 498, 320
+  offset: 11, 12
+  index: -1
+effect_ui_wanyaozhiwang_bao_02
+  rotate: false
+  xy: 452, 25
+  size: 374, 304
+  orig: 498, 320
+  offset: 64, 12
+  index: -1
+effect_ui_wanyaozhiwang_bao_03
+  rotate: false
+  xy: 1108, 31
+  size: 260, 298
+  orig: 498, 320
+  offset: 120, 11
+  index: -1
+effect_ui_wanyaozhiwang_bao_04
+  rotate: false
+  xy: 1370, 39
+  size: 263, 290
+  orig: 498, 320
+  offset: 119, 15
+  index: -1
+effect_ui_wanyaozhiwang_bao_05
+  rotate: true
+  xy: 1635, 49
+  size: 280, 290
+  orig: 498, 320
+  offset: 111, 16
+  index: -1
+effect_ui_wanyaozhiwang_bao_06
+  rotate: true
+  xy: 828, 28
+  size: 301, 278
+  orig: 498, 320
+  offset: 105, 15
+  index: -1
+effect_ui_wanyaozhiwang_bao_07
+  rotate: true
+  xy: 2, 2
+  size: 117, 219
+  orig: 498, 320
+  offset: 194, 58
+  index: -1

@@ -1,0 +1,13 @@
+
+effect_ui_yudi.png
+size: 18,16
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yudi
+  rotate: false
+  xy: 2, 2
+  size: 14, 7
+  orig: 14, 7
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,111 @@
+
+effect_boss_kuangbaodejiegeng.png
+size: 2030,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beijin
+  rotate: true
+  xy: 1920, 228
+  size: 190, 81
+  orig: 194, 81
+  offset: 0, 0
+  index: -1
+gongjianshou_nuji_sunce_bao_01
+  rotate: false
+  xy: 568, 18
+  size: 233, 143
+  orig: 323, 200
+  offset: 58, 23
+  index: -1
+gongjianshou_nuji_sunce_bao_02
+  rotate: false
+  xy: 2, 24
+  size: 281, 137
+  orig: 323, 200
+  offset: 19, 25
+  index: -1
+gongjianshou_nuji_sunce_bao_03
+  rotate: false
+  xy: 1262, 73
+  size: 289, 150
+  orig: 323, 200
+  offset: 11, 25
+  index: -1
+gongjianshou_nuji_sunce_bao_04
+  rotate: false
+  xy: 285, 2
+  size: 281, 159
+  orig: 323, 200
+  offset: 22, 23
+  index: -1
+gongjianshou_nuji_sunce_bao_05
+  rotate: false
+  xy: 1553, 7
+  size: 287, 166
+  orig: 323, 200
+  offset: 16, 19
+  index: -1
+gongjianshou_nuji_sunce_bao_06
+  rotate: false
+  xy: 1842, 2
+  size: 186, 171
+  orig: 323, 200
+  offset: 118, 16
+  index: -1
+gongjianshou_nuji_sunce_bao_07
+  rotate: false
+  xy: 1008, 36
+  size: 195, 125
+  orig: 323, 200
+  offset: 112, 14
+  index: -1
+gongjianshou_nuji_sunce_bao_08
+  rotate: false
+  xy: 803, 32
+  size: 203, 129
+  orig: 323, 200
+  offset: 107, 10
+  index: -1
+gongjianshou_nuji_sunce_she
+  rotate: false
+  xy: 1627, 420
+  size: 356, 106
+  orig: 356, 106
+  offset: 0, 0
+  index: -1
+gongjianshou_nuji_sunce_shechu_01
+  rotate: true
+  xy: 1627, 175
+  size: 243, 291
+  orig: 418, 363
+  offset: 0, 72
+  index: -1
+gongjianshou_nuji_sunce_shechu_02
+  rotate: true
+  xy: 1262, 225
+  size: 301, 363
+  orig: 418, 363
+  offset: 0, 0
+  index: -1
+gongjianshou_nuji_sunce_shechu_03
+  rotate: false
+  xy: 2, 163
+  size: 418, 363
+  orig: 418, 363
+  offset: 0, 0
+  index: -1
+gongjianshou_nuji_sunce_shechu_04
+  rotate: false
+  xy: 422, 163
+  size: 418, 363
+  orig: 418, 363
+  offset: 0, 0
+  index: -1
+gongjianshou_nuji_sunce_shechu_05
+  rotate: false
+  xy: 842, 163
+  size: 418, 363
+  orig: 418, 363
+  offset: 0, 0
+  index: -1

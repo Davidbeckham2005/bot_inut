@@ -1,0 +1,118 @@
+
+fly_qibao.png
+size: 483,117
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guihuo_0001
+  rotate: false
+  xy: 273, 50
+  size: 37, 65
+  orig: 50, 85
+  offset: 9, 8
+  index: -1
+guihuo_0002
+  rotate: true
+  xy: 259, 6
+  size: 39, 66
+  orig: 50, 85
+  offset: 7, 7
+  index: -1
+guihuo_0003
+  rotate: false
+  xy: 234, 47
+  size: 37, 68
+  orig: 50, 85
+  offset: 7, 7
+  index: -1
+guihuo_0004
+  rotate: false
+  xy: 156, 46
+  size: 37, 69
+  orig: 50, 85
+  offset: 6, 7
+  index: -1
+guihuo_0005
+  rotate: true
+  xy: 188, 5
+  size: 39, 69
+  orig: 50, 85
+  offset: 6, 8
+  index: -1
+guihuo_0006
+  rotate: false
+  xy: 116, 45
+  size: 38, 70
+  orig: 50, 85
+  offset: 6, 7
+  index: -1
+guihuo_0007
+  rotate: true
+  xy: 116, 6
+  size: 37, 70
+  orig: 50, 85
+  offset: 7, 7
+  index: -1
+guihuo_0008
+  rotate: false
+  xy: 195, 46
+  size: 37, 69
+  orig: 50, 85
+  offset: 6, 8
+  index: -1
+guihuo_0009
+  rotate: true
+  xy: 327, 15
+  size: 39, 57
+  orig: 50, 85
+  offset: 6, 7
+  index: -1
+guihuo_0010
+  rotate: false
+  xy: 312, 56
+  size: 39, 59
+  orig: 50, 85
+  offset: 7, 7
+  index: -1
+guihuo_0011
+  rotate: false
+  xy: 353, 58
+  size: 36, 57
+  orig: 50, 85
+  offset: 8, 7
+  index: -1
+guihuo_0012
+  rotate: false
+  xy: 391, 61
+  size: 38, 54
+  orig: 50, 85
+  offset: 7, 7
+  index: -1
+guihuo_0013
+  rotate: false
+  xy: 445, 59
+  size: 36, 56
+  orig: 50, 85
+  offset: 6, 7
+  index: -1
+guihuo_0014
+  rotate: false
+  xy: 445, 2
+  size: 36, 55
+  orig: 50, 85
+  offset: 5, 8
+  index: -1
+guihuo_0015
+  rotate: true
+  xy: 386, 21
+  size: 35, 57
+  orig: 50, 85
+  offset: 9, 8
+  index: -1
+tip_1
+  rotate: false
+  xy: 2, 3
+  size: 112, 112
+  orig: 112, 112
+  offset: 0, 0
+  index: -1

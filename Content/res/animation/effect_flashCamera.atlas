@@ -1,0 +1,34 @@
+
+effect_flashCamera.png
+size: 1290,572
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2, 2
+  size: 568, 320
+  orig: 568, 320
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 324, 2
+  size: 568, 320
+  orig: 568, 320
+  offset: 0, 0
+  index: -1
+xian_01
+  rotate: true
+  xy: 646, 2
+  size: 568, 320
+  orig: 568, 320
+  offset: 0, 0
+  index: -1
+xian_02
+  rotate: true
+  xy: 968, 2
+  size: 568, 320
+  orig: 568, 320
+  offset: 0, 0
+  index: -1

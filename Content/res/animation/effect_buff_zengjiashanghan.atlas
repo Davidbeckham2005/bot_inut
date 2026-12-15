@@ -1,0 +1,97 @@
+
+effect_buff_zengjiashanghan.png
+size: 478,158
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_zengjiashanghan_01
+  rotate: false
+  xy: 140, 49
+  size: 119, 62
+  orig: 165, 76
+  offset: 6, 2
+  index: -1
+effect_buff_zengjiashanghan_02
+  rotate: false
+  xy: 261, 5
+  size: 113, 68
+  orig: 165, 76
+  offset: 8, 2
+  index: -1
+effect_buff_zengjiashanghan_03
+  rotate: false
+  xy: 2, 29
+  size: 118, 51
+  orig: 165, 76
+  offset: 12, 21
+  index: -1
+effect_buff_zengjiashanghan_04
+  rotate: false
+  xy: 151, 113
+  size: 145, 43
+  orig: 165, 76
+  offset: 14, 29
+  index: -1
+effect_buff_zengjiashanghan_05
+  rotate: false
+  xy: 2, 82
+  size: 136, 35
+  orig: 165, 76
+  offset: 21, 36
+  index: -1
+effect_buff_zengjiashanghan_06
+  rotate: false
+  xy: 298, 75
+  size: 133, 40
+  orig: 165, 76
+  offset: 26, 30
+  index: -1
+effect_buff_zengjiashanghan_07
+  rotate: true
+  xy: 376, 4
+  size: 69, 48
+  orig: 165, 76
+  offset: 96, 28
+  index: -1
+effect_buff_zengjiashanghan_08
+  rotate: false
+  xy: 122, 2
+  size: 67, 45
+  orig: 165, 76
+  offset: 91, 14
+  index: -1
+effect_buff_zengjiashanghan_09
+  rotate: false
+  xy: 191, 5
+  size: 58, 42
+  orig: 165, 76
+  offset: 100, 11
+  index: -1
+effect_buff_zengjiashanghan_10
+  rotate: false
+  xy: 298, 117
+  size: 141, 39
+  orig: 165, 76
+  offset: 19, 9
+  index: -1
+effect_buff_zengjiashanghan_11
+  rotate: false
+  xy: 2, 119
+  size: 147, 37
+  orig: 165, 76
+  offset: 12, 9
+  index: -1
+effect_buff_zengjiashanghan_12
+  rotate: true
+  xy: 433, 7
+  size: 108, 43
+  orig: 165, 76
+  offset: 12, 12
+  index: -1
+effect_buff_zengjiashanghan_jian
+  rotate: true
+  xy: 2, 6
+  size: 21, 40
+  orig: 21, 40
+  offset: 0, 0
+  index: -1

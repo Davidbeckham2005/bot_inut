@@ -1,0 +1,97 @@
+
+changjing_yanjiang.png
+size: 384,395
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_zhuzao_maopao_01
+  rotate: true
+  xy: 317, 56
+  size: 19, 6
+  orig: 48, 30
+  offset: 16, 11
+  index: -1
+effect_ui_zhuzao_maopao_02
+  rotate: false
+  xy: 355, 2
+  size: 22, 10
+  orig: 48, 30
+  offset: 14, 9
+  index: -1
+effect_ui_zhuzao_maopao_03
+  rotate: false
+  xy: 355, 14
+  size: 27, 15
+  orig: 48, 30
+  offset: 12, 7
+  index: -1
+effect_ui_zhuzao_maopao_04
+  rotate: false
+  xy: 345, 58
+  size: 35, 19
+  orig: 48, 30
+  offset: 9, 4
+  index: -1
+effect_ui_zhuzao_maopao_05
+  rotate: false
+  xy: 314, 6
+  size: 39, 23
+  orig: 48, 30
+  offset: 8, 2
+  index: -1
+effect_ui_zhuzao_maopao_06
+  rotate: false
+  xy: 315, 31
+  size: 39, 22
+  orig: 48, 30
+  offset: 6, 3
+  index: -1
+guangmang
+  rotate: false
+  xy: 2, 78
+  size: 305, 291
+  orig: 306, 291
+  offset: 1, 0
+  index: -1
+yanjiang_01
+  rotate: true
+  xy: 2, 55
+  size: 20, 313
+  orig: 34, 341
+  offset: 10, 10
+  index: -1
+yanjiang_02
+  rotate: true
+  xy: 2, 371
+  size: 22, 316
+  orig: 34, 341
+  offset: 9, 6
+  index: -1
+yanjiang_03
+  rotate: false
+  xy: 345, 79
+  size: 22, 314
+  orig: 34, 341
+  offset: 9, 9
+  index: -1
+yanjiang_04
+  rotate: false
+  xy: 320, 77
+  size: 23, 316
+  orig: 34, 341
+  offset: 7, 7
+  index: -1
+yanjiang_05
+  rotate: true
+  xy: 2, 7
+  size: 22, 310
+  orig: 34, 341
+  offset: 9, 13
+  index: -1
+yanjiang_06
+  rotate: true
+  xy: 2, 31
+  size: 22, 311
+  orig: 34, 341
+  offset: 9, 12
+  index: -1

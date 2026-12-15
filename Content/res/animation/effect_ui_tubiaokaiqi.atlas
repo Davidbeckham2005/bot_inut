@@ -1,0 +1,97 @@
+
+effect_ui_tubiaokaiqi.png
+size: 840,291
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: false
+  xy: 186, 137
+  size: 177, 152
+  orig: 213, 229
+  offset: 22, 20
+  index: -1
+bao_02
+  rotate: false
+  xy: 365, 22
+  size: 131, 119
+  orig: 213, 229
+  offset: 44, 44
+  index: -1
+bao_03
+  rotate: false
+  xy: 268, 45
+  size: 92, 90
+  orig: 213, 229
+  offset: 57, 60
+  index: -1
+bao_04
+  rotate: false
+  xy: 152, 2
+  size: 46, 45
+  orig: 213, 229
+  offset: 80, 83
+  index: -1
+bao_05
+  rotate: false
+  xy: 628, 21
+  size: 99, 99
+  orig: 213, 229
+  offset: 53, 57
+  index: -1
+bao_06
+  rotate: false
+  xy: 729, 21
+  size: 99, 99
+  orig: 213, 229
+  offset: 53, 57
+  index: -1
+bao_07
+  rotate: true
+  xy: 152, 49
+  size: 86, 114
+  orig: 213, 229
+  offset: 52, 55
+  index: -1
+bao_08
+  rotate: false
+  xy: 717, 122
+  size: 121, 167
+  orig: 213, 229
+  offset: 27, 33
+  index: -1
+bao_09
+  rotate: true
+  xy: 365, 143
+  size: 146, 176
+  orig: 213, 229
+  offset: 20, 28
+  index: -1
+bao_10
+  rotate: true
+  xy: 2, 143
+  size: 146, 182
+  orig: 213, 229
+  offset: 18, 25
+  index: -1
+bao_11
+  rotate: false
+  xy: 2, 2
+  size: 148, 139
+  orig: 213, 229
+  offset: 18, 25
+  index: -1
+bao_12
+  rotate: true
+  xy: 543, 141
+  size: 148, 172
+  orig: 213, 229
+  offset: 18, 37
+  index: -1
+bao_13
+  rotate: false
+  xy: 498, 32
+  size: 128, 107
+  orig: 213, 229
+  offset: 38, 39
+  index: -1

@@ -1,0 +1,62 @@
+
+effect_boss_nailuo.png
+size: 1190,226
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fashi_bao_01
+  rotate: false
+  xy: 2, 24
+  size: 193, 200
+  orig: 198, 209
+  offset: 0, 7
+  index: -1
+fashi_bao_02
+  rotate: false
+  xy: 197, 24
+  size: 193, 200
+  orig: 198, 209
+  offset: 0, 7
+  index: -1
+fashi_bao_03
+  rotate: false
+  xy: 755, 38
+  size: 174, 186
+  orig: 198, 209
+  offset: 9, 14
+  index: -1
+fashi_bao_04
+  rotate: false
+  xy: 931, 18
+  size: 172, 206
+  orig: 198, 209
+  offset: 21, 3
+  index: -1
+fashi_bao_05
+  rotate: false
+  xy: 576, 18
+  size: 177, 206
+  orig: 198, 209
+  offset: 16, 3
+  index: -1
+fashi_bao_06
+  rotate: false
+  xy: 392, 18
+  size: 182, 206
+  orig: 198, 209
+  offset: 11, 3
+  index: -1
+fashi_bing
+  rotate: false
+  xy: 1105, 110
+  size: 58, 114
+  orig: 58, 114
+  offset: 0, 0
+  index: -1
+fashi_xiantiao
+  rotate: false
+  xy: 1165, 2
+  size: 23, 222
+  orig: 23, 222
+  offset: 0, 0
+  index: -1

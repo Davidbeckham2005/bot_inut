@@ -1,0 +1,167 @@
+
+hero_shanyueren.png
+size: 937,322
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang
+  rotate: true
+  xy: 2, 13
+  size: 307, 476
+  orig: 307, 476
+  offset: 0, 0
+  index: -1
+daoguang2
+  rotate: false
+  xy: 480, 190
+  size: 170, 130
+  orig: 186, 166
+  offset: 0, 20
+  index: -1
+root_chest
+  rotate: false
+  xy: 480, 49
+  size: 135, 139
+  orig: 136, 139
+  offset: 1, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 652, 202
+  size: 111, 118
+  orig: 111, 123
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 796, 4
+  size: 29, 26
+  orig: 29, 26
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 765, 202
+  size: 111, 118
+  orig: 111, 123
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 617, 70
+  size: 111, 118
+  orig: 111, 123
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 730, 82
+  size: 111, 118
+  orig: 111, 123
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 573, 17
+  size: 31, 30
+  orig: 31, 30
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 796, 32
+  size: 48, 40
+  orig: 48, 40
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 539, 17
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 879, 12
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 906, 14
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 480, 2
+  size: 57, 45
+  orig: 57, 45
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 687, 31
+  size: 41, 37
+  orig: 41, 37
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 730, 2
+  size: 64, 78
+  orig: 64, 78
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 827, 2
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 843, 111
+  size: 72, 89
+  orig: 72, 89
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 852, 10
+  size: 25, 28
+  orig: 25, 28
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 878, 247
+  size: 73, 57
+  orig: 73, 57
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 878, 202
+  size: 43, 50
+  orig: 43, 50
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 843, 40
+  size: 69, 81
+  orig: 69, 81
+  offset: 0, 0
+  index: -1
+图层 12
+  rotate: true
+  xy: 617, 14
+  size: 54, 68
+  orig: 54, 68
+  offset: 0, 0
+  index: -1

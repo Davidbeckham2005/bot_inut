@@ -1,0 +1,41 @@
+
+ui_yaoling_08.png
+size: 374,159
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_fire
+  rotate: false
+  xy: 2, 2
+  size: 167, 155
+  orig: 167, 155
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 302, 92
+  size: 70, 65
+  orig: 70, 65
+  offset: 0, 0
+  index: -1
+root_head _01
+  rotate: false
+  xy: 302, 61
+  size: 50, 29
+  orig: 50, 29
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: false
+  xy: 171, 29
+  size: 129, 128
+  orig: 129, 128
+  offset: 0, 0
+  index: -1
+root_yingzi
+  rotate: false
+  xy: 171, 4
+  size: 99, 23
+  orig: 99, 23
+  offset: 0, 0
+  index: -1

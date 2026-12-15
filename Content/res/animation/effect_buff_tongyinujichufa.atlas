@@ -1,0 +1,117 @@
+
+effect_buff_tongyinujichufa.png
+size: 2035,1981
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_tongyinujichufa_biankuang
+  rotate: false
+  xy: 2, 1467
+  size: 909, 512
+  orig: 909, 512
+  offset: 0, 0
+  index: -1
+effect_buff_tongyinujichufa_guangsu_01
+  rotate: false
+  xy: 913, 1553
+  size: 706, 426
+  orig: 742, 480
+  offset: 19, 29
+  index: -1
+effect_buff_tongyinujichufa_guangsu_02
+  rotate: false
+  xy: 2, 498
+  size: 677, 412
+  orig: 742, 480
+  offset: 26, 36
+  index: -1
+effect_buff_tongyinujichufa_guangsu_03
+  rotate: true
+  xy: 1621, 1312
+  size: 667, 412
+  orig: 742, 480
+  offset: 26, 36
+  index: -1
+effect_buff_tongyinujichufa_guangsu_04
+  rotate: false
+  xy: 913, 1139
+  size: 659, 412
+  orig: 742, 480
+  offset: 26, 36
+  index: -1
+effect_buff_tongyinujichufa_guangsu_05
+  rotate: false
+  xy: 766, 855
+  size: 643, 282
+  orig: 742, 480
+  offset: 26, 166
+  index: -1
+effect_buff_tongyinujichufa_guangsu_06
+  rotate: false
+  xy: 681, 569
+  size: 635, 284
+  orig: 742, 480
+  offset: 27, 164
+  index: -1
+effect_buff_tongyinujichufa_guangsu_07
+  rotate: false
+  xy: 678, 187
+  size: 629, 192
+  orig: 742, 480
+  offset: 27, 212
+  index: -1
+effect_buff_tongyinujichufa_guangsu_08
+  rotate: false
+  xy: 681, 381
+  size: 634, 186
+  orig: 742, 480
+  offset: 22, 222
+  index: -1
+effect_ui_zhaohuanduiwu_zijiang_guang
+  rotate: false
+  xy: 2, 912
+  size: 762, 553
+  orig: 762, 553
+  offset: 0, 0
+  index: -1
+effect_ui_zhaohuanduiwu_zijiang_juji_02
+  rotate: false
+  xy: 2, 2
+  size: 674, 494
+  orig: 769, 575
+  offset: 19, 81
+  index: -1
+effect_ui_zhaohuanduiwu_zijiang_juji_03
+  rotate: true
+  xy: 1574, 680
+  size: 630, 453
+  orig: 769, 575
+  offset: 37, 90
+  index: -1
+effect_ui_zhaohuanduiwu_zijiang_juji_04
+  rotate: false
+  xy: 1318, 367
+  size: 571, 311
+  orig: 769, 575
+  offset: 53, 168
+  index: -1
+
+effect_buff_tongyinujichufa2.png
+size: 750,527
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_zhaohuanduiwu_zijiang_juji_01
+  rotate: false
+  xy: 2, 2
+  size: 558, 523
+  orig: 769, 575
+  offset: 153, 52
+  index: -1
+effect_ui_zhaohuanduiwu_zijiang_juji_05
+  rotate: true
+  xy: 562, 264
+  size: 261, 186
+  orig: 769, 575
+  offset: 234, 221
+  index: -1

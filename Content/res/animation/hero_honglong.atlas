@@ -1,0 +1,111 @@
+
+hero_honglong.png
+size: 566,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+empty
+  rotate: false
+  xy: 426, 7
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 449, 41
+  size: 51, 42
+  orig: 51, 42
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 327, 16
+  size: 71, 76
+  orig: 71, 76
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 2, 3
+  size: 89, 82
+  orig: 89, 82
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 254, 12
+  size: 71, 80
+  orig: 71, 80
+  offset: 0, 0
+  index: -1
+root_head_fazhao
+  rotate: true
+  xy: 86, 3
+  size: 89, 82
+  orig: 89, 82
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 170, 3
+  size: 89, 82
+  orig: 89, 82
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 493, 44
+  size: 50, 48
+  orig: 50, 48
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 400, 35
+  size: 57, 47
+  orig: 57, 47
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 493, 7
+  size: 46, 35
+  orig: 46, 35
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 426, 10
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 545, 74
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 400, 7
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 541, 13
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+root_r_wing
+  rotate: true
+  xy: 449, 2
+  size: 37, 33
+  orig: 37, 33
+  offset: 0, 0
+  index: -1

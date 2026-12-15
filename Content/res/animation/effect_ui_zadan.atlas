@@ -1,0 +1,55 @@
+
+effect_ui_zadan.png
+size: 1422,189
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baidan
+  rotate: true
+  xy: 894, 8
+  size: 179, 201
+  orig: 179, 201
+  offset: 0, 0
+  index: -1
+bao_01
+  rotate: false
+  xy: 679, 27
+  size: 213, 160
+  orig: 229, 188
+  offset: 10, 13
+  index: -1
+bao_02
+  rotate: false
+  xy: 2, 7
+  size: 227, 180
+  orig: 229, 188
+  offset: 0, 2
+  index: -1
+bao_03
+  rotate: false
+  xy: 231, 8
+  size: 225, 179
+  orig: 229, 188
+  offset: 4, 2
+  index: -1
+bao_04
+  rotate: false
+  xy: 458, 2
+  size: 219, 185
+  orig: 229, 188
+  offset: 7, 0
+  index: -1
+bao_05
+  rotate: false
+  xy: 1097, 12
+  size: 181, 175
+  orig: 229, 188
+  offset: 17, 13
+  index: -1
+danqian
+  rotate: false
+  xy: 1280, 37
+  size: 140, 150
+  orig: 146, 160
+  offset: 6, 6
+  index: -1

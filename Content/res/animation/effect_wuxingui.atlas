@@ -1,0 +1,153 @@
+
+effect_wuxingui.png
+size: 482,1044
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_wuxingui_baodian_01
+  rotate: false
+  xy: 2, 691
+  size: 197, 177
+  orig: 204, 193
+  offset: 7, 0
+  index: -1
+effect_wuxingui_baodian_02
+  rotate: false
+  xy: 171, 254
+  size: 165, 148
+  orig: 204, 193
+  offset: 39, 0
+  index: -1
+effect_wuxingui_baodian_03
+  rotate: false
+  xy: 2, 370
+  size: 167, 157
+  orig: 204, 193
+  offset: 37, 0
+  index: -1
+effect_wuxingui_baodian_04
+  rotate: false
+  xy: 2, 209
+  size: 164, 159
+  orig: 204, 193
+  offset: 30, 5
+  index: -1
+effect_wuxingui_baodian_05
+  rotate: false
+  xy: 2, 529
+  size: 169, 160
+  orig: 204, 193
+  offset: 26, 12
+  index: -1
+effect_wuxingui_baodian_06
+  rotate: true
+  xy: 394, 730
+  size: 122, 80
+  orig: 204, 193
+  offset: 54, 26
+  index: -1
+effect_wuxingui_daoguang_01
+  rotate: false
+  xy: 237, 21
+  size: 110, 83
+  orig: 245, 211
+  offset: 92, 68
+  index: -1
+effect_wuxingui_daoguang_02
+  rotate: true
+  xy: 2, 2
+  size: 83, 99
+  orig: 245, 211
+  offset: 83, 53
+  index: -1
+effect_wuxingui_daoguang_03
+  rotate: true
+  xy: 349, 12
+  size: 92, 108
+  orig: 245, 211
+  offset: 78, 48
+  index: -1
+effect_wuxingui_daoguang_04
+  rotate: true
+  xy: 124, 13
+  size: 97, 111
+  orig: 245, 211
+  offset: 78, 50
+  index: -1
+effect_wuxingui_daoguang_05
+  rotate: false
+  xy: 378, 574
+  size: 98, 118
+  orig: 245, 211
+  offset: 77, 42
+  index: -1
+effect_wuxingui_daoguang_06
+  rotate: false
+  xy: 343, 406
+  size: 115, 140
+  orig: 245, 211
+  offset: 71, 21
+  index: -1
+effect_wuxingui_daoguang_07
+  rotate: false
+  xy: 216, 854
+  size: 211, 188
+  orig: 245, 211
+  offset: 23, 12
+  index: -1
+effect_wuxingui_daoguang_08
+  rotate: false
+  xy: 2, 870
+  size: 212, 172
+  orig: 245, 211
+  offset: 14, 18
+  index: -1
+effect_wuxingui_daoguang_09
+  rotate: false
+  xy: 201, 694
+  size: 191, 158
+  orig: 245, 211
+  offset: 29, 23
+  index: -1
+effect_wuxingui_daoguang_10
+  rotate: false
+  xy: 201, 548
+  size: 175, 144
+  orig: 245, 211
+  offset: 37, 30
+  index: -1
+effect_wuxingui_daoguang_11
+  rotate: false
+  xy: 173, 404
+  size: 168, 142
+  orig: 245, 211
+  offset: 46, 29
+  index: -1
+effect_wuxingui_daoguang_12
+  rotate: true
+  xy: 338, 252
+  size: 150, 142
+  orig: 245, 211
+  offset: 62, 29
+  index: -1
+effect_wuxingui_daoguang_13
+  rotate: false
+  xy: 168, 112
+  size: 147, 140
+  orig: 245, 211
+  offset: 63, 29
+  index: -1
+effect_wuxingui_daoguang_14
+  rotate: false
+  xy: 2, 87
+  size: 120, 120
+  orig: 245, 211
+  offset: 69, 32
+  index: -1
+sanguang
+  rotate: false
+  xy: 317, 106
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1

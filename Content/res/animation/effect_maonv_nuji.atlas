@@ -1,0 +1,55 @@
+
+effect_maonv_nuji.png
+size: 882,187
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+03
+  rotate: false
+  xy: 770, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+abao_01
+  rotate: false
+  xy: 770, 68
+  size: 110, 117
+  orig: 188, 161
+  offset: 33, 23
+  index: -1
+abao_02
+  rotate: true
+  xy: 2, 7
+  size: 178, 153
+  orig: 188, 161
+  offset: 6, 8
+  index: -1
+abao_03
+  rotate: true
+  xy: 157, 7
+  size: 178, 153
+  orig: 188, 161
+  offset: 6, 8
+  index: -1
+abao_04
+  rotate: true
+  xy: 619, 14
+  size: 171, 149
+  orig: 188, 161
+  offset: 13, 8
+  index: -1
+abao_05
+  rotate: true
+  xy: 466, 8
+  size: 177, 151
+  orig: 188, 161
+  offset: 7, 8
+  index: -1
+abao_06
+  rotate: true
+  xy: 312, 7
+  size: 178, 152
+  orig: 188, 161
+  offset: 6, 8
+  index: -1

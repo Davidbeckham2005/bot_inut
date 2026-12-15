@@ -1,0 +1,83 @@
+
+effect_boss_pugong.png
+size: 1372,374
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_dongwu_pugong_01
+  rotate: false
+  xy: 756, 39
+  size: 192, 147
+  orig: 198, 224
+  offset: 6, 30
+  index: -1
+effect_dongwu_pugong_02
+  rotate: false
+  xy: 1202, 193
+  size: 168, 179
+  orig: 198, 224
+  offset: 14, 14
+  index: -1
+effect_dongwu_pugong_03
+  rotate: true
+  xy: 950, 13
+  size: 173, 175
+  orig: 198, 224
+  offset: 25, 15
+  index: -1
+effect_dongwu_pugong_04
+  rotate: true
+  xy: 334, 51
+  size: 131, 213
+  orig: 198, 224
+  offset: 67, 0
+  index: -1
+effect_dongwu_pugong_guang
+  rotate: false
+  xy: 334, 184
+  size: 217, 188
+  orig: 217, 188
+  offset: 0, 0
+  index: -1
+effect_kongshouboji_jinzhan_pugong_01
+  rotate: false
+  xy: 1127, 12
+  size: 174, 174
+  orig: 216, 184
+  offset: 0, 10
+  index: -1
+effect_kongshouboji_jinzhan_pugong_02
+  rotate: false
+  xy: 553, 2
+  size: 201, 184
+  orig: 216, 184
+  offset: 0, 0
+  index: -1
+effect_kongshouboji_jinzhan_pugong_03
+  rotate: false
+  xy: 988, 188
+  size: 212, 184
+  orig: 216, 184
+  offset: 0, 0
+  index: -1
+effect_kongshouboji_jinzhan_pugong_04
+  rotate: false
+  xy: 771, 188
+  size: 215, 184
+  orig: 216, 184
+  offset: 0, 0
+  index: -1
+effect_kongshouboji_jinzhan_pugong_05
+  rotate: false
+  xy: 553, 188
+  size: 216, 184
+  orig: 216, 184
+  offset: 0, 0
+  index: -1
+xinxin
+  rotate: false
+  xy: 2, 40
+  size: 330, 332
+  orig: 350, 349
+  offset: 8, 10
+  index: -1

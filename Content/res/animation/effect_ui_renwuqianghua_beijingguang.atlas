@@ -1,0 +1,27 @@
+
+effect_ui_renwuqianghua_beijingguang.png
+size: 653,255
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baiguang
+  rotate: false
+  xy: 493, 95
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+guangshu
+  rotate: false
+  xy: 2, 2
+  size: 250, 251
+  orig: 250, 252
+  offset: 0, 0
+  index: -1
+huangguang
+  rotate: false
+  xy: 254, 16
+  size: 237, 237
+  orig: 237, 237
+  offset: 0, 0
+  index: -1

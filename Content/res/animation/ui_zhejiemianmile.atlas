@@ -1,0 +1,139 @@
+
+ui_zhejiemianmile.png
+size: 475,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_xuanzhejiemian_jueseyingzi
+  rotate: false
+  xy: 2, 42
+  size: 190, 50
+  orig: 190, 50
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 380, 19
+  size: 42, 41
+  orig: 42, 41
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 316, 29
+  size: 62, 63
+  orig: 62, 63
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 162, 6
+  size: 14, 34
+  orig: 14, 34
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: true
+  xy: 57, 13
+  size: 27, 41
+  orig: 27, 41
+  offset: 0, 0
+  index: -1
+root_head_1
+  rotate: false
+  xy: 2, 7
+  size: 53, 33
+  orig: 53, 33
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 316, 11
+  size: 50, 16
+  orig: 50, 16
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 424, 22
+  size: 28, 34
+  orig: 28, 34
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 428, 58
+  size: 36, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 100, 2
+  size: 34, 38
+  orig: 34, 38
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 136, 2
+  size: 38, 24
+  orig: 38, 24
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 387, 5
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 178, 7
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 424, 2
+  size: 22, 18
+  orig: 22, 18
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 380, 62
+  size: 46, 30
+  orig: 46, 30
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 368, 2
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 454, 33
+  size: 23, 19
+  orig: 23, 19
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 178, 23
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: true
+  xy: 194, 6
+  size: 86, 120
+  orig: 86, 120
+  offset: 0, 0
+  index: -1

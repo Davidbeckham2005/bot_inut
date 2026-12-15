@@ -1,0 +1,146 @@
+
+hero_baiguibianfu.png
+size: 441,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 391, 42
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 315, 7
+  size: 65, 73
+  orig: 65, 73
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 239, 69
+  size: 70, 74
+  orig: 70, 74
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 315, 74
+  size: 65, 74
+  orig: 65, 74
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 239, 2
+  size: 65, 73
+  orig: 65, 73
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 391, 86
+  size: 53, 20
+  orig: 53, 20
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 121, 8
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 211, 12
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 2, 18
+  size: 7, 10
+  orig: 7, 10
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 167, 10
+  size: 17, 20
+  orig: 17, 20
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 413, 86
+  size: 23, 18
+  orig: 23, 18
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 413, 106
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+root_l_wimgs
+  rotate: false
+  xy: 2, 27
+  size: 117, 112
+  orig: 117, 112
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 144, 8
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 416, 26
+  size: 14, 23
+  orig: 14, 23
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 14, 18
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 189, 9
+  size: 18, 20
+  orig: 19, 20
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 390, 21
+  size: 24, 19
+  orig: 24, 19
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 413, 126
+  size: 26, 13
+  orig: 26, 13
+  offset: 0, 0
+  index: -1
+root_r_wings
+  rotate: true
+  xy: 121, 29
+  size: 110, 116
+  orig: 110, 116
+  offset: 0, 0
+  index: -1

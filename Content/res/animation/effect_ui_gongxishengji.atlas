@@ -1,0 +1,69 @@
+
+effect_ui_gongxishengji.png
+size: 1492,245
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ui_gongxishengji_01
+  rotate: true
+  xy: 1355, 39
+  size: 46, 55
+  orig: 331, 295
+  offset: 148, 112
+  index: -1
+ui_gongxishengji_02
+  rotate: false
+  xy: 1355, 87
+  size: 135, 156
+  orig: 331, 295
+  offset: 108, 67
+  index: -1
+ui_gongxishengji_03
+  rotate: false
+  xy: 1186, 49
+  size: 167, 194
+  orig: 331, 295
+  offset: 92, 50
+  index: -1
+ui_gongxishengji_04
+  rotate: false
+  xy: 996, 12
+  size: 188, 231
+  orig: 331, 295
+  offset: 78, 35
+  index: -1
+ui_gongxishengji_05
+  rotate: false
+  xy: 780, 6
+  size: 214, 237
+  orig: 331, 295
+  offset: 63, 29
+  index: -1
+ui_gongxishengji_06
+  rotate: false
+  xy: 538, 2
+  size: 240, 241
+  orig: 331, 295
+  offset: 47, 29
+  index: -1
+ui_gongxishengji_07
+  rotate: false
+  xy: 2, 2
+  size: 266, 241
+  orig: 331, 295
+  offset: 29, 29
+  index: -1
+ui_gongxishengji_08
+  rotate: false
+  xy: 270, 2
+  size: 266, 241
+  orig: 331, 295
+  offset: 29, 29
+  index: -1
+zdjs_4
+  rotate: false
+  xy: 1186, 29
+  size: 119, 18
+  orig: 120, 35
+  offset: 0, 9
+  index: -1

@@ -1,0 +1,237 @@
+
+effect_chuangpu.png
+size: 1577,410
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_chuangpu_d__00000
+  rotate: true
+  xy: 836, 49
+  size: 37, 88
+  orig: 72, 130
+  offset: 20, 12
+  index: -1
+effect_chuangpu_d__00003
+  rotate: false
+  xy: 1527, 73
+  size: 46, 87
+  orig: 72, 130
+  offset: 8, 13
+  index: -1
+effect_chuangpu_d__00005
+  rotate: true
+  xy: 984, 44
+  size: 53, 87
+  orig: 72, 130
+  offset: 3, 15
+  index: -1
+effect_chuangpu_d__00006
+  rotate: false
+  xy: 926, 3
+  size: 56, 83
+  orig: 72, 130
+  offset: 1, 19
+  index: -1
+effect_chuangpu_d__00007
+  rotate: true
+  xy: 1073, 45
+  size: 52, 75
+  orig: 72, 130
+  offset: 5, 28
+  index: -1
+effect_chuangpu_guang_01
+  rotate: false
+  xy: 2, 88
+  size: 138, 320
+  orig: 186, 320
+  offset: 28, 0
+  index: -1
+effect_chuangpu_guang_02
+  rotate: false
+  xy: 142, 88
+  size: 143, 320
+  orig: 186, 320
+  offset: 24, 0
+  index: -1
+effect_chuangpu_guang_03
+  rotate: false
+  xy: 287, 88
+  size: 161, 320
+  orig: 186, 320
+  offset: 18, 0
+  index: -1
+effect_chuangpu_guang_04
+  rotate: false
+  xy: 450, 88
+  size: 174, 320
+  orig: 186, 320
+  offset: 4, 0
+  index: -1
+effect_chuangpu_guang_05
+  rotate: false
+  xy: 626, 88
+  size: 173, 320
+  orig: 186, 320
+  offset: 5, 0
+  index: -1
+effect_chuangpu_guang_06
+  rotate: false
+  xy: 801, 88
+  size: 181, 320
+  orig: 186, 320
+  offset: 2, 0
+  index: -1
+effect_chuangpu_guang_07
+  rotate: false
+  xy: 984, 99
+  size: 181, 309
+  orig: 186, 320
+  offset: 2, 11
+  index: -1
+effect_chuangpu_houdi
+  rotate: false
+  xy: 2, 32
+  size: 165, 54
+  orig: 165, 75
+  offset: 0, 12
+  index: -1
+effect_chuangpu_houtou
+  rotate: true
+  xy: 743, 9
+  size: 77, 91
+  orig: 115, 114
+  offset: 20, 12
+  index: -1
+effect_chuangpu_qiandi
+  rotate: true
+  xy: 1424, 249
+  size: 159, 70
+  orig: 165, 75
+  offset: 0, 2
+  index: -1
+effect_chuangpu_qiantou
+  rotate: true
+  xy: 1425, 74
+  size: 86, 100
+  orig: 115, 114
+  offset: 11, 5
+  index: -1
+effect_chuangpu_shandian_0001
+  rotate: false
+  xy: 836, 16
+  size: 38, 31
+  orig: 134, 80
+  offset: 28, 3
+  index: -1
+effect_chuangpu_shandian_0002
+  rotate: false
+  xy: 1525, 5
+  size: 50, 66
+  orig: 134, 80
+  offset: 15, 6
+  index: -1
+effect_chuangpu_shandian_0003
+  rotate: false
+  xy: 1220, 3
+  size: 67, 68
+  orig: 134, 80
+  offset: 8, 6
+  index: -1
+effect_chuangpu_shandian_0004
+  rotate: false
+  xy: 1425, 2
+  size: 98, 70
+  orig: 134, 80
+  offset: 3, 7
+  index: -1
+effect_chuangpu_shandian_0005
+  rotate: true
+  xy: 1496, 291
+  size: 117, 71
+  orig: 134, 80
+  offset: 3, 7
+  index: -1
+effect_chuangpu_shandian_0006
+  rotate: false
+  xy: 1289, 20
+  size: 65, 48
+  orig: 134, 80
+  offset: 61, 6
+  index: -1
+effect_chuangpu_xieguang
+  rotate: true
+  xy: 1150, 2
+  size: 69, 68
+  orig: 74, 75
+  offset: 3, 5
+  index: -1
+effect_chuangpu_xue_0001
+  rotate: false
+  xy: 1496, 254
+  size: 57, 35
+  orig: 144, 90
+  offset: 48, 7
+  index: -1
+effect_chuangpu_xue_0002
+  rotate: false
+  xy: 649, 24
+  size: 92, 62
+  orig: 144, 90
+  offset: 28, 4
+  index: -1
+effect_chuangpu_xue_0003
+  rotate: false
+  xy: 539, 14
+  size: 108, 72
+  orig: 144, 90
+  offset: 21, 4
+  index: -1
+effect_chuangpu_xue_0004
+  rotate: false
+  xy: 418, 4
+  size: 119, 82
+  orig: 144, 90
+  offset: 14, 2
+  index: -1
+effect_chuangpu_xue_0005
+  rotate: false
+  xy: 294, 2
+  size: 122, 84
+  orig: 144, 90
+  offset: 14, 2
+  index: -1
+effect_chuangpu_xue_0006
+  rotate: false
+  xy: 1424, 162
+  size: 125, 85
+  orig: 144, 90
+  offset: 12, 2
+  index: -1
+effect_chuangpu_xue_0007
+  rotate: false
+  xy: 1297, 70
+  size: 126, 85
+  orig: 144, 90
+  offset: 12, 3
+  index: -1
+effect_chuangpu_xue_0008
+  rotate: false
+  xy: 169, 2
+  size: 123, 84
+  orig: 144, 90
+  offset: 15, 4
+  index: -1
+effect_chuangpu_xue_0009
+  rotate: false
+  xy: 1167, 73
+  size: 128, 82
+  orig: 144, 90
+  offset: 9, 6
+  index: -1
+刚
+  rotate: false
+  xy: 1167, 157
+  size: 255, 251
+  orig: 255, 251
+  offset: 0, 0
+  index: -1

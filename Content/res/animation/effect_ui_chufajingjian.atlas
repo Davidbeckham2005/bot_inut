@@ -1,0 +1,104 @@
+
+effect_ui_chufajingjian.png
+size: 2027,577
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_tongyi_zhujue_guang
+  rotate: false
+  xy: 1134, 28
+  size: 244, 234
+  orig: 244, 234
+  offset: 0, 0
+  index: -1
+huoyan_02
+  rotate: false
+  xy: 1564, 43
+  size: 179, 180
+  orig: 236, 227
+  offset: 28, 28
+  index: -1
+huoyan_03
+  rotate: false
+  xy: 1380, 42
+  size: 182, 181
+  orig: 236, 227
+  offset: 26, 28
+  index: -1
+huoyan_04
+  rotate: false
+  xy: 1826, 225
+  size: 186, 184
+  orig: 236, 227
+  offset: 21, 23
+  index: -1
+huoyan_05
+  rotate: false
+  xy: 1913, 110
+  size: 106, 113
+  orig: 236, 227
+  offset: 63, 64
+  index: -1
+shou_01
+  rotate: false
+  xy: 1380, 265
+  size: 444, 310
+  orig: 478, 320
+  offset: 10, 1
+  index: -1
+shou_02
+  rotate: false
+  xy: 2, 255
+  size: 463, 320
+  orig: 478, 320
+  offset: 15, 0
+  index: -1
+shou_03
+  rotate: false
+  xy: 467, 255
+  size: 461, 320
+  orig: 478, 320
+  offset: 2, 0
+  index: -1
+shou_04
+  rotate: false
+  xy: 930, 264
+  size: 448, 311
+  orig: 478, 320
+  offset: 0, 0
+  index: -1
+shou_05
+  rotate: false
+  xy: 2, 2
+  size: 431, 251
+  orig: 478, 320
+  offset: 3, 35
+  index: -1
+shou_07
+  rotate: false
+  xy: 435, 4
+  size: 371, 249
+  orig: 478, 320
+  offset: 66, 40
+  index: -1
+shou_08
+  rotate: false
+  xy: 808, 51
+  size: 324, 202
+  orig: 478, 320
+  offset: 82, 72
+  index: -1
+shou_09
+  rotate: false
+  xy: 1826, 411
+  size: 199, 164
+  orig: 478, 320
+  offset: 122, 72
+  index: -1
+shou_10
+  rotate: false
+  xy: 1745, 59
+  size: 166, 164
+  orig: 478, 320
+  offset: 155, 72
+  index: -1

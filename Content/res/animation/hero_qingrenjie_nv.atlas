@@ -1,0 +1,272 @@
+
+hero_qingrenjie_nv.png
+size: 761,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DaoB0026
+  rotate: true
+  xy: 50, 170
+  size: 182, 91
+  orig: 210, 140
+  offset: 7, 8
+  index: -1
+DaoB0028
+  rotate: false
+  xy: 210, 395
+  size: 185, 126
+  orig: 210, 140
+  offset: 7, 8
+  index: -1
+DaoB0031
+  rotate: true
+  xy: 143, 187
+  size: 165, 128
+  orig: 210, 140
+  offset: 31, 11
+  index: -1
+DaoB0032
+  rotate: false
+  xy: 580, 264
+  size: 157, 128
+  orig: 210, 140
+  offset: 39, 11
+  index: -1
+DaoB0033
+  rotate: false
+  xy: 580, 394
+  size: 170, 127
+  orig: 210, 140
+  offset: 39, 11
+  index: -1
+DaoB0034
+  rotate: false
+  xy: 288, 78
+  size: 97, 125
+  orig: 210, 140
+  offset: 112, 12
+  index: -1
+DaoB0035
+  rotate: true
+  xy: 387, 103
+  size: 96, 125
+  orig: 210, 140
+  offset: 113, 12
+  index: -1
+DaoB0036
+  rotate: true
+  xy: 387, 5
+  size: 96, 125
+  orig: 210, 140
+  offset: 113, 12
+  index: -1
+DaoB0037
+  rotate: true
+  xy: 666, 123
+  size: 80, 70
+  orig: 210, 140
+  offset: 114, 30
+  index: -1
+chest
+  rotate: true
+  xy: 658, 9
+  size: 48, 64
+  orig: 48, 64
+  offset: 0, 0
+  index: -1
+hair_01
+  rotate: true
+  xy: 273, 345
+  size: 48, 78
+  orig: 48, 78
+  offset: 0, 0
+  index: -1
+hair_02
+  rotate: true
+  xy: 724, 21
+  size: 36, 35
+  orig: 36, 35
+  offset: 0, 0
+  index: -1
+hair_03
+  rotate: false
+  xy: 514, 74
+  size: 46, 125
+  orig: 46, 125
+  offset: 0, 0
+  index: -1
+hair_04
+  rotate: true
+  xy: 50, 146
+  size: 22, 92
+  orig: 22, 92
+  offset: 0, 0
+  index: -1
+hair_05
+  rotate: true
+  xy: 397, 345
+  size: 176, 181
+  orig: 176, 181
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 6
+  size: 144, 138
+  orig: 144, 138
+  offset: 0, 0
+  index: -1
+head_01
+  rotate: true
+  xy: 148, 41
+  size: 144, 138
+  orig: 144, 138
+  offset: 0, 0
+  index: -1
+head_02
+  rotate: false
+  xy: 273, 205
+  size: 144, 138
+  orig: 144, 138
+  offset: 0, 0
+  index: -1
+head_03
+  rotate: false
+  xy: 419, 201
+  size: 144, 142
+  orig: 144, 142
+  offset: 0, 0
+  index: -1
+hip
+  rotate: true
+  xy: 148, 6
+  size: 33, 60
+  orig: 33, 60
+  offset: 0, 0
+  index: -1
+hip_01
+  rotate: false
+  xy: 230, 372
+  size: 32, 21
+  orig: 32, 21
+  offset: 0, 0
+  index: -1
+hip_03
+  rotate: false
+  xy: 562, 47
+  size: 94, 80
+  orig: 94, 80
+  offset: 0, 0
+  index: -1
+l_calf
+  rotate: false
+  xy: 514, 2
+  size: 39, 70
+  orig: 39, 70
+  offset: 0, 0
+  index: -1
+l_elbow
+  rotate: true
+  xy: 658, 59
+  size: 62, 76
+  orig: 62, 76
+  offset: 0, 0
+  index: -1
+l_foot
+  rotate: true
+  xy: 230, 354
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+l_hand
+  rotate: false
+  xy: 384, 380
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+l_leg
+  rotate: false
+  xy: 210, 357
+  size: 18, 36
+  orig: 18, 36
+  offset: 0, 0
+  index: -1
+l_shoulder
+  rotate: true
+  xy: 210, 21
+  size: 18, 34
+  orig: 18, 34
+  offset: 0, 0
+  index: -1
+mask_158
+  rotate: true
+  xy: 288, 31
+  size: 45, 90
+  orig: 45, 90
+  offset: 0, 0
+  index: -1
+r_calf
+  rotate: true
+  xy: 279, 2
+  size: 27, 25
+  orig: 27, 25
+  offset: 0, 0
+  index: -1
+r_elbow
+  rotate: true
+  xy: 565, 129
+  size: 74, 99
+  orig: 74, 99
+  offset: 0, 0
+  index: -1
+r_foot
+  rotate: true
+  xy: 246, 24
+  size: 15, 31
+  orig: 15, 31
+  offset: 0, 0
+  index: -1
+r_hand
+  rotate: true
+  xy: 701, 205
+  size: 17, 12
+  orig: 17, 12
+  offset: 0, 0
+  index: -1
+r_leg
+  rotate: false
+  xy: 353, 357
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+r_shoulder
+  rotate: false
+  xy: 701, 224
+  size: 30, 38
+  orig: 30, 38
+  offset: 0, 0
+  index: -1
+san_01
+  rotate: true
+  xy: 565, 205
+  size: 57, 134
+  orig: 57, 134
+  offset: 0, 0
+  index: -1
+san_02
+  rotate: false
+  xy: 2, 354
+  size: 206, 167
+  orig: 206, 167
+  offset: 0, 0
+  index: -1
+san_03
+  rotate: false
+  xy: 2, 146
+  size: 46, 206
+  orig: 46, 206
+  offset: 0, 0
+  index: -1

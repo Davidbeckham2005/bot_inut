@@ -1,0 +1,342 @@
+
+effect_longgujing.png
+size: 1690,661
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: false
+  xy: 994, 81
+  size: 129, 142
+  orig: 199, 187
+  offset: 32, 20
+  index: -1
+bao_02
+  rotate: true
+  xy: 846, 80
+  size: 143, 146
+  orig: 199, 187
+  offset: 24, 16
+  index: -1
+bao_03
+  rotate: false
+  xy: 1208, 277
+  size: 168, 155
+  orig: 199, 187
+  offset: 13, 12
+  index: -1
+bao_04
+  rotate: true
+  xy: 1036, 230
+  size: 180, 170
+  orig: 199, 187
+  offset: 8, 12
+  index: -1
+bao_05
+  rotate: false
+  xy: 692, 235
+  size: 186, 170
+  orig: 199, 187
+  offset: 5, 9
+  index: -1
+bao_06
+  rotate: true
+  xy: 328, 153
+  size: 185, 155
+  orig: 199, 187
+  offset: 8, 10
+  index: -1
+bao_07
+  rotate: false
+  xy: 485, 140
+  size: 185, 152
+  orig: 199, 187
+  offset: 9, 11
+  index: -1
+bao_08
+  rotate: true
+  xy: 880, 225
+  size: 183, 154
+  orig: 199, 187
+  offset: 8, 10
+  index: -1
+bao_09
+  rotate: false
+  xy: 994, 2
+  size: 109, 77
+  orig: 199, 187
+  offset: 35, 41
+  index: -1
+dfsg
+  rotate: false
+  xy: 1543, 276
+  size: 107, 51
+  orig: 107, 51
+  offset: 0, 0
+  index: -1
+effect_longgujing_bao_01
+  rotate: false
+  xy: 625, 13
+  size: 119, 125
+  orig: 187, 214
+  offset: 36, 5
+  index: -1
+effect_longgujing_bao_02
+  rotate: true
+  xy: 479, 14
+  size: 124, 144
+  orig: 187, 214
+  offset: 34, 5
+  index: -1
+effect_longgujing_bao_03
+  rotate: false
+  xy: 1497, 126
+  size: 148, 148
+  orig: 187, 214
+  offset: 21, 8
+  index: -1
+effect_longgujing_bao_04
+  rotate: false
+  xy: 1208, 116
+  size: 159, 159
+  orig: 187, 214
+  offset: 16, 19
+  index: -1
+effect_longgujing_bao_05
+  rotate: false
+  xy: 151, 84
+  size: 175, 195
+  orig: 187, 214
+  offset: 6, 14
+  index: -1
+effect_longgujing_guangbo
+  rotate: false
+  xy: 1296, 51
+  size: 71, 63
+  orig: 71, 63
+  offset: 0, 0
+  index: -1
+effect_longgujing_guangshu
+  rotate: false
+  xy: 2, 603
+  size: 352, 56
+  orig: 352, 56
+  offset: 0, 0
+  index: -1
+effect_longgujing_houbing_01
+  rotate: false
+  xy: 746, 21
+  size: 94, 30
+  orig: 118, 106
+  offset: 10, 4
+  index: -1
+effect_longgujing_houbing_02
+  rotate: false
+  xy: 233, 285
+  size: 93, 53
+  orig: 118, 106
+  offset: 11, 5
+  index: -1
+effect_longgujing_houbing_03
+  rotate: true
+  xy: 1477, 22
+  size: 100, 82
+  orig: 118, 106
+  offset: 10, 7
+  index: -1
+effect_longgujing_houbing_04
+  rotate: true
+  xy: 746, 53
+  size: 106, 90
+  orig: 118, 106
+  offset: 6, 9
+  index: -1
+effect_longgujing_long_01
+  rotate: false
+  xy: 1216, 2
+  size: 58, 44
+  orig: 266, 289
+  offset: 110, 5
+  index: -1
+effect_longgujing_long_02
+  rotate: false
+  xy: 1216, 48
+  size: 78, 66
+  orig: 266, 289
+  offset: 91, 5
+  index: -1
+effect_longgujing_long_03
+  rotate: true
+  xy: 340, 2
+  size: 85, 124
+  orig: 266, 289
+  offset: 97, 5
+  index: -1
+effect_longgujing_long_04
+  rotate: false
+  xy: 1369, 124
+  size: 126, 150
+  orig: 266, 289
+  offset: 104, 11
+  index: -1
+effect_longgujing_long_05
+  rotate: false
+  xy: 1555, 450
+  size: 124, 209
+  orig: 266, 289
+  offset: 114, 11
+  index: -1
+effect_longgujing_long_06
+  rotate: false
+  xy: 842, 410
+  size: 127, 249
+  orig: 266, 289
+  offset: 111, 6
+  index: -1
+effect_longgujing_long_07
+  rotate: false
+  xy: 971, 412
+  size: 149, 247
+  orig: 266, 289
+  offset: 78, 36
+  index: -1
+effect_longgujing_long_08
+  rotate: false
+  xy: 496, 399
+  size: 186, 260
+  orig: 266, 289
+  offset: 40, 23
+  index: -1
+effect_longgujing_long_09
+  rotate: false
+  xy: 2, 12
+  size: 147, 267
+  orig: 266, 289
+  offset: 30, 10
+  index: -1
+effect_longgujing_long_10
+  rotate: false
+  xy: 684, 407
+  size: 156, 252
+  orig: 266, 289
+  offset: 6, 10
+  index: -1
+effect_longgujing_long_11
+  rotate: true
+  xy: 496, 294
+  size: 103, 194
+  orig: 266, 289
+  offset: 70, 9
+  index: -1
+effect_longgujing_long_12
+  rotate: false
+  xy: 1561, 27
+  size: 63, 97
+  orig: 266, 289
+  offset: 112, 10
+  index: -1
+effect_longgujing_qianbing_01
+  rotate: true
+  xy: 1647, 179
+  size: 95, 41
+  orig: 125, 137
+  offset: 17, 6
+  index: -1
+effect_longgujing_qianbing_02
+  rotate: true
+  xy: 1125, 131
+  size: 97, 70
+  orig: 125, 137
+  offset: 15, 5
+  index: -1
+effect_longgujing_qianbing_03
+  rotate: false
+  xy: 1369, 23
+  size: 106, 99
+  orig: 125, 137
+  offset: 10, 5
+  index: -1
+effect_longgujing_qianbing_04
+  rotate: true
+  xy: 1555, 329
+  size: 119, 124
+  orig: 125, 137
+  offset: 3, 4
+  index: -1
+effect_longgujing_suibao_01
+  rotate: true
+  xy: 842, 14
+  size: 64, 65
+  orig: 258, 366
+  offset: 95, 154
+  index: -1
+effect_longgujing_suibao_02
+  rotate: false
+  xy: 1125, 31
+  size: 89, 83
+  orig: 258, 366
+  offset: 79, 147
+  index: -1
+effect_longgujing_suibao_03
+  rotate: true
+  xy: 1378, 276
+  size: 156, 163
+  orig: 258, 366
+  offset: 46, 143
+  index: -1
+effect_longgujing_suibao_04
+  rotate: false
+  xy: 1122, 434
+  size: 208, 225
+  orig: 258, 366
+  offset: 14, 134
+  index: -1
+effect_longgujing_suibao_05
+  rotate: false
+  xy: 1332, 434
+  size: 221, 225
+  orig: 258, 366
+  offset: 7, 134
+  index: -1
+effect_longgujing_yan_01
+  rotate: false
+  xy: 356, 615
+  size: 128, 44
+  orig: 197, 81
+  offset: 30, 13
+  index: -1
+effect_longgujing_yan_02
+  rotate: false
+  xy: 328, 89
+  size: 149, 62
+  orig: 197, 81
+  offset: 24, 10
+  index: -1
+effect_longgujing_yan_03
+  rotate: false
+  xy: 672, 161
+  size: 172, 72
+  orig: 197, 81
+  offset: 12, 5
+  index: -1
+effect_longgujing_yan_04
+  rotate: false
+  xy: 151, 5
+  size: 187, 77
+  orig: 197, 81
+  offset: 5, 2
+  index: -1
+effect_longgujing_ziguang
+  rotate: false
+  xy: 233, 340
+  size: 261, 261
+  orig: 261, 261
+  offset: 0, 0
+  index: -1
+guang
+  rotate: false
+  xy: 2, 281
+  size: 229, 320
+  orig: 229, 320
+  offset: 0, 0
+  index: -1

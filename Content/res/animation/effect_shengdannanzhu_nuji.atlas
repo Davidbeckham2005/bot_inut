@@ -1,0 +1,174 @@
+
+effect_shengdannanzhu_nuji.png
+size: 1826,789
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: false
+  xy: 1206, 290
+  size: 285, 238
+  orig: 301, 259
+  offset: 3, 10
+  index: -1
+bao_02
+  rotate: false
+  xy: 1517, 279
+  size: 297, 251
+  orig: 301, 259
+  offset: 3, 0
+  index: -1
+bao_03
+  rotate: false
+  xy: 1517, 532
+  size: 300, 255
+  orig: 301, 259
+  offset: 0, 0
+  index: -1
+bao_04
+  rotate: false
+  xy: 2, 530
+  size: 301, 257
+  orig: 301, 259
+  offset: 0, 0
+  index: -1
+bao_05
+  rotate: false
+  xy: 305, 528
+  size: 301, 259
+  orig: 301, 259
+  offset: 0, 0
+  index: -1
+bao_06
+  rotate: false
+  xy: 608, 528
+  size: 301, 259
+  orig: 301, 259
+  offset: 0, 0
+  index: -1
+bao_07
+  rotate: false
+  xy: 911, 530
+  size: 301, 257
+  orig: 301, 259
+  offset: 0, 0
+  index: -1
+bao_08
+  rotate: false
+  xy: 1214, 530
+  size: 301, 257
+  orig: 301, 259
+  offset: 0, 0
+  index: -1
+bao_09
+  rotate: false
+  xy: 911, 275
+  size: 293, 253
+  orig: 301, 259
+  offset: 4, 0
+  index: -1
+bao_10
+  rotate: false
+  xy: 299, 278
+  size: 284, 248
+  orig: 301, 259
+  offset: 8, 0
+  index: -1
+baodian_01
+  rotate: false
+  xy: 2, 11
+  size: 237, 237
+  orig: 297, 281
+  offset: 24, 30
+  index: -1
+baodian_02
+  rotate: false
+  xy: 1206, 16
+  size: 282, 272
+  orig: 297, 281
+  offset: 0, 9
+  index: -1
+baodian_03
+  rotate: false
+  xy: 585, 252
+  size: 283, 274
+  orig: 297, 281
+  offset: 0, 7
+  index: -1
+baodian_04
+  rotate: true
+  xy: 870, 16
+  size: 257, 264
+  orig: 297, 281
+  offset: 18, 12
+  index: -1
+baodian_05
+  rotate: false
+  xy: 1490, 2
+  size: 277, 275
+  orig: 297, 281
+  offset: 9, 6
+  index: -1
+baodian_06
+  rotate: false
+  xy: 2, 250
+  size: 295, 278
+  orig: 297, 281
+  offset: 2, 3
+  index: -1
+baodian_07
+  rotate: true
+  xy: 299, 5
+  size: 271, 273
+  orig: 297, 281
+  offset: 13, 0
+  index: -1
+hezi
+  rotate: true
+  xy: 574, 144
+  size: 41, 148
+  orig: 41, 148
+  offset: 0, 0
+  index: -1
+heziliang
+  rotate: false
+  xy: 870, 382
+  size: 36, 144
+  orig: 41, 148
+  offset: 0, 4
+  index: -1
+lingdang
+  rotate: false
+  xy: 870, 300
+  size: 36, 33
+  orig: 36, 33
+  offset: 0, 0
+  index: -1
+maozi
+  rotate: false
+  xy: 724, 109
+  size: 120, 76
+  orig: 120, 76
+  offset: 0, 0
+  index: -1
+qi
+  rotate: false
+  xy: 574, 187
+  size: 238, 63
+  orig: 238, 63
+  offset: 0, 0
+  index: -1
+wazi
+  rotate: false
+  xy: 870, 335
+  size: 30, 45
+  orig: 30, 45
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 1769, 222
+  size: 55, 55
+  orig: 64, 64
+  offset: 5, 4
+  index: -1

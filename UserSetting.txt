@@ -1,0 +1,1 @@
+{"battleSpeed":3,"effectVolume":80,"musicEnabled":true,"dayNightMode":"auto","screenScale":"100","pushEnabled":true,"displayRes":"auto","effectEnabled":true,"battleAuto":true,"showDamageNum":true,"musicVolume":60,"vfxMode":"full","uiIconScale":1,"gfxCustom":false}

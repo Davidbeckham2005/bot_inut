@@ -1,0 +1,174 @@
+
+hero_wangliangwan.png
+size: 1224,273
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fdafawe
+  rotate: true
+  xy: 2, 69
+  size: 202, 333
+  orig: 202, 333
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 1098, 28
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 337, 8
+  size: 153, 127
+  orig: 153, 127
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 492, 8
+  size: 153, 127
+  orig: 153, 127
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 823, 118
+  size: 153, 127
+  orig: 153, 127
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 952, 118
+  size: 153, 146
+  orig: 153, 146
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 1188, 101
+  size: 74, 32
+  orig: 74, 32
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 175, 7
+  size: 38, 60
+  orig: 38, 60
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 215, 2
+  size: 23, 32
+  orig: 23, 32
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 1100, 120
+  size: 39, 55
+  orig: 39, 55
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 1057, 2
+  size: 31, 19
+  orig: 31, 19
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 1057, 23
+  size: 39, 93
+  orig: 39, 93
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 215, 27
+  size: 32, 40
+  orig: 32, 40
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 1188, 32
+  size: 34, 67
+  orig: 34, 67
+  offset: 0, 0
+  index: -1
+root_l_shoulder_01
+  rotate: false
+  xy: 967, 11
+  size: 88, 105
+  orig: 88, 105
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 249, 31
+  size: 26, 36
+  orig: 26, 36
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 2, 9
+  size: 58, 97
+  orig: 58, 97
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 1098, 2
+  size: 24, 22
+  orig: 24, 22
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 101, 8
+  size: 59, 72
+  orig: 59, 72
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 1141, 129
+  size: 34, 46
+  orig: 34, 46
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 823, 14
+  size: 102, 142
+  orig: 102, 142
+  offset: 0, 0
+  index: -1
+root_r_shoulder_01
+  rotate: true
+  xy: 1100, 177
+  size: 94, 116
+  orig: 94, 116
+  offset: 0, 0
+  index: -1
+root_wangliangwan
+  rotate: false
+  xy: 337, 137
+  size: 316, 134
+  orig: 316, 134
+  offset: 0, 0
+  index: -1
+root_wangliangwan_P
+  rotate: true
+  xy: 655, 10
+  size: 261, 166
+  orig: 261, 166
+  offset: 0, 0
+  index: -1

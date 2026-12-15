@@ -1,0 +1,41 @@
+
+hero_limaoshiqiu.png
+size: 760,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+empty
+  rotate: false
+  xy: 2, 2
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 2, 5
+  size: 197, 190
+  orig: 197, 190
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 194, 5
+  size: 197, 180
+  orig: 197, 180
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 376, 5
+  size: 197, 190
+  orig: 197, 190
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 568, 5
+  size: 197, 190
+  orig: 197, 190
+  offset: 0, 0
+  index: -1

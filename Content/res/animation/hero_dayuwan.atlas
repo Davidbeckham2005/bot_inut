@@ -1,0 +1,181 @@
+
+hero_dayuwan.png
+size: 746,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 205, 7
+  size: 115, 139
+  orig: 115, 139
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 565, 4
+  size: 64, 78
+  orig: 64, 78
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 675, 164
+  size: 20, 102
+  orig: 20, 102
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 697, 164
+  size: 19, 102
+  orig: 19, 102
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: true
+  xy: 565, 70
+  size: 42, 141
+  orig: 42, 141
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: false
+  xy: 521, 32
+  size: 42, 142
+  orig: 42, 142
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 429, 176
+  size: 90, 152
+  orig: 90, 152
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 583, 114
+  size: 90, 152
+  orig: 90, 152
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 429, 22
+  size: 90, 152
+  orig: 90, 152
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 346, 33
+  size: 89, 66
+  orig: 89, 66
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 52, 4
+  size: 46, 42
+  orig: 46, 42
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 144, 6
+  size: 41, 40
+  orig: 41, 40
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 383, 16
+  size: 23, 15
+  orig: 23, 15
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 521, 4
+  size: 26, 40
+  orig: 26, 40
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 708, 76
+  size: 42, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 702, 15
+  size: 41, 53
+  orig: 41, 53
+  offset: 0, 0
+  index: -1
+root_l_wings
+  rotate: true
+  xy: 2, 48
+  size: 99, 201
+  orig: 99, 201
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 2, 2
+  size: 48, 44
+  orig: 48, 44
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 645, 20
+  size: 48, 55
+  orig: 48, 55
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 408, 13
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 346, 4
+  size: 35, 27
+  orig: 35, 27
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 100, 11
+  size: 42, 35
+  orig: 42, 35
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 675, 120
+  size: 42, 63
+  orig: 42, 63
+  offset: 0, 0
+  index: -1
+root_r_wings
+  rotate: true
+  xy: 2, 149
+  size: 117, 215
+  orig: 117, 215
+  offset: 0, 0
+  index: -1
+root_zhua1
+  rotate: true
+  xy: 219, 124
+  size: 142, 208
+  orig: 144, 208
+  offset: 0, 0
+  index: -1

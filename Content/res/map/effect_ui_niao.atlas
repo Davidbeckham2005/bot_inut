@@ -1,0 +1,48 @@
+
+effect_ui_niao.png
+size: 89,31
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_niao_01
+  rotate: true
+  xy: 36, 9
+  size: 20, 15
+  orig: 28, 19
+  offset: 4, 1
+  index: -1
+effect_ui_niao_02
+  rotate: true
+  xy: 2, 2
+  size: 27, 15
+  orig: 28, 19
+  offset: 0, 1
+  index: -1
+effect_ui_niao_05
+  rotate: true
+  xy: 2, 2
+  size: 27, 15
+  orig: 28, 19
+  offset: 0, 1
+  index: -1
+effect_ui_niao_03
+  rotate: true
+  xy: 19, 6
+  size: 23, 15
+  orig: 28, 19
+  offset: 2, 1
+  index: -1
+effect_ui_niao_04
+  rotate: true
+  xy: 53, 9
+  size: 20, 16
+  orig: 28, 19
+  offset: 3, 1
+  index: -1
+effect_ui_niao_06
+  rotate: true
+  xy: 71, 19
+  size: 10, 16
+  orig: 28, 19
+  offset: 9, 0
+  index: -1

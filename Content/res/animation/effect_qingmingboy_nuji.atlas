@@ -1,0 +1,230 @@
+
+effect_qingmingboy_nuji.png
+size: 1548,808
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+474
+  rotate: false
+  xy: 1025, 2
+  size: 139, 139
+  orig: 140, 140
+  offset: 1, 1
+  index: -1
+baodian_0001
+  rotate: false
+  xy: 856, 133
+  size: 138, 183
+  orig: 195, 271
+  offset: 29, 6
+  index: -1
+baodian_0002
+  rotate: true
+  xy: 277, 133
+  size: 158, 199
+  orig: 195, 271
+  offset: 21, 14
+  index: -1
+baodian_0003
+  rotate: false
+  xy: 669, 44
+  size: 185, 183
+  orig: 195, 271
+  offset: 8, 48
+  index: -1
+baodian_0004
+  rotate: false
+  xy: 507, 229
+  size: 189, 183
+  orig: 195, 271
+  offset: 4, 61
+  index: -1
+baodian_0005
+  rotate: false
+  xy: 478, 53
+  size: 189, 174
+  orig: 195, 271
+  offset: 4, 78
+  index: -1
+baodian_0006
+  rotate: true
+  xy: 1364, 180
+  size: 126, 168
+  orig: 195, 271
+  offset: 27, 93
+  index: -1
+baodian_0007
+  rotate: true
+  xy: 1364, 52
+  size: 126, 165
+  orig: 195, 271
+  offset: 27, 99
+  index: -1
+baodian_0008
+  rotate: true
+  xy: 856, 4
+  size: 127, 167
+  orig: 195, 271
+  offset: 27, 101
+  index: -1
+baodian_0009
+  rotate: true
+  xy: 277, 4
+  size: 127, 155
+  orig: 195, 271
+  offset: 27, 110
+  index: -1
+baodian_0010
+  rotate: true
+  xy: 698, 286
+  size: 126, 96
+  orig: 195, 271
+  offset: 27, 136
+  index: -1
+fazheng
+  rotate: false
+  xy: 1166, 11
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+jian
+  rotate: false
+  xy: 2, 32
+  size: 220, 75
+  orig: 225, 75
+  offset: 5, 0
+  index: -1
+yanbaodian_0001
+  rotate: true
+  xy: 996, 151
+  size: 163, 182
+  orig: 283, 250
+  offset: 50, 17
+  index: -1
+yanbaodian_0002
+  rotate: true
+  xy: 1180, 143
+  size: 163, 182
+  orig: 283, 250
+  offset: 50, 17
+  index: -1
+yanbaodian_0003
+  rotate: true
+  xy: 283, 293
+  size: 220, 222
+  orig: 283, 250
+  offset: 20, 5
+  index: -1
+yanbaodian_0004
+  rotate: true
+  xy: 1079, 316
+  size: 243, 222
+  orig: 283, 250
+  offset: 17, 5
+  index: -1
+yanbaodian_0005
+  rotate: false
+  xy: 1303, 308
+  size: 243, 241
+  orig: 283, 250
+  offset: 17, 0
+  index: -1
+yanbaodian_0006
+  rotate: false
+  xy: 823, 318
+  size: 254, 241
+  orig: 283, 250
+  offset: 12, 0
+  index: -1
+yanbaodian_0007
+  rotate: false
+  xy: 560, 414
+  size: 261, 244
+  orig: 283, 250
+  offset: 5, 0
+  index: -1
+yanbaodian_0008
+  rotate: false
+  xy: 1108, 562
+  size: 266, 244
+  orig: 283, 250
+  offset: 5, 0
+  index: -1
+yanbaodian_0009
+  rotate: false
+  xy: 839, 561
+  size: 267, 245
+  orig: 283, 250
+  offset: 4, 0
+  index: -1
+yanbaodian_0010
+  rotate: false
+  xy: 2, 109
+  size: 273, 245
+  orig: 283, 250
+  offset: 4, 0
+  index: -1
+yanbaodian_0011
+  rotate: false
+  xy: 564, 660
+  size: 273, 146
+  orig: 283, 250
+  offset: 4, 44
+  index: -1
+yanbaodian_0012
+  rotate: false
+  xy: 2, 356
+  size: 275, 146
+  orig: 283, 250
+  offset: 3, 44
+  index: -1
+yanbaodian_0013
+  rotate: false
+  xy: 283, 515
+  size: 275, 147
+  orig: 283, 250
+  offset: 3, 44
+  index: -1
+yanbaodian_0014
+  rotate: false
+  xy: 2, 684
+  size: 279, 122
+  orig: 283, 250
+  offset: 1, 69
+  index: -1
+yanbaodian_0015
+  rotate: false
+  xy: 2, 569
+  size: 279, 113
+  orig: 283, 250
+  offset: 1, 78
+  index: -1
+yanbaodian_0016
+  rotate: false
+  xy: 283, 729
+  size: 279, 77
+  orig: 283, 250
+  offset: 1, 78
+  index: -1
+yanbaodian_0017
+  rotate: false
+  xy: 2, 504
+  size: 279, 63
+  orig: 283, 250
+  offset: 1, 92
+  index: -1
+yanbaodian_0018
+  rotate: false
+  xy: 283, 664
+  size: 279, 63
+  orig: 283, 250
+  offset: 1, 92
+  index: -1
+zhen_474
+  rotate: true
+  xy: 1376, 551
+  size: 255, 148
+  orig: 260, 150
+  offset: 2, 1
+  index: -1

@@ -1,0 +1,125 @@
+
+effect_ui_dapeikuang_tishi.png
+size: 769,53
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_dapeikuang_tishi_xunhuan_01
+  rotate: false
+  xy: 359, 4
+  size: 45, 47
+  orig: 50, 47
+  offset: 2, 0
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_02
+  rotate: true
+  xy: 2, 2
+  size: 49, 45
+  orig: 50, 47
+  offset: 0, 1
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_03
+  rotate: true
+  xy: 49, 2
+  size: 49, 41
+  orig: 50, 47
+  offset: 0, 3
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_04
+  rotate: true
+  xy: 92, 2
+  size: 49, 37
+  orig: 50, 47
+  offset: 0, 5
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_05
+  rotate: true
+  xy: 131, 2
+  size: 49, 44
+  orig: 50, 47
+  offset: 0, 2
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_06
+  rotate: false
+  xy: 406, 4
+  size: 45, 47
+  orig: 50, 47
+  offset: 2, 0
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_07
+  rotate: false
+  xy: 453, 4
+  size: 43, 47
+  orig: 50, 47
+  offset: 3, 0
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_08
+  rotate: false
+  xy: 498, 4
+  size: 39, 47
+  orig: 50, 47
+  offset: 5, 0
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_09
+  rotate: false
+  xy: 539, 4
+  size: 45, 47
+  orig: 50, 47
+  offset: 2, 0
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_10
+  rotate: true
+  xy: 177, 2
+  size: 49, 45
+  orig: 50, 47
+  offset: 0, 1
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_11
+  rotate: true
+  xy: 224, 2
+  size: 49, 43
+  orig: 50, 47
+  offset: 0, 2
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_12
+  rotate: true
+  xy: 269, 2
+  size: 49, 39
+  orig: 50, 47
+  offset: 0, 4
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_13
+  rotate: true
+  xy: 310, 2
+  size: 49, 47
+  orig: 50, 47
+  offset: 0, 0
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_14
+  rotate: false
+  xy: 586, 4
+  size: 46, 47
+  orig: 50, 47
+  offset: 2, 0
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_15
+  rotate: false
+  xy: 634, 4
+  size: 44, 47
+  orig: 50, 47
+  offset: 3, 0
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_16
+  rotate: false
+  xy: 680, 4
+  size: 40, 47
+  orig: 50, 47
+  offset: 5, 0
+  index: -1
+effect_ui_dapeikuang_tishi_xunhuan_17
+  rotate: false
+  xy: 722, 4
+  size: 45, 47
+  orig: 50, 47
+  offset: 2, 0
+  index: -1

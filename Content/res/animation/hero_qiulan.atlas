@@ -1,0 +1,153 @@
+
+hero_qiulan.png
+size: 399,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 240, 141
+  size: 98, 95
+  orig: 98, 95
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 7
+  size: 117, 127
+  orig: 117, 127
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 121, 140
+  size: 117, 127
+  orig: 117, 127
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 136
+  size: 117, 131
+  orig: 117, 131
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 121, 11
+  size: 117, 127
+  orig: 118, 127
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 240, 238
+  size: 109, 29
+  orig: 109, 29
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 240, 2
+  size: 55, 51
+  orig: 55, 51
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 240, 110
+  size: 66, 29
+  orig: 66, 29
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 340, 174
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 301, 39
+  size: 33, 32
+  orig: 33, 32
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 375, 186
+  size: 22, 29
+  orig: 22, 29
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 375, 174
+  size: 19, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 297, 6
+  size: 31, 31
+  orig: 31, 32
+  offset: 0, 1
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 350, 101
+  size: 38, 30
+  orig: 38, 30
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 240, 55
+  size: 59, 53
+  orig: 59, 53
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 342, 69
+  size: 36, 30
+  orig: 36, 30
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 340, 141
+  size: 31, 41
+  orig: 31, 41
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 336, 55
+  size: 20, 12
+  orig: 20, 12
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 301, 73
+  size: 39, 32
+  orig: 39, 32
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 308, 107
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 351, 217
+  size: 44, 50
+  orig: 44, 50
+  offset: 0, 0
+  index: -1

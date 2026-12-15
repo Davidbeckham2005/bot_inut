@@ -1,0 +1,202 @@
+
+effcet_xinghuangquan.png
+size: 1328,568
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_bao_01
+  rotate: false
+  xy: 1043, 408
+  size: 169, 158
+  orig: 185, 158
+  offset: 6, 0
+  index: -1
+effect_bao_02
+  rotate: false
+  xy: 981, 134
+  size: 141, 138
+  orig: 185, 158
+  offset: 19, 7
+  index: -1
+effect_bao_03
+  rotate: false
+  xy: 1214, 459
+  size: 112, 107
+  orig: 185, 158
+  offset: 35, 22
+  index: -1
+effect_bao_04
+  rotate: false
+  xy: 837, 140
+  size: 142, 132
+  orig: 185, 158
+  offset: 20, 11
+  index: -1
+effect_bao_05
+  rotate: false
+  xy: 683, 408
+  size: 185, 158
+  orig: 185, 158
+  offset: 0, 0
+  index: -1
+effect_bao_06
+  rotate: false
+  xy: 870, 434
+  size: 171, 132
+  orig: 185, 158
+  offset: 1, 26
+  index: -1
+effect_bao_07
+  rotate: true
+  xy: 1162, 54
+  size: 92, 87
+  orig: 185, 158
+  offset: 42, 38
+  index: -1
+effect_dian_01
+  rotate: false
+  xy: 462, 353
+  size: 219, 213
+  orig: 251, 242
+  offset: 29, 0
+  index: -1
+effect_dian_02
+  rotate: false
+  xy: 2, 353
+  size: 228, 213
+  orig: 251, 242
+  offset: 23, 0
+  index: -1
+effect_dian_03
+  rotate: false
+  xy: 2, 138
+  size: 228, 213
+  orig: 251, 242
+  offset: 23, 0
+  index: -1
+effect_dian_04
+  rotate: false
+  xy: 232, 353
+  size: 228, 213
+  orig: 251, 242
+  offset: 23, 0
+  index: -1
+effect_dian_05
+  rotate: false
+  xy: 232, 138
+  size: 228, 213
+  orig: 251, 242
+  offset: 23, 0
+  index: -1
+effect_suo
+  rotate: false
+  xy: 2, 2
+  size: 177, 134
+  orig: 177, 148
+  offset: 0, 14
+  index: -1
+effect_xian
+  rotate: false
+  xy: 1124, 148
+  size: 104, 104
+  orig: 114, 113
+  offset: 7, 2
+  index: -1
+effect_xunhuan_01
+  rotate: false
+  xy: 1230, 151
+  size: 95, 101
+  orig: 109, 115
+  offset: 8, 1
+  index: -1
+effect_xunhuan_02
+  rotate: false
+  xy: 1058, 27
+  size: 102, 105
+  orig: 109, 115
+  offset: 4, 1
+  index: -1
+effect_xunhuan_03
+  rotate: false
+  xy: 954, 26
+  size: 102, 106
+  orig: 109, 115
+  offset: 4, 1
+  index: -1
+effect_yan_01
+  rotate: false
+  xy: 181, 8
+  size: 153, 128
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+effect_yan_02
+  rotate: false
+  xy: 336, 8
+  size: 153, 128
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+effect_yan_03
+  rotate: false
+  xy: 491, 7
+  size: 153, 130
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+effect_yan_04
+  rotate: false
+  xy: 683, 274
+  size: 153, 132
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+effect_yan_05
+  rotate: false
+  xy: 682, 140
+  size: 153, 132
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+effect_yan_06
+  rotate: false
+  xy: 870, 300
+  size: 152, 132
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+effect_yan_07
+  rotate: false
+  xy: 1024, 274
+  size: 152, 132
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+effect_yan_08
+  rotate: true
+  xy: 1178, 254
+  size: 152, 132
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+effect_yan_09
+  rotate: false
+  xy: 646, 5
+  size: 152, 132
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+effect_yan_10
+  rotate: false
+  xy: 800, 6
+  size: 152, 132
+  orig: 154, 132
+  offset: 1, 0
+  index: -1
+guangyun
+  rotate: true
+  xy: 462, 139
+  size: 212, 218
+  orig: 233, 233
+  offset: 10, 8
+  index: -1

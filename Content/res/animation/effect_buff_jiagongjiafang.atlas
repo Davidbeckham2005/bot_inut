@@ -1,0 +1,62 @@
+
+effect_buff_jiagongjiafang.png
+size: 1448,194
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_jia_01
+  rotate: true
+  xy: 1172, 2
+  size: 190, 191
+  orig: 190, 266
+  offset: 0, 75
+  index: -1
+effect_buff_jia_02
+  rotate: true
+  xy: 950, 28
+  size: 164, 220
+  orig: 190, 266
+  offset: 13, 33
+  index: -1
+effect_buff_jia_03
+  rotate: true
+  xy: 2, 20
+  size: 172, 241
+  orig: 190, 266
+  offset: 9, 12
+  index: -1
+effect_buff_jia_04
+  rotate: true
+  xy: 245, 14
+  size: 178, 236
+  orig: 190, 266
+  offset: 6, 4
+  index: -1
+effect_buff_jia_05
+  rotate: true
+  xy: 483, 14
+  size: 178, 232
+  orig: 190, 266
+  offset: 6, 5
+  index: -1
+effect_buff_jia_06
+  rotate: true
+  xy: 717, 14
+  size: 178, 231
+  orig: 190, 266
+  offset: 6, 5
+  index: -1
+effect_buff_jia_dun
+  rotate: false
+  xy: 1365, 95
+  size: 78, 97
+  orig: 78, 97
+  offset: 0, 0
+  index: -1
+effect_buff_jia_jian
+  rotate: false
+  xy: 1365, 18
+  size: 81, 75
+  orig: 81, 75
+  offset: 0, 0
+  index: -1

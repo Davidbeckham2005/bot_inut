@@ -1,0 +1,97 @@
+
+effect_buff_tongyinujichufa_03.png
+size: 1866,1203
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangshu
+  rotate: false
+  xy: 915, 357
+  size: 332, 313
+  orig: 334, 316
+  offset: 0, 1
+  index: -1
+tongyi_chufa_01
+  rotate: false
+  xy: 1172, 686
+  size: 561, 515
+  orig: 711, 639
+  offset: 55, 49
+  index: -1
+tongyi_chufa_02
+  rotate: false
+  xy: 598, 672
+  size: 572, 529
+  orig: 711, 639
+  offset: 51, 44
+  index: -1
+tongyi_chufa_03
+  rotate: false
+  xy: 2, 689
+  size: 594, 512
+  orig: 711, 639
+  offset: 79, 90
+  index: -1
+tongyi_chufa_04
+  rotate: false
+  xy: 2, 258
+  size: 574, 429
+  orig: 711, 639
+  offset: 82, 113
+  index: -1
+tongyi_chufa_05
+  rotate: false
+  xy: 334, 140
+  size: 116, 116
+  orig: 711, 639
+  offset: 270, 247
+  index: -1
+xishou1
+  rotate: false
+  xy: 1249, 28
+  size: 328, 365
+  orig: 422, 416
+  offset: 24, 22
+  index: -1
+xishou2
+  rotate: false
+  xy: 915, 16
+  size: 328, 339
+  orig: 422, 416
+  offset: 25, 52
+  index: -1
+xishou3
+  rotate: false
+  xy: 578, 330
+  size: 335, 340
+  orig: 422, 416
+  offset: 55, 53
+  index: -1
+xishou4
+  rotate: false
+  xy: 578, 2
+  size: 325, 326
+  orig: 422, 416
+  offset: 69, 68
+  index: -1
+xishou5
+  rotate: false
+  xy: 1249, 395
+  size: 330, 289
+  orig: 422, 416
+  offset: 65, 91
+  index: -1
+xishou6
+  rotate: false
+  xy: 2, 61
+  size: 330, 195
+  orig: 422, 416
+  offset: 65, 128
+  index: -1
+xishou7
+  rotate: false
+  xy: 1579, 192
+  size: 285, 201
+  orig: 422, 416
+  offset: 83, 125
+  index: -1

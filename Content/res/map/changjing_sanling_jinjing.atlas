@@ -1,0 +1,62 @@
+
+changjing_sanling_jinjing.png
+size: 1046,157
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_sanling_jinjing
+  rotate: false
+  xy: 2, 2
+  size: 909, 153
+  orig: 909, 153
+  offset: 0, 0
+  index: -1
+changjing_sanling_jinjing_yezhi_01
+  rotate: true
+  xy: 913, 3
+  size: 47, 43
+  orig: 47, 43
+  offset: 0, 0
+  index: -1
+changjing_sanling_jinjing_yezhi_02
+  rotate: true
+  xy: 961, 55
+  size: 47, 46
+  orig: 47, 46
+  offset: 0, 0
+  index: -1
+changjing_sanling_jinjing_yezhi_03
+  rotate: false
+  xy: 913, 104
+  size: 49, 51
+  orig: 49, 51
+  offset: 0, 0
+  index: -1
+changjing_sanling_jinjing_yezhi_04
+  rotate: false
+  xy: 964, 106
+  size: 48, 49
+  orig: 48, 49
+  offset: 0, 0
+  index: -1
+changjing_sanling_jinjing_yezhi_05
+  rotate: true
+  xy: 958, 3
+  size: 47, 42
+  orig: 47, 42
+  offset: 0, 0
+  index: -1
+changjing_sanling_jinjing_yezhi_06
+  rotate: true
+  xy: 913, 52
+  size: 50, 46
+  orig: 50, 46
+  offset: 0, 0
+  index: -1
+changjing_sanling_jinjing_yezhi_07
+  rotate: false
+  xy: 1002, 15
+  size: 42, 38
+  orig: 42, 38
+  offset: 0, 0
+  index: -1

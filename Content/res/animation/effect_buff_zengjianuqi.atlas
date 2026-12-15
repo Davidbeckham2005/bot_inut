@@ -1,0 +1,62 @@
+
+effect_buff_zengjianuqi.png
+size: 378,534
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_zengjianuqi_01
+  rotate: false
+  xy: 163, 2
+  size: 93, 39
+  orig: 181, 246
+  offset: 40, 7
+  index: -1
+effect_buff_zengjianuqi_02
+  rotate: true
+  xy: 2, 23
+  size: 116, 159
+  orig: 181, 246
+  offset: 30, 8
+  index: -1
+effect_buff_zengjianuqi_03
+  rotate: true
+  xy: 2, 141
+  size: 125, 177
+  orig: 181, 246
+  offset: 28, 8
+  index: -1
+effect_buff_zengjianuqi_04
+  rotate: true
+  xy: 190, 200
+  size: 136, 178
+  orig: 181, 246
+  offset: 22, 8
+  index: -1
+effect_buff_zengjianuqi_05
+  rotate: true
+  xy: 181, 43
+  size: 155, 175
+  orig: 181, 246
+  offset: 14, 14
+  index: -1
+effect_buff_zengjianuqi_06
+  rotate: false
+  xy: 208, 338
+  size: 168, 194
+  orig: 181, 246
+  offset: 5, 25
+  index: -1
+effect_buff_zengjianuqi_07
+  rotate: true
+  xy: 2, 382
+  size: 150, 204
+  orig: 181, 246
+  offset: 25, 32
+  index: -1
+effect_buff_zengjianuqi_08
+  rotate: true
+  xy: 2, 268
+  size: 112, 186
+  orig: 181, 246
+  offset: 25, 60
+  index: -1

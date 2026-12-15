@@ -1,0 +1,118 @@
+
+hero_huanyao.png
+size: 284,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 181, 29
+  size: 54, 47
+  orig: 54, 47
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 2, 23
+  size: 95, 90
+  orig: 95, 90
+  offset: 0, 0
+  index: -1
+root_head_06
+  rotate: false
+  xy: 2, 120
+  size: 110, 147
+  orig: 110, 155
+  offset: 0, 8
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 94, 23
+  size: 95, 85
+  orig: 95, 85
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 181, 178
+  size: 95, 89
+  orig: 95, 89
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 181, 85
+  size: 95, 91
+  orig: 95, 91
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 2, 2
+  size: 56, 19
+  orig: 56, 19
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 114, 210
+  size: 57, 60
+  orig: 57, 60
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 114, 126
+  size: 25, 56
+  orig: 25, 56
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: true
+  xy: 114, 184
+  size: 24, 58
+  orig: 24, 58
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 181, 6
+  size: 21, 42
+  orig: 21, 42
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 273, 21
+  size: 9, 12
+  orig: 9, 12
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 141, 159
+  size: 23, 35
+  orig: 23, 35
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 230, 35
+  size: 48, 50
+  orig: 48, 50
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 60, 6
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 230, 3
+  size: 30, 41
+  orig: 30, 41
+  offset: 0, 0
+  index: -1

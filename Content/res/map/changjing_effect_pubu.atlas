@@ -1,0 +1,34 @@
+
+changjing_effect_pubu.png
+size: 503,624
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_pobu_01
+  rotate: true
+  xy: 2, 157
+  size: 465, 169
+  orig: 472, 174
+  offset: 3, 1
+  index: -1
+effect_pobu_02
+  rotate: false
+  xy: 2, 2
+  size: 456, 153
+  orig: 472, 174
+  offset: 12, 1
+  index: -1
+effect_pobu_03
+  rotate: true
+  xy: 173, 157
+  size: 465, 169
+  orig: 472, 174
+  offset: 3, 1
+  index: -1
+effect_pobu_04
+  rotate: true
+  xy: 344, 167
+  size: 455, 157
+  orig: 472, 174
+  offset: 13, 1
+  index: -1

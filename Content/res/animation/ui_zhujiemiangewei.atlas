@@ -1,0 +1,139 @@
+
+ui_zhujiemiangewei.png
+size: 253,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eoot_head_01
+  rotate: false
+  xy: 123, 11
+  size: 36, 19
+  orig: 36, 19
+  offset: 0, 0
+  index: -1
+eoot_head_02
+  rotate: false
+  xy: 2, 2
+  size: 35, 14
+  orig: 35, 14
+  offset: 0, 0
+  index: -1
+root_bike_01
+  rotate: false
+  xy: 2, 18
+  size: 57, 62
+  orig: 57, 62
+  offset: 0, 0
+  index: -1
+root_bike_02
+  rotate: true
+  xy: 123, 32
+  size: 48, 47
+  orig: 48, 47
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 211, 70
+  size: 32, 30
+  orig: 32, 30
+  offset: 0, 0
+  index: -1
+root_chest_01
+  rotate: true
+  xy: 217, 38
+  size: 30, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: false
+  xy: 217, 9
+  size: 30, 27
+  orig: 30, 27
+  offset: 0, 0
+  index: -1
+root_hair_02
+  rotate: false
+  xy: 222, 102
+  size: 25, 38
+  orig: 25, 38
+  offset: 0, 0
+  index: -1
+root_hair_03
+  rotate: false
+  xy: 172, 26
+  size: 43, 32
+  orig: 43, 32
+  offset: 0, 0
+  index: -1
+root_hair_04
+  rotate: false
+  xy: 168, 107
+  size: 52, 33
+  orig: 52, 33
+  offset: 0, 0
+  index: -1
+root_hair_05
+  rotate: false
+  xy: 172, 60
+  size: 37, 45
+  orig: 37, 45
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 61, 18
+  size: 60, 62
+  orig: 60, 62
+  offset: 0, 0
+  index: -1
+root_l_elbon
+  rotate: false
+  xy: 39, 5
+  size: 15, 11
+  orig: 15, 11
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 245, 92
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 73, 2
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 85, 2
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 245, 83
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 56, 2
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+root_yingzi
+  rotate: false
+  xy: 2, 82
+  size: 164, 58
+  orig: 173, 58
+  offset: 4, 0
+  index: -1

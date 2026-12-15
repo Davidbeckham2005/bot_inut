@@ -1,0 +1,62 @@
+
+hero_huyaoqiqiu.png
+size: 780,186
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_head
+  rotate: false
+  xy: 207, 2
+  size: 182, 182
+  orig: 182, 182
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 3
+  size: 203, 181
+  orig: 203, 181
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 391, 2
+  size: 182, 182
+  orig: 182, 182
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 575, 3
+  size: 181, 181
+  orig: 181, 181
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 758, 112
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 758, 132
+  size: 24, 12
+  orig: 24, 12
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 758, 90
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 758, 158
+  size: 26, 10
+  orig: 26, 10
+  offset: 0, 0
+  index: -1

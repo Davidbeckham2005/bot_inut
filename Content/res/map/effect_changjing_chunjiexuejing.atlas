@@ -1,0 +1,41 @@
+
+effect_changjing_chunjiexuejing.png
+size: 1805,106
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 1183, 17
+  size: 355, 87
+  orig: 355, 87
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 2, 3
+  size: 406, 101
+  orig: 406, 101
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 410, 13
+  size: 393, 91
+  orig: 393, 91
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 805, 2
+  size: 376, 102
+  orig: 376, 102
+  offset: 0, 0
+  index: -1
+e
+  rotate: false
+  xy: 1540, 22
+  size: 263, 82
+  orig: 263, 82
+  offset: 0, 0
+  index: -1

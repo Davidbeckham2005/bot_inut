@@ -1,0 +1,55 @@
+
+changjing_nongtian_jinjing.png
+size: 996,146
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_nongtian_jinjing
+  rotate: false
+  xy: 2, 2
+  size: 909, 142
+  orig: 909, 142
+  offset: 0, 0
+  index: -1
+changjing_nongtian_qianjing_yezi01
+  rotate: false
+  xy: 913, 21
+  size: 42, 35
+  orig: 42, 35
+  offset: 0, 0
+  index: -1
+changjing_nongtian_qianjing_yezi02
+  rotate: true
+  xy: 966, 98
+  size: 46, 28
+  orig: 46, 28
+  offset: 0, 0
+  index: -1
+changjing_nongtian_qianjing_yezi03
+  rotate: false
+  xy: 913, 58
+  size: 49, 42
+  orig: 49, 42
+  offset: 0, 0
+  index: -1
+changjing_nongtian_qianjing_yezi04
+  rotate: true
+  xy: 964, 51
+  size: 45, 28
+  orig: 45, 28
+  offset: 0, 0
+  index: -1
+changjing_nongtian_qianjing_yezi05
+  rotate: true
+  xy: 957, 7
+  size: 42, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+changjing_nongtian_qianjing_yezi06
+  rotate: false
+  xy: 913, 102
+  size: 51, 42
+  orig: 51, 42
+  offset: 0, 0
+  index: -1

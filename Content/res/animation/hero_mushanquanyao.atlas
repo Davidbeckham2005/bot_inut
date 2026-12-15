@@ -1,0 +1,195 @@
+
+hero_mushanquanyao.png
+size: 1476,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 784, 22
+  size: 118, 103
+  orig: 118, 103
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: true
+  xy: 1192, 14
+  size: 47, 74
+  orig: 47, 74
+  offset: 0, 0
+  index: -1
+root_hair_02
+  rotate: true
+  xy: 1105, 18
+  size: 32, 71
+  orig: 32, 71
+  offset: 0, 0
+  index: -1
+root_hair_03
+  rotate: false
+  xy: 932, 31
+  size: 74, 109
+  orig: 74, 109
+  offset: 0, 0
+  index: -1
+root_hair_04
+  rotate: true
+  xy: 192, 2
+  size: 138, 136
+  orig: 138, 136
+  offset: 0, 0
+  index: -1
+root_hair_05
+  rotate: false
+  xy: 2, 7
+  size: 188, 133
+  orig: 188, 133
+  offset: 0, 0
+  index: -1
+root_hair_06
+  rotate: true
+  xy: 1008, 44
+  size: 96, 95
+  orig: 96, 95
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 330, 2
+  size: 106, 138
+  orig: 106, 138
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: true
+  xy: 1374, 83
+  size: 57, 46
+  orig: 57, 46
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 438, 2
+  size: 117, 138
+  orig: 117, 138
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 557, 2
+  size: 117, 138
+  orig: 117, 138
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 676, 2
+  size: 106, 138
+  orig: 106, 138
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 889, 24
+  size: 116, 41
+  orig: 116, 41
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 1105, 52
+  size: 85, 88
+  orig: 85, 88
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 1339, 3
+  size: 37, 67
+  orig: 37, 67
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 1427, 46
+  size: 47, 35
+  orig: 47, 35
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 1463, 23
+  size: 21, 11
+  orig: 22, 11
+  offset: 1, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 1378, 27
+  size: 54, 47
+  orig: 54, 47
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 1319, 72
+  size: 68, 53
+  orig: 68, 53
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 1192, 63
+  size: 60, 77
+  orig: 60, 78
+  offset: 0, 1
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 1378, 4
+  size: 21, 13
+  orig: 21, 13
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 1427, 7
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 1008, 2
+  size: 69, 40
+  orig: 69, 40
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 1422, 83
+  size: 50, 57
+  orig: 50, 57
+  offset: 0, 0
+  index: -1
+rppt_l_elbow
+  rotate: false
+  xy: 1254, 66
+  size: 63, 74
+  orig: 63, 74
+  offset: 0, 0
+  index: -1
+rppt_l_hand
+  rotate: true
+  xy: 1079, 14
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+rppt_l_shoulder
+  rotate: true
+  xy: 1268, 25
+  size: 39, 69
+  orig: 39, 69
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,125 @@
+
+hero_baoxiangui.png
+size: 303,1020
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: true
+  xy: 209, 944
+  size: 74, 79
+  orig: 74, 79
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 162, 414
+  size: 156, 125
+  orig: 156, 125
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: true
+  xy: 264, 885
+  size: 57, 33
+  orig: 57, 33
+  offset: 0, 0
+  index: -1
+root_head_a
+  rotate: false
+  xy: 2, 301
+  size: 156, 125
+  orig: 156, 125
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 160, 256
+  size: 156, 127
+  orig: 156, 127
+  offset: 0, 0
+  index: -1
+root_head_cry_a
+  rotate: false
+  xy: 2, 172
+  size: 156, 127
+  orig: 156, 127
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 204, 740
+  size: 95, 118
+  orig: 95, 118
+  offset: 0, 0
+  index: -1
+root_head_die_a
+  rotate: false
+  xy: 204, 620
+  size: 95, 118
+  orig: 95, 118
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 160, 98
+  size: 156, 127
+  orig: 156, 127
+  offset: 0, 0
+  index: -1
+root_head_yun_a
+  rotate: false
+  xy: 2, 43
+  size: 156, 127
+  orig: 156, 127
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 2, 572
+  size: 160, 197
+  orig: 160, 197
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 160, 3
+  size: 141, 93
+  orig: 141, 93
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 2, 734
+  size: 124, 200
+  orig: 124, 200
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 209, 879
+  size: 53, 63
+  orig: 53, 63
+  offset: 0, 0
+  index: -1
+root_hip_04
+  rotate: true
+  xy: 2, 860
+  size: 158, 205
+  orig: 158, 205
+  offset: 0, 0
+  index: -1
+root_hip_05
+  rotate: false
+  xy: 2, 2
+  size: 132, 39
+  orig: 132, 39
+  offset: 0, 0
+  index: -1
+root_hip_06
+  rotate: true
+  xy: 2, 428
+  size: 142, 158
+  orig: 142, 158
+  offset: 0, 0
+  index: -1

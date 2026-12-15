@@ -1,0 +1,104 @@
+
+effect_m_qpgj_b.png
+size: 586,500
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_m_qpgj_b_bao_01
+  rotate: false
+  xy: 2, 300
+  size: 180, 159
+  orig: 198, 199
+  offset: 8, 17
+  index: -1
+effect_m_qpgj_b_bao_02
+  rotate: false
+  xy: 405, 313
+  size: 179, 185
+  orig: 198, 199
+  offset: 0, 0
+  index: -1
+effect_m_qpgj_b_bao_03
+  rotate: false
+  xy: 405, 148
+  size: 177, 163
+  orig: 198, 199
+  offset: 12, 13
+  index: -1
+effect_m_qpgj_b_bao_04
+  rotate: true
+  xy: 436, 41
+  size: 105, 115
+  orig: 198, 199
+  offset: 43, 53
+  index: -1
+effect_m_qpgj_b_bao_05
+  rotate: false
+  xy: 314, 29
+  size: 120, 117
+  orig: 198, 199
+  offset: 50, 64
+  index: -1
+effect_m_qpgj_b_bao_06
+  rotate: true
+  xy: 322, 172
+  size: 126, 64
+  orig: 198, 199
+  offset: 51, 58
+  index: -1
+effect_m_qpgj_b_guangshu_01
+  rotate: false
+  xy: 322, 150
+  size: 78, 20
+  orig: 208, 55
+  offset: 130, 18
+  index: -1
+effect_m_qpgj_b_guangshu_02
+  rotate: true
+  xy: 184, 328
+  size: 131, 17
+  orig: 208, 55
+  offset: 77, 19
+  index: -1
+effect_m_qpgj_b_guangshu_03
+  rotate: false
+  xy: 2, 461
+  size: 201, 37
+  orig: 208, 55
+  offset: 7, 8
+  index: -1
+effect_m_qpgj_b_guangyun
+  rotate: false
+  xy: 205, 300
+  size: 198, 198
+  orig: 198, 198
+  offset: 0, 0
+  index: -1
+effect_m_qpgj_b_yan_01
+  rotate: false
+  xy: 162, 2
+  size: 150, 147
+  orig: 165, 158
+  offset: 4, 4
+  index: -1
+effect_m_qpgj_b_yan_02
+  rotate: false
+  xy: 2, 151
+  size: 158, 147
+  orig: 165, 158
+  offset: 4, 4
+  index: -1
+effect_m_qpgj_b_yan_03
+  rotate: false
+  xy: 162, 151
+  size: 158, 147
+  orig: 165, 158
+  offset: 4, 4
+  index: -1
+effect_m_qpgj_b_yan_04
+  rotate: false
+  xy: 2, 2
+  size: 158, 147
+  orig: 165, 158
+  offset: 4, 4
+  index: -1

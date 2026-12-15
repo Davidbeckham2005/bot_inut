@@ -1,0 +1,279 @@
+
+effect_xiongluo.png
+size: 1783,363
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+T20001
+  rotate: true
+  xy: 839, 31
+  size: 89, 63
+  orig: 250, 175
+  offset: 124, 19
+  index: -1
+T20002
+  rotate: true
+  xy: 839, 31
+  size: 89, 63
+  orig: 250, 175
+  offset: 124, 19
+  index: -1
+T20003
+  rotate: false
+  xy: 448, 17
+  size: 155, 103
+  orig: 250, 175
+  offset: 83, 16
+  index: -1
+T20004
+  rotate: false
+  xy: 448, 17
+  size: 155, 103
+  orig: 250, 175
+  offset: 83, 16
+  index: -1
+T20005
+  rotate: false
+  xy: 922, 13
+  size: 161, 138
+  orig: 250, 175
+  offset: 42, 14
+  index: -1
+T20006
+  rotate: false
+  xy: 922, 13
+  size: 161, 138
+  orig: 250, 175
+  offset: 42, 14
+  index: -1
+T20007
+  rotate: false
+  xy: 1298, 61
+  size: 147, 148
+  orig: 250, 175
+  offset: 31, 15
+  index: -1
+T20008
+  rotate: false
+  xy: 1298, 61
+  size: 147, 148
+  orig: 250, 175
+  offset: 31, 15
+  index: -1
+T20009
+  rotate: false
+  xy: 1438, 214
+  size: 133, 147
+  orig: 250, 175
+  offset: 25, 16
+  index: -1
+T20011
+  rotate: false
+  xy: 1438, 214
+  size: 133, 147
+  orig: 250, 175
+  offset: 25, 16
+  index: -1
+T20010
+  rotate: false
+  xy: 1438, 214
+  size: 133, 147
+  orig: 250, 175
+  offset: 25, 16
+  index: -1
+T20012
+  rotate: false
+  xy: 1295, 211
+  size: 141, 150
+  orig: 250, 175
+  offset: 18, 16
+  index: -1
+T20014
+  rotate: false
+  xy: 1295, 211
+  size: 141, 150
+  orig: 250, 175
+  offset: 18, 16
+  index: -1
+T20013
+  rotate: false
+  xy: 1295, 211
+  size: 141, 150
+  orig: 250, 175
+  offset: 18, 16
+  index: -1
+T20015
+  rotate: false
+  xy: 1700, 243
+  size: 73, 118
+  orig: 250, 175
+  offset: 11, 16
+  index: -1
+T20016
+  rotate: false
+  xy: 1700, 243
+  size: 73, 118
+  orig: 250, 175
+  offset: 11, 16
+  index: -1
+T20017
+  rotate: false
+  xy: 1700, 243
+  size: 73, 118
+  orig: 250, 175
+  offset: 11, 16
+  index: -1
+T20018
+  rotate: false
+  xy: 1706, 124
+  size: 53, 117
+  orig: 250, 175
+  offset: 10, 18
+  index: -1
+T20020
+  rotate: false
+  xy: 1706, 124
+  size: 53, 117
+  orig: 250, 175
+  offset: 10, 18
+  index: -1
+T20019
+  rotate: false
+  xy: 1706, 124
+  size: 53, 117
+  orig: 250, 175
+  offset: 10, 18
+  index: -1
+effect_bao_01
+  rotate: true
+  xy: 235, 122
+  size: 239, 227
+  orig: 242, 231
+  offset: 2, 2
+  index: -1
+effect_bao_02
+  rotate: true
+  xy: 464, 122
+  size: 239, 227
+  orig: 242, 231
+  offset: 2, 2
+  index: -1
+effect_bao_03
+  rotate: true
+  xy: 693, 122
+  size: 239, 227
+  orig: 242, 231
+  offset: 2, 2
+  index: -1
+effect_bao_04
+  rotate: true
+  xy: 2, 119
+  size: 242, 231
+  orig: 242, 231
+  offset: 0, 0
+  index: -1
+effect_baodian
+  rotate: true
+  xy: 1447, 81
+  size: 131, 128
+  orig: 131, 128
+  offset: 0, 0
+  index: -1
+effect_niao
+  rotate: false
+  xy: 1130, 175
+  size: 163, 186
+  orig: 163, 186
+  offset: 0, 0
+  index: -1
+effect_qi
+  rotate: false
+  xy: 1130, 7
+  size: 166, 166
+  orig: 166, 166
+  offset: 0, 0
+  index: -1
+effect_quan
+  rotate: false
+  xy: 1577, 104
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+effect_shibao_01
+  rotate: false
+  xy: 1298, 6
+  size: 90, 53
+  orig: 112, 75
+  offset: 19, 0
+  index: -1
+effect_shibao_02
+  rotate: false
+  xy: 1447, 16
+  size: 108, 63
+  orig: 112, 75
+  offset: 2, 0
+  index: -1
+effect_shibao_03
+  rotate: false
+  xy: 1577, 32
+  size: 110, 70
+  orig: 112, 75
+  offset: 0, 0
+  index: -1
+effect_shibao_04
+  rotate: true
+  xy: 1706, 10
+  size: 112, 75
+  orig: 112, 75
+  offset: 0, 0
+  index: -1
+effect_yan_01
+  rotate: true
+  xy: 733, 12
+  size: 108, 104
+  orig: 128, 125
+  offset: 13, 5
+  index: -1
+effect_yan_02
+  rotate: false
+  xy: 605, 2
+  size: 126, 118
+  orig: 128, 125
+  offset: 2, 3
+  index: -1
+effect_yan_03
+  rotate: true
+  xy: 1573, 233
+  size: 128, 125
+  orig: 128, 125
+  offset: 0, 0
+  index: -1
+shitou_01
+  rotate: false
+  xy: 215, 5
+  size: 187, 53
+  orig: 254, 101
+  offset: 37, 12
+  index: -1
+shitou_02
+  rotate: false
+  xy: 235, 60
+  size: 211, 60
+  orig: 254, 101
+  offset: 22, 12
+  index: -1
+shitou_03
+  rotate: false
+  xy: 2, 42
+  size: 211, 75
+  orig: 254, 101
+  offset: 22, 12
+  index: -1
+xinxin
+  rotate: false
+  xy: 922, 153
+  size: 206, 208
+  orig: 219, 218
+  offset: 5, 6
+  index: -1

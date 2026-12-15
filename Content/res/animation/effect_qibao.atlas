@@ -1,0 +1,202 @@
+
+effect_qibao.png
+size: 438,1028
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Xuan0005
+  rotate: true
+  xy: 367, 809
+  size: 65, 69
+  orig: 150, 200
+  offset: 44, 112
+  index: -1
+Xuan0006
+  rotate: true
+  xy: 2, 2
+  size: 80, 106
+  orig: 150, 200
+  offset: 34, 85
+  index: -1
+Xuan0007
+  rotate: false
+  xy: 251, 26
+  size: 87, 117
+  orig: 150, 200
+  offset: 24, 55
+  index: -1
+Xuan0008
+  rotate: false
+  xy: 340, 38
+  size: 87, 105
+  orig: 150, 200
+  offset: 21, 11
+  index: -1
+Xuan0009
+  rotate: true
+  xy: 128, 7
+  size: 99, 115
+  orig: 150, 200
+  offset: 21, 10
+  index: -1
+Xuan0011
+  rotate: true
+  xy: 2, 84
+  size: 101, 124
+  orig: 150, 200
+  offset: 16, 9
+  index: -1
+Xuan0012
+  rotate: true
+  xy: 273, 145
+  size: 101, 124
+  orig: 150, 200
+  offset: 16, 9
+  index: -1
+Xuan0013
+  rotate: true
+  xy: 2, 306
+  size: 112, 143
+  orig: 150, 200
+  offset: 22, 9
+  index: -1
+Xuan0015
+  rotate: true
+  xy: 2, 420
+  size: 111, 149
+  orig: 150, 200
+  offset: 19, 13
+  index: -1
+Xuan0017
+  rotate: false
+  xy: 301, 373
+  size: 118, 138
+  orig: 150, 200
+  offset: 16, 14
+  index: -1
+Xuan0019
+  rotate: false
+  xy: 142, 157
+  size: 129, 122
+  orig: 150, 200
+  offset: 10, 14
+  index: -1
+Xuan0021
+  rotate: false
+  xy: 147, 281
+  size: 138, 110
+  orig: 150, 200
+  offset: 4, 12
+  index: -1
+Xuan0023
+  rotate: true
+  xy: 312, 513
+  size: 149, 91
+  orig: 150, 200
+  offset: 0, 31
+  index: -1
+Xuan0025
+  rotate: true
+  xy: 367, 778
+  size: 29, 22
+  orig: 150, 200
+  offset: 0, 50
+  index: -1
+effect_qibao_bao_01
+  rotate: true
+  xy: 2, 187
+  size: 117, 138
+  orig: 149, 153
+  offset: 23, 0
+  index: -1
+effect_qibao_bao_02
+  rotate: true
+  xy: 287, 248
+  size: 123, 138
+  orig: 149, 153
+  offset: 17, 0
+  index: -1
+effect_qibao_bao_03
+  rotate: true
+  xy: 153, 393
+  size: 128, 146
+  orig: 149, 153
+  offset: 12, 0
+  index: -1
+effect_qibao_bao_04
+  rotate: true
+  xy: 2, 533
+  size: 132, 153
+  orig: 149, 153
+  offset: 7, 0
+  index: -1
+effect_qibao_bao_05
+  rotate: true
+  xy: 157, 523
+  size: 139, 153
+  orig: 149, 153
+  offset: 0, 0
+  index: -1
+effect_qibao_chen_01
+  rotate: false
+  xy: 128, 108
+  size: 121, 47
+  orig: 207, 108
+  offset: 43, 3
+  index: -1
+effect_qibao_chen_02
+  rotate: false
+  xy: 2, 667
+  size: 158, 78
+  orig: 207, 108
+  offset: 20, 3
+  index: -1
+effect_qibao_chen_03
+  rotate: false
+  xy: 211, 664
+  size: 190, 88
+  orig: 207, 108
+  offset: 4, 0
+  index: -1
+effect_qibao_chen_04
+  rotate: false
+  xy: 2, 747
+  size: 207, 108
+  orig: 207, 108
+  offset: 0, 0
+  index: -1
+effect_qibao_tuoluo
+  rotate: false
+  xy: 211, 773
+  size: 64, 82
+  orig: 64, 82
+  offset: 0, 0
+  index: -1
+fashi_zhugeliang_houpai_feng_01
+  rotate: true
+  xy: 367, 876
+  size: 150, 66
+  orig: 313, 118
+  offset: 54, 34
+  index: -1
+fashi_zhugeliang_houpai_feng_02
+  rotate: false
+  xy: 2, 857
+  size: 254, 74
+  orig: 313, 118
+  offset: 26, 26
+  index: -1
+fashi_zhugeliang_houpai_feng_03
+  rotate: true
+  xy: 281, 754
+  size: 272, 84
+  orig: 313, 118
+  offset: 21, 16
+  index: -1
+fashi_zhugeliang_houpai_feng_04
+  rotate: false
+  xy: 2, 933
+  size: 277, 93
+  orig: 313, 118
+  offset: 16, 7
+  index: -1

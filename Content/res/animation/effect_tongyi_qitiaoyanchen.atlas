@@ -1,0 +1,104 @@
+
+effect_tongyi_qitiaoyanchen.png
+size: 1942,237
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yanchen0001
+  rotate: false
+  xy: 737, 58
+  size: 265, 51
+  orig: 440, 80
+  offset: 88, 8
+  index: -1
+yanchen0002
+  rotate: false
+  xy: 439, 44
+  size: 296, 65
+  orig: 440, 80
+  offset: 72, 7
+  index: -1
+yanchen0003
+  rotate: false
+  xy: 439, 111
+  size: 427, 66
+  orig: 440, 80
+  offset: 7, 7
+  index: -1
+yanchen0004
+  rotate: false
+  xy: 444, 183
+  size: 423, 52
+  orig: 440, 80
+  offset: 4, 6
+  index: -1
+yanchen0005
+  rotate: false
+  xy: 2, 123
+  size: 435, 54
+  orig: 440, 80
+  offset: 3, 5
+  index: -1
+yanchen0006
+  rotate: false
+  xy: 2, 179
+  size: 440, 56
+  orig: 440, 80
+  offset: 0, 4
+  index: -1
+yanchen0007
+  rotate: false
+  xy: 2, 3
+  size: 433, 58
+  orig: 440, 80
+  offset: 4, 4
+  index: -1
+yanchen0008
+  rotate: false
+  xy: 2, 63
+  size: 435, 58
+  orig: 440, 80
+  offset: 3, 5
+  index: -1
+yanchen_01
+  rotate: true
+  xy: 1476, 6
+  size: 229, 150
+  orig: 240, 168
+  offset: 8, 8
+  index: -1
+yanchen_02
+  rotate: true
+  xy: 1004, 2
+  size: 233, 152
+  orig: 240, 168
+  offset: 6, 7
+  index: -1
+yanchen_03
+  rotate: true
+  xy: 1786, 12
+  size: 223, 154
+  orig: 240, 168
+  offset: 8, 6
+  index: -1
+yanchen_04
+  rotate: true
+  xy: 1628, 8
+  size: 227, 156
+  orig: 240, 168
+  offset: 6, 6
+  index: -1
+yanchen_05
+  rotate: true
+  xy: 1317, 5
+  size: 230, 157
+  orig: 240, 168
+  offset: 4, 6
+  index: -1
+yanchen_06
+  rotate: true
+  xy: 1158, 4
+  size: 231, 157
+  orig: 240, 168
+  offset: 5, 5
+  index: -1

@@ -1,0 +1,118 @@
+
+effect_yd_dtgj_a.png
+size: 1547,430
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_bao_01
+  rotate: false
+  xy: 871, 11
+  size: 202, 167
+  orig: 204, 248
+  offset: 1, 1
+  index: -1
+effect_bao_02
+  rotate: false
+  xy: 1283, 4
+  size: 203, 218
+  orig: 204, 248
+  offset: 1, 0
+  index: -1
+effect_bao_03
+  rotate: false
+  xy: 871, 180
+  size: 204, 248
+  orig: 204, 248
+  offset: 0, 0
+  index: -1
+effect_bao_04
+  rotate: false
+  xy: 1077, 180
+  size: 204, 248
+  orig: 204, 248
+  offset: 0, 0
+  index: -1
+effect_bao_05
+  rotate: true
+  xy: 1283, 224
+  size: 204, 248
+  orig: 204, 248
+  offset: 0, 0
+  index: -1
+effect_bing_01
+  rotate: false
+  xy: 2, 24
+  size: 131, 69
+  orig: 165, 167
+  offset: 16, 10
+  index: -1
+effect_bing_02
+  rotate: true
+  xy: 521, 3
+  size: 143, 130
+  orig: 165, 167
+  offset: 10, 2
+  index: -1
+effect_bing_03
+  rotate: true
+  xy: 653, 2
+  size: 165, 167
+  orig: 165, 167
+  offset: 0, 0
+  index: -1
+effect_bingbao_01
+  rotate: false
+  xy: 1075, 27
+  size: 198, 151
+  orig: 297, 244
+  offset: 42, 0
+  index: -1
+effect_bingbao_02
+  rotate: true
+  xy: 653, 169
+  size: 259, 216
+  orig: 297, 244
+  offset: 18, 0
+  index: -1
+effect_bingbao_03
+  rotate: true
+  xy: 275, 131
+  size: 297, 244
+  orig: 297, 244
+  offset: 0, 0
+  index: -1
+effect_bingdi
+  rotate: true
+  xy: 1488, 47
+  size: 175, 57
+  orig: 175, 57
+  offset: 0, 0
+  index: -1
+effect_qi_01
+  rotate: false
+  xy: 142, 14
+  size: 252, 100
+  orig: 333, 138
+  offset: 44, 8
+  index: -1
+effect_qi_02
+  rotate: true
+  xy: 521, 148
+  size: 280, 130
+  orig: 333, 138
+  offset: 25, 2
+  index: -1
+effect_qi_03
+  rotate: true
+  xy: 142, 116
+  size: 312, 131
+  orig: 333, 138
+  offset: 4, 2
+  index: -1
+effect_qi_04
+  rotate: true
+  xy: 2, 95
+  size: 333, 138
+  orig: 333, 138
+  offset: 0, 0
+  index: -1

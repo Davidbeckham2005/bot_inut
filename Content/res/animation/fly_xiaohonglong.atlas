@@ -1,0 +1,202 @@
+
+fly_xiaohonglong.png
+size: 534,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: true
+  xy: 337, 142
+  size: 79, 49
+  orig: 79, 49
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 388, 91
+  size: 73, 71
+  orig: 73, 71
+  offset: 0, 0
+  index: -1
+hou_arm
+  rotate: false
+  xy: 337, 132
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+hou_leg
+  rotate: false
+  xy: 365, 2
+  size: 15, 17
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+hou_wing
+  rotate: true
+  xy: 353, 21
+  size: 68, 61
+  orig: 68, 61
+  offset: 0, 0
+  index: -1
+huo0001
+  rotate: true
+  xy: 108, 117
+  size: 7, 5
+  orig: 320, 240
+  offset: 129, 108
+  index: -1
+huo0004
+  rotate: false
+  xy: 331, 27
+  size: 20, 11
+  orig: 320, 240
+  offset: 129, 102
+  index: -1
+huo0007
+  rotate: false
+  xy: 331, 3
+  size: 32, 16
+  orig: 320, 240
+  offset: 129, 97
+  index: -1
+huo0010
+  rotate: true
+  xy: 353, 101
+  size: 39, 29
+  orig: 320, 240
+  offset: 129, 89
+  index: -1
+huo0013
+  rotate: false
+  xy: 467, 47
+  size: 49, 42
+  orig: 320, 240
+  offset: 129, 88
+  index: -1
+huo0016
+  rotate: true
+  xy: 416, 28
+  size: 61, 49
+  orig: 320, 240
+  offset: 129, 87
+  index: -1
+huo0019
+  rotate: false
+  xy: 388, 164
+  size: 75, 57
+  orig: 320, 240
+  offset: 129, 87
+  index: -1
+huo0022
+  rotate: true
+  xy: 295, 40
+  size: 90, 56
+  orig: 320, 240
+  offset: 129, 86
+  index: -1
+huo0028
+  rotate: true
+  xy: 468, 152
+  size: 115, 60
+  orig: 320, 240
+  offset: 129, 85
+  index: -1
+huo0034
+  rotate: true
+  xy: 278, 132
+  size: 135, 57
+  orig: 320, 240
+  offset: 129, 85
+  index: -1
+huo0040
+  rotate: true
+  xy: 218, 129
+  size: 138, 58
+  orig: 320, 240
+  offset: 129, 85
+  index: -1
+huo0046
+  rotate: true
+  xy: 51, 125
+  size: 142, 55
+  orig: 320, 240
+  offset: 129, 87
+  index: -1
+huo0052
+  rotate: true
+  xy: 108, 126
+  size: 141, 60
+  orig: 320, 240
+  offset: 129, 85
+  index: -1
+huo0058
+  rotate: false
+  xy: 152, 61
+  size: 141, 63
+  orig: 320, 240
+  offset: 129, 83
+  index: -1
+huo0064
+  rotate: false
+  xy: 2, 59
+  size: 148, 56
+  orig: 320, 240
+  offset: 129, 84
+  index: -1
+huo0070
+  rotate: false
+  xy: 149, 5
+  size: 144, 52
+  orig: 320, 240
+  offset: 128, 88
+  index: -1
+huo0076
+  rotate: false
+  xy: 2, 7
+  size: 145, 50
+  orig: 320, 240
+  offset: 128, 89
+  index: -1
+huo0082
+  rotate: true
+  xy: 2, 117
+  size: 150, 47
+  orig: 320, 240
+  offset: 128, 90
+  index: -1
+huo0088
+  rotate: true
+  xy: 170, 127
+  size: 140, 46
+  orig: 320, 240
+  offset: 132, 91
+  index: -1
+huo0094
+  rotate: false
+  xy: 337, 223
+  size: 129, 44
+  orig: 320, 240
+  offset: 149, 92
+  index: -1
+qian_arm
+  rotate: true
+  xy: 416, 2
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+qian_leg
+  rotate: true
+  xy: 295, 3
+  size: 35, 34
+  orig: 35, 34
+  offset: 0, 0
+  index: -1
+qian_wing
+  rotate: false
+  xy: 463, 91
+  size: 69, 59
+  orig: 69, 59
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,202 @@
+
+effect_nailuo.png
+size: 1696,206
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+03
+  rotate: false
+  xy: 1605, 140
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+PENG0001
+  rotate: false
+  xy: 1181, 6
+  size: 103, 89
+  orig: 135, 115
+  offset: 10, 3
+  index: -1
+PENG0004
+  rotate: true
+  xy: 1271, 101
+  size: 103, 88
+  orig: 135, 115
+  offset: 16, 3
+  index: -1
+PENG0007
+  rotate: true
+  xy: 809, 70
+  size: 134, 112
+  orig: 135, 115
+  offset: 0, 2
+  index: -1
+PENG0010
+  rotate: true
+  xy: 1361, 105
+  size: 99, 81
+  orig: 135, 115
+  offset: 18, 2
+  index: -1
+PENG0013
+  rotate: false
+  xy: 1053, 10
+  size: 110, 66
+  orig: 135, 115
+  offset: 9, 2
+  index: -1
+QUAN0001
+  rotate: true
+  xy: 822, 14
+  size: 54, 88
+  orig: 100, 115
+  offset: 20, 8
+  index: -1
+QUAN0004
+  rotate: true
+  xy: 923, 2
+  size: 72, 97
+  orig: 100, 115
+  offset: 11, 5
+  index: -1
+QUAN0007
+  rotate: false
+  xy: 1181, 97
+  size: 88, 107
+  orig: 100, 115
+  offset: 5, 4
+  index: -1
+QUAN0010
+  rotate: false
+  xy: 1391, 6
+  size: 94, 97
+  orig: 100, 115
+  offset: 2, 17
+  index: -1
+QUAN0013
+  rotate: false
+  xy: 1671, 189
+  size: 16, 15
+  orig: 100, 115
+  offset: 65, 72
+  index: -1
+d_guangquan_005_2030
+  rotate: false
+  xy: 1053, 78
+  size: 126, 126
+  orig: 128, 128
+  offset: 1, 1
+  index: -1
+effect_nailuo_bao_01
+  rotate: true
+  xy: 1286, 3
+  size: 96, 103
+  orig: 96, 103
+  offset: 0, 0
+  index: -1
+effect_nailuo_bao_02
+  rotate: true
+  xy: 1444, 113
+  size: 91, 89
+  orig: 96, 103
+  offset: 5, 7
+  index: -1
+effect_nailuo_bao_03
+  rotate: true
+  xy: 1487, 28
+  size: 83, 69
+  orig: 96, 103
+  offset: 10, 21
+  index: -1
+effect_nailuo_bao_04
+  rotate: true
+  xy: 1535, 124
+  size: 80, 68
+  orig: 96, 103
+  offset: 11, 19
+  index: -1
+effect_nailuo_bao_05
+  rotate: true
+  xy: 1558, 43
+  size: 79, 70
+  orig: 96, 103
+  offset: 12, 19
+  index: -1
+effect_nailuo_bao_fei01
+  rotate: false
+  xy: 273, 5
+  size: 175, 35
+  orig: 177, 35
+  offset: 2, 0
+  index: -1
+effect_nailuo_chong_01
+  rotate: true
+  xy: 539, 19
+  size: 73, 151
+  orig: 110, 270
+  offset: 21, 0
+  index: -1
+effect_nailuo_chong_02
+  rotate: true
+  xy: 542, 94
+  size: 110, 265
+  orig: 110, 270
+  offset: 0, 0
+  index: -1
+effect_nailuo_chong_03
+  rotate: true
+  xy: 273, 95
+  size: 109, 267
+  orig: 110, 270
+  offset: 1, 0
+  index: -1
+effect_nailuo_chong_04
+  rotate: true
+  xy: 2, 105
+  size: 99, 269
+  orig: 110, 270
+  offset: 7, 1
+  index: -1
+effect_nailuo_chong_05
+  rotate: true
+  xy: 2, 8
+  size: 95, 269
+  orig: 110, 270
+  offset: 10, 1
+  index: -1
+effect_nailuo_chong_06
+  rotate: true
+  xy: 273, 42
+  size: 51, 264
+  orig: 110, 270
+  offset: 32, 1
+  index: -1
+effect_nailuo_qibo
+  rotate: false
+  xy: 450, 13
+  size: 76, 27
+  orig: 76, 27
+  offset: 0, 0
+  index: -1
+mask106
+  rotate: false
+  xy: 1630, 74
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+zhanji_fire_fire_1029
+  rotate: true
+  xy: 692, 5
+  size: 63, 128
+  orig: 64, 128
+  offset: 1, 0
+  index: -1
+zhendiyiji_001
+  rotate: false
+  xy: 923, 76
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

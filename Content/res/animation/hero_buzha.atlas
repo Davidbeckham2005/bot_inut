@@ -1,0 +1,153 @@
+
+hero_buzha.png
+size: 237,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 2, 22
+  size: 59, 48
+  orig: 59, 48
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 107, 70
+  size: 95, 94
+  orig: 95, 94
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 204, 129
+  size: 26, 35
+  orig: 26, 35
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 156, 2
+  size: 24, 32
+  orig: 24, 32
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 72
+  size: 103, 96
+  orig: 103, 96
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 170
+  size: 104, 97
+  orig: 106, 98
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 108, 166
+  size: 101, 102
+  orig: 101, 102
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 212, 201
+  size: 66, 16
+  orig: 66, 16
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 204, 92
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 204, 40
+  size: 23, 19
+  orig: 23, 19
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 182, 2
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 2, 8
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 118, 6
+  size: 36, 28
+  orig: 36, 28
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: false
+  xy: 182, 17
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 118, 36
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 212, 173
+  size: 26, 23
+  orig: 26, 23
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 196, 2
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 15, 8
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 162, 38
+  size: 40, 30
+  orig: 40, 30
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 204, 61
+  size: 29, 24
+  orig: 29, 24
+  offset: 0, 0
+  index: -1
+root_tail
+  rotate: true
+  xy: 63, 17
+  size: 51, 53
+  orig: 51, 53
+  offset: 0, 0
+  index: -1

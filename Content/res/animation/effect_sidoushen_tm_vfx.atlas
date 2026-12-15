@@ -1,0 +1,41 @@
+
+effect_sidoushen_tm_vfx.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+slash_diag_1
+  rotate: false
+  xy: 4, 4
+  size: 504, 248
+  orig: 504, 248
+  offset: 0, 0
+  index: -1
+slash_diag_2
+  rotate: false
+  xy: 512, 4
+  size: 504, 248
+  orig: 504, 248
+  offset: 0, 0
+  index: -1
+demon_ring
+  rotate: false
+  xy: 4, 256
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+flame_pillar
+  rotate: false
+  xy: 4, 512
+  size: 248, 504
+  orig: 248, 504
+  offset: 0, 0
+  index: -1
+cross_burst
+  rotate: false
+  xy: 256, 256
+  size: 504, 504
+  orig: 504, 504
+  offset: 0, 0
+  index: -1

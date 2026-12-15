@@ -1,0 +1,111 @@
+
+hero_feixingzhiyao.png
+size: 325,266
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+empty
+  rotate: false
+  xy: 198, 57
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+root_chest_01
+  rotate: false
+  xy: 2, 5
+  size: 65, 59
+  orig: 65, 59
+  offset: 0, 0
+  index: -1
+root_chest_02
+  rotate: false
+  xy: 91, 21
+  size: 57, 37
+  orig: 57, 37
+  offset: 0, 0
+  index: -1
+root_chest_03
+  rotate: true
+  xy: 198, 3
+  size: 35, 53
+  orig: 36, 53
+  offset: 0, 0
+  index: -1
+root_chest_04
+  rotate: true
+  xy: 292, 114
+  size: 40, 31
+  orig: 40, 31
+  offset: 0, 0
+  index: -1
+root_chest_05
+  rotate: false
+  xy: 292, 77
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+root_chest_06
+  rotate: true
+  xy: 69, 2
+  size: 62, 20
+  orig: 62, 20
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 66
+  size: 88, 108
+  orig: 88, 108
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: true
+  xy: 92, 60
+  size: 88, 108
+  orig: 88, 108
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: false
+  xy: 126, 150
+  size: 105, 114
+  orig: 105, 114
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 202, 40
+  size: 88, 108
+  orig: 88, 108
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 2, 176
+  size: 88, 122
+  orig: 88, 122
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 233, 156
+  size: 88, 108
+  orig: 88, 108
+  offset: 0, 0
+  index: -1
+root_l_ear
+  rotate: true
+  xy: 253, 10
+  size: 28, 53
+  orig: 28, 53
+  offset: 0, 0
+  index: -1
+root_r_ear
+  rotate: false
+  xy: 150, 2
+  size: 46, 56
+  orig: 46, 56
+  offset: 0, 0
+  index: -1

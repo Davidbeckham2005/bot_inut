@@ -1,0 +1,50 @@
+ShengyuanwarsConfig = {
+desc = {
+rebirthTime = "复活时间/秒",
+fapLimit = "战力界限",
+highFapWinPointServer = "高战力获胜服务器积分系数",
+lowFapWinPointServer = "低战力获胜服务器积分系数",
+personalWinPoint = "个人胜利获得积分",
+personalTiePoint = "打平获得积分",
+personalDefeatPoint = "失败损失积分",
+pointsOutputTime = "中心点产出资源时间间隔/秒",
+winNeedPoint = "获胜所需积分",
+refreshBuildingId = "神符出现坐标ID",
+fullTime = "全场时间/秒",
+personNumOfTeam = "组队人数",
+fiveTeamNum = "五人队伍数",
+randBuffSet = "随机神符集合",
+hangUpTime = "挂机判定时间/秒",
+protectTime = "玩家保护时间",
+enterProtectTime = "进点保护时间",
+startSettingTime = "赛季结算时间",
+dayStartTime = "每日开始时间",
+continueTime = "持续时间/秒"
+},
+key = nil,
+items_count = 1,
+items = {
+{
+rebirthTime = 5,
+fapLimit = 80000000,
+highFapWinPointServer = 2,
+lowFapWinPointServer = 1,
+personalWinPoint = 150,
+personalTiePoint = 0,
+personalDefeatPoint = -100,
+pointsOutputTime = 10,
+winNeedPoint = 2000,
+refreshBuildingId = "2,3,5,6",
+fullTime = 1800,
+personNumOfTeam = 5,
+fiveTeamNum = 4,
+randBuffSet = "2,3,4,5",
+hangUpTime = 300,
+protectTime = 10,
+enterProtectTime = 5,
+startSettingTime = "23:30:00",
+dayStartTime = "18:00:00",
+continueTime = 21600
+}
+}
+}

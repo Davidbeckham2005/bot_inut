@@ -1,0 +1,90 @@
+
+effect_buff_xuanyun.png
+size: 625,109
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_xuanyun_01
+  rotate: true
+  xy: 152, 4
+  size: 103, 47
+  orig: 129, 74
+  offset: 11, 13
+  index: -1
+effect_buff_xuanyun_02
+  rotate: true
+  xy: 249, 6
+  size: 101, 48
+  orig: 129, 74
+  offset: 16, 13
+  index: -1
+effect_buff_xuanyun_03
+  rotate: true
+  xy: 299, 6
+  size: 101, 50
+  orig: 129, 74
+  offset: 16, 15
+  index: -1
+effect_buff_xuanyun_04
+  rotate: true
+  xy: 456, 9
+  size: 98, 53
+  orig: 129, 74
+  offset: 16, 12
+  index: -1
+effect_buff_xuanyun_05
+  rotate: true
+  xy: 511, 9
+  size: 98, 55
+  orig: 129, 74
+  offset: 16, 9
+  index: -1
+effect_buff_xuanyun_06
+  rotate: true
+  xy: 2, 2
+  size: 105, 48
+  orig: 129, 74
+  offset: 16, 10
+  index: -1
+effect_buff_xuanyun_07
+  rotate: true
+  xy: 201, 5
+  size: 102, 46
+  orig: 129, 74
+  offset: 16, 12
+  index: -1
+effect_buff_xuanyun_08
+  rotate: true
+  xy: 101, 3
+  size: 104, 49
+  orig: 129, 74
+  offset: 10, 13
+  index: -1
+effect_buff_xuanyun_09
+  rotate: true
+  xy: 52, 2
+  size: 105, 47
+  orig: 129, 74
+  offset: 9, 14
+  index: -1
+effect_buff_xuanyun_10
+  rotate: true
+  xy: 404, 8
+  size: 99, 50
+  orig: 129, 74
+  offset: 16, 13
+  index: -1
+effect_buff_xuanyun_11
+  rotate: true
+  xy: 351, 6
+  size: 101, 51
+  orig: 129, 74
+  offset: 16, 15
+  index: -1
+effect_buff_xuanyun_12
+  rotate: true
+  xy: 568, 9
+  size: 98, 55
+  orig: 129, 74
+  offset: 16, 11
+  index: -1

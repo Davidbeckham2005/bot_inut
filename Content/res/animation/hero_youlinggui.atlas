@@ -1,0 +1,146 @@
+
+hero_youlinggui.png
+size: 363,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 172, 37
+  size: 63, 67
+  orig: 63, 67
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: false
+  xy: 111, 9
+  size: 59, 94
+  orig: 59, 95
+  offset: 0, 1
+  index: -1
+root_hair_02
+  rotate: true
+  xy: 2, 32
+  size: 70, 107
+  orig: 70, 107
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 163, 106
+  size: 76, 161
+  orig: 76, 161
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 241, 106
+  size: 76, 161
+  orig: 76, 161
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 80, 105
+  size: 81, 162
+  orig: 81, 163
+  offset: 0, 1
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 2, 104
+  size: 76, 163
+  orig: 76, 163
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 319, 159
+  size: 49, 35
+  orig: 49, 35
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 172, 12
+  size: 34, 23
+  orig: 34, 23
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 274, 64
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 237, 37
+  size: 12, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 319, 104
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 208, 3
+  size: 34, 32
+  orig: 34, 32
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 2, 2
+  size: 28, 42
+  orig: 28, 42
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 46, 2
+  size: 36, 28
+  orig: 36, 28
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 319, 210
+  size: 42, 57
+  orig: 42, 57
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 274, 52
+  size: 12, 10
+  orig: 12, 10
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 84, 7
+  size: 17, 23
+  orig: 17, 23
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 319, 120
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 237, 51
+  size: 35, 53
+  orig: 35, 53
+  offset: 0, 0
+  index: -1

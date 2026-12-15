@@ -1,0 +1,118 @@
+
+effect_jiegeng_linghun.png
+size: 1190,209
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+linghun0001
+  rotate: false
+  xy: 656, 12
+  size: 72, 195
+  orig: 275, 296
+  offset: 72, 10
+  index: -1
+linghun0002
+  rotate: false
+  xy: 174, 12
+  size: 80, 195
+  orig: 275, 296
+  offset: 64, 9
+  index: -1
+linghun0003
+  rotate: false
+  xy: 2, 11
+  size: 84, 196
+  orig: 275, 296
+  offset: 70, 9
+  index: -1
+linghun0004
+  rotate: false
+  xy: 338, 2
+  size: 78, 205
+  orig: 275, 296
+  offset: 72, 0
+  index: -1
+linghun0005
+  rotate: false
+  xy: 804, 2
+  size: 68, 205
+  orig: 275, 296
+  offset: 74, 8
+  index: -1
+linghun0006
+  rotate: false
+  xy: 1070, 11
+  size: 58, 196
+  orig: 275, 296
+  offset: 81, 9
+  index: -1
+linghun0007
+  rotate: false
+  xy: 944, 11
+  size: 61, 196
+  orig: 275, 296
+  offset: 78, 9
+  index: -1
+linghun0008
+  rotate: false
+  xy: 498, 12
+  size: 77, 195
+  orig: 275, 296
+  offset: 64, 9
+  index: -1
+linghun_an_0001
+  rotate: false
+  xy: 730, 12
+  size: 72, 195
+  orig: 275, 296
+  offset: 72, 10
+  index: -1
+linghun_an_0002
+  rotate: false
+  xy: 256, 12
+  size: 80, 195
+  orig: 275, 296
+  offset: 64, 9
+  index: -1
+linghun_an_0003
+  rotate: false
+  xy: 88, 11
+  size: 84, 196
+  orig: 275, 296
+  offset: 70, 9
+  index: -1
+linghun_an_0004
+  rotate: false
+  xy: 418, 2
+  size: 78, 205
+  orig: 275, 296
+  offset: 72, 0
+  index: -1
+linghun_an_0005
+  rotate: false
+  xy: 874, 3
+  size: 68, 204
+  orig: 275, 296
+  offset: 74, 9
+  index: -1
+linghun_an_0006
+  rotate: false
+  xy: 1130, 11
+  size: 58, 196
+  orig: 275, 296
+  offset: 81, 9
+  index: -1
+linghun_an_0007
+  rotate: false
+  xy: 1007, 11
+  size: 61, 196
+  orig: 275, 296
+  offset: 78, 9
+  index: -1
+linghun_an_0008
+  rotate: false
+  xy: 577, 12
+  size: 77, 195
+  orig: 275, 296
+  offset: 64, 9
+  index: -1

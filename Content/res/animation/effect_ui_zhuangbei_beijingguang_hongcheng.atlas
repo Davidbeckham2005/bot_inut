@@ -1,0 +1,41 @@
+
+effect_ui_zhuangbei_beijingguang_hongcheng.png
+size: 1023,241
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baiguang
+  rotate: false
+  xy: 863, 81
+  size: 158, 158
+  orig: 158, 158
+  offset: 0, 0
+  index: -1
+guang
+  rotate: false
+  xy: 688, 58
+  size: 173, 181
+  orig: 173, 181
+  offset: 0, 0
+  index: -1
+guangshu
+  rotate: false
+  xy: 241, 10
+  size: 218, 229
+  orig: 218, 229
+  offset: 0, 0
+  index: -1
+guangshubai
+  rotate: false
+  xy: 461, 20
+  size: 225, 219
+  orig: 225, 219
+  offset: 0, 0
+  index: -1
+huangguang
+  rotate: false
+  xy: 2, 2
+  size: 237, 237
+  orig: 237, 237
+  offset: 0, 0
+  index: -1

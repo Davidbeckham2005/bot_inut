@@ -1,0 +1,118 @@
+
+fly_fengshizhiyu.png
+size: 511,496
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1xunhuan_00000
+  rotate: false
+  xy: 258, 14
+  size: 100, 133
+  orig: 320, 240
+  offset: 108, 89
+  index: -1
+1xunhuan_00002
+  rotate: true
+  xy: 2, 48
+  size: 107, 142
+  orig: 320, 240
+  offset: 105, 86
+  index: -1
+1xunhuan_00004
+  rotate: false
+  xy: 146, 7
+  size: 110, 142
+  orig: 320, 240
+  offset: 103, 86
+  index: -1
+1xunhuan_00006
+  rotate: true
+  xy: 158, 151
+  size: 109, 144
+  orig: 320, 240
+  offset: 105, 84
+  index: -1
+1xunhuan_00008
+  rotate: true
+  xy: 327, 149
+  size: 112, 150
+  orig: 320, 240
+  offset: 103, 79
+  index: -1
+1xunhuan_00010
+  rotate: true
+  xy: 2, 157
+  size: 115, 154
+  orig: 320, 240
+  offset: 102, 75
+  index: -1
+1xunhuan_00012
+  rotate: true
+  xy: 168, 262
+  size: 117, 157
+  orig: 320, 240
+  offset: 101, 71
+  index: -1
+1xunhuan_00014
+  rotate: true
+  xy: 344, 263
+  size: 120, 161
+  orig: 320, 240
+  offset: 99, 67
+  index: -1
+1xunhuan_00016
+  rotate: true
+  xy: 344, 385
+  size: 109, 163
+  orig: 320, 240
+  offset: 98, 64
+  index: -1
+1xunhuan_00018
+  rotate: true
+  xy: 2, 274
+  size: 112, 164
+  orig: 320, 240
+  offset: 97, 61
+  index: -1
+1xunhuan_00020
+  rotate: true
+  xy: 175, 381
+  size: 113, 167
+  orig: 320, 240
+  offset: 97, 57
+  index: -1
+1xunhuan_00022
+  rotate: true
+  xy: 2, 388
+  size: 106, 171
+  orig: 320, 240
+  offset: 107, 52
+  index: -1
+1xunhuan_00024
+  rotate: true
+  xy: 360, 36
+  size: 111, 131
+  orig: 320, 240
+  offset: 104, 91
+  index: -1
+tip1
+  rotate: false
+  xy: 479, 215
+  size: 30, 46
+  orig: 30, 46
+  offset: 0, 0
+  index: -1
+tip2
+  rotate: true
+  xy: 327, 322
+  size: 57, 12
+  orig: 57, 12
+  offset: 0, 0
+  index: -1
+tip3
+  rotate: false
+  xy: 2, 2
+  size: 136, 44
+  orig: 136, 45
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+effect_ahong.png
+size: 749,566
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BMb_01
+  rotate: true
+  xy: 377, 233
+  size: 147, 129
+  orig: 187, 169
+  offset: 17, 15
+  index: -1
+BMb_02
+  rotate: false
+  xy: 525, 231
+  size: 175, 162
+  orig: 187, 169
+  offset: 4, 3
+  index: -1
+BMb_03
+  rotate: false
+  xy: 525, 395
+  size: 181, 169
+  orig: 187, 169
+  offset: 0, 0
+  index: -1
+BMb_04
+  rotate: true
+  xy: 354, 382
+  size: 182, 169
+  orig: 187, 169
+  offset: 0, 0
+  index: -1
+effect_ahong_baodian_01
+  rotate: true
+  xy: 377, 54
+  size: 175, 74
+  orig: 224, 197
+  offset: 8, 46
+  index: -1
+effect_ahong_baodian_02
+  rotate: true
+  xy: 2, 359
+  size: 205, 161
+  orig: 224, 197
+  offset: 8, 31
+  index: -1
+effect_ahong_baodian_03
+  rotate: true
+  xy: 2, 153
+  size: 204, 187
+  orig: 224, 197
+  offset: 9, 6
+  index: -1
+effect_ahong_baodian_04
+  rotate: true
+  xy: 165, 361
+  size: 203, 187
+  orig: 224, 197
+  offset: 9, 6
+  index: -1
+effect_ahong_baodian_05
+  rotate: true
+  xy: 191, 159
+  size: 200, 184
+  orig: 224, 197
+  offset: 12, 7
+  index: -1
+effect_ahong_baodian_06
+  rotate: true
+  xy: 602, 85
+  size: 144, 145
+  orig: 224, 197
+  offset: 23, 35
+  index: -1
+effect_ahong_baodian_07
+  rotate: false
+  xy: 2, 2
+  size: 147, 149
+  orig: 224, 197
+  offset: 21, 37
+  index: -1
+effect_ahong_baodian_08
+  rotate: true
+  xy: 151, 3
+  size: 148, 147
+  orig: 224, 197
+  offset: 21, 37
+  index: -1
+effect_ahong_baodian_09
+  rotate: false
+  xy: 453, 81
+  size: 147, 148
+  orig: 224, 197
+  offset: 21, 37
+  index: -1

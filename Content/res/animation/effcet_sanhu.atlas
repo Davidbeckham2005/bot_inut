@@ -1,0 +1,244 @@
+
+effcet_sanhu.png
+size: 1876,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effcet_sanhu_bao_01
+  rotate: false
+  xy: 1668, 172
+  size: 86, 95
+  orig: 208, 212
+  offset: 48, 0
+  index: -1
+effcet_sanhu_bao_02
+  rotate: false
+  xy: 1379, 121
+  size: 106, 146
+  orig: 208, 212
+  offset: 33, 0
+  index: -1
+effcet_sanhu_bao_03
+  rotate: false
+  xy: 352, 91
+  size: 128, 176
+  orig: 208, 212
+  offset: 25, 0
+  index: -1
+effcet_sanhu_bao_04
+  rotate: false
+  xy: 26, 24
+  size: 172, 212
+  orig: 208, 212
+  offset: 0, 0
+  index: -1
+effcet_sanhu_hong
+  rotate: true
+  xy: 200, 26
+  size: 210, 150
+  orig: 210, 150
+  offset: 0, 0
+  index: -1
+effcet_sanhu_jiantu_01
+  rotate: false
+  xy: 1667, 7
+  size: 57, 37
+  orig: 92, 95
+  offset: 28, 2
+  index: -1
+effcet_sanhu_jiantu_02
+  rotate: true
+  xy: 1814, 24
+  size: 75, 60
+  orig: 92, 95
+  offset: 10, 0
+  index: -1
+effcet_sanhu_jiantu_03
+  rotate: false
+  xy: 1756, 101
+  size: 91, 81
+  orig: 92, 95
+  offset: 1, 0
+  index: -1
+effcet_sanhu_jiantu_04
+  rotate: true
+  xy: 1756, 184
+  size: 83, 94
+  orig: 92, 95
+  offset: 6, 1
+  index: -1
+effcet_sanhu_qi_01
+  rotate: true
+  xy: 1667, 46
+  size: 102, 78
+  orig: 121, 94
+  offset: 8, 8
+  index: -1
+effcet_sanhu_qi_02
+  rotate: true
+  xy: 1580, 37
+  size: 111, 85
+  orig: 121, 94
+  offset: 5, 4
+  index: -1
+effcet_sanhu_qi_03
+  rotate: true
+  xy: 1579, 150
+  size: 117, 87
+  orig: 121, 94
+  offset: 2, 3
+  index: -1
+effcet_sanhu_qi_04
+  rotate: true
+  xy: 1487, 147
+  size: 120, 90
+  orig: 121, 94
+  offset: 0, 2
+  index: -1
+effcet_sanhu_qi_05
+  rotate: false
+  xy: 1457, 25
+  size: 121, 94
+  orig: 121, 94
+  offset: 0, 0
+  index: -1
+effcet_sanhu_shan
+  rotate: false
+  xy: 1747, 12
+  size: 65, 87
+  orig: 65, 87
+  offset: 0, 0
+  index: -1
+effcet_sanhu_tu_01
+  rotate: false
+  xy: 26, 14
+  size: 159, 8
+  orig: 294, 35
+  offset: 68, 17
+  index: -1
+effcet_sanhu_tu_02
+  rotate: true
+  xy: 2, 8
+  size: 228, 22
+  orig: 294, 35
+  offset: 34, 11
+  index: -1
+effcet_sanhu_tu_03
+  rotate: false
+  xy: 2, 238
+  size: 294, 29
+  orig: 294, 35
+  offset: 0, 6
+  index: -1
+effcet_sanhu_xuan_01
+  rotate: true
+  xy: 914, 102
+  size: 165, 115
+  orig: 171, 115
+  offset: 2, 0
+  index: -1
+effcet_sanhu_xuan_02
+  rotate: true
+  xy: 698, 98
+  size: 169, 105
+  orig: 171, 115
+  offset: 0, 0
+  index: -1
+effcet_sanhu_xuan_03
+  rotate: true
+  xy: 805, 98
+  size: 169, 107
+  orig: 171, 115
+  offset: 0, 0
+  index: -1
+effcet_sanhu_xuan_04
+  rotate: true
+  xy: 1147, 106
+  size: 161, 114
+  orig: 171, 115
+  offset: 4, 1
+  index: -1
+effcet_sanhu_xuan_05
+  rotate: true
+  xy: 1263, 107
+  size: 160, 114
+  orig: 171, 115
+  offset: 6, 1
+  index: -1
+effcet_sanhu_xuan_06
+  rotate: true
+  xy: 482, 96
+  size: 171, 106
+  orig: 171, 115
+  offset: 0, 0
+  index: -1
+effcet_sanhu_xuan_07
+  rotate: true
+  xy: 590, 96
+  size: 171, 106
+  orig: 171, 115
+  offset: 0, 0
+  index: -1
+effcet_sanhu_xuan_08
+  rotate: true
+  xy: 1031, 104
+  size: 163, 114
+  orig: 171, 115
+  offset: 3, 1
+  index: -1
+waikuo0001
+  rotate: false
+  xy: 698, 3
+  size: 151, 93
+  orig: 157, 94
+  offset: 5, 0
+  index: -1
+waikuo0008
+  rotate: false
+  xy: 698, 3
+  size: 151, 93
+  orig: 157, 94
+  offset: 5, 0
+  index: -1
+waikuo0002
+  rotate: false
+  xy: 508, 5
+  size: 153, 89
+  orig: 157, 94
+  offset: 4, 0
+  index: -1
+waikuo0003
+  rotate: false
+  xy: 1308, 16
+  size: 147, 89
+  orig: 157, 94
+  offset: 10, 0
+  index: -1
+waikuo0004
+  rotate: false
+  xy: 851, 6
+  size: 151, 90
+  orig: 157, 94
+  offset: 6, 0
+  index: -1
+waikuo0005
+  rotate: false
+  xy: 1157, 15
+  size: 149, 89
+  orig: 157, 94
+  offset: 8, 0
+  index: -1
+waikuo0006
+  rotate: false
+  xy: 352, 2
+  size: 154, 87
+  orig: 157, 94
+  offset: 3, 0
+  index: -1
+waikuo0007
+  rotate: false
+  xy: 1004, 13
+  size: 151, 87
+  orig: 157, 94
+  offset: 6, 0
+  index: -1

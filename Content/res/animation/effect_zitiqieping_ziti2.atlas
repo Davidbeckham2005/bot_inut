@@ -1,0 +1,13 @@
+
+effect_zitiqieping_ziti.png
+size: 496,102
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ziti
+  rotate: false
+  xy: 2, 2
+  size: 492, 98
+  orig: 492, 98
+  offset: 0, 0
+  index: -1

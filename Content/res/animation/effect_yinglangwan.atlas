@@ -1,0 +1,83 @@
+
+effect_yinglangwan.png
+size: 1830,157
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_yinglangwan_bao_01
+  rotate: false
+  xy: 1450, 31
+  size: 196, 124
+  orig: 276, 168
+  offset: 27, 25
+  index: -1
+effect_yinglangwan_bao_02
+  rotate: false
+  xy: 270, 19
+  size: 265, 136
+  orig: 276, 168
+  offset: 6, 20
+  index: -1
+effect_yinglangwan_bao_03
+  rotate: false
+  xy: 804, 13
+  size: 229, 142
+  orig: 276, 168
+  offset: 24, 13
+  index: -1
+effect_yinglangwan_bao_04
+  rotate: false
+  xy: 1035, 10
+  size: 206, 145
+  orig: 276, 168
+  offset: 27, 7
+  index: -1
+effect_yinglangwan_bao_05
+  rotate: false
+  xy: 1243, 2
+  size: 205, 153
+  orig: 276, 168
+  offset: 36, 6
+  index: -1
+effect_yinglangwan_bao_06
+  rotate: false
+  xy: 1648, 12
+  size: 180, 143
+  orig: 276, 168
+  offset: 46, 16
+  index: -1
+effect_yinglangwan_bao_07
+  rotate: false
+  xy: 537, 30
+  size: 164, 87
+  orig: 276, 168
+  offset: 54, 44
+  index: -1
+zhua0001
+  rotate: false
+  xy: 2, 112
+  size: 266, 43
+  orig: 275, 51
+  offset: 5, 4
+  index: -1
+zhua0002
+  rotate: false
+  xy: 2, 71
+  size: 265, 39
+  orig: 275, 51
+  offset: 6, 6
+  index: -1
+zhua0003
+  rotate: false
+  xy: 537, 119
+  size: 265, 36
+  orig: 275, 51
+  offset: 6, 7
+  index: -1
+zhua0004
+  rotate: false
+  xy: 2, 37
+  size: 265, 32
+  orig: 275, 51
+  offset: 6, 9
+  index: -1

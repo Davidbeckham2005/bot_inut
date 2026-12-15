@@ -1,0 +1,90 @@
+
+effect_buff_siwang.png
+size: 257,1028
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_buff_siwang_chibang_01
+  rotate: false
+  xy: 2, 724
+  size: 239, 131
+  orig: 251, 225
+  offset: 8, 33
+  index: -1
+effect_buff_siwang_chibang_02
+  rotate: false
+  xy: 2, 431
+  size: 161, 159
+  orig: 251, 225
+  offset: 49, 5
+  index: -1
+effect_buff_siwang_chibang_03
+  rotate: false
+  xy: 2, 592
+  size: 216, 130
+  orig: 251, 225
+  offset: 25, 34
+  index: -1
+effect_buff_siwang_chibang_04
+  rotate: false
+  xy: 2, 857
+  size: 250, 169
+  orig: 251, 225
+  offset: 1, 53
+  index: -1
+effect_buff_siwang_xian_01
+  rotate: true
+  xy: 165, 481
+  size: 109, 33
+  orig: 139, 158
+  offset: 16, 7
+  index: -1
+effect_buff_siwang_xian_02
+  rotate: false
+  xy: 129, 236
+  size: 126, 63
+  orig: 139, 158
+  offset: 8, 7
+  index: -1
+effect_buff_siwang_xian_03
+  rotate: false
+  xy: 129, 143
+  size: 126, 91
+  orig: 139, 158
+  offset: 8, 7
+  index: -1
+effect_buff_siwang_xian_04
+  rotate: false
+  xy: 129, 301
+  size: 126, 128
+  orig: 139, 158
+  offset: 8, 7
+  index: -1
+effect_buff_siwang_xian_05
+  rotate: false
+  xy: 2, 2
+  size: 126, 136
+  orig: 139, 158
+  offset: 8, 7
+  index: -1
+effect_buff_siwang_xian_06
+  rotate: false
+  xy: 2, 140
+  size: 125, 142
+  orig: 139, 158
+  offset: 8, 7
+  index: -1
+effect_buff_siwang_xian_07
+  rotate: false
+  xy: 2, 284
+  size: 125, 145
+  orig: 139, 158
+  offset: 8, 7
+  index: -1
+effect_buff_siwang_zi
+  rotate: true
+  xy: 130, 15
+  size: 126, 122
+  orig: 127, 122
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,174 @@
+
+hero_chunlan.png
+size: 507,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 424, 211
+  size: 72, 56
+  orig: 72, 57
+  offset: 0, 1
+  index: -1
+root_head
+  rotate: false
+  xy: 166, 143
+  size: 127, 124
+  orig: 127, 124
+  offset: 0, 0
+  index: -1
+root_head _01
+  rotate: true
+  xy: 424, 2
+  size: 42, 43
+  orig: 42, 43
+  offset: 0, 0
+  index: -1
+root_head _02
+  rotate: true
+  xy: 424, 46
+  size: 50, 46
+  orig: 50, 46
+  offset: 0, 0
+  index: -1
+root_head _03
+  rotate: false
+  xy: 2, 78
+  size: 162, 189
+  orig: 162, 189
+  offset: 0, 0
+  index: -1
+root_head _cry
+  rotate: false
+  xy: 295, 143
+  size: 127, 124
+  orig: 127, 124
+  offset: 0, 0
+  index: -1
+root_head _die
+  rotate: false
+  xy: 166, 17
+  size: 127, 124
+  orig: 127, 124
+  offset: 0, 0
+  index: -1
+root_head _yun
+  rotate: false
+  xy: 295, 17
+  size: 127, 124
+  orig: 127, 124
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 469, 6
+  size: 36, 38
+  orig: 36, 38
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 473, 119
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 2, 4
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+root_hudiejie
+  rotate: true
+  xy: 460, 157
+  size: 52, 45
+  orig: 52, 45
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 473, 97
+  size: 20, 32
+  orig: 20, 32
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 2, 33
+  size: 57, 43
+  orig: 57, 43
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 151, 47
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 72, 3
+  size: 22, 18
+  orig: 22, 18
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 116, 52
+  size: 24, 33
+  orig: 24, 33
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 61, 44
+  size: 32, 53
+  orig: 32, 53
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 472, 63
+  size: 24, 32
+  orig: 25, 32
+  offset: 1, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 424, 98
+  size: 52, 47
+  orig: 52, 47
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 151, 62
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 72, 23
+  size: 23, 19
+  orig: 23, 19
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 39, 6
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 424, 152
+  size: 34, 57
+  orig: 34, 57
+  offset: 0, 0
+  index: -1

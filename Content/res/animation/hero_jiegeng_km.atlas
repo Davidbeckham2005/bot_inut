@@ -1,0 +1,272 @@
+
+hero_jiegeng_km.png
+size: 332,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_arrow
+  rotate: true
+  xy: 2, 2
+  size: 63, 76
+  orig: 63, 76
+  offset: 0, 0
+  index: -1
+root_bow_01
+  rotate: true
+  xy: 280, 53
+  size: 27, 22
+  orig: 27, 22
+  offset: 0, 0
+  index: -1
+root_bow_02
+  rotate: true
+  xy: 291, 33
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+root_bow_03
+  rotate: false
+  xy: 263, 48
+  size: 15, 32
+  orig: 15, 32
+  offset: 0, 0
+  index: -1
+root_bow_04
+  rotate: false
+  xy: 292, 263
+  size: 32, 13
+  orig: 32, 13
+  offset: 0, 0
+  index: -1
+root_bow_05
+  rotate: false
+  xy: 292, 278
+  size: 37, 11
+  orig: 37, 11
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: true
+  xy: 92, 139
+  size: 84, 68
+  orig: 84, 68
+  offset: 0, 0
+  index: -1
+root_chord_01
+  rotate: true
+  xy: 250, 156
+  size: 53, 32
+  orig: 53, 32
+  offset: 0, 0
+  index: -1
+root_chord_02
+  rotate: true
+  xy: 292, 345
+  size: 52, 36
+  orig: 52, 36
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 168, 262
+  size: 104, 122
+  orig: 104, 122
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 157, 6
+  size: 57, 62
+  orig: 57, 62
+  offset: 0, 0
+  index: -1
+root_head_02
+  rotate: false
+  xy: 204, 84
+  size: 56, 61
+  orig: 56, 61
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: false
+  xy: 85, 60
+  size: 67, 77
+  orig: 67, 77
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: false
+  xy: 162, 147
+  size: 27, 62
+  orig: 27, 62
+  offset: 0, 0
+  index: -1
+root_head_05
+  rotate: true
+  xy: 267, 232
+  size: 28, 53
+  orig: 28, 53
+  offset: 0, 0
+  index: -1
+root_head_06
+  rotate: true
+  xy: 168, 211
+  size: 49, 97
+  orig: 49, 97
+  offset: 0, 0
+  index: -1
+root_head_07
+  rotate: false
+  xy: 2, 146
+  size: 88, 77
+  orig: 88, 77
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 368
+  size: 212, 153
+  orig: 212, 153
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 225
+  size: 164, 141
+  orig: 164, 141
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 216, 399
+  size: 104, 122
+  orig: 104, 122
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 255, 2
+  size: 32, 34
+  orig: 32, 34
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 216, 377
+  size: 68, 20
+  orig: 68, 20
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: true
+  xy: 303, 94
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 216, 36
+  size: 46, 45
+  orig: 46, 45
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 263, 82
+  size: 34, 38
+  orig: 34, 38
+  offset: 0, 0
+  index: -1
+root_l_elbow_01
+  rotate: false
+  xy: 262, 118
+  size: 45, 36
+  orig: 45, 36
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 304, 55
+  size: 22, 13
+  orig: 22, 13
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 304, 70
+  size: 22, 23
+  orig: 22, 23
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 284, 191
+  size: 39, 44
+  orig: 39, 44
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 284, 157
+  size: 32, 37
+  orig: 32, 37
+  offset: 0, 0
+  index: -1
+root_quiver
+  rotate: true
+  xy: 2, 67
+  size: 77, 81
+  orig: 77, 81
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 80, 4
+  size: 75, 54
+  orig: 75, 57
+  offset: 0, 3
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 216, 2
+  size: 32, 37
+  orig: 32, 37
+  offset: 0, 0
+  index: -1
+root_r_elbow_01
+  rotate: true
+  xy: 191, 147
+  size: 62, 57
+  orig: 62, 57
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 267, 212
+  size: 18, 13
+  orig: 18, 13
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 309, 130
+  size: 25, 20
+  orig: 25, 20
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 154, 70
+  size: 67, 48
+  orig: 67, 48
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 292, 291
+  size: 36, 52
+  orig: 36, 52
+  offset: 0, 0
+  index: -1

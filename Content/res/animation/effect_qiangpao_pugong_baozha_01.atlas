@@ -1,0 +1,76 @@
+
+effect_qiangpao_pugong_baozha_01.png
+size: 1052,558
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_qiangpao_pugong_baozha_01_01
+  rotate: true
+  xy: 777, 36
+  size: 167, 149
+  orig: 226, 187
+  offset: 26, 18
+  index: -1
+effect_qiangpao_pugong_baozha_01_02
+  rotate: false
+  xy: 835, 205
+  size: 213, 169
+  orig: 226, 187
+  offset: 1, 8
+  index: -1
+effect_qiangpao_pugong_baozha_01_03
+  rotate: false
+  xy: 835, 376
+  size: 215, 180
+  orig: 226, 187
+  offset: 1, 3
+  index: -1
+effect_qiangpao_pugong_baozha_01_04
+  rotate: true
+  xy: 2, 6
+  size: 220, 187
+  orig: 226, 187
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 319, 2
+  size: 274, 274
+  orig: 278, 278
+  offset: 0, 4
+  index: -1
+xx0001
+  rotate: true
+  xy: 595, 40
+  size: 72, 64
+  orig: 328, 354
+  offset: 127, 139
+  index: -1
+xx0002
+  rotate: false
+  xy: 595, 114
+  size: 180, 178
+  orig: 328, 354
+  offset: 65, 79
+  index: -1
+xx0003
+  rotate: false
+  xy: 584, 294
+  size: 249, 262
+  orig: 328, 354
+  offset: 39, 52
+  index: -1
+xx0004
+  rotate: false
+  xy: 319, 278
+  size: 263, 278
+  orig: 328, 354
+  offset: 32, 44
+  index: -1
+xx0005
+  rotate: false
+  xy: 2, 228
+  size: 315, 328
+  orig: 328, 354
+  offset: 4, 17
+  index: -1

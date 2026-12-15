@@ -1,0 +1,76 @@
+
+effect_changbing_jinzhan_pugong_03.png
+size: 599,587
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_changbing_jinzhan_pugong_03_baodian_01
+  rotate: false
+  xy: 2, 17
+  size: 138, 126
+  orig: 190, 180
+  offset: 34, 28
+  index: -1
+effect_changbing_jinzhan_pugong_03_baodian_02
+  rotate: false
+  xy: 367, 103
+  size: 157, 154
+  orig: 190, 180
+  offset: 18, 14
+  index: -1
+effect_changbing_jinzhan_pugong_03_baodian_03
+  rotate: false
+  xy: 440, 423
+  size: 157, 162
+  orig: 190, 180
+  offset: 18, 10
+  index: -1
+effect_changbing_jinzhan_pugong_03_baodian_04
+  rotate: false
+  xy: 440, 259
+  size: 157, 162
+  orig: 190, 180
+  offset: 18, 10
+  index: -1
+shifa_0001
+  rotate: false
+  xy: 367, 2
+  size: 115, 99
+  orig: 320, 320
+  offset: 104, 111
+  index: -1
+shifa_0002
+  rotate: true
+  xy: 207, 194
+  size: 158, 148
+  orig: 320, 320
+  offset: 82, 82
+  index: -1
+shifa_0003
+  rotate: false
+  xy: 207, 35
+  size: 158, 157
+  orig: 320, 320
+  offset: 82, 76
+  index: -1
+shifa_0004
+  rotate: false
+  xy: 242, 386
+  size: 196, 199
+  orig: 320, 320
+  offset: 58, 60
+  index: -1
+shifa_0005
+  rotate: false
+  xy: 2, 145
+  size: 203, 207
+  orig: 320, 320
+  offset: 56, 58
+  index: -1
+shifa_0006
+  rotate: false
+  xy: 2, 354
+  size: 238, 231
+  orig: 320, 320
+  offset: 41, 37
+  index: -1

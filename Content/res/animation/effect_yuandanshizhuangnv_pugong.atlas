@@ -1,0 +1,146 @@
+
+effect_yuandanshizhuangnv_pugong.png
+size: 984,586
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian0001
+  rotate: true
+  xy: 822, 53
+  size: 101, 98
+  orig: 310, 318
+  offset: 108, 103
+  index: -1
+baodian0002
+  rotate: false
+  xy: 890, 308
+  size: 92, 98
+  orig: 310, 318
+  offset: 108, 103
+  index: -1
+baodian0003
+  rotate: true
+  xy: 159, 5
+  size: 114, 120
+  orig: 310, 318
+  offset: 98, 90
+  index: -1
+baodian0004
+  rotate: false
+  xy: 606, 191
+  size: 173, 184
+  orig: 310, 318
+  offset: 59, 57
+  index: -1
+baodian0005
+  rotate: false
+  xy: 424, 176
+  size: 180, 191
+  orig: 310, 318
+  offset: 53, 52
+  index: -1
+baodian0006
+  rotate: false
+  xy: 434, 377
+  size: 196, 207
+  orig: 310, 318
+  offset: 45, 44
+  index: -1
+baodian0007
+  rotate: false
+  xy: 632, 381
+  size: 192, 203
+  orig: 310, 318
+  offset: 47, 46
+  index: -1
+boodi
+  rotate: false
+  xy: 424, 2
+  size: 169, 172
+  orig: 173, 172
+  offset: 4, 0
+  index: -1
+xiabao0001
+  rotate: true
+  xy: 595, 7
+  size: 74, 100
+  orig: 88, 111
+  offset: 8, 8
+  index: -1
+xiabaodian0001
+  rotate: false
+  xy: 281, 60
+  size: 102, 113
+  orig: 126, 128
+  offset: 12, 8
+  index: -1
+xiabaodian0002
+  rotate: false
+  xy: 781, 268
+  size: 107, 111
+  orig: 126, 128
+  offset: 10, 8
+  index: -1
+xiabaodian0003
+  rotate: false
+  xy: 781, 156
+  size: 107, 110
+  orig: 126, 128
+  offset: 9, 5
+  index: -1
+xiabaodian0004
+  rotate: false
+  xy: 606, 83
+  size: 108, 106
+  orig: 126, 128
+  offset: 8, 4
+  index: -1
+xiabaodian0005
+  rotate: false
+  xy: 716, 51
+  size: 104, 103
+  orig: 126, 128
+  offset: 12, 3
+  index: -1
+yanyan0001
+  rotate: false
+  xy: 2, 348
+  size: 226, 236
+  orig: 241, 248
+  offset: 11, 12
+  index: -1
+yanyan0002
+  rotate: false
+  xy: 2, 121
+  size: 217, 225
+  orig: 241, 248
+  offset: 17, 15
+  index: -1
+yanyan0003
+  rotate: false
+  xy: 230, 369
+  size: 202, 215
+  orig: 241, 248
+  offset: 30, 26
+  index: -1
+yanyan0004
+  rotate: false
+  xy: 230, 175
+  size: 192, 192
+  orig: 241, 248
+  offset: 32, 37
+  index: -1
+yanyan0005
+  rotate: false
+  xy: 826, 408
+  size: 153, 176
+  orig: 241, 248
+  offset: 36, 40
+  index: -1
+yanyan0006
+  rotate: true
+  xy: 2, 8
+  size: 111, 155
+  orig: 241, 248
+  offset: 45, 43
+  index: -1

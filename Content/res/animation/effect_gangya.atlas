@@ -1,0 +1,251 @@
+
+effect_gangya.png
+size: 1815,371
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao1
+  rotate: true
+  xy: 1541, 81
+  size: 114, 98
+  orig: 168, 236
+  offset: 29, 14
+  index: -1
+bao2
+  rotate: false
+  xy: 1257, 185
+  size: 145, 184
+  orig: 168, 236
+  offset: 12, 10
+  index: -1
+bao3
+  rotate: false
+  xy: 866, 159
+  size: 158, 210
+  orig: 168, 236
+  offset: 7, 3
+  index: -1
+bao4
+  rotate: false
+  xy: 715, 149
+  size: 149, 220
+  orig: 168, 236
+  offset: 10, 6
+  index: -1
+bao5
+  rotate: true
+  xy: 715, 2
+  size: 145, 217
+  orig: 168, 236
+  offset: 13, 14
+  index: -1
+bao6
+  rotate: true
+  xy: 1145, 31
+  size: 129, 195
+  orig: 168, 236
+  offset: 17, 17
+  index: -1
+bao7
+  rotate: false
+  xy: 1115, 162
+  size: 140, 207
+  orig: 168, 236
+  offset: 14, 7
+  index: -1
+dilie0001
+  rotate: false
+  xy: 2, 11
+  size: 205, 70
+  orig: 205, 70
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 1404, 197
+  size: 172, 172
+  orig: 174, 174
+  offset: 0, 2
+  index: -1
+s1
+  rotate: false
+  xy: 1425, 45
+  size: 114, 150
+  orig: 200, 289
+  offset: 44, 2
+  index: -1
+s2
+  rotate: true
+  xy: 934, 6
+  size: 151, 209
+  orig: 200, 289
+  offset: 20, 5
+  index: -1
+s3
+  rotate: false
+  xy: 545, 124
+  size: 168, 245
+  orig: 200, 289
+  offset: 13, 6
+  index: -1
+s4
+  rotate: false
+  xy: 361, 100
+  size: 182, 269
+  orig: 200, 289
+  offset: 6, 4
+  index: -1
+s5
+  rotate: false
+  xy: 2, 83
+  size: 180, 286
+  orig: 200, 289
+  offset: 7, 3
+  index: -1
+s6
+  rotate: false
+  xy: 184, 95
+  size: 175, 274
+  orig: 200, 289
+  offset: 10, 10
+  index: -1
+shitou_0003
+  rotate: false
+  xy: 406, 5
+  size: 70, 23
+  orig: 100, 198
+  offset: 10, 5
+  index: -1
+shitou_0004
+  rotate: false
+  xy: 1425, 2
+  size: 85, 41
+  orig: 100, 198
+  offset: 2, 9
+  index: -1
+shitou_0005
+  rotate: false
+  xy: 526, 4
+  size: 85, 54
+  orig: 100, 198
+  offset: 2, 3
+  index: -1
+shitou_0006
+  rotate: true
+  xy: 1761, 284
+  size: 85, 52
+  orig: 100, 198
+  offset: 2, 9
+  index: -1
+shitou_0007
+  rotate: false
+  xy: 613, 2
+  size: 83, 56
+  orig: 100, 198
+  offset: 3, 12
+  index: -1
+shitou_0008
+  rotate: false
+  xy: 1667, 234
+  size: 83, 56
+  orig: 100, 198
+  offset: 3, 19
+  index: -1
+shitou_0009
+  rotate: true
+  xy: 1752, 199
+  size: 83, 60
+  orig: 100, 198
+  offset: 3, 26
+  index: -1
+shitou_0010
+  rotate: false
+  xy: 1667, 165
+  size: 82, 67
+  orig: 100, 198
+  offset: 3, 32
+  index: -1
+shitou_0011
+  rotate: false
+  xy: 1710, 96
+  size: 64, 67
+  orig: 100, 198
+  offset: 21, 40
+  index: -1
+shitou_0012
+  rotate: false
+  xy: 1656, 13
+  size: 67, 70
+  orig: 100, 198
+  offset: 19, 44
+  index: -1
+shitou_0013
+  rotate: false
+  xy: 1641, 85
+  size: 67, 78
+  orig: 100, 198
+  offset: 19, 48
+  index: -1
+shitou_0014
+  rotate: true
+  xy: 1578, 203
+  size: 69, 87
+  orig: 100, 198
+  offset: 19, 52
+  index: -1
+shitou_0015
+  rotate: false
+  xy: 1578, 274
+  size: 75, 95
+  orig: 100, 198
+  offset: 17, 56
+  index: -1
+shitou_0016
+  rotate: true
+  xy: 1656, 292
+  size: 77, 103
+  orig: 100, 198
+  offset: 17, 60
+  index: -1
+shitou_0017
+  rotate: true
+  xy: 1541, 3
+  size: 76, 113
+  orig: 100, 198
+  offset: 20, 63
+  index: -1
+shitou_0018
+  rotate: true
+  xy: 406, 30
+  size: 68, 118
+  orig: 100, 198
+  offset: 25, 70
+  index: -1
+yan1
+  rotate: false
+  xy: 545, 60
+  size: 158, 62
+  orig: 230, 105
+  offset: 39, 15
+  index: -1
+yan2
+  rotate: true
+  xy: 1342, 7
+  size: 176, 81
+  orig: 230, 105
+  offset: 27, 11
+  index: -1
+yan3
+  rotate: false
+  xy: 209, 11
+  size: 195, 82
+  orig: 230, 105
+  offset: 14, 11
+  index: -1
+yan4
+  rotate: true
+  xy: 1026, 160
+  size: 209, 87
+  orig: 230, 105
+  offset: 11, 9
+  index: -1

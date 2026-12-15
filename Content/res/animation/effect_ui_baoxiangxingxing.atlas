@@ -1,0 +1,13 @@
+
+effect_ui_baoxiangxingxing.png
+size: 26,25
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_xingxing
+  rotate: false
+  xy: 2, 2
+  size: 22, 21
+  orig: 22, 21
+  offset: 0, 0
+  index: -1

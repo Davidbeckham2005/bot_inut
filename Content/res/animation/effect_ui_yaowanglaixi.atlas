@@ -1,0 +1,76 @@
+
+effect_ui_yaowanglaixi.png
+size: 1878,1419
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_yaowanglaixi_bao_01
+  rotate: false
+  xy: 941, 106
+  size: 318, 194
+  orig: 483, 316
+  offset: 86, 63
+  index: -1
+effect_ui_yaowanglaixi_bao_02
+  rotate: false
+  xy: 1407, 316
+  size: 450, 281
+  orig: 483, 316
+  offset: 17, 17
+  index: -1
+effect_ui_yaowanglaixi_bao_03
+  rotate: false
+  xy: 471, 5
+  size: 464, 293
+  orig: 483, 316
+  offset: 10, 11
+  index: -1
+effect_ui_yaowanglaixi_bao_04
+  rotate: false
+  xy: 2, 2
+  size: 467, 296
+  orig: 483, 316
+  offset: 8, 10
+  index: -1
+effect_ui_yaowanglaixi_bao_05
+  rotate: false
+  xy: 2, 300
+  size: 468, 297
+  orig: 483, 316
+  offset: 7, 9
+  index: -1
+effect_ui_yaowanglaixi_bao_06
+  rotate: false
+  xy: 472, 300
+  size: 467, 297
+  orig: 483, 316
+  offset: 8, 9
+  index: -1
+effect_ui_yaowanglaixi_bao_07
+  rotate: false
+  xy: 941, 302
+  size: 464, 295
+  orig: 483, 316
+  offset: 9, 10
+  index: -1
+effect_ui_yaowanglaixi_hongtou
+  rotate: false
+  xy: 2, 599
+  size: 936, 818
+  orig: 985, 825
+  offset: 14, 2
+  index: -1
+effect_ui_yaowanglaixi_lantou
+  rotate: false
+  xy: 940, 599
+  size: 936, 818
+  orig: 985, 825
+  offset: 14, 2
+  index: -1
+effect_ui_yaowanglaixi_zi
+  rotate: false
+  xy: 1407, 244
+  size: 338, 70
+  orig: 408, 127
+  offset: 37, 30
+  index: -1

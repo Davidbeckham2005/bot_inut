@@ -1,0 +1,139 @@
+
+effect_mantian.png
+size: 543,539
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+03
+  rotate: false
+  xy: 406, 14
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+DianSi0001
+  rotate: true
+  xy: 260, 395
+  size: 142, 36
+  orig: 150, 50
+  offset: 6, 7
+  index: -1
+DianSi0004
+  rotate: true
+  xy: 487, 396
+  size: 141, 43
+  orig: 150, 50
+  offset: 4, 3
+  index: -1
+DianSi0006
+  rotate: false
+  xy: 305, 353
+  size: 140, 43
+  orig: 150, 50
+  offset: 6, 2
+  index: -1
+DianSi0008
+  rotate: false
+  xy: 260, 308
+  size: 140, 43
+  orig: 150, 50
+  offset: 6, 2
+  index: -1
+DianSi0012
+  rotate: false
+  xy: 402, 307
+  size: 135, 44
+  orig: 150, 50
+  offset: 10, 1
+  index: -1
+DianSi0014
+  rotate: false
+  xy: 172, 49
+  size: 128, 44
+  orig: 150, 50
+  offset: 15, 1
+  index: -1
+DianSi0018
+  rotate: false
+  xy: 172, 2
+  size: 128, 45
+  orig: 150, 50
+  offset: 15, 0
+  index: -1
+DianSi0021
+  rotate: false
+  xy: 302, 38
+  size: 102, 44
+  orig: 150, 50
+  offset: 39, 1
+  index: -1
+guanghuan2-1
+  rotate: false
+  xy: 2, 281
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+guangshu_01
+  rotate: false
+  xy: 2, 20
+  size: 168, 70
+  orig: 185, 82
+  offset: 11, 7
+  index: -1
+shandian_01
+  rotate: true
+  xy: 447, 353
+  size: 41, 49
+  orig: 176, 204
+  offset: 56, 74
+  index: -1
+shandian_02
+  rotate: true
+  xy: 305, 398
+  size: 139, 180
+  orig: 176, 204
+  offset: 32, 10
+  index: -1
+shandian_03
+  rotate: false
+  xy: 2, 92
+  size: 147, 187
+  orig: 176, 204
+  offset: 16, 5
+  index: -1
+shandian_04
+  rotate: false
+  xy: 151, 95
+  size: 152, 184
+  orig: 176, 204
+  offset: 9, 10
+  index: -1
+shandian_05
+  rotate: true
+  xy: 425, 192
+  size: 113, 116
+  orig: 176, 204
+  offset: 8, 45
+  index: -1
+shandian_06
+  rotate: true
+  xy: 305, 84
+  size: 109, 115
+  orig: 176, 204
+  offset: 11, 46
+  index: -1
+shandian_07
+  rotate: true
+  xy: 305, 195
+  size: 110, 118
+  orig: 176, 204
+  offset: 10, 46
+  index: -1
+shandian_08
+  rotate: true
+  xy: 422, 80
+  size: 110, 115
+  orig: 176, 204
+  offset: 10, 47
+  index: -1

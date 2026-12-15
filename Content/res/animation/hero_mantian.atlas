@@ -1,0 +1,153 @@
+
+hero_mantian.png
+size: 589,273
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bianzi
+  rotate: false
+  xy: 548, 41
+  size: 39, 43
+  orig: 39, 43
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 2, 46
+  size: 144, 142
+  orig: 144, 142
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 148, 2
+  size: 137, 132
+  orig: 137, 132
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: true
+  xy: 171, 136
+  size: 135, 143
+  orig: 137, 143
+  offset: 2, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 455, 136
+  size: 135, 132
+  orig: 135, 132
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 316, 140
+  size: 137, 131
+  orig: 137, 131
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 2, 190
+  size: 167, 81
+  orig: 167, 81
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 287, 3
+  size: 48, 69
+  orig: 48, 69
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 77, 5
+  size: 39, 43
+  orig: 39, 43
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 122, 17
+  size: 27, 22
+  orig: 27, 22
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 477, 5
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 358, 63
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 548, 86
+  size: 48, 39
+  orig: 48, 39
+  offset: 0, 0
+  index: -1
+root_l_shoulder_01
+  rotate: false
+  xy: 496, 73
+  size: 50, 61
+  orig: 50, 61
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 358, 22
+  size: 64, 39
+  orig: 64, 39
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: true
+  xy: 358, 2
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 477, 33
+  size: 29, 27
+  orig: 29, 27
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 287, 53
+  size: 81, 69
+  orig: 81, 69
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 424, 2
+  size: 59, 51
+  orig: 59, 51
+  offset: 0, 0
+  index: -1
+root_r_shoulder_01
+  rotate: false
+  xy: 434, 64
+  size: 60, 70
+  orig: 60, 70
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: true
+  xy: 2, 4
+  size: 40, 73
+  orig: 41, 75
+  offset: 0, 2
+  index: -1

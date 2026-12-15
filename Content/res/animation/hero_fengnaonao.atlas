@@ -1,0 +1,209 @@
+
+hero_fengnaonao.png
+size: 300,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_arrow
+  rotate: false
+  xy: 143, 354
+  size: 132, 48
+  orig: 132, 48
+  offset: 0, 0
+  index: -1
+root_bow_01
+  rotate: true
+  xy: 143, 253
+  size: 18, 68
+  orig: 18, 68
+  offset: 0, 0
+  index: -1
+root_bow_02
+  rotate: true
+  xy: 192, 66
+  size: 22, 51
+  orig: 22, 51
+  offset: 0, 0
+  index: -1
+root_bow_03
+  rotate: false
+  xy: 248, 105
+  size: 28, 53
+  orig: 28, 53
+  offset: 0, 0
+  index: -1
+root_bow_04
+  rotate: true
+  xy: 248, 78
+  size: 25, 38
+  orig: 25, 38
+  offset: 0, 0
+  index: -1
+root_bow_05
+  rotate: false
+  xy: 268, 161
+  size: 23, 39
+  orig: 23, 39
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 143, 273
+  size: 90, 79
+  orig: 90, 79
+  offset: 0, 0
+  index: -1
+root_chord_01
+  rotate: false
+  xy: 2, 40
+  size: 13, 106
+  orig: 13, 106
+  offset: 0, 0
+  index: -1
+root_chord_02
+  rotate: false
+  xy: 283, 419
+  size: 8, 107
+  orig: 8, 107
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 143, 404
+  size: 138, 122
+  orig: 138, 122
+  offset: 0, 0
+  index: -1
+root_head_01
+  rotate: false
+  xy: 235, 266
+  size: 57, 86
+  orig: 57, 86
+  offset: 0, 0
+  index: -1
+root_head_03
+  rotate: true
+  xy: 95, 9
+  size: 47, 71
+  orig: 47, 71
+  offset: 0, 0
+  index: -1
+root_head_06
+  rotate: false
+  xy: 17, 58
+  size: 76, 88
+  orig: 76, 88
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 394
+  size: 139, 132
+  orig: 139, 132
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 2, 271
+  size: 139, 121
+  orig: 139, 121
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 2, 148
+  size: 138, 121
+  orig: 138, 121
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 95, 58
+  size: 88, 30
+  orig: 88, 30
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 245, 53
+  size: 36, 23
+  orig: 36, 23
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: true
+  xy: 277, 376
+  size: 26, 21
+  orig: 26, 21
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 192, 90
+  size: 59, 54
+  orig: 59, 54
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 17, 3
+  size: 53, 76
+  orig: 53, 76
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 241, 17
+  size: 28, 34
+  orig: 28, 34
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 142, 151
+  size: 62, 47
+  orig: 62, 47
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 211, 160
+  size: 40, 55
+  orig: 40, 55
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 127, 66
+  size: 80, 63
+  orig: 80, 63
+  offset: 0, 0
+  index: -1
+root_r_elbow_01
+  rotate: true
+  xy: 168, 2
+  size: 62, 71
+  orig: 62, 71
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 271, 27
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 142, 200
+  size: 67, 51
+  orig: 67, 51
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 213, 202
+  size: 62, 64
+  orig: 62, 64
+  offset: 0, 0
+  index: -1

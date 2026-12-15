@@ -1,0 +1,125 @@
+
+effect_yuancheng_toushe_pugong_03.png
+size: 1440,426
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_yuancheng_toushe_pugong_03_bao_01
+  rotate: false
+  xy: 2, 25
+  size: 95, 105
+  orig: 134, 145
+  offset: 19, 22
+  index: -1
+effect_yuancheng_toushe_pugong_03_bao_02
+  rotate: false
+  xy: 379, 19
+  size: 109, 115
+  orig: 134, 145
+  offset: 14, 12
+  index: -1
+effect_yuancheng_toushe_pugong_03_bao_03
+  rotate: true
+  xy: 528, 2
+  size: 134, 145
+  orig: 134, 145
+  offset: 0, 0
+  index: -1
+effect_yuancheng_toushe_pugong_03_bao_04
+  rotate: false
+  xy: 265, 3
+  size: 112, 131
+  orig: 134, 145
+  offset: 8, 6
+  index: -1
+effect_yuancheng_toushe_pugong_03_bao_05
+  rotate: true
+  xy: 1271, 71
+  size: 120, 136
+  orig: 134, 145
+  offset: 6, 3
+  index: -1
+effect_yuancheng_toushe_pugong_03_huoqiu
+  rotate: true
+  xy: 675, 25
+  size: 57, 63
+  orig: 60, 63
+  offset: 1, 0
+  index: -1
+effect_yuancheng_toushe_pugong_03_jijunengliang_01
+  rotate: true
+  xy: 1122, 37
+  size: 154, 147
+  orig: 241, 170
+  offset: 57, 20
+  index: -1
+effect_yuancheng_toushe_pugong_03_jijunengliang_02
+  rotate: true
+  xy: 984, 5
+  size: 186, 136
+  orig: 241, 170
+  offset: 20, 28
+  index: -1
+effect_yuancheng_toushe_pugong_03_jijunengliang_03
+  rotate: true
+  xy: 757, 16
+  size: 174, 125
+  orig: 241, 170
+  offset: 25, 30
+  index: -1
+effect_yuancheng_toushe_pugong_03_jijunengliang_04
+  rotate: true
+  xy: 884, 32
+  size: 158, 85
+  orig: 241, 170
+  offset: 29, 52
+  index: -1
+effect_yuancheng_toushe_pugong_03_jijunengliang_05
+  rotate: false
+  xy: 675, 84
+  size: 72, 52
+  orig: 241, 170
+  offset: 79, 66
+  index: -1
+effect_zhuzai_pugong_yuancheng_b_01
+  rotate: false
+  xy: 265, 136
+  size: 261, 288
+  orig: 261, 298
+  offset: 0, 0
+  index: -1
+effect_zhuzai_pugong_yuancheng_b_02
+  rotate: false
+  xy: 2, 132
+  size: 261, 292
+  orig: 261, 298
+  offset: 0, 0
+  index: -1
+effect_zhuzai_pugong_yuancheng_b_03
+  rotate: false
+  xy: 528, 138
+  size: 227, 286
+  orig: 261, 298
+  offset: 14, 6
+  index: -1
+effect_zhuzai_pugong_yuancheng_b_04
+  rotate: false
+  xy: 757, 192
+  size: 225, 232
+  orig: 261, 298
+  offset: 18, 17
+  index: -1
+effect_zhuzai_pugong_yuancheng_b_05
+  rotate: true
+  xy: 984, 193
+  size: 231, 226
+  orig: 261, 298
+  offset: 16, 14
+  index: -1
+effect_zhuzai_pugong_yuancheng_b_06
+  rotate: true
+  xy: 1212, 193
+  size: 231, 226
+  orig: 261, 298
+  offset: 16, 14
+  index: -1

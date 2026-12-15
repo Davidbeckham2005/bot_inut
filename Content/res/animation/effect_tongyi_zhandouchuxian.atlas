@@ -1,0 +1,62 @@
+
+effect_tongyi_zhandouchuxian.png
+size: 648,313
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_tongyi_zhandouchuxian_xuanfeng_01
+  rotate: true
+  xy: 567, 13
+  size: 145, 64
+  orig: 203, 226
+  offset: 33, 95
+  index: -1
+effect_tongyi_zhandouchuxian_xuanfeng_02
+  rotate: true
+  xy: 567, 160
+  size: 151, 79
+  orig: 203, 226
+  offset: 28, 80
+  index: -1
+effect_tongyi_zhandouchuxian_xuanfeng_03
+  rotate: false
+  xy: 2, 24
+  size: 158, 91
+  orig: 203, 226
+  offset: 25, 69
+  index: -1
+effect_tongyi_zhandouchuxian_xuanfeng_04
+  rotate: false
+  xy: 189, 9
+  size: 171, 107
+  orig: 203, 226
+  offset: 19, 53
+  index: -1
+effect_tongyi_zhandouchuxian_xuanfeng_05
+  rotate: false
+  xy: 378, 2
+  size: 184, 122
+  orig: 203, 226
+  offset: 11, 41
+  index: -1
+effect_tongyi_zhandouchuxian_xuanfeng_06
+  rotate: false
+  xy: 378, 126
+  size: 187, 185
+  orig: 203, 226
+  offset: 10, 19
+  index: -1
+effect_tongyi_zhandouchuxian_xuanfeng_07
+  rotate: true
+  xy: 189, 118
+  size: 193, 187
+  orig: 203, 226
+  offset: 7, 20
+  index: -1
+effect_tongyi_zhandouchuxian_xuanfeng_08
+  rotate: true
+  xy: 2, 117
+  size: 194, 185
+  orig: 203, 226
+  offset: 5, 22
+  index: -1

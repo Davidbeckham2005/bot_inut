@@ -1,0 +1,181 @@
+
+hero_shuigu.png
+size: 526,273
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 282, 48
+  size: 74, 81
+  orig: 74, 81
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 140, 131
+  size: 117, 140
+  orig: 117, 140
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 259, 131
+  size: 117, 140
+  orig: 117, 140
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 378, 131
+  size: 117, 140
+  orig: 117, 140
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 140, 12
+  size: 117, 140
+  orig: 117, 140
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 2, 25
+  size: 88, 40
+  orig: 88, 40
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 358, 46
+  size: 59, 46
+  orig: 59, 46
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: true
+  xy: 92, 4
+  size: 61, 46
+  orig: 61, 46
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: true
+  xy: 490, 49
+  size: 36, 34
+  orig: 36, 34
+  offset: 0, 0
+  index: -1
+root_hip_04
+  rotate: false
+  xy: 485, 87
+  size: 29, 42
+  orig: 29, 42
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 389, 3
+  size: 41, 28
+  orig: 41, 28
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 497, 198
+  size: 34, 25
+  orig: 34, 25
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: true
+  xy: 32, 2
+  size: 21, 19
+  orig: 21, 19
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 460, 2
+  size: 38, 28
+  orig: 38, 29
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 419, 42
+  size: 51, 38
+  orig: 51, 38
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 2, 3
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+root_l_shoulder_01
+  rotate: false
+  xy: 490, 12
+  size: 34, 35
+  orig: 34, 35
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 342, 11
+  size: 45, 33
+  orig: 45, 33
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 497, 234
+  size: 37, 25
+  orig: 37, 25
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 497, 176
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 358, 94
+  size: 64, 35
+  orig: 64, 35
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 424, 82
+  size: 59, 47
+  orig: 59, 47
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 419, 6
+  size: 34, 39
+  orig: 34, 39
+  offset: 0, 0
+  index: -1
+root_r_shoulder_01
+  rotate: false
+  xy: 282, 2
+  size: 58, 44
+  orig: 58, 44
+  offset: 0, 0
+  index: -1
+root_zhua
+  rotate: false
+  xy: 2, 67
+  size: 136, 204
+  orig: 144, 208
+  offset: 0, 2
+  index: -1

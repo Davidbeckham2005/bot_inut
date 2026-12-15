@@ -1,0 +1,230 @@
+
+effect_mengxindashi.png
+size: 1193,560
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+124
+  rotate: false
+  xy: 871, 224
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+R20001
+  rotate: false
+  xy: 532, 347
+  size: 170, 211
+  orig: 225, 250
+  offset: 46, 7
+  index: -1
+R20002
+  rotate: false
+  xy: 361, 344
+  size: 169, 214
+  orig: 225, 250
+  offset: 31, 15
+  index: -1
+R20003
+  rotate: false
+  xy: 361, 344
+  size: 169, 214
+  orig: 225, 250
+  offset: 31, 15
+  index: -1
+R20004
+  rotate: false
+  xy: 204, 128
+  size: 160, 196
+  orig: 225, 250
+  offset: 23, 40
+  index: -1
+R20005
+  rotate: false
+  xy: 204, 128
+  size: 160, 196
+  orig: 225, 250
+  offset: 23, 40
+  index: -1
+R20006
+  rotate: false
+  xy: 1103, 423
+  size: 85, 135
+  orig: 225, 250
+  offset: 23, 104
+  index: -1
+R20007
+  rotate: false
+  xy: 1103, 423
+  size: 85, 135
+  orig: 225, 250
+  offset: 23, 104
+  index: -1
+bao_01
+  rotate: false
+  xy: 1001, 232
+  size: 103, 127
+  orig: 113, 127
+  offset: 10, 0
+  index: -1
+bao_02
+  rotate: true
+  xy: 485, 43
+  size: 104, 113
+  orig: 113, 127
+  offset: 4, 7
+  index: -1
+bao_03
+  rotate: false
+  xy: 600, 34
+  size: 108, 113
+  orig: 113, 127
+  offset: 0, 7
+  index: -1
+bao_04
+  rotate: true
+  xy: 987, 3
+  size: 105, 107
+  orig: 113, 127
+  offset: 0, 10
+  index: -1
+bao_05
+  rotate: false
+  xy: 877, 2
+  size: 102, 100
+  orig: 113, 127
+  offset: 0, 13
+  index: -1
+baooo_01
+  rotate: false
+  xy: 756, 212
+  size: 113, 140
+  orig: 132, 204
+  offset: 12, 0
+  index: -1
+baooo_02
+  rotate: false
+  xy: 627, 163
+  size: 127, 182
+  orig: 132, 204
+  offset: 3, 0
+  index: -1
+baooo_03
+  rotate: false
+  xy: 366, 149
+  size: 129, 193
+  orig: 132, 204
+  offset: 1, 0
+  index: -1
+baooo_04
+  rotate: false
+  xy: 970, 361
+  size: 131, 197
+  orig: 132, 204
+  offset: 1, 0
+  index: -1
+baooo_05
+  rotate: false
+  xy: 704, 354
+  size: 131, 204
+  orig: 132, 204
+  offset: 1, 0
+  index: -1
+baooo_06
+  rotate: false
+  xy: 837, 354
+  size: 131, 204
+  orig: 132, 204
+  offset: 1, 0
+  index: -1
+effect_mengxindashi_baodian_01
+  rotate: false
+  xy: 987, 110
+  size: 99, 112
+  orig: 123, 128
+  offset: 12, 7
+  index: -1
+effect_mengxindashi_baodian_02
+  rotate: false
+  xy: 877, 104
+  size: 108, 118
+  orig: 123, 128
+  offset: 8, 5
+  index: -1
+effect_mengxindashi_baodian_03
+  rotate: true
+  xy: 756, 100
+  size: 110, 119
+  orig: 123, 128
+  offset: 6, 3
+  index: -1
+effect_mengxindashi_baodian_04
+  rotate: true
+  xy: 366, 38
+  size: 109, 117
+  orig: 123, 128
+  offset: 8, 5
+  index: -1
+effect_mengxindashi_baodian_05
+  rotate: true
+  xy: 1088, 123
+  size: 107, 103
+  orig: 123, 128
+  offset: 10, 17
+  index: -1
+effect_mengxindashi_baodian_06
+  rotate: true
+  xy: 1106, 330
+  size: 91, 63
+  orig: 123, 128
+  offset: 22, 42
+  index: -1
+effect_mengxindashi_daoguang
+  rotate: false
+  xy: 1096, 29
+  size: 76, 92
+  orig: 84, 110
+  offset: 0, 7
+  index: -1
+effect_mengxindashi_guangsu_01
+  rotate: false
+  xy: 2, 273
+  size: 200, 285
+  orig: 248, 304
+  offset: 29, 9
+  index: -1
+effect_mengxindashi_guangsu_02
+  rotate: false
+  xy: 2, 7
+  size: 194, 264
+  orig: 248, 304
+  offset: 26, 11
+  index: -1
+effect_mengxindashi_guangsu_03
+  rotate: false
+  xy: 204, 326
+  size: 155, 232
+  orig: 248, 304
+  offset: 29, 31
+  index: -1
+effect_mengxindashi_guangsu_04
+  rotate: false
+  xy: 497, 149
+  size: 128, 193
+  orig: 248, 304
+  offset: 24, 52
+  index: -1
+effect_mengxindashi_guangsu_05
+  rotate: true
+  xy: 198, 10
+  size: 116, 156
+  orig: 248, 304
+  offset: 25, 79
+  index: -1
+effect_mengxindashi_guangsu_06
+  rotate: true
+  xy: 710, 40
+  size: 58, 109
+  orig: 248, 304
+  offset: 42, 96
+  index: -1

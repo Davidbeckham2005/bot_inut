@@ -1,0 +1,188 @@
+
+ui_mingge.png
+size: 480,167
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+banquanmingge_huangse
+  rotate: true
+  xy: 112, 2
+  size: 49, 45
+  orig: 49, 46
+  offset: 0, 0
+  index: -1
+huang
+  rotate: true
+  xy: 374, 19
+  size: 44, 49
+  orig: 44, 49
+  offset: 0, 0
+  index: -1
+huanmingge_lvse
+  rotate: false
+  xy: 425, 16
+  size: 48, 47
+  orig: 48, 47
+  offset: 0, 0
+  index: -1
+qipaomingge_lanse_1
+  rotate: false
+  xy: 2, 47
+  size: 55, 57
+  orig: 57, 57
+  offset: 1, 0
+  index: -1
+qipaomingge_lanse_2
+  rotate: false
+  xy: 65, 108
+  size: 57, 57
+  orig: 57, 57
+  offset: 0, 0
+  index: -1
+qipaomingge_lanse_3
+  rotate: false
+  xy: 124, 109
+  size: 57, 56
+  orig: 57, 57
+  offset: 0, 1
+  index: -1
+qipaomingge_lanse_4
+  rotate: false
+  xy: 183, 109
+  size: 57, 56
+  orig: 57, 57
+  offset: 0, 1
+  index: -1
+qipaomingge_lanse_5
+  rotate: false
+  xy: 360, 109
+  size: 56, 56
+  orig: 57, 57
+  offset: 0, 1
+  index: -1
+qipaomingge_lanse_6
+  rotate: false
+  xy: 242, 109
+  size: 57, 56
+  orig: 57, 57
+  offset: 0, 1
+  index: -1
+qipaomingge_lanse_7
+  rotate: false
+  xy: 301, 108
+  size: 57, 57
+  orig: 57, 57
+  offset: 0, 0
+  index: -1
+qipaomingge_lanse_8
+  rotate: false
+  xy: 418, 109
+  size: 56, 56
+  orig: 57, 57
+  offset: 0, 1
+  index: -1
+sanhuanmingge_lanse
+  rotate: false
+  xy: 2, 106
+  size: 61, 59
+  orig: 64, 64
+  offset: 2, 5
+  index: -1
+taijimingge_lvse
+  rotate: false
+  xy: 312, 13
+  size: 44, 44
+  orig: 47, 45
+  offset: 2, 1
+  index: -1
+weiraomingge_jinse_01
+  rotate: false
+  xy: 214, 16
+  size: 47, 45
+  orig: 56, 50
+  offset: 7, 2
+  index: -1
+weiraomingge_jinse_02
+  rotate: true
+  xy: 109, 53
+  size: 53, 48
+  orig: 56, 50
+  offset: 3, 2
+  index: -1
+weiraomingge_jinse_03
+  rotate: false
+  xy: 214, 63
+  size: 52, 44
+  orig: 56, 50
+  offset: 4, 3
+  index: -1
+weiraomingge_jinse_04
+  rotate: false
+  xy: 2, 4
+  size: 53, 41
+  orig: 56, 50
+  offset: 0, 3
+  index: -1
+weiraomingge_jinse_05
+  rotate: false
+  xy: 268, 61
+  size: 51, 45
+  orig: 56, 50
+  offset: 0, 1
+  index: -1
+weiraomingge_jinse_06
+  rotate: false
+  xy: 321, 59
+  size: 51, 47
+  orig: 56, 50
+  offset: 0, 2
+  index: -1
+weiraomingge_jinse_07
+  rotate: false
+  xy: 263, 14
+  size: 47, 45
+  orig: 56, 50
+  offset: 7, 0
+  index: -1
+weiraomingge_jinse_08
+  rotate: true
+  xy: 59, 50
+  size: 54, 48
+  orig: 56, 50
+  offset: 2, 2
+  index: -1
+weiraomingge_jinse_09
+  rotate: false
+  xy: 159, 59
+  size: 53, 48
+  orig: 56, 50
+  offset: 3, 2
+  index: -1
+weiraomingge_jinse_10
+  rotate: false
+  xy: 374, 65
+  size: 51, 42
+  orig: 56, 50
+  offset: 5, 3
+  index: -1
+weiraomingge_jinse_11
+  rotate: false
+  xy: 427, 65
+  size: 51, 42
+  orig: 56, 50
+  offset: 0, 1
+  index: -1
+weiraomingge_jinse_12
+  rotate: false
+  xy: 159, 10
+  size: 51, 47
+  orig: 56, 50
+  offset: 0, 1
+  index: -1
+weiraomingge_jinse_13
+  rotate: false
+  xy: 59, 2
+  size: 51, 46
+  orig: 56, 50
+  offset: 0, 3
+  index: -1

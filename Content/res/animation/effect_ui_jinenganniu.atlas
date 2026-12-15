@@ -1,0 +1,13 @@
+
+effect_ui_jinenganniu.png
+size: 54,54
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_jinenganniu
+  rotate: false
+  xy: 2, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

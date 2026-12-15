@@ -1,0 +1,279 @@
+
+hero_taoguoren.png
+size: 653,1019
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_taoguoren_baodian_0001
+  rotate: false
+  xy: 248, 159
+  size: 187, 104
+  orig: 364, 252
+  offset: 90, 16
+  index: -1
+pugong_taoguoren_baodian_0002
+  rotate: false
+  xy: 291, 265
+  size: 270, 167
+  orig: 364, 252
+  offset: 56, 16
+  index: -1
+pugong_taoguoren_baodian_0003
+  rotate: false
+  xy: 307, 608
+  size: 296, 189
+  orig: 364, 252
+  offset: 51, 10
+  index: -1
+pugong_taoguoren_baodian_0004
+  rotate: false
+  xy: 2, 632
+  size: 303, 202
+  orig: 364, 252
+  offset: 47, 10
+  index: -1
+pugong_taoguoren_baodian_0005
+  rotate: false
+  xy: 342, 799
+  size: 304, 218
+  orig: 364, 252
+  offset: 43, 10
+  index: -1
+pugong_taoguoren_baodian_0006
+  rotate: false
+  xy: 2, 290
+  size: 287, 198
+  orig: 364, 252
+  offset: 41, 40
+  index: -1
+pugong_taoguoren_baodian_0007
+  rotate: false
+  xy: 298, 434
+  size: 292, 172
+  orig: 364, 252
+  offset: 39, 69
+  index: -1
+pugong_taoguoren_daoguang_0001
+  rotate: true
+  xy: 2, 836
+  size: 181, 338
+  orig: 247, 372
+  offset: 27, 7
+  index: -1
+pugong_taoguoren_daoguang_0002
+  rotate: true
+  xy: 2, 490
+  size: 140, 294
+  orig: 247, 372
+  offset: 69, 30
+  index: -1
+pugong_taoguoren_daoguang_0003
+  rotate: true
+  xy: 2, 192
+  size: 96, 244
+  orig: 247, 372
+  offset: 113, 30
+  index: -1
+pugong_taoguoren_daoguang_0004
+  rotate: false
+  xy: 563, 208
+  size: 83, 224
+  orig: 247, 372
+  offset: 125, 30
+  index: -1
+pugong_taoguoren_daoguang_0005
+  rotate: true
+  xy: 357, 112
+  size: 45, 78
+  orig: 247, 372
+  offset: 161, 28
+  index: -1
+root_chest
+  rotate: true
+  xy: 437, 109
+  size: 154, 119
+  orig: 154, 119
+  offset: 0, 0
+  index: -1
+root_hair_01
+  rotate: true
+  xy: 2, 47
+  size: 36, 58
+  orig: 36, 58
+  offset: 0, 0
+  index: -1
+root_hair_02
+  rotate: true
+  xy: 248, 265
+  size: 23, 39
+  orig: 23, 39
+  offset: 0, 0
+  index: -1
+root_hair_03
+  rotate: true
+  xy: 62, 41
+  size: 42, 57
+  orig: 42, 57
+  offset: 0, 0
+  index: -1
+root_hair_04
+  rotate: true
+  xy: 558, 101
+  size: 54, 70
+  orig: 54, 70
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 2, 85
+  size: 122, 105
+  orig: 122, 105
+  offset: 0, 0
+  index: -1
+root_head _cry
+  rotate: true
+  xy: 126, 68
+  size: 122, 105
+  orig: 122, 105
+  offset: 0, 0
+  index: -1
+root_head _die
+  rotate: false
+  xy: 233, 52
+  size: 122, 105
+  orig: 122, 105
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 357, 2
+  size: 122, 105
+  orig: 122, 105
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 592, 435
+  size: 146, 41
+  orig: 146, 41
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 630, 107
+  size: 21, 48
+  orig: 21, 48
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 558, 157
+  size: 80, 49
+  orig: 80, 49
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 481, 71
+  size: 68, 36
+  orig: 68, 36
+  offset: 0, 0
+  index: -1
+root_hip_04
+  rotate: false
+  xy: 481, 26
+  size: 57, 43
+  orig: 57, 43
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: true
+  xy: 307, 800
+  size: 34, 30
+  orig: 34, 30
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 619, 58
+  size: 27, 41
+  orig: 27, 41
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 619, 33
+  size: 31, 23
+  orig: 31, 23
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 2, 25
+  size: 20, 24
+  orig: 20, 24
+  offset: 0, 0
+  index: -1
+root_l_shouler
+  rotate: true
+  xy: 178, 33
+  size: 33, 47
+  orig: 33, 47
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: false
+  xy: 227, 16
+  size: 39, 34
+  orig: 39, 34
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: true
+  xy: 121, 24
+  size: 42, 55
+  orig: 42, 55
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 268, 27
+  size: 30, 23
+  orig: 30, 23
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: true
+  xy: 300, 26
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 551, 41
+  size: 58, 66
+  orig: 58, 66
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: false
+  xy: 605, 583
+  size: 42, 214
+  orig: 42, 214
+  offset: 0, 0
+  index: -1
+root_weapon_01
+  rotate: true
+  xy: 28, 27
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+root_weapon_02
+  rotate: true
+  xy: 329, 30
+  size: 20, 25
+  orig: 20, 25
+  offset: 0, 0
+  index: -1

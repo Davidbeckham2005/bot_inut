@@ -1,0 +1,48 @@
+
+effect_ui_shouchong.png
+size: 297,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+liubian1
+  rotate: true
+  xy: 146, 4
+  size: 102, 47
+  orig: 122, 62
+  offset: 8, 6
+  index: -1
+liubian2
+  rotate: false
+  xy: 195, 11
+  size: 85, 47
+  orig: 122, 62
+  offset: 17, 6
+  index: -1
+liubian3
+  rotate: false
+  xy: 195, 60
+  size: 100, 46
+  orig: 122, 62
+  offset: 9, 7
+  index: -1
+liubian4
+  rotate: true
+  xy: 2, 2
+  size: 104, 46
+  orig: 122, 62
+  offset: 7, 7
+  index: -1
+liubian5
+  rotate: true
+  xy: 50, 2
+  size: 104, 46
+  orig: 122, 62
+  offset: 7, 7
+  index: -1
+liubian6
+  rotate: true
+  xy: 98, 2
+  size: 104, 46
+  orig: 122, 62
+  offset: 7, 7
+  index: -1

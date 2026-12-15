@@ -1,0 +1,181 @@
+
+hero_tongzi.png
+size: 793,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_tongzhi_01
+  rotate: false
+  xy: 2, 11
+  size: 306, 309
+  orig: 315, 327
+  offset: 0, 18
+  index: -1
+pugong_tongzhi_02
+  rotate: true
+  xy: 2, 322
+  size: 199, 570
+  orig: 199, 570
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 649, 202
+  size: 72, 85
+  orig: 72, 85
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 692, 289
+  size: 99, 111
+  orig: 99, 111
+  offset: 0, 0
+  index: -1
+root_head_04
+  rotate: false
+  xy: 641, 2
+  size: 30, 90
+  orig: 30, 90
+  offset: 0, 0
+  index: -1
+root_head_05
+  rotate: true
+  xy: 574, 340
+  size: 36, 100
+  orig: 36, 100
+  offset: 0, 0
+  index: -1
+root_head_06
+  rotate: false
+  xy: 692, 402
+  size: 85, 119
+  orig: 85, 119
+  offset: 0, 0
+  index: -1
+root_head_08
+  rotate: false
+  xy: 631, 94
+  size: 55, 94
+  orig: 55, 94
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 530, 190
+  size: 117, 130
+  orig: 117, 130
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 574, 378
+  size: 116, 143
+  orig: 116, 143
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 530, 77
+  size: 99, 111
+  orig: 99, 111
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 779, 464
+  size: 57, 11
+  orig: 57, 11
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: false
+  xy: 688, 83
+  size: 60, 50
+  orig: 60, 50
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 732, 35
+  size: 42, 46
+  orig: 42, 46
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 688, 135
+  size: 49, 65
+  orig: 49, 65
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 310, 16
+  size: 17, 20
+  orig: 17, 20
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: false
+  xy: 750, 98
+  size: 37, 39
+  orig: 37, 39
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 725, 2
+  size: 31, 46
+  orig: 31, 46
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 739, 139
+  size: 63, 48
+  orig: 63, 48
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 723, 204
+  size: 48, 83
+  orig: 48, 83
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 750, 83
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: false
+  xy: 673, 38
+  size: 57, 43
+  orig: 57, 43
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 673, 2
+  size: 34, 50
+  orig: 34, 50
+  offset: 0, 0
+  index: -1
+root_weapon
+  rotate: true
+  xy: 530, 7
+  size: 68, 109
+  orig: 68, 109
+  offset: 0, 0
+  index: -1
+tongzi_daoguang
+  rotate: false
+  xy: 310, 38
+  size: 218, 282
+  orig: 265, 304
+  offset: 27, 10
+  index: -1

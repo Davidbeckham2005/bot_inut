@@ -1,0 +1,69 @@
+
+changjing_effect_maopao.png
+size: 69,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_maopao_01
+  rotate: false
+  xy: 25, 7
+  size: 21, 8
+  orig: 59, 22
+  offset: 18, 4
+  index: -1
+effect_maopao_02
+  rotate: true
+  xy: 55, 69
+  size: 25, 12
+  orig: 59, 22
+  offset: 16, 3
+  index: -1
+effect_maopao_03
+  rotate: false
+  xy: 25, 17
+  size: 31, 14
+  orig: 59, 22
+  offset: 13, 3
+  index: -1
+effect_maopao_04
+  rotate: false
+  xy: 25, 33
+  size: 42, 18
+  orig: 59, 22
+  offset: 8, 2
+  index: -1
+effect_maopao_05
+  rotate: true
+  xy: 2, 2
+  size: 49, 21
+  orig: 59, 22
+  offset: 5, 1
+  index: -1
+effect_maopao_06
+  rotate: false
+  xy: 2, 53
+  size: 50, 21
+  orig: 59, 22
+  offset: 1, 1
+  index: -1
+effect_maopao_07
+  rotate: false
+  xy: 2, 76
+  size: 51, 18
+  orig: 59, 22
+  offset: 4, 1
+  index: -1
+effect_maopao_08
+  rotate: false
+  xy: 2, 96
+  size: 55, 20
+  orig: 59, 22
+  offset: 2, 0
+  index: -1
+effect_maopao_09
+  rotate: false
+  xy: 2, 118
+  size: 59, 22
+  orig: 59, 22
+  offset: 0, 0
+  index: -1

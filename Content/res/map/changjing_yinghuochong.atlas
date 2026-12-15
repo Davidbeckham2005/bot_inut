@@ -1,0 +1,13 @@
+
+changjing_yinghuochong.png
+size: 25,25
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_shineiwuguan_qianjing_yinghuochong
+  rotate: false
+  xy: 2, 2
+  size: 21, 21
+  orig: 22, 22
+  offset: 0, 0
+  index: -1

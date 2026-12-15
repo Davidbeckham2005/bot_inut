@@ -1,0 +1,195 @@
+
+effect_chunlan.png
+size: 772,535
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_chunlan_bao_01
+  rotate: true
+  xy: 612, 297
+  size: 99, 118
+  orig: 141, 140
+  offset: 25, 20
+  index: -1
+effect_chunlan_bao_02
+  rotate: true
+  xy: 494, 233
+  size: 126, 111
+  orig: 141, 140
+  offset: 1, 20
+  index: -1
+effect_chunlan_bao_03
+  rotate: false
+  xy: 201, 96
+  size: 125, 113
+  orig: 141, 140
+  offset: 1, 18
+  index: -1
+effect_chunlan_bao_04
+  rotate: false
+  xy: 662, 85
+  size: 108, 107
+  orig: 141, 140
+  offset: 14, 22
+  index: -1
+effect_chunlan_bao_05
+  rotate: true
+  xy: 168, 2
+  size: 92, 105
+  orig: 141, 140
+  offset: 27, 20
+  index: -1
+effect_chunlan_beimian
+  rotate: false
+  xy: 470, 4
+  size: 33, 30
+  orig: 37, 40
+  offset: 2, 5
+  index: -1
+effect_chunlan_dahuabao_01
+  rotate: false
+  xy: 201, 211
+  size: 155, 155
+  orig: 290, 320
+  offset: 73, 86
+  index: -1
+effect_chunlan_dahuabao_02
+  rotate: false
+  xy: 607, 194
+  size: 113, 101
+  orig: 145, 139
+  offset: 13, 19
+  index: -1
+effect_chunlan_dahuabao_03
+  rotate: false
+  xy: 328, 97
+  size: 107, 112
+  orig: 145, 139
+  offset: 11, 10
+  index: -1
+effect_chunlan_dahuabao_04
+  rotate: false
+  xy: 275, 2
+  size: 96, 79
+  orig: 145, 139
+  offset: 25, 42
+  index: -1
+effect_chunlan_guangbo
+  rotate: false
+  xy: 2, 374
+  size: 254, 82
+  orig: 254, 82
+  offset: 0, 0
+  index: -1
+effect_chunlan_guangbo2
+  rotate: false
+  xy: 2, 458
+  size: 259, 75
+  orig: 272, 94
+  offset: 7, 9
+  index: -1
+effect_chunlan_guangman
+  rotate: false
+  xy: 551, 83
+  size: 109, 109
+  orig: 109, 109
+  offset: 0, 0
+  index: -1
+effect_chunlan_guangyun
+  rotate: false
+  xy: 722, 247
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+effect_chunlan_hua
+  rotate: false
+  xy: 550, 24
+  size: 68, 57
+  orig: 150, 122
+  offset: 41, 32
+  index: -1
+effect_chunlan_huabao_01
+  rotate: false
+  xy: 373, 4
+  size: 95, 91
+  orig: 192, 165
+  offset: 47, 32
+  index: -1
+effect_chunlan_huabao_02
+  rotate: false
+  xy: 358, 228
+  size: 134, 131
+  orig: 192, 165
+  offset: 28, 12
+  index: -1
+effect_chunlan_huabao_03
+  rotate: false
+  xy: 612, 398
+  size: 156, 135
+  orig: 192, 165
+  offset: 18, 15
+  index: -1
+effect_chunlan_huadi
+  rotate: false
+  xy: 470, 36
+  size: 78, 76
+  orig: 145, 139
+  offset: 36, 33
+  index: -1
+effect_chunlan_youhua
+  rotate: false
+  xy: 168, 128
+  size: 31, 36
+  orig: 31, 36
+  offset: 0, 0
+  index: -1
+effect_chunlan_zuohua
+  rotate: false
+  xy: 620, 45
+  size: 31, 36
+  orig: 31, 36
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 438, 361
+  size: 172, 172
+  orig: 174, 175
+  offset: 0, 3
+  index: -1
+xx0001
+  rotate: false
+  xy: 722, 204
+  size: 46, 41
+  orig: 205, 221
+  offset: 79, 86
+  index: -1
+xx0002
+  rotate: false
+  xy: 437, 114
+  size: 112, 112
+  orig: 205, 221
+  offset: 41, 49
+  index: -1
+xx0003
+  rotate: true
+  xy: 2, 8
+  size: 156, 164
+  orig: 205, 221
+  offset: 24, 32
+  index: -1
+xx0004
+  rotate: true
+  xy: 263, 368
+  size: 165, 173
+  orig: 205, 221
+  offset: 20, 28
+  index: -1
+xx0005
+  rotate: false
+  xy: 2, 166
+  size: 197, 206
+  orig: 205, 221
+  offset: 3, 10
+  index: -1

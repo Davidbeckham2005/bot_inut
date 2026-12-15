@@ -1,0 +1,118 @@
+
+effect_ui_baowuqianghua.png
+size: 285,289
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_baowuqianghua_bao_01
+  rotate: false
+  xy: 2, 2
+  size: 71, 67
+  orig: 83, 72
+  offset: 6, 4
+  index: -1
+effect_ui_baowuqianghua_bao_02
+  rotate: false
+  xy: 80, 76
+  size: 71, 67
+  orig: 83, 72
+  offset: 6, 4
+  index: -1
+effect_ui_baowuqianghua_bao_03
+  rotate: false
+  xy: 153, 76
+  size: 71, 67
+  orig: 83, 72
+  offset: 6, 4
+  index: -1
+effect_ui_baowuqianghua_bao_04
+  rotate: false
+  xy: 78, 7
+  size: 71, 67
+  orig: 83, 72
+  offset: 6, 4
+  index: -1
+effect_ui_baowuqianghua_bao_05
+  rotate: false
+  xy: 151, 7
+  size: 71, 67
+  orig: 83, 72
+  offset: 6, 4
+  index: -1
+effect_ui_baowuqianghua_hongguang
+  rotate: false
+  xy: 232, 202
+  size: 37, 38
+  orig: 37, 38
+  offset: 0, 0
+  index: -1
+effect_ui_baowuqianghua_kuang01
+  rotate: false
+  xy: 226, 85
+  size: 57, 58
+  orig: 65, 65
+  offset: 4, 4
+  index: -1
+effect_ui_baowuqianghua_kuang02
+  rotate: false
+  xy: 226, 25
+  size: 57, 58
+  orig: 65, 65
+  offset: 4, 4
+  index: -1
+effect_ui_baowuqianghua_lvguang
+  rotate: false
+  xy: 232, 242
+  size: 44, 45
+  orig: 44, 45
+  offset: 0, 0
+  index: -1
+effect_ui_baowuqianghua_xiaoshi_01
+  rotate: false
+  xy: 2, 216
+  size: 76, 71
+  orig: 88, 91
+  offset: 6, 12
+  index: -1
+effect_ui_baowuqianghua_xiaoshi_02
+  rotate: false
+  xy: 2, 143
+  size: 76, 71
+  orig: 88, 91
+  offset: 6, 12
+  index: -1
+effect_ui_baowuqianghua_xiaoshi_03
+  rotate: false
+  xy: 80, 217
+  size: 74, 70
+  orig: 88, 91
+  offset: 7, 13
+  index: -1
+effect_ui_baowuqianghua_xiaoshi_04
+  rotate: false
+  xy: 2, 71
+  size: 74, 70
+  orig: 88, 91
+  offset: 7, 13
+  index: -1
+effect_ui_baowuqianghua_xiaoshi_05
+  rotate: false
+  xy: 80, 145
+  size: 74, 70
+  orig: 88, 91
+  offset: 7, 13
+  index: -1
+effect_ui_baowuqianghua_xiaoshi_06
+  rotate: false
+  xy: 156, 217
+  size: 74, 70
+  orig: 88, 91
+  offset: 7, 13
+  index: -1
+effect_ui_baowuqianghua_xiaoshi_07
+  rotate: false
+  xy: 156, 145
+  size: 74, 70
+  orig: 88, 91
+  offset: 7, 13
+  index: -1

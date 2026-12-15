@@ -1,0 +1,153 @@
+
+effect_daodaozhai.png
+size: 1431,411
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BaoA
+  rotate: false
+  xy: 1274, 228
+  size: 155, 181
+  orig: 160, 185
+  offset: 2, 3
+  index: -1
+BaoB
+  rotate: false
+  xy: 2, 2
+  size: 184, 146
+  orig: 190, 150
+  offset: 2, 2
+  index: -1
+FuJiaA0001
+  rotate: false
+  xy: 769, 6
+  size: 66, 34
+  orig: 115, 150
+  offset: 30, 9
+  index: -1
+FuJiaA0004
+  rotate: false
+  xy: 790, 58
+  size: 92, 110
+  orig: 115, 150
+  offset: 12, 12
+  index: -1
+FuJiaA0007
+  rotate: true
+  xy: 1293, 142
+  size: 84, 132
+  orig: 115, 150
+  offset: 8, 13
+  index: -1
+FuJiaA0010
+  rotate: false
+  xy: 1293, 10
+  size: 66, 130
+  orig: 115, 150
+  offset: 9, 18
+  index: -1
+FuJiaA0013
+  rotate: true
+  xy: 686, 2
+  size: 38, 81
+  orig: 115, 150
+  offset: 28, 64
+  index: -1
+FuJiaB0001
+  rotate: false
+  xy: 308, 13
+  size: 116, 141
+  orig: 125, 150
+  offset: 4, 6
+  index: -1
+FuJiaC0001
+  rotate: true
+  xy: 188, 3
+  size: 145, 118
+  orig: 150, 125
+  offset: 2, 4
+  index: -1
+effect_daodaozhai_01
+  rotate: true
+  xy: 686, 42
+  size: 126, 102
+  orig: 259, 268
+  offset: 56, 15
+  index: -1
+effect_daodaozhai_02
+  rotate: true
+  xy: 1107, 9
+  size: 189, 184
+  orig: 259, 268
+  offset: 23, 4
+  index: -1
+effect_daodaozhai_03
+  rotate: true
+  xy: 1084, 200
+  size: 209, 188
+  orig: 259, 268
+  offset: 15, 4
+  index: -1
+effect_daodaozhai_04
+  rotate: false
+  xy: 895, 3
+  size: 210, 175
+  orig: 259, 268
+  offset: 7, 16
+  index: -1
+effect_daodaozhai_05
+  rotate: false
+  xy: 895, 180
+  size: 187, 229
+  orig: 259, 268
+  offset: 25, 0
+  index: -1
+effect_daodaozhai_06
+  rotate: false
+  xy: 467, 166
+  size: 198, 243
+  orig: 259, 268
+  offset: 37, 13
+  index: -1
+effect_daodaozhai_07
+  rotate: false
+  xy: 667, 170
+  size: 226, 239
+  orig: 259, 268
+  offset: 20, 16
+  index: -1
+effect_daodaozhai_08
+  rotate: true
+  xy: 236, 156
+  size: 253, 229
+  orig: 259, 268
+  offset: 3, 39
+  index: -1
+effect_daodaozhai_09
+  rotate: true
+  xy: 2, 150
+  size: 259, 232
+  orig: 259, 268
+  offset: 0, 28
+  index: -1
+mask_127
+  rotate: false
+  xy: 426, 26
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+mask_160
+  rotate: false
+  xy: 1361, 82
+  size: 64, 58
+  orig: 64, 64
+  offset: 0, 4
+  index: -1
+zhendiyiji_001
+  rotate: false
+  xy: 556, 36
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

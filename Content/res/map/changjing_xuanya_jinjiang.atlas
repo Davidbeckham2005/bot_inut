@@ -1,0 +1,55 @@
+
+changjing_xuanya_jinjiang.png
+size: 951,236
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+changjing_xuanya_jinjiang_qianceng
+  rotate: false
+  xy: 2, 4
+  size: 909, 230
+  orig: 909, 230
+  offset: 0, 0
+  index: -1
+changjing_xuanya_jinjiang_zhiwu01
+  rotate: true
+  xy: 913, 73
+  size: 34, 22
+  orig: 34, 22
+  offset: 0, 0
+  index: -1
+changjing_xuanya_jinjiang_zhiwu02
+  rotate: false
+  xy: 913, 188
+  size: 36, 46
+  orig: 36, 46
+  offset: 0, 0
+  index: -1
+changjing_xuanya_jinjiang_zhiwu03
+  rotate: false
+  xy: 913, 147
+  size: 31, 39
+  orig: 31, 39
+  offset: 0, 0
+  index: -1
+changjing_xuanya_jinjiang_zhiwu04
+  rotate: false
+  xy: 913, 109
+  size: 23, 36
+  orig: 23, 36
+  offset: 0, 0
+  index: -1
+changjing_xuanya_jinjiang_zhiwu05
+  rotate: false
+  xy: 913, 37
+  size: 30, 34
+  orig: 30, 34
+  offset: 0, 0
+  index: -1
+changjing_xuanya_jinjiang_zhiwu06
+  rotate: false
+  xy: 913, 2
+  size: 24, 33
+  orig: 24, 33
+  offset: 0, 0
+  index: -1

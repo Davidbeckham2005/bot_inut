@@ -1,0 +1,118 @@
+
+effect_ui_huoyan.png
+size: 1260,95
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huo_01
+  rotate: true
+  xy: 1113, 16
+  size: 77, 69
+  orig: 94, 91
+  offset: 11, 1
+  index: -1
+huo_02
+  rotate: false
+  xy: 1184, 19
+  size: 74, 74
+  orig: 94, 91
+  offset: 12, 0
+  index: -1
+huo_03
+  rotate: false
+  xy: 956, 14
+  size: 76, 79
+  orig: 94, 91
+  offset: 13, 0
+  index: -1
+huo_04
+  rotate: false
+  xy: 666, 11
+  size: 82, 82
+  orig: 94, 91
+  offset: 8, 0
+  index: -1
+huo_05
+  rotate: false
+  xy: 1034, 14
+  size: 77, 79
+  orig: 94, 91
+  offset: 10, 3
+  index: -1
+huo_06
+  rotate: false
+  xy: 433, 9
+  size: 81, 84
+  orig: 94, 91
+  offset: 6, 1
+  index: -1
+huo_07
+  rotate: true
+  xy: 94, 5
+  size: 88, 87
+  orig: 94, 91
+  offset: 5, 0
+  index: -1
+huo_08
+  rotate: false
+  xy: 183, 7
+  size: 86, 86
+  orig: 94, 91
+  offset: 5, 3
+  index: -1
+huo_09
+  rotate: false
+  xy: 2, 2
+  size: 90, 91
+  orig: 94, 91
+  offset: 4, 0
+  index: -1
+huo_10
+  rotate: true
+  xy: 516, 9
+  size: 84, 77
+  orig: 94, 91
+  offset: 5, 0
+  index: -1
+huo_11
+  rotate: true
+  xy: 271, 8
+  size: 85, 78
+  orig: 94, 91
+  offset: 5, 0
+  index: -1
+huo_12
+  rotate: true
+  xy: 351, 8
+  size: 85, 80
+  orig: 94, 91
+  offset: 8, 0
+  index: -1
+huo_13
+  rotate: true
+  xy: 820, 13
+  size: 80, 65
+  orig: 94, 91
+  offset: 9, 0
+  index: -1
+huo_14
+  rotate: true
+  xy: 750, 11
+  size: 82, 68
+  orig: 94, 91
+  offset: 10, 0
+  index: -1
+huo_15
+  rotate: true
+  xy: 887, 13
+  size: 80, 67
+  orig: 94, 91
+  offset: 8, 0
+  index: -1
+huo_16
+  rotate: true
+  xy: 595, 9
+  size: 84, 69
+  orig: 94, 91
+  offset: 7, 0
+  index: -1

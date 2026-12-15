@@ -1,0 +1,76 @@
+
+effect_mingjiayeye.png
+size: 1384,186
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_mingjia_bao_01
+  rotate: false
+  xy: 2, 2
+  size: 177, 110
+  orig: 181, 154
+  offset: 0, 1
+  index: -1
+effect_mingjia_bao_02
+  rotate: true
+  xy: 209, 7
+  size: 177, 151
+  orig: 181, 154
+  offset: 0, 0
+  index: -1
+effect_mingjia_bao_03
+  rotate: true
+  xy: 362, 7
+  size: 177, 152
+  orig: 181, 154
+  offset: 0, 0
+  index: -1
+effect_mingjia_bao_04
+  rotate: true
+  xy: 516, 7
+  size: 177, 153
+  orig: 181, 154
+  offset: 0, 0
+  index: -1
+effect_mingjia_bao_05
+  rotate: true
+  xy: 671, 7
+  size: 177, 153
+  orig: 181, 154
+  offset: 0, 0
+  index: -1
+effect_mingjia_bao_06
+  rotate: true
+  xy: 826, 7
+  size: 177, 153
+  orig: 181, 154
+  offset: 0, 0
+  index: -1
+effect_mingjia_bao_07
+  rotate: true
+  xy: 981, 7
+  size: 177, 154
+  orig: 181, 154
+  offset: 0, 0
+  index: -1
+effect_mingjia_di
+  rotate: false
+  xy: 2, 114
+  size: 205, 70
+  orig: 205, 70
+  offset: 0, 0
+  index: -1
+effect_mingjia_shitou
+  rotate: false
+  xy: 1311, 47
+  size: 71, 137
+  orig: 72, 137
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 1137, 12
+  size: 172, 172
+  orig: 174, 174
+  offset: 0, 2
+  index: -1

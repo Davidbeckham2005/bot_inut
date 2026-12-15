@@ -1,0 +1,139 @@
+
+hero_kunyao.png
+size: 554,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_kunyao_01
+  rotate: false
+  xy: 375, 147
+  size: 117, 120
+  orig: 135, 120
+  offset: 8, 0
+  index: -1
+pugong_kunyao_02
+  rotate: true
+  xy: 2, 111
+  size: 156, 371
+  orig: 156, 448
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 411, 58
+  size: 72, 87
+  orig: 72, 87
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 309, 3
+  size: 100, 106
+  orig: 100, 106
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 2
+  size: 101, 107
+  orig: 113, 107
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: false
+  xy: 105, 2
+  size: 100, 107
+  orig: 100, 107
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 207, 2
+  size: 100, 107
+  orig: 100, 107
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 411, 5
+  size: 51, 64
+  orig: 51, 64
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 494, 181
+  size: 86, 31
+  orig: 86, 31
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 485, 44
+  size: 50, 35
+  orig: 50, 35
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 375, 111
+  size: 20, 34
+  orig: 20, 34
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: true
+  xy: 527, 205
+  size: 19, 25
+  orig: 19, 25
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 527, 189
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 494, 152
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+root_l_weapon
+  rotate: true
+  xy: 527, 226
+  size: 41, 24
+  orig: 41, 24
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 537, 55
+  size: 15, 24
+  orig: 15, 24
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 537, 36
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: false
+  xy: 477, 7
+  size: 36, 35
+  orig: 36, 35
+  offset: 0, 0
+  index: -1
+root_r_weapon
+  rotate: false
+  xy: 485, 81
+  size: 57, 64
+  orig: 57, 64
+  offset: 0, 0
+  index: -1

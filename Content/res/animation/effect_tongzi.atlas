@@ -1,0 +1,195 @@
+
+effect_tongzi.png
+size: 1906,433
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian0001
+  rotate: true
+  xy: 878, 3
+  size: 31, 22
+  orig: 114, 85
+  offset: 44, 15
+  index: -1
+dian0002
+  rotate: false
+  xy: 839, 5
+  size: 37, 29
+  orig: 114, 85
+  offset: 41, 17
+  index: -1
+dian0003
+  rotate: false
+  xy: 793, 3
+  size: 44, 31
+  orig: 114, 85
+  offset: 38, 19
+  index: -1
+dian0004
+  rotate: true
+  xy: 1803, 214
+  size: 57, 37
+  orig: 114, 85
+  offset: 29, 19
+  index: -1
+dian0005
+  rotate: true
+  xy: 1851, 12
+  size: 65, 47
+  orig: 114, 85
+  offset: 24, 13
+  index: -1
+effect_tongzi_bao_01
+  rotate: true
+  xy: 2, 3
+  size: 128, 98
+  orig: 282, 242
+  offset: 75, 11
+  index: -1
+effect_tongzi_bao_02
+  rotate: true
+  xy: 496, 5
+  size: 158, 186
+  orig: 282, 242
+  offset: 61, 7
+  index: -1
+effect_tongzi_bao_03
+  rotate: false
+  xy: 1581, 2
+  size: 182, 210
+  orig: 282, 242
+  offset: 52, 0
+  index: -1
+effect_tongzi_bao_04
+  rotate: false
+  xy: 1379, 211
+  size: 200, 220
+  orig: 282, 242
+  offset: 43, 3
+  index: -1
+effect_tongzi_bao_05
+  rotate: false
+  xy: 1581, 214
+  size: 220, 217
+  orig: 282, 242
+  offset: 33, 11
+  index: -1
+effect_tongzi_bao_06
+  rotate: true
+  xy: 970, 189
+  size: 242, 195
+  orig: 282, 242
+  offset: 22, 14
+  index: -1
+effect_tongzi_bao_07
+  rotate: true
+  xy: 373, 165
+  size: 266, 207
+  orig: 282, 242
+  offset: 10, 4
+  index: -1
+effect_tongzi_bao_08
+  rotate: true
+  xy: 1167, 4
+  size: 188, 202
+  orig: 282, 242
+  offset: 45, 2
+  index: -1
+effect_tongzi_guangsu_01
+  rotate: true
+  xy: 1765, 16
+  size: 61, 84
+  orig: 175, 183
+  offset: 13, 1
+  index: -1
+effect_tongzi_guangsu_02
+  rotate: false
+  xy: 1803, 273
+  size: 101, 158
+  orig: 175, 183
+  offset: 10, 0
+  index: -1
+effect_tongzi_guangsu_03
+  rotate: true
+  xy: 798, 63
+  size: 105, 167
+  orig: 175, 183
+  offset: 13, 1
+  index: -1
+effect_tongzi_guangsu_04
+  rotate: false
+  xy: 684, 5
+  size: 107, 158
+  orig: 175, 183
+  offset: 28, 2
+  index: -1
+effect_tongzi_guangsu_05
+  rotate: true
+  xy: 1765, 79
+  size: 133, 139
+  orig: 175, 183
+  offset: 32, 39
+  index: -1
+lanshan
+  rotate: false
+  xy: 220, 19
+  size: 274, 133
+  orig: 276, 276
+  offset: 0, 143
+  index: -1
+xishou_01
+  rotate: false
+  xy: 102, 5
+  size: 107, 126
+  orig: 335, 255
+  offset: 109, 7
+  index: -1
+xishou_02
+  rotate: true
+  xy: 970, 36
+  size: 151, 186
+  orig: 335, 255
+  offset: 109, 6
+  index: -1
+xishou_03
+  rotate: false
+  xy: 1379, 6
+  size: 186, 203
+  orig: 335, 255
+  offset: 106, 9
+  index: -1
+xishou_04
+  rotate: true
+  xy: 1167, 194
+  size: 237, 210
+  orig: 335, 255
+  offset: 64, 10
+  index: -1
+xishou_05
+  rotate: true
+  xy: 582, 165
+  size: 266, 214
+  orig: 335, 255
+  offset: 44, 23
+  index: -1
+xishou_06
+  rotate: true
+  xy: 2, 133
+  size: 298, 216
+  orig: 335, 255
+  offset: 24, 22
+  index: -1
+xishou_07
+  rotate: true
+  xy: 798, 170
+  size: 261, 170
+  orig: 335, 255
+  offset: 26, 74
+  index: -1
+xishou_08
+  rotate: true
+  xy: 220, 154
+  size: 277, 151
+  orig: 335, 255
+  offset: 9, 94
+  index: -1

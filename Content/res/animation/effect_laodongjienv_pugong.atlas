@@ -1,0 +1,139 @@
+
+effect_laodongjienv_pugong.png
+size: 1620,421
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PuGongZhuTi0002
+  rotate: true
+  xy: 204, 49
+  size: 131, 198
+  orig: 210, 275
+  offset: 36, 22
+  index: -1
+baobao0001
+  rotate: false
+  xy: 1522, 254
+  size: 90, 165
+  orig: 220, 259
+  offset: 65, 30
+  index: -1
+baobao0002
+  rotate: false
+  xy: 1492, 76
+  size: 126, 165
+  orig: 220, 259
+  offset: 48, 30
+  index: -1
+baobao0003
+  rotate: true
+  xy: 2, 19
+  size: 154, 200
+  orig: 220, 259
+  offset: 30, 36
+  index: -1
+baobao0004
+  rotate: true
+  xy: 974, 5
+  size: 189, 200
+  orig: 220, 259
+  offset: 12, 36
+  index: -1
+baobao0005
+  rotate: false
+  xy: 974, 196
+  size: 189, 223
+  orig: 220, 259
+  offset: 12, 21
+  index: -1
+baobao0006
+  rotate: false
+  xy: 1165, 196
+  size: 197, 223
+  orig: 220, 259
+  offset: 8, 21
+  index: -1
+baobao0007
+  rotate: false
+  xy: 367, 183
+  size: 197, 236
+  orig: 220, 259
+  offset: 8, 13
+  index: -1
+baobao0008
+  rotate: false
+  xy: 566, 183
+  size: 202, 236
+  orig: 220, 259
+  offset: 5, 13
+  index: -1
+baobao0009
+  rotate: false
+  xy: 770, 183
+  size: 202, 236
+  orig: 220, 259
+  offset: 5, 16
+  index: -1
+baobao0010
+  rotate: false
+  xy: 185, 182
+  size: 180, 237
+  orig: 220, 259
+  offset: 30, 15
+  index: -1
+baobao0011
+  rotate: false
+  xy: 2, 175
+  size: 181, 244
+  orig: 220, 259
+  offset: 30, 10
+  index: -1
+baobao0012
+  rotate: false
+  xy: 404, 8
+  size: 183, 173
+  orig: 220, 259
+  offset: 29, 48
+  index: -1
+baobao0013
+  rotate: false
+  xy: 589, 7
+  size: 183, 174
+  orig: 220, 259
+  offset: 29, 48
+  index: -1
+baobao0014
+  rotate: true
+  xy: 1364, 243
+  size: 176, 156
+  orig: 220, 259
+  offset: 26, 48
+  index: -1
+baobao0015
+  rotate: true
+  xy: 1176, 16
+  size: 178, 156
+  orig: 220, 259
+  offset: 25, 48
+  index: -1
+baobao0016
+  rotate: true
+  xy: 774, 2
+  size: 179, 158
+  orig: 220, 259
+  offset: 24, 47
+  index: -1
+baobao0017
+  rotate: true
+  xy: 1334, 17
+  size: 177, 156
+  orig: 220, 259
+  offset: 25, 48
+  index: -1
+saoba
+  rotate: false
+  xy: 1364, 196
+  size: 58, 45
+  orig: 63, 58
+  offset: 0, 4
+  index: -1

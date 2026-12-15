@@ -1,0 +1,223 @@
+
+effect_nanzhu_qiurishizhuang_pugong.png
+size: 1529,565
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: false
+  xy: 318, 4
+  size: 129, 142
+  orig: 199, 187
+  offset: 32, 20
+  index: -1
+bao_02
+  rotate: true
+  xy: 1360, 2
+  size: 143, 146
+  orig: 199, 187
+  offset: 24, 16
+  index: -1
+bao_03
+  rotate: true
+  xy: 1202, 212
+  size: 168, 155
+  orig: 199, 187
+  offset: 13, 12
+  index: -1
+bao_04
+  rotate: true
+  xy: 1017, 8
+  size: 180, 170
+  orig: 199, 187
+  offset: 8, 12
+  index: -1
+bao_05
+  rotate: true
+  xy: 921, 377
+  size: 186, 170
+  orig: 199, 187
+  offset: 5, 9
+  index: -1
+bao_06
+  rotate: false
+  xy: 830, 10
+  size: 185, 155
+  orig: 199, 187
+  offset: 8, 10
+  index: -1
+bao_07
+  rotate: true
+  xy: 955, 190
+  size: 185, 152
+  orig: 199, 187
+  offset: 9, 11
+  index: -1
+daodao0001
+  rotate: true
+  xy: 179, 33
+  size: 102, 70
+  orig: 275, 200
+  offset: 82, 78
+  index: -1
+daodao0003
+  rotate: true
+  xy: 1109, 203
+  size: 177, 91
+  orig: 275, 200
+  offset: 29, 57
+  index: -1
+daodao0005
+  rotate: true
+  xy: 1093, 382
+  size: 181, 123
+  orig: 275, 200
+  offset: 28, 25
+  index: -1
+daodao0006
+  rotate: true
+  xy: 2, 350
+  size: 213, 133
+  orig: 275, 200
+  offset: 28, 25
+  index: -1
+daodao0007
+  rotate: true
+  xy: 318, 148
+  size: 204, 151
+  orig: 275, 200
+  offset: 37, 25
+  index: -1
+daodao0008
+  rotate: true
+  xy: 445, 359
+  size: 204, 152
+  orig: 275, 200
+  offset: 37, 24
+  index: -1
+daodao0009
+  rotate: false
+  xy: 631, 4
+  size: 197, 153
+  orig: 275, 200
+  offset: 44, 24
+  index: -1
+daodao0010
+  rotate: true
+  xy: 761, 366
+  size: 197, 158
+  orig: 275, 200
+  offset: 44, 20
+  index: -1
+daodao0011
+  rotate: true
+  xy: 471, 154
+  size: 203, 158
+  orig: 275, 200
+  offset: 38, 20
+  index: -1
+daodao0012
+  rotate: true
+  xy: 137, 351
+  size: 212, 153
+  orig: 275, 200
+  offset: 38, 23
+  index: -1
+daodao0013
+  rotate: true
+  xy: 292, 354
+  size: 209, 151
+  orig: 275, 200
+  offset: 41, 23
+  index: -1
+daodao0014
+  rotate: true
+  xy: 2, 135
+  size: 213, 158
+  orig: 275, 200
+  offset: 41, 16
+  index: -1
+daodao0015
+  rotate: true
+  xy: 162, 137
+  size: 212, 154
+  orig: 275, 200
+  offset: 42, 16
+  index: -1
+daodao0016
+  rotate: true
+  xy: 631, 159
+  size: 199, 152
+  orig: 275, 200
+  offset: 42, 18
+  index: -1
+daodao0018
+  rotate: true
+  xy: 785, 167
+  size: 197, 168
+  orig: 275, 200
+  offset: 42, 9
+  index: -1
+daodao0020
+  rotate: true
+  xy: 599, 360
+  size: 203, 160
+  orig: 275, 200
+  offset: 43, 27
+  index: -1
+daodao0022
+  rotate: false
+  xy: 2, 15
+  size: 175, 118
+  orig: 275, 200
+  offset: 57, 66
+  index: -1
+daodao0024
+  rotate: true
+  xy: 1189, 29
+  size: 172, 169
+  orig: 275, 200
+  offset: 56, 16
+  index: -1
+daodao0026
+  rotate: true
+  xy: 1359, 454
+  size: 109, 168
+  orig: 275, 200
+  offset: 76, 17
+  index: -1
+daodao0028
+  rotate: true
+  xy: 1359, 454
+  size: 109, 168
+  orig: 275, 200
+  offset: 76, 17
+  index: -1
+daodao0030
+  rotate: true
+  xy: 1359, 347
+  size: 105, 168
+  orig: 275, 200
+  offset: 80, 17
+  index: -1
+daodao0031
+  rotate: true
+  xy: 1360, 242
+  size: 103, 167
+  orig: 275, 200
+  offset: 80, 18
+  index: -1
+daodao0033
+  rotate: true
+  xy: 1360, 147
+  size: 93, 160
+  orig: 275, 200
+  offset: 91, 20
+  index: -1
+daodao0035
+  rotate: true
+  xy: 471, 60
+  size: 92, 155
+  orig: 275, 200
+  offset: 92, 23
+  index: -1

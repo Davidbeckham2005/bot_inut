@@ -1,0 +1,111 @@
+
+hero_yaolingdasheng.png
+size: 431,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+root_chest
+  rotate: false
+  xy: 258, 39
+  size: 97, 104
+  orig: 97, 104
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: true
+  xy: 138, 11
+  size: 126, 118
+  orig: 126, 118
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 2, 132
+  size: 125, 138
+  orig: 125, 138
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 257, 145
+  size: 125, 117
+  orig: 125, 117
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: true
+  xy: 129, 139
+  size: 131, 126
+  orig: 131, 126
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: true
+  xy: 87, 26
+  size: 56, 33
+  orig: 56, 33
+  offset: 0, 0
+  index: -1
+root_hip_01
+  rotate: true
+  xy: 2, 2
+  size: 80, 83
+  orig: 80, 83
+  offset: 0, 0
+  index: -1
+root_hip_02
+  rotate: false
+  xy: 258, 5
+  size: 104, 32
+  orig: 104, 32
+  offset: 0, 0
+  index: -1
+root_hip_03
+  rotate: false
+  xy: 2, 84
+  size: 134, 46
+  orig: 134, 46
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 87, 6
+  size: 48, 18
+  orig: 48, 18
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: true
+  xy: 376, 216
+  size: 54, 53
+  orig: 54, 53
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 376, 149
+  size: 39, 37
+  orig: 39, 37
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 376, 190
+  size: 46, 24
+  orig: 46, 24
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 364, 27
+  size: 60, 59
+  orig: 60, 59
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 357, 88
+  size: 55, 64
+  orig: 55, 64
+  offset: 0, 0
+  index: -1

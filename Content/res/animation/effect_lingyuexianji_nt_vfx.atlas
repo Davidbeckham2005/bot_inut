@@ -1,0 +1,48 @@
+
+effect_lingyuexianji_nt_vfx.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moon_crest
+  rotate: false
+  xy: 4, 4
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+blessing_ring
+  rotate: false
+  xy: 256, 4
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+heal_orb
+  rotate: false
+  xy: 512, 4
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+star_petals
+  rotate: false
+  xy: 764, 4
+  size: 248, 248
+  orig: 248, 248
+  offset: 0, 0
+  index: -1
+moon_pillar
+  rotate: false
+  xy: 4, 256
+  size: 248, 504
+  orig: 248, 504
+  offset: 0, 0
+  index: -1
+halo_burst
+  rotate: false
+  xy: 256, 256
+  size: 504, 504
+  orig: 504, 504
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,90 @@
+
+effect_boss_yaoquan.png
+size: 409,1054
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_wanyao_01
+  rotate: false
+  xy: 298, 362
+  size: 108, 66
+  orig: 323, 202
+  offset: 204, 42
+  index: -1
+effect_wanyao_02
+  rotate: true
+  xy: 327, 791
+  size: 261, 72
+  orig: 323, 202
+  offset: 45, 31
+  index: -1
+effect_wanyao_03
+  rotate: true
+  xy: 347, 11
+  size: 230, 60
+  orig: 323, 202
+  offset: 57, 37
+  index: -1
+effect_wanyao_04
+  rotate: true
+  xy: 200, 9
+  size: 232, 145
+  orig: 323, 202
+  offset: 38, 0
+  index: -1
+effect_wanyao_05
+  rotate: false
+  xy: 2, 868
+  size: 323, 184
+  orig: 323, 202
+  offset: 0, 18
+  index: -1
+effect_wanyao_06
+  rotate: false
+  xy: 2, 682
+  size: 311, 184
+  orig: 323, 202
+  offset: 7, 17
+  index: -1
+effect_wanyao_07
+  rotate: false
+  xy: 2, 499
+  size: 294, 181
+  orig: 323, 202
+  offset: 18, 17
+  index: -1
+effect_wanyao_08
+  rotate: false
+  xy: 2, 316
+  size: 294, 181
+  orig: 323, 202
+  offset: 18, 17
+  index: -1
+effect_wanyao_09
+  rotate: true
+  xy: 2, 37
+  size: 277, 124
+  orig: 323, 202
+  offset: 38, 38
+  index: -1
+effect_wanyao_10
+  rotate: true
+  xy: 298, 430
+  size: 250, 108
+  orig: 323, 202
+  offset: 55, 40
+  index: -1
+effect_wanyao_11
+  rotate: false
+  xy: 128, 243
+  size: 244, 71
+  orig: 323, 202
+  offset: 58, 61
+  index: -1
+effect_wanyao_12
+  rotate: true
+  xy: 128, 2
+  size: 239, 70
+  orig: 323, 202
+  offset: 60, 61
+  index: -1

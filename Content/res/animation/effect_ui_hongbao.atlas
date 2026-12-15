@@ -1,0 +1,62 @@
+
+effect_ui_hongbao.png
+size: 1493,245
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_01
+  rotate: true
+  xy: 1148, 30
+  size: 213, 160
+  orig: 229, 188
+  offset: 10, 13
+  index: -1
+bao_02
+  rotate: true
+  xy: 598, 16
+  size: 227, 180
+  orig: 229, 188
+  offset: 0, 2
+  index: -1
+bao_03
+  rotate: true
+  xy: 780, 18
+  size: 225, 179
+  orig: 229, 188
+  offset: 4, 2
+  index: -1
+bao_04
+  rotate: true
+  xy: 961, 24
+  size: 219, 185
+  orig: 229, 188
+  offset: 7, 0
+  index: -1
+bao_05
+  rotate: false
+  xy: 1310, 68
+  size: 181, 175
+  orig: 229, 188
+  offset: 17, 13
+  index: -1
+hongbao
+  rotate: true
+  xy: 2, 2
+  size: 241, 187
+  orig: 241, 187
+  offset: 0, 0
+  index: -1
+hongbao_2
+  rotate: true
+  xy: 191, 6
+  size: 237, 183
+  orig: 241, 187
+  offset: 0, 0
+  index: -1
+shan
+  rotate: false
+  xy: 376, 8
+  size: 220, 235
+  orig: 220, 235
+  offset: 0, 0
+  index: -1

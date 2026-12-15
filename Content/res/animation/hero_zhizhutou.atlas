@@ -1,0 +1,139 @@
+
+hero_zhizhutou.png
+size: 382,270
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong_zhizhutou
+  rotate: false
+  xy: 2, 52
+  size: 162, 216
+  orig: 162, 216
+  offset: 0, 0
+  index: -1
+root_chest
+  rotate: false
+  xy: 166, 145
+  size: 101, 123
+  orig: 101, 123
+  offset: 0, 0
+  index: -1
+root_head
+  rotate: false
+  xy: 269, 196
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+root_head_cry
+  rotate: false
+  xy: 166, 2
+  size: 72, 73
+  orig: 72, 73
+  offset: 0, 0
+  index: -1
+root_head_die
+  rotate: true
+  xy: 240, 2
+  size: 73, 72
+  orig: 85, 81
+  offset: 0, 0
+  index: -1
+root_head_yun
+  rotate: false
+  xy: 269, 122
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+root_hip
+  rotate: false
+  xy: 166, 77
+  size: 89, 66
+  orig: 89, 66
+  offset: 0, 0
+  index: -1
+root_l_calf
+  rotate: false
+  xy: 307, 78
+  size: 46, 42
+  orig: 46, 42
+  offset: 0, 0
+  index: -1
+root_l_elbow
+  rotate: false
+  xy: 60, 2
+  size: 42, 48
+  orig: 42, 48
+  offset: 0, 0
+  index: -1
+root_l_foot
+  rotate: false
+  xy: 355, 106
+  size: 23, 15
+  orig: 23, 15
+  offset: 0, 0
+  index: -1
+root_l_hand
+  rotate: false
+  xy: 343, 167
+  size: 26, 43
+  orig: 26, 43
+  offset: 0, 0
+  index: -1
+root_l_leg
+  rotate: true
+  xy: 314, 34
+  size: 42, 36
+  orig: 42, 36
+  offset: 0, 0
+  index: -1
+root_l_shoulder
+  rotate: true
+  xy: 2, 10
+  size: 40, 56
+  orig: 40, 56
+  offset: 0, 0
+  index: -1
+root_r_calf
+  rotate: true
+  xy: 104, 2
+  size: 48, 44
+  orig: 48, 44
+  offset: 0, 0
+  index: -1
+root_r_elbow
+  rotate: false
+  xy: 343, 212
+  size: 37, 56
+  orig: 37, 56
+  offset: 0, 0
+  index: -1
+root_r_foot
+  rotate: false
+  xy: 355, 86
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+root_r_hand
+  rotate: false
+  xy: 314, 3
+  size: 35, 29
+  orig: 35, 29
+  offset: 0, 0
+  index: -1
+root_r_leg
+  rotate: true
+  xy: 343, 123
+  size: 42, 35
+  orig: 42, 35
+  offset: 0, 0
+  index: -1
+root_r_shoulder
+  rotate: true
+  xy: 257, 79
+  size: 41, 48
+  orig: 41, 48
+  offset: 0, 0
+  index: -1

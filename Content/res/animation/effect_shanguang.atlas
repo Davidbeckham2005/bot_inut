@@ -1,0 +1,20 @@
+
+effect_shanguang.png
+size: 1824,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baidi
+  rotate: false
+  xy: 2, 2
+  size: 909, 512
+  orig: 909, 512
+  offset: 0, 0
+  index: -1
+heidi
+  rotate: false
+  xy: 913, 2
+  size: 909, 512
+  orig: 909, 512
+  offset: 0, 0
+  index: -1

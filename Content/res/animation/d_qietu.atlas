@@ -1,0 +1,83 @@
+
+d_qietu.png
+size: 1235,608
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+D_01
+  rotate: false
+  xy: 2, 180
+  size: 245, 426
+  orig: 245, 426
+  offset: 0, 0
+  index: -1
+D_02
+  rotate: false
+  xy: 953, 189
+  size: 193, 148
+  orig: 193, 148
+  offset: 0, 0
+  index: -1
+D_03
+  rotate: false
+  xy: 953, 339
+  size: 264, 267
+  orig: 264, 267
+  offset: 0, 0
+  index: -1
+bao_01
+  rotate: false
+  xy: 618, 274
+  size: 333, 332
+  orig: 350, 380
+  offset: 12, 34
+  index: -1
+bao_02
+  rotate: false
+  xy: 718, 97
+  size: 198, 175
+  orig: 350, 380
+  offset: 83, 106
+  index: -1
+bao_03
+  rotate: false
+  xy: 518, 41
+  size: 198, 204
+  orig: 350, 380
+  offset: 73, 88
+  index: -1
+niaobao
+  rotate: false
+  xy: 249, 247
+  size: 367, 359
+  orig: 367, 362
+  offset: 0, 2
+  index: -1
+wuya
+  rotate: false
+  xy: 2, 3
+  size: 230, 175
+  orig: 795, 448
+  offset: 123, 238
+  index: -1
+分镜头05
+  rotate: false
+  xy: 918, 39
+  size: 157, 148
+  orig: 157, 148
+  offset: 0, 0
+  index: -1
+分镜头06
+  rotate: false
+  xy: 1077, 36
+  size: 156, 151
+  orig: 156, 151
+  offset: 0, 0
+  index: -1
+分镜头07
+  rotate: true
+  xy: 249, 2
+  size: 243, 267
+  orig: 243, 267
+  offset: 0, 0
+  index: -1
