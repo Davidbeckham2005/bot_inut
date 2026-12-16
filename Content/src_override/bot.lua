@@ -1707,6 +1707,1739 @@ function Bot.startAutoGrabGreen()
     runGrabGreenStep(state)
 end
 -- ============================================================
+-- Shop Cao Cấp & Shop SVIP (Giao diện mua trực tiếp)
+-- ============================================================
+Bot.mysteryShopState = {
+    tab = "senior", -- "senior" | "svip"
+    busy = false,
+    status = "Đang chuẩn bị dữ liệu shop...",
+    items = {},
+}
+local MYSTERY_REFRESH_TYPE = {
+    Free = 1,
+    Props = 2,
+    Diamond = 3,
+}
+
+local function mysteryCopyGoodsList(goodsList, sortByQuality)
+    local copied = {}
+    for _, v in ipairs(type(goodsList) == "table" and goodsList or {}) do
+        if type(v) == "table" then
+            copied[#copied + 1] = {
+                Id = v.Id,
+                SellResourceTypeSub = v.SellResourceTypeSub,
+                SellGoodsModelId = v.SellGoodsModelId,
+                SellNum = v.SellNum,
+                BuyResourceTypeSub = v.BuyResourceTypeSub,
+                BuyGoodsModelId = v.BuyGoodsModelId,
+                BuyNum = v.BuyNum,
+                IsSell = v.IsSell,
+                BuyCount = v.BuyCount,
+            }
+        end
+    end
+
+    if sortByQuality then
+        table.sort(copied, function(a, b)
+            local qa, qb = 0, 0
+            pcall(function()
+                if type(GetResourceQuality) == "function" then
+                    qa = tonumber(GetResourceQuality(a.SellResourceTypeSub, a.SellGoodsModelId)) or 0
+                    qb = tonumber(GetResourceQuality(b.SellResourceTypeSub, b.SellGoodsModelId)) or 0
+                end
+            end)
+            return qa > qb
+        end)
+    end
+
+    return copied
+end
+
+local function mysteryResolveSeniorRefreshType(explicitType)
+    if explicitType ~= nil then
+        return tonumber(explicitType) or explicitType
+    end
+
+    local resolved = MYSTERY_REFRESH_TYPE.Free
+    pcall(function()
+        local cfgItem = MysteryshopConfig and MysteryshopConfig.items and MysteryshopConfig.items[1]
+        if not cfgItem then return end
+
+        local useList = type(AnalysisStrResList) == "function"
+            and AnalysisStrResList(cfgItem.seniorRefreshUseResource or "") or {}
+        local tokenCfg = useList and useList[1]
+        local tokenCount = 0
+        if tokenCfg and tokenCfg.modelId and NetworkResData and type(NetworkResData.getGoodsCountByModelId) == "function" then
+            tokenCount = tonumber(NetworkResData:getGoodsCountByModelId(tokenCfg.modelId)) or 0
+        end
+
+        if tokenCfg and tokenCount >= (tonumber(tokenCfg.count) or 1) then
+            resolved = MYSTERY_REFRESH_TYPE.Props
+        else
+            resolved = MYSTERY_REFRESH_TYPE.Diamond
+        end
+    end)
+    return resolved
+end
+
+--- Làm mới Shop Cao Cấp / SVIP (tạo mới dựa trên luồng MysteryShop.SeniorRefreshtGoodsList)
+-- @param tab string|nil "senior" (mặc định) hoặc "svip"
+-- @param refreshType number|nil 1=Miễn phí, 2=Đạo cụ, 3=Kim cương (nếu nil sẽ tự dò theo đạo cụ/KC cho Shop Cao Cấp)
+-- @param onComplete function|nil callback(ok, items, statusOrErr)
+function Bot.createRefreshMysteryShop(tab, refreshType, onComplete)
+    local targetTab = (tab == "svip") and "svip" or "senior"
+    local st = Bot.mysteryShopState
+    if st.busy then
+        Bot.log("[MYSTERY] Đang bận xử lý, bỏ qua yêu cầu làm mới mới")
+        if type(onComplete) == "function" then pcall(onComplete, false, nil, "busy") end
+        return
+    end
+
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() then
+        st.status = "HttpRequest chưa sẵn sàng hoặc chưa đăng nhập"
+        Bot.refreshMysteryShopUi()
+        if type(onComplete) == "function" then pcall(onComplete, false, nil, "not_ready") end
+        return
+    end
+
+    mysteryEnsureConfigs()
+    st.tab = targetTab
+    st.busy = true
+
+    local method
+    local args
+    if targetTab == "svip" then
+        method = "SVipRefreshtGoodsList"
+        args = (refreshType ~= nil) and { tonumber(refreshType) or refreshType } or {}
+    else
+        method = "SeniorRefreshtGoodsList"
+        local rType = mysteryResolveSeniorRefreshType(refreshType)
+        args = { rType }
+    end
+
+    st.status = string.format("Đang gửi %s (%s)...", method, tostring(args[1] or "default"))
+    Bot.refreshMysteryShopUi()
+
+    local ok, err = pcall(HttpRequest, "MysteryShop", method, args, function(res)
+        st.busy = false
+        if res and res.Status == 0 and type(res.Value) == "table" then
+            local goodsList = res.Value.MysteryShopGoodsList
+            if type(goodsList) == "table" then
+                st.items = mysteryCopyGoodsList(goodsList, targetTab == "svip")
+                st.status = string.format("Làm mới thành công (%d món)", #st.items)
+            else
+                st.status = "Làm mới thành công (Status=0)"
+            end
+            Bot.log("[MYSTERY] %s -> thành công (%d món)", method, #(st.items or {}))
+            Bot.refreshMysteryShopUi()
+            if type(onComplete) == "function" then pcall(onComplete, true, st.items, res.Status) end
+        else
+            local code = tostring(res and res.Status)
+            st.status = string.format("Làm mới thất bại (Status=%s)", code)
+            Bot.log("[MYSTERY] %s -> thất bại (Status=%s)", method, code)
+            Bot.refreshMysteryShopUi()
+            if type(onComplete) == "function" then pcall(onComplete, false, nil, res and res.Status) end
+        end
+    end)
+
+    if not ok then
+        st.busy = false
+        st.status = "Lỗi gửi lệnh làm mới: " .. tostring(err)
+        Bot.log("[MYSTERY] Lỗi gọi %s: %s", method, tostring(err))
+        Bot.refreshMysteryShopUi()
+        if type(onComplete) == "function" then pcall(onComplete, false, nil, tostring(err)) end
+    end
+end
+local function mysteryEnsureConfigs()
+    pcall(function()
+        require("Config.MysteryshopConfig")
+        require("Config.GoodsModel")
+        require("Config.TreasureDebrisModel")
+    end)
+end
+
+local function mysteryGetItemName(item)
+    if type(item) ~= "table" then return "Vật phẩm" end
+    local ok, name = pcall(function()
+        if type(GetResourceName) == "function" then
+            return GetResourceName(item.SellResourceTypeSub, item.SellGoodsModelId)
+        end
+    end)
+    if ok and type(name) == "string" and name ~= "" then
+        return name
+    end
+    return "ID " .. tostring(item.SellGoodsModelId or item.Id or "?")
+end
+
+local function mysteryGetCostInfo(item)
+    local buyType = tonumber(item.BuyResourceTypeSub)
+    local buyModelId = tonumber(item.BuyGoodsModelId) or 0
+    local buyNum = tonumber(item.BuyNum) or 0
+
+    local costName = ""
+    local okName, resolved = pcall(function()
+        if type(GetResourceName) == "function" then
+            return GetResourceName(buyType, buyModelId)
+        end
+    end)
+    if okName and type(resolved) == "string" and resolved ~= "" then
+        costName = resolved
+    elseif ResourcetypeSub then
+        if buyType == tonumber(ResourcetypeSub.eDiamond) then
+            costName = "Kim Cương"
+        elseif buyType == tonumber(ResourcetypeSub.eGold) then
+            costName = "Vàng"
+        elseif buyType == tonumber(ResourcetypeSub.eHeroCoin) then
+            costName = "Hồn Lực"
+        else
+            costName = "Tài nguyên"
+        end
+    else
+        costName = "Tài nguyên"
+    end
+
+    return buyType, buyModelId, buyNum, costName
+end
+
+local function mysteryCanAfford(item)
+    local buyType, buyModelId, buyNum, costName = mysteryGetCostInfo(item)
+    local ok, enoughOrMsg = pcall(function()
+        local player = NetworkResData and NetworkResData:getPlayerInfo()
+        if ResourcetypeSub and buyType == tonumber(ResourcetypeSub.eDiamond) then
+            if not player or (tonumber(player.Diamond) or 0) < buyNum then
+                return false, string.format("Thiếu %s (%d)", costName, buyNum)
+            end
+            return true
+        elseif ResourcetypeSub and buyType == tonumber(ResourcetypeSub.eGold) then
+            if not player or (tonumber(player.Gold) or 0) < buyNum then
+                return false, string.format("Thiếu %s (%d)", costName, buyNum)
+            end
+            return true
+        elseif ResourcetypeSub and buyType == tonumber(ResourcetypeSub.eHeroCoin) then
+            if not player or (tonumber(player.HeroCoin) or 0) < buyNum then
+                return false, string.format("Thiếu %s (%d)", costName, buyNum)
+            end
+            return true
+        else
+            local props = nil
+            if buyModelId == 0 then
+                props = NetworkResData and NetworkResData:getPropsByResourceTypeSub(buyType)
+            else
+                props = NetworkResData and NetworkResData:getGoodsItemByModelId(buyModelId)
+            end
+            local curNum = props and (tonumber(props.Num) or 0) or 0
+            if curNum < buyNum then
+                return false, string.format("Thiếu %s (%d/%d)", costName, curNum, buyNum)
+            end
+            return true
+        end
+    end)
+
+    if not ok then
+        return true
+    end
+    return enoughOrMsg
+end
+
+local function mysteryGetRemainInfo(item, tab)
+    if tab == "svip" then
+        local maxBuy = 1
+        pcall(function()
+            if MysteryshopConfig and MysteryshopConfig.items and MysteryshopConfig.items[1] then
+                maxBuy = tonumber(MysteryshopConfig.items[1].SVipShopPurchaseS) or 1
+            end
+        end)
+        local bought = tonumber(item.BuyCount) or 0
+        local remain = math.max(0, maxBuy - bought)
+        return remain <= 0, string.format("Còn lại: %d/%d", remain, maxBuy), remain
+    else
+        local sold = (tonumber(item.IsSell) == 1)
+        local owned = 0
+        pcall(function()
+            if NetworkResData and type(NetworkResData.getGoodsCountByModelId) == "function" then
+                owned = tonumber(NetworkResData:getGoodsCountByModelId(item.SellGoodsModelId)) or 0
+            end
+        end)
+        local statusTxt = sold and "Đã bán" or string.format("Có: %d", owned)
+        return sold, statusTxt, sold and 0 or 1
+    end
+end
+local function mysteryGetBuyIconPath(item)
+    local buyType = tonumber(item.BuyResourceTypeSub)
+    local buyModelId = tonumber(item.BuyGoodsModelId) or 0
+    local iconPath = nil
+
+    if buyModelId > 0 then
+        pcall(function()
+            if GoodsModel and GoodsModel.items and GoodsModel.items[buyModelId] then
+                iconPath = GoodsModel.items[buyModelId].icon
+            end
+        end)
+    end
+
+    if not iconPath then
+        pcall(function()
+            if type(GetPlayerAttrImage) == "function" then
+                if ResourcetypeSub and buyType == tonumber(ResourcetypeSub.eDiamond) then
+                    iconPath = GetPlayerAttrImage(ResourcetypeSub.eDiamond)
+                elseif ResourcetypeSub and buyType == tonumber(ResourcetypeSub.eGold) then
+                    iconPath = GetPlayerAttrImage(ResourcetypeSub.eGold)
+                elseif ResourcetypeSub and buyType == tonumber(ResourcetypeSub.eHeroCoin) then
+                    iconPath = GetPlayerAttrImage(ResourcetypeSub.eHeroCoin)
+                else
+                    iconPath = GetPlayerAttrImage(ResourcetypeSub.eHeroCoin)
+                end
+            end
+        end)
+    end
+
+    return iconPath
+end
+
+local function mysteryCreateItemCard(item)
+    local cardNode = nil
+    pcall(function()
+        if type(createCardNode) == "function" and CardShowAttr then
+            cardNode = createCardNode({
+                resourceTypeSub = item.SellResourceTypeSub,
+                modelId = item.SellGoodsModelId,
+                num = tonumber(item.SellNum) or 1,
+                cardShowAttrs = { CardShowAttr.eBorder, CardShowAttr.eNum },
+                isTouch = false,
+            })
+        end
+    end)
+
+    if cardNode then
+        cardNode:setScale(0.56)
+        return cardNode
+    end
+
+    -- Fallback nếu createCardNode không sẵn sàng
+    local fallback = ccui.Layout:create()
+    fallback:setContentSize(cc.size(48, 48))
+    pcall(function()
+        fallback:setBackGroundColorType(ccui.LayoutBackGroundColorType.solid)
+        fallback:setBackGroundColor(cc.c3b(40, 55, 80))
+        fallback:setBackGroundColorOpacity(240)
+    end)
+    local txt = ui.newLabel({
+        text = "x" .. tostring(tonumber(item.SellNum) or 1),
+        font = "Arial",
+        size = 14,
+        color = cc.c3b(255, 255, 255),
+        x = 24,
+        y = 24,
+    })
+    if txt then fallback:addChild(txt, 1) end
+    return fallback
+end
+function Bot.refreshMysteryShopUi()
+    if not Bot.mysteryPanel or tolua.isnull(Bot.mysteryPanel) then return end
+    local st = Bot.mysteryShopState
+
+    if Bot.mysterySeniorTabBtn and not tolua.isnull(Bot.mysterySeniorTabBtn) then
+        local active = (st.tab == "senior")
+        Bot.mysterySeniorTabBtn:setTitleText(active and "[Shop Cao Cấp]" or "Shop Cao Cấp")
+        Bot.mysterySeniorTabBtn:setTitleColor(active and cc.c3b(120, 255, 120) or cc.c3b(225, 230, 240))
+    end
+    if Bot.mysterySvipTabBtn and not tolua.isnull(Bot.mysterySvipTabBtn) then
+        local active = (st.tab == "svip")
+        Bot.mysterySvipTabBtn:setTitleText(active and "[Shop SVIP]" or "Shop SVIP")
+        Bot.mysterySvipTabBtn:setTitleColor(active and cc.c3b(255, 225, 115) or cc.c3b(225, 230, 240))
+    end
+
+    if Bot.mysteryStatusLabel and not tolua.isnull(Bot.mysteryStatusLabel) then
+        pcall(function() Bot.mysteryStatusLabel:setString(tostring(st.status or "")) end)
+    end
+
+    if not Bot.mysteryListView or tolua.isnull(Bot.mysteryListView) then return end
+    pcall(function() Bot.mysteryListView:removeAllChildren() end)
+
+    local listW = 560
+    local rowH = 74
+
+    for idx, item in ipairs(st.items or {}) do
+        local row = ccui.Layout:create()
+        row:setContentSize(cc.size(listW, rowH))
+
+        local card = ccui.Layout:create()
+        card:setAnchorPoint(0, 0)
+        card:setContentSize(cc.size(listW, rowH - 6))
+        card:setPosition(0, 3)
+        pcall(function()
+            card:setBackGroundColorType(ccui.LayoutBackGroundColorType.solid)
+            card:setBackGroundColor(cc.c3b(20, 30, 48))
+            card:setBackGroundColorOpacity(225)
+        end)
+        row:addChild(card, 1)
+
+        local midY = (rowH - 6) * 0.5
+
+        -- Hình ảnh vật phẩm (card có icon + khung phẩm chất + số lượng)
+        local itemCard = mysteryCreateItemCard(item)
+        if itemCard then
+            itemCard:setPosition(38, midY)
+            card:addChild(itemCard, 2)
+        end
+
+        local itemName = mysteryGetItemName(item)
+        local sellNum = tonumber(item.SellNum) or 1
+        local _, _, buyNum, costName = mysteryGetCostInfo(item)
+        local isSoldOut, extraInfo = mysteryGetRemainInfo(item, st.tab)
+        local canAfford, affordReason = mysteryCanAfford(item)
+
+        local textX = 76
+        local line1 = string.format("#%d %s x%d", idx, itemName, sellNum)
+        local line2 = string.format("Giá: %d %s  |  %s", buyNum, costName, extraInfo)
+        if not isSoldOut and not canAfford and affordReason then
+            line2 = line2 .. " (" .. affordReason .. ")"
+        end
+
+        local lbl1 = ui.newLabel({
+            text = line1,
+            font = "Arial",
+            size = 16,
+            color = isSoldOut and cc.c3b(165, 165, 165) or cc.c3b(250, 250, 255),
+            x = textX,
+            y = 45,
+            dimensions = cc.size(375, 22),
+            align = ui.TEXT_ALIGN_LEFT,
+            valign = ui.TEXT_ALIGN_CENTER,
+        })
+        if lbl1 then
+            lbl1:setAnchorPoint(0, 0.5)
+            card:addChild(lbl1, 2)
+        end
+
+        -- Icon tiền tệ nhỏ ở dòng dưới
+        local buyIconPath = mysteryGetBuyIconPath(item)
+        local costTextX = textX
+        if buyIconPath and tostring(buyIconPath) ~= "" then
+            local okIcon, iconSp = pcall(function()
+                return cc.Sprite:create(tostring(buyIconPath))
+            end)
+            if okIcon and iconSp and not tolua.isnull(iconSp) then
+                local sz = iconSp:getContentSize()
+                if sz and sz.width > 0 and sz.height > 0 then
+                    local targetH = 20
+                    iconSp:setScale(targetH / sz.height)
+                end
+                iconSp:setPosition(textX + 10, 19)
+                card:addChild(iconSp, 3)
+                costTextX = textX + 24
+            end
+        end
+
+        local lbl2 = ui.newLabel({
+            text = line2,
+            font = "Arial",
+            size = 14,
+            color = isSoldOut and cc.c3b(145, 145, 145)
+                or (not canAfford and cc.c3b(255, 120, 120) or cc.c3b(150, 235, 175)),
+            x = costTextX,
+            y = 19,
+            dimensions = cc.size(455 - (costTextX - textX), 20),
+            align = ui.TEXT_ALIGN_LEFT,
+            valign = ui.TEXT_ALIGN_CENTER,
+        })
+        if lbl2 then
+            lbl2:setAnchorPoint(0, 0.5)
+            card:addChild(lbl2, 2)
+        end
+
+        local btnText = isSoldOut and "Hết" or (not canAfford and "Thiếu" or "Mua")
+        local buyBtn = ui.newButton({
+            normalImage = "c_7.png",
+            text = btnText,
+            fontSize = 17,
+            needOutLine = true,
+            scale = 0.72,
+            position = cc.p(listW - 62, midY),
+            clickAction = function()
+                if st.busy then return end
+                Bot.buyMysteryShopItem(st.tab, item)
+            end,
+        })
+        if buyBtn then
+            if isSoldOut then
+                buyBtn:setTitleColor(cc.c3b(160, 160, 160))
+                pcall(function() buyBtn:setTouchEnabled(false) end)
+            elseif not canAfford then
+                buyBtn:setTitleColor(cc.c3b(255, 130, 130))
+            else
+                buyBtn:setTitleColor(cc.c3b(120, 255, 120))
+            end
+            card:addChild(buyBtn, 3)
+        end
+
+        pcall(function() Bot.mysteryListView:pushBackCustomItem(row) end)
+    end
+end
+
+function Bot.fetchMysteryShopData(tab)
+    local targetTab = (tab == "svip") and "svip" or "senior"
+    local st = Bot.mysteryShopState
+    if st.busy then return end
+
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() then
+        st.status = "HttpRequest chưa sẵn sàng hoặc chưa đăng nhập"
+        Bot.refreshMysteryShopUi()
+        return
+    end
+
+    mysteryEnsureConfigs()
+    st.tab = targetTab
+    st.busy = true
+    st.status = (targetTab == "svip")
+        and "Đang tải Shop SVIP..."
+        or "Đang tải Shop Cao Cấp..."
+    Bot.refreshMysteryShopUi()
+
+    local method = (targetTab == "svip") and "SVipGetInfo" or "SeniorGetInfo"
+    local ok, err = pcall(HttpRequest, "MysteryShop", method, {}, function(res)
+        st.busy = false
+        if res and res.Status == 0 and type(res.Value) == "table" then
+            local goodsList = res.Value.MysteryShopGoodsList
+            local copied = {}
+            for _, v in ipairs(type(goodsList) == "table" and goodsList or {}) do
+                if type(v) == "table" then
+                    copied[#copied + 1] = {
+                        Id = v.Id,
+                        SellResourceTypeSub = v.SellResourceTypeSub,
+                        SellGoodsModelId = v.SellGoodsModelId,
+                        SellNum = v.SellNum,
+                        BuyResourceTypeSub = v.BuyResourceTypeSub,
+                        BuyGoodsModelId = v.BuyGoodsModelId,
+                        BuyNum = v.BuyNum,
+                        IsSell = v.IsSell,
+                        BuyCount = v.BuyCount,
+                    }
+                end
+            end
+
+            if targetTab == "svip" then
+                table.sort(copied, function(a, b)
+                    local qa, qb = 0, 0
+                    pcall(function()
+                        if type(GetResourceQuality) == "function" then
+                            qa = tonumber(GetResourceQuality(a.SellResourceTypeSub, a.SellGoodsModelId)) or 0
+                            qb = tonumber(GetResourceQuality(b.SellResourceTypeSub, b.SellGoodsModelId)) or 0
+                        end
+                    end)
+                    return qa > qb
+                end)
+            end
+
+            st.items = copied
+            st.status = string.format("%s: %d vật phẩm",
+                targetTab == "svip" and "Shop SVIP" or "Shop Cao Cấp",
+                #copied)
+            Bot.log("[MYSTERY] Tải %s -> %d món", method, #copied)
+        else
+            st.items = {}
+            st.status = string.format("Lỗi tải %s (Status=%s)", method, tostring(res and res.Status))
+            Bot.log("[MYSTERY] Lỗi tải %s (Status=%s)", method, tostring(res and res.Status))
+        end
+        Bot.refreshMysteryShopUi()
+    end)
+
+    if not ok then
+        st.busy = false
+        st.status = "Lỗi gửi yêu cầu: " .. tostring(err)
+        Bot.refreshMysteryShopUi()
+    end
+end
+
+function Bot.buyMysteryShopItem(tab, item)
+    if not item or item.Id == nil then return end
+    local st = Bot.mysteryShopState
+    if st.busy then return end
+
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() then
+        st.status = "HttpRequest chưa sẵn sàng hoặc chưa đăng nhập"
+        Bot.refreshMysteryShopUi()
+        return
+    end
+
+    mysteryEnsureConfigs()
+    local isSvip = (tab == "svip")
+    local isSoldOut, _, remain = mysteryGetRemainInfo(item, tab)
+    if isSoldOut or (isSvip and remain <= 0) then
+        st.status = isSvip and "Hôm nay đã hết lượt mua món này" or "Món này đã được mua"
+        Bot.refreshMysteryShopUi()
+        return
+    end
+
+    local canAfford, affordReason = mysteryCanAfford(item)
+    -- if not canAfford then
+    --     st.status = affordReason or "Không đủ tài nguyên để mua"
+    --     Bot.refreshMysteryShopUi()
+    --     return
+    -- end
+
+    local method = isSvip and "SVipMysteryShopBuyGoods" or "SeniorMysteryShopBuyGoods"
+    local itemName = mysteryGetItemName(item)
+
+    st.busy = true
+    st.status = string.format("Đang mua [%s]...", itemName)
+    Bot.refreshMysteryShopUi()
+
+    local ok, err = pcall(HttpRequest, "MysteryShop", method, { item.Id }, function(res)
+        st.busy = false
+        if res and res.Status == 0 then
+            if isSvip then
+                item.BuyCount = (tonumber(item.BuyCount) or 0) + 1
+            else
+                item.IsSell = 1
+            end
+
+            pcall(function()
+                if type(ShowRewardGoods) == "function" and res.Value and res.Value.BaseGetGameResourceList then
+                    ShowRewardGoods(res.Value.BaseGetGameResourceList)
+                end
+            end)
+
+            st.status = string.format("Mua thành công [%s]!", itemName)
+            Bot.log("[MYSTERY] Mua thành công %s Id=%s (%s)", method, tostring(item.Id), itemName)
+        else
+            st.status = string.format("Mua [%s] thất bại (Status=%s)", itemName, tostring(res and res.Status))
+            Bot.log("[MYSTERY] Mua thất bại %s Id=%s (Status=%s)", method, tostring(item.Id), tostring(res and res.Status))
+        end
+        Bot.refreshMysteryShopUi()
+    end)
+
+    if not ok then
+        st.busy = false
+        st.status = "Lỗi gửi lệnh mua: " .. tostring(err)
+        Bot.refreshMysteryShopUi()
+    end
+end
+
+function Bot.closeMysteryShopPanel()
+    if Bot.mysteryPanel and not tolua.isnull(Bot.mysteryPanel) then
+        pcall(function() Bot.mysteryPanel:removeFromParent() end)
+    end
+    Bot.mysteryPanel = nil
+    Bot.mysterySeniorTabBtn = nil
+    Bot.mysterySvipTabBtn = nil
+    Bot.mysteryStatusLabel = nil
+    Bot.mysteryListView = nil
+end
+function Bot.forceRefreshMysteryShop(tab, refreshType)
+    local targetTab = (tab == "svip") and "svip" or "senior"
+    local st = Bot.mysteryShopState
+    if st.busy then return end
+
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() then
+        st.status = "HttpRequest chưa sẵn sàng hoặc chưa đăng nhập"
+        Bot.refreshMysteryShopUi()
+        return
+    end
+
+    mysteryEnsureConfigs()
+    st.tab = targetTab
+    st.busy = true
+
+    local method = (targetTab == "svip") and "SVipRefreshtGoodsList" or "SeniorRefreshtGoodsList"
+    local args = (refreshType ~= nil) and { tonumber(refreshType) or refreshType } or {}
+    st.status = string.format("Đang gửi %s...", method)
+    Bot.refreshMysteryShopUi()
+
+    local ok, err = pcall(HttpRequest, "MysteryShop", method, args, function(res)
+        st.busy = false
+        if res and res.Status == 0 and type(res.Value) == "table" then
+            local goodsList = res.Value.MysteryShopGoodsList
+            if type(goodsList) == "table" then
+                local copied = {}
+                for _, v in ipairs(goodsList) do
+                    if type(v) == "table" then
+                        copied[#copied + 1] = {
+                            Id = v.Id,
+                            SellResourceTypeSub = v.SellResourceTypeSub,
+                            SellGoodsModelId = v.SellGoodsModelId,
+                            SellNum = v.SellNum,
+                            BuyResourceTypeSub = v.BuyResourceTypeSub,
+                            BuyGoodsModelId = v.BuyGoodsModelId,
+                            BuyNum = v.BuyNum,
+                            IsSell = v.IsSell,
+                            BuyCount = v.BuyCount,
+                        }
+                    end
+                end
+
+                if targetTab == "svip" then
+                    table.sort(copied, function(a, b)
+                        local qa, qb = 0, 0
+                        pcall(function()
+                            if type(GetResourceQuality) == "function" then
+                                qa = tonumber(GetResourceQuality(a.SellResourceTypeSub, a.SellGoodsModelId)) or 0
+                                qb = tonumber(GetResourceQuality(b.SellResourceTypeSub, b.SellGoodsModelId)) or 0
+                            end
+                        end)
+                        return qa > qb
+                    end)
+                end
+
+                st.items = copied
+                st.status = string.format("Đã làm mới (%d món)", #copied)
+            else
+                st.status = "Đã làm mới (Status=0)"
+            end
+            Bot.log("[MYSTERY] %s thành công", method)
+        else
+            st.status = string.format("Làm mới thất bại (Status=%s)", tostring(res and res.Status))
+            Bot.log("[MYSTERY] %s thất bại (Status=%s)", method, tostring(res and res.Status))
+        end
+        Bot.refreshMysteryShopUi()
+    end)
+
+    if not ok then
+        st.busy = false
+        st.status = "Lỗi gửi lệnh làm mới: " .. tostring(err)
+        Bot.refreshMysteryShopUi()
+    end
+end
+function Bot.openMysteryShopPanel(initialTab)
+    Bot.ensureRoot()
+    if not Bot.root or tolua.isnull(Bot.root) then return end
+    Bot.closeMysteryShopPanel()
+
+    local W, H = 620, 630
+    local dim = cc.LayerColor:create(cc.c4b(0, 0, 0, 175))
+    dim:setAnchorPoint(0, 0)
+    dim:setPosition(0, 0)
+    pcall(function() dim:setContentSize(cc.Director:getInstance():getWinSize()) end)
+    dim:setTouchEnabled(true)
+    pcall(function() dim:registerScriptTouchHandler(function() return true end) end)
+    Bot.root:addChild(dim, 230)
+
+    local bg = ccui.Layout:create()
+    bg:setAnchorPoint(0, 0)
+    bg:setContentSize(cc.size(W, H))
+    bg:setPosition((display.width - W) * 0.5, (display.height - H) * 0.5)
+    pcall(function()
+        bg:setBackGroundImage("c_43.png", ccui.TextureResType.localType)
+        bg:setBackGroundImageScale9Enabled(true)
+        if needScale9List and needScale9List["c_43.png"] then
+            bg:setBackGroundImageCapInsets(needScale9List["c_43.png"].capRect)
+        end
+    end)
+    dim:addChild(bg, 1)
+
+    local title = ui.newLabel({
+        text = "SHOP CAO CẤP & SVIP",
+        font = _FONT_TITLE or _FONT_DEFAULT,
+        size = 28,
+        color = ColorList and ColorList.ccGold or cc.c3b(255, 220, 120),
+        needOutLine = true,
+        x = W * 0.5,
+        y = H - 38,
+    })
+    if title then bg:addChild(title, 2) end
+
+    local close = ui.newButton({
+        normalImage = "c_15.png",
+        position = cc.p(W - 38, H - 38),
+        scale = 0.8,
+        clickAction = function() pcall(Bot.closeMysteryShopPanel) end,
+    })
+    if close then bg:addChild(close, 3) end
+
+    Bot.mysterySeniorTabBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Shop Cao Cấp",
+        fontSize = 17,
+        needOutLine = true,
+        scale = 0.72,
+        position = cc.p(W * 0.17, H - 88),
+        clickAction = function() Bot.fetchMysteryShopData("senior") end,
+    })
+    if Bot.mysterySeniorTabBtn then bg:addChild(Bot.mysterySeniorTabBtn, 2) end
+
+    Bot.mysterySvipTabBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Shop SVIP",
+        fontSize = 17,
+        needOutLine = true,
+        scale = 0.72,
+        position = cc.p(W * 0.41, H - 88),
+        clickAction = function() Bot.fetchMysteryShopData("svip") end,
+    })
+    if Bot.mysterySvipTabBtn then bg:addChild(Bot.mysterySvipTabBtn, 2) end
+
+    local reloadBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Tải lại",
+        fontSize = 17,
+        needOutLine = true,
+        scale = 0.72,
+        position = cc.p(W * 0.64, H - 88),
+        clickAction = function() Bot.fetchMysteryShopData(Bot.mysteryShopState.tab) end,
+    })
+    if reloadBtn then bg:addChild(reloadBtn, 2) end
+
+    local refreshApiBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Refresh",
+        fontSize = 17,
+        needOutLine = true,
+        scale = 0.72,
+        position = cc.p(W * 0.86, H - 88),
+        clickAction = function() Bot.forceRefreshMysteryShop(Bot.mysteryShopState.tab) end,
+    })
+    if refreshApiBtn then
+        refreshApiBtn:setTitleColor(cc.c3b(255, 225, 115))
+        bg:addChild(refreshApiBtn, 2)
+    end
+
+    local newRefreshBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Làm mới+",
+        fontSize = 16,
+        needOutLine = true,
+        scale = 0.70,
+        position = cc.p(W * 0.86, H - 122),
+        clickAction = function()
+            if type(Bot.createRefreshMysteryShop) == "function" then
+                Bot.createRefreshMysteryShop(Bot.mysteryShopState.tab, nil)
+            else
+                Bot.forceRefreshMysteryShop(Bot.mysteryShopState.tab)
+            end
+        end,
+    })
+    if newRefreshBtn then
+        newRefreshBtn:setTitleColor(cc.c3b(120, 255, 120))
+        bg:addChild(newRefreshBtn, 2)
+    end
+
+    Bot.mysteryStatusLabel = ui.newLabel({
+        text = Bot.mysteryShopState.status,
+        font = "Arial",
+        size = 16,
+        color = cc.c3b(25, 25, 25),
+        x = W * 0.5,
+        y = H - 142,
+        dimensions = cc.size(W - 50, 28),
+        align = ui.TEXT_ALIGN_CENTER,
+    })
+    if Bot.mysteryStatusLabel then bg:addChild(Bot.mysteryStatusLabel, 2) end
+
+    local lv = ccui.ListView:create()
+    lv:setDirection(ccui.ScrollViewDir.vertical)
+    lv:setBounceEnabled(true)
+    lv:setContentSize(cc.size(560, 435))
+    lv:setPosition(30, 26)
+    bg:addChild(lv, 2)
+    Bot.mysteryListView = lv
+
+    Bot.mysteryPanel = dim
+    Bot.fetchMysteryShopData(initialTab or Bot.mysteryShopState.tab or "senior")
+end
+
+-- ============================================================
+-- Chuyển Hóa Nhanh Tướng (Chừa lại tướng đã click chọn, loại trừ đội hình)
+-- ============================================================
+-- ============================================================
+-- Chuyển Hóa Nhanh Tướng (Chừa lại tướng đã click chọn, loại trừ đội hình)
+-- ============================================================
+-- ============================================================
+-- Chuyển Hóa Nhanh Tướng (Chừa lại tướng đã click chọn, loại trừ đội hình)
+-- ============================================================
+Bot.quickRefineBusy = false
+Bot.quickRefineKeepIds = Bot.quickRefineKeepIds or {} -- [tostring(hero.Id)] = true
+Bot.quickRefineQualityFilter = Bot.quickRefineQualityFilter or { mode = "all", value = nil }
+Bot.quickRefineMaxStep = nil -- nil = mọi bậc; 0/1/2/3 = chỉ chuyển hóa tướng có Step <= giá trị này
+
+local QUICK_REFINE_STEP_FILTERS = { nil, 0, 1, 2, 3 }
+
+local function buildQuickRefineQualityPresets()
+    pcall(function()
+        require("Config.HeroModel")
+        require("Config.QualityModel")
+    end)
+
+    local presets = {
+        { mode = "all", value = nil, label = "Phẩm: Tất cả" },
+        { mode = "color", value = 1, label = "Phẩm: Lục" },
+        { mode = "color", value = 2, label = "Phẩm: Lam" },
+        { mode = "color", value = 3, label = "Phẩm: Tím" },
+        { mode = "color", value = 4, label = "Phẩm: Cam" },
+        { mode = "color", value = 5, label = "Phẩm: Đỏ" },
+        { mode = "quality_le", value = 15, label = "Phẩm: <= 15" },
+        { mode = "quality_le", value = 18, label = "Phẩm: <= 18" },
+    }
+
+    -- Bổ sung thêm các giá trị quality thực tế từ HeroModel/QualityModel nếu có giá trị riêng biệt
+    local seen = {}
+    for _, p in ipairs(presets) do
+        seen[p.mode .. ":" .. tostring(p.value)] = true
+    end
+
+    local extraQualities = {}
+    if HeroModel and type(HeroModel.items) == "table" then
+        for _, hm in pairs(HeroModel.items) do
+            local q = tonumber(hm and hm.quality)
+            if q and q > 0 and not extraQualities[q] then
+                extraQualities[q] = true
+            end
+        end
+    end
+
+    local sortedQ = {}
+    for q in pairs(extraQualities) do
+        sortedQ[#sortedQ + 1] = q
+    end
+    table.sort(sortedQ)
+
+    for _, q in ipairs(sortedQ) do
+        local key = "quality_eq:" .. tostring(q)
+        if not seen[key] then
+            local qName = nil
+            if QualityModel and type(QualityModel.items) == "table" and QualityModel.items[q] then
+                qName = QualityModel.items[q].name
+            end
+            presets[#presets + 1] = {
+                mode = "quality_eq",
+                value = q,
+                label = qName and ("Phẩm: " .. tostring(qName)) or string.format("Phẩm: %d", q),
+            }
+            seen[key] = true
+        end
+    end
+
+    return presets
+end
+
+local function cycleQuickRefineQualityFilter()
+    local presets = buildQuickRefineQualityPresets()
+    local cur = Bot.quickRefineQualityFilter or { mode = "all", value = nil }
+    local nextIdx = 1
+    for i, p in ipairs(presets) do
+        if p.mode == cur.mode and tostring(p.value) == tostring(cur.value) then
+            nextIdx = (i % #presets) + 1
+            break
+        end
+    end
+    Bot.quickRefineQualityFilter = presets[nextIdx]
+end
+
+local function quickRefineQualityLabel()
+    local f = Bot.quickRefineQualityFilter
+    if not f or f.mode == "all" then
+        return "Phẩm: Tất cả"
+    end
+    return tostring(f.label or "Phẩm: Tùy chọn")
+end
+
+local function matchQuickRefineQuality(hm, qFilter)
+    if not qFilter or qFilter.mode == "all" then
+        return true
+    end
+    local qVal = tonumber(hm and hm.quality) or 0
+    local qm = (QualityModel and type(QualityModel.items) == "table") and QualityModel.items[qVal] or nil
+    local cLv = tonumber(qm and (qm.colorLV or qm.colorLv or qm.ColorLV))
+
+    if qFilter.mode == "color" then
+        local targetColor = tonumber(qFilter.value) or 0
+        if cLv ~= nil then
+            return cLv == targetColor
+        end
+        return qVal == targetColor
+    elseif qFilter.mode == "quality_le" then
+        return qVal <= (tonumber(qFilter.value) or 0)
+    elseif qFilter.mode == "quality_eq" then
+        return qVal == (tonumber(qFilter.value) or 0)
+    end
+    return true
+end
+
+local function refineFormationHeroIdSet()
+    local inTeam = {}
+    pcall(function()
+        if NetworkResData and type(NetworkResData.getFormationInfo) == "function" then
+            local formation = NetworkResData:getFormationInfo(true)
+            if type(formation) == "table" and type(formation.SlotInfos) == "table" then
+                for _, slot in ipairs(formation.SlotInfos) do
+                    if slot and slot.HeroId and slot.HeroId ~= 0 and slot.HeroId ~= "" then
+                        inTeam[tostring(slot.HeroId)] = true
+                    end
+                end
+            end
+        end
+    end)
+    return inTeam
+end
+
+local function isHeroInFormationDirect(hero, formationSet)
+    if not hero or hero.Id == nil then return true end
+    local key = tostring(hero.Id)
+    if formationSet and formationSet[key] then
+        return true
+    end
+    local ok, res = pcall(function()
+        if NetworkResData and type(NetworkResData.heroInFormation) == "function" then
+            return NetworkResData:heroInFormation(hero.Id)
+        end
+        return false
+    end)
+    return ok and res == true
+end
+
+local function cycleQuickRefineStepFilter()
+    local cur = Bot.quickRefineMaxStep
+    local nextIdx = 1
+    for i, v in ipairs(QUICK_REFINE_STEP_FILTERS) do
+        if v == cur then
+            nextIdx = (i % #QUICK_REFINE_STEP_FILTERS) + 1
+            break
+        end
+    end
+    Bot.quickRefineMaxStep = QUICK_REFINE_STEP_FILTERS[nextIdx]
+end
+
+local function quickRefineStepFilterLabel()
+    if Bot.quickRefineMaxStep == nil then
+        return "Bậc: Tất cả"
+    end
+    return string.format("Bậc: <= %d", tonumber(Bot.quickRefineMaxStep) or 0)
+end
+
+local function isHeroEligibleForQuickRefine(hero, qFilter, maxStep)
+    if not hero or not hero.Id or not hero.HeroModelId then return false end
+    local hm = HeroModel and HeroModel.items and HeroModel.items[hero.HeroModelId]
+    if not hm then return false end
+    if hm.outputResource == "" then return false end
+
+    if maxStep ~= nil then
+        local step = tonumber(hero.Step) or 0
+        if step > (tonumber(maxStep) or 0) then
+            return false
+        end
+    end
+
+    if not matchQuickRefineQuality(hm, qFilter) then
+        return false
+    end
+    return true
+end
+
+local function getQuickRefineCandidateHeroes(qFilter, maxStep)
+    pcall(function()
+        require("Config.HeroModel")
+        require("Config.QualityModel")
+        require("Config.GoodsModel")
+    end)
+
+    local allHeroes = {}
+    pcall(function()
+        if NetworkResData and type(NetworkResData.getHeroList) == "function" then
+            allHeroes = NetworkResData:getHeroList(false) or {}
+        end
+    end)
+
+    local formationSet = refineFormationHeroIdSet()
+    local candidates = {}
+
+    for _, h in ipairs(allHeroes) do
+        if type(h) == "table" and h.Id ~= nil then
+            if not isHeroInFormationDirect(h, formationSet)
+                and isHeroEligibleForQuickRefine(h, qFilter, maxStep) then
+                candidates[#candidates + 1] = h
+            end
+        end
+    end
+
+    table.sort(candidates, function(a, b)
+        local hmA = HeroModel and HeroModel.items and HeroModel.items[a.HeroModelId]
+        local hmB = HeroModel and HeroModel.items and HeroModel.items[b.HeroModelId]
+        local qA = (hmA and tonumber(hmA.quality)) or 0
+        local qB = (hmB and tonumber(hmB.quality)) or 0
+        if qA ~= qB then return qA < qB end
+        local sA = tonumber(a.Step) or 0
+        local sB = tonumber(b.Step) or 0
+        if sA ~= sB then return sA < sB end
+        local mA = tonumber(a.HeroModelId) or 0
+        local mB = tonumber(b.HeroModelId) or 0
+        if mA ~= mB then return mA < mB end
+        return tostring(a.Id) < tostring(b.Id)
+    end)
+
+    return candidates
+end
+
+local function formatRefineResourceName(resType, modelId)
+    local rType = tonumber(resType) or 0
+    local mId = tonumber(modelId) or 0
+    local ok, name = pcall(function()
+        if type(GetResourceName) == "function" then
+            return GetResourceName(rType, mId)
+        end
+    end)
+    if ok and type(name) == "string" and name ~= "" then
+        return name
+    end
+    if ResourcetypeSub then
+        if rType == tonumber(ResourcetypeSub.eHeroCoin) then return "Hồn Lực" end
+        if rType == tonumber(ResourcetypeSub.eGold) then return "Vàng" end
+        if rType == tonumber(ResourcetypeSub.eDiamond) then return "Kim Cương" end
+    end
+    if GoodsModel and GoodsModel.items and GoodsModel.items[mId] and GoodsModel.items[mId].name then
+        return tostring(GoodsModel.items[mId].name)
+    end
+    return string.format("ID %d", mId > 0 and mId or rType)
+end
+
+local function parseHeroOutputResources(outputStr)
+    local parsed = {}
+    if type(outputStr) ~= "string" or outputStr == "" then
+        return parsed
+    end
+
+    if type(AnalysisStrResList) == "function" then
+        local ok, list = pcall(AnalysisStrResList, outputStr)
+        if ok and type(list) == "table" and #list > 0 then
+            for _, entry in ipairs(list) do
+                if type(entry) == "table" then
+                    local rType = tonumber(entry.resType or entry.ResourceTypeSub or entry.typeID)
+                    local mId = tonumber(entry.modelId or entry.ModelId or entry.ID) or 0
+                    local cnt = tonumber(entry.num or entry.count or entry.Num) or 0
+                    if rType and cnt > 0 then
+                        parsed[#parsed + 1] = { resType = rType, modelId = mId, count = cnt }
+                    end
+                end
+            end
+            if #parsed > 0 then return parsed end
+        end
+    end
+
+    for token in string.gmatch(outputStr, "[^|;]+") do
+        local a, b, c = token:match("^%s*(%-?%d+)%s*,%s*(%-?%d+)%s*,%s*(%-?%d+)%s*$")
+        if a and b and c then
+            local rType, mId, cnt = tonumber(a), tonumber(b), tonumber(c)
+            if rType and cnt and cnt > 0 then
+                parsed[#parsed + 1] = { resType = rType, modelId = mId or 0, count = cnt }
+            end
+        end
+    end
+
+    return parsed
+end
+
+local function calculateExpectedRefineRewards(heroesToRefine)
+    local totals = {}
+    local order = {}
+
+    for _, hero in ipairs(heroesToRefine or {}) do
+        local hm = HeroModel and HeroModel.items and HeroModel.items[hero.HeroModelId]
+        local items = parseHeroOutputResources(hm and hm.outputResource)
+        for _, it in ipairs(items) do
+            local key = tostring(it.resType) .. ":" .. tostring(it.modelId)
+            if not totals[key] then
+                totals[key] = {
+                    resType = it.resType,
+                    modelId = it.modelId,
+                    name = formatRefineResourceName(it.resType, it.modelId),
+                    count = 0,
+                }
+                order[#order + 1] = key
+            end
+            totals[key].count = totals[key].count + it.count
+        end
+    end
+
+    local result = {}
+    for _, key in ipairs(order) do
+        result[#result + 1] = totals[key]
+    end
+    return result
+end
+
+local function formatExpectedRewardsText(rewards)
+    if not rewards or #rewards == 0 then
+        return "Nhận dự kiến: —"
+    end
+    local parts = {}
+    for _, r in ipairs(rewards) do
+        parts[#parts + 1] = string.format("%s +%d", tostring(r.name), math.floor(tonumber(r.count) or 0))
+    end
+    return "Nhận dự kiến: " .. table.concat(parts, ", ")
+end
+
+local function createResourceRewardIconNode(reward)
+    local rType = tonumber(reward and reward.resType) or 0
+    local mId = tonumber(reward and reward.modelId) or 0
+    local cnt = math.floor(tonumber(reward and reward.count) or 0)
+
+    local box = ccui.Layout:create()
+    box:setContentSize(cc.size(86, 42))
+
+    local iconNode = nil
+    pcall(function()
+        if type(createCardNode) == "function" and CardShowAttr then
+            iconNode = createCardNode({
+                resourceTypeSub = rType,
+                modelId = mId,
+                cardShowAttrs = { CardShowAttr.eBorder },
+                isTouch = false,
+            })
+        end
+    end)
+
+    if not iconNode then
+        pcall(function()
+            local iconPath = nil
+            if type(GetResourceIcon) == "function" then
+                iconPath = GetResourceIcon(rType, mId)
+            elseif GoodsModel and GoodsModel.items and GoodsModel.items[mId] and GoodsModel.items[mId].icon then
+                iconPath = GoodsModel.items[mId].icon
+            end
+            if iconPath and iconPath ~= "" then
+                iconNode = cc.Sprite:create(iconPath)
+            end
+        end)
+    end
+
+    if iconNode then
+        pcall(function()
+            local sz = iconNode:getContentSize()
+            if sz and sz.width > 0 and sz.height > 0 then
+                local sc = math.min(34 / sz.width, 34 / sz.height)
+                iconNode:setScale(sc)
+            else
+                iconNode:setScale(0.38)
+            end
+            iconNode:setPosition(20, 21)
+        end)
+        box:addChild(iconNode, 2)
+    else
+        local badge = ccui.Layout:create()
+        badge:setContentSize(cc.size(32, 32))
+        badge:setPosition(4, 5)
+        pcall(function()
+            badge:setBackGroundColorType(ccui.LayoutBackGroundColorType.solid)
+            badge:setBackGroundColor(cc.c3b(45, 70, 105))
+            badge:setBackGroundColorOpacity(235)
+        end)
+        local shortLbl = ui.newLabel({
+            text = string.sub(tostring(reward and reward.name or "RES"), 1, 3),
+            font = "Arial",
+            size = 11,
+            color = cc.c3b(255, 255, 255),
+            x = 16,
+            y = 16,
+        })
+        if shortLbl then badge:addChild(shortLbl, 1) end
+        box:addChild(badge, 2)
+    end
+
+    local numLbl = ui.newLabel({
+        text = "+" .. tostring(cnt),
+        font = "Arial",
+        size = 13,
+        color = cc.c3b(145, 255, 165),
+        x = 41,
+        y = 21,
+        dimensions = cc.size(44, 34),
+        align = ui.TEXT_ALIGN_LEFT,
+        valign = ui.TEXT_ALIGN_CENTER,
+    })
+    if numLbl then
+        numLbl:setAnchorPoint(0, 0.5)
+        box:addChild(numLbl, 3)
+    end
+
+    return box
+end
+
+local function rebuildRewardIconStrip(rewards)
+    if not Bot.quickRefineRewardStrip or tolua.isnull(Bot.quickRefineRewardStrip) then return end
+    pcall(function() Bot.quickRefineRewardStrip:removeAllChildren() end)
+
+    if not rewards or #rewards == 0 then
+        local emptyLbl = ui.newLabel({
+            text = "Chưa có tài nguyên dự kiến",
+            font = "Arial",
+            size = 13,
+            color = cc.c3b(185, 195, 210),
+            x = 8,
+            y = 22,
+        })
+        if emptyLbl then
+            emptyLbl:setAnchorPoint(0, 0.5)
+            Bot.quickRefineRewardStrip:addChild(emptyLbl, 1)
+        end
+        return
+    end
+
+    local curX = 6
+    local gap = 6
+    for _, r in ipairs(rewards) do
+        local item = createResourceRewardIconNode(r)
+        if item then
+            item:setPosition(curX, 2)
+            Bot.quickRefineRewardStrip:addChild(item, 1)
+            curX = curX + 86 + gap
+        end
+    end
+
+    pcall(function()
+        local innerW = math.max(540, curX + 10)
+        Bot.quickRefineRewardStrip:setInnerContainerSize(cc.size(innerW, 46))
+    end)
+end
+
+local function createHeroIconForRefine(hero)
+    local modelId = tonumber(hero and hero.HeroModelId) or 0
+    local card = nil
+    pcall(function()
+        if type(createCardNode) == "function" and CardShowAttr and ResourcetypeSub then
+            card = createCardNode({
+                resourceTypeSub = ResourcetypeSub.eHero,
+                modelId = modelId,
+                cardShowAttrs = {
+                    CardShowAttr.eBorder,
+                    CardShowAttr.eHeroRace,
+                    CardShowAttr.eLevel,
+                },
+                isTouch = false,
+                instanceData = hero,
+            })
+        end
+    end)
+    if card then
+        card:setScale(0.58)
+        return card
+    end
+
+    local holder = ccui.Layout:create()
+    holder:setContentSize(cc.size(54, 54))
+    pcall(function()
+        holder:setBackGroundColorType(ccui.LayoutBackGroundColorType.solid)
+        holder:setBackGroundColor(cc.c3b(35, 48, 72))
+        holder:setBackGroundColorOpacity(235)
+    end)
+    local hm = HeroModel and HeroModel.items and HeroModel.items[modelId]
+    local lbl = ui.newLabel({
+        text = tostring((hm and hm.name) or modelId),
+        font = "Arial",
+        size = 12,
+        color = cc.c3b(255, 255, 255),
+        x = 27,
+        y = 27,
+        dimensions = cc.size(50, 48),
+        align = ui.TEXT_ALIGN_CENTER,
+    })
+    if lbl then holder:addChild(lbl, 1) end
+    return holder
+end
+
+function Bot.closeQuickRefinePanel()
+    if Bot.quickRefinePanel and not tolua.isnull(Bot.quickRefinePanel) then
+        pcall(function() Bot.quickRefinePanel:removeFromParent() end)
+    end
+    Bot.quickRefinePanel = nil
+    Bot.quickRefineListView = nil
+    Bot.quickRefineSummaryLabel = nil
+    Bot.quickRefineRewardStrip = nil
+    Bot.quickRefineFilterBtn = nil
+    Bot.quickRefineStepBtn = nil
+    Bot.quickRefineRunBtn = nil
+end
+
+function Bot.refreshQuickRefineUi()
+    if not Bot.quickRefinePanel or tolua.isnull(Bot.quickRefinePanel) then return end
+
+    local candidates = getQuickRefineCandidateHeroes(Bot.quickRefineQualityFilter, Bot.quickRefineMaxStep)
+    local keptCount = 0
+    local heroesToRefine = {}
+
+    for _, h in ipairs(candidates) do
+        if Bot.quickRefineKeepIds[tostring(h.Id)] then
+            keptCount = keptCount + 1
+        else
+            heroesToRefine[#heroesToRefine + 1] = h
+        end
+    end
+
+    local toRefineCount = #heroesToRefine
+    local expectedRewards = calculateExpectedRefineRewards(heroesToRefine)
+
+    if Bot.quickRefineSummaryLabel and not tolua.isnull(Bot.quickRefineSummaryLabel) then
+        pcall(function()
+            Bot.quickRefineSummaryLabel:setString(string.format(
+                "Phù hợp: %d  |  Chừa lại: %d  |  Chuyển hóa: %d",
+                #candidates, keptCount, toRefineCount))
+        end)
+    end
+
+    rebuildRewardIconStrip(expectedRewards)
+
+    if Bot.quickRefineFilterBtn and not tolua.isnull(Bot.quickRefineFilterBtn) then
+        Bot.quickRefineFilterBtn:setTitleText(quickRefineQualityLabel())
+        Bot.quickRefineFilterBtn:setTitleColor(
+            (Bot.quickRefineQualityFilter and Bot.quickRefineQualityFilter.mode ~= "all")
+                and cc.c3b(255, 225, 115) or cc.c3b(240, 245, 255))
+    end
+
+    if Bot.quickRefineStepBtn and not tolua.isnull(Bot.quickRefineStepBtn) then
+        Bot.quickRefineStepBtn:setTitleText(quickRefineStepFilterLabel())
+        Bot.quickRefineStepBtn:setTitleColor(
+            Bot.quickRefineMaxStep ~= nil and cc.c3b(255, 225, 115) or cc.c3b(240, 245, 255))
+    end
+
+    if Bot.quickRefineRunBtn and not tolua.isnull(Bot.quickRefineRunBtn) then
+        if Bot.quickRefineBusy then
+            Bot.quickRefineRunBtn:setTitleText("Đang xử lý...")
+            Bot.quickRefineRunBtn:setTitleColor(cc.c3b(255, 225, 115))
+        else
+            Bot.quickRefineRunBtn:setTitleText(string.format("Chuyển hóa (%d)", toRefineCount))
+            Bot.quickRefineRunBtn:setTitleColor(
+                toRefineCount > 0 and cc.c3b(120, 255, 120) or cc.c3b(180, 180, 180))
+        end
+    end
+
+    if not Bot.quickRefineListView or tolua.isnull(Bot.quickRefineListView) then return end
+    pcall(function() Bot.quickRefineListView:removeAllChildren() end)
+
+    local listW = 540
+    local rowH = 72
+
+    for _, hero in ipairs(candidates) do
+        local hKey = tostring(hero.Id)
+        local isKept = Bot.quickRefineKeepIds[hKey] == true
+        local hm = HeroModel and HeroModel.items and HeroModel.items[hero.HeroModelId]
+        local hName = (hm and hm.name) or ("Tướng #" .. tostring(hero.HeroModelId))
+        local lv = tonumber(hero.Lv) or 1
+        local step = tonumber(hero.Step) or 0
+        local qVal = tonumber(hm and hm.quality) or 0
+
+        local row = ccui.Layout:create()
+        row:setContentSize(cc.size(listW, rowH))
+
+        local cardBg = ccui.Layout:create()
+        cardBg:setAnchorPoint(0, 0)
+        cardBg:setContentSize(cc.size(listW, rowH - 6))
+        cardBg:setPosition(0, 3)
+        cardBg:setTouchEnabled(true)
+        pcall(function()
+            cardBg:setBackGroundColorType(ccui.LayoutBackGroundColorType.solid)
+            if isKept then
+                cardBg:setBackGroundColor(cc.c3b(72, 48, 16))
+            else
+                cardBg:setBackGroundColor(cc.c3b(20, 32, 52))
+            end
+            cardBg:setBackGroundColorOpacity(235)
+        end)
+
+        local function toggleKeep()
+            if Bot.quickRefineBusy then return end
+            if Bot.quickRefineKeepIds[hKey] then
+                Bot.quickRefineKeepIds[hKey] = nil
+            else
+                Bot.quickRefineKeepIds[hKey] = true
+            end
+            Bot.refreshQuickRefineUi()
+        end
+
+        pcall(function()
+            cardBg:addClickEventListener(function() toggleKeep() end)
+        end)
+        row:addChild(cardBg, 1)
+
+        local iconNode = createHeroIconForRefine(hero)
+        if iconNode then
+            iconNode:setPosition(40, (rowH - 6) * 0.5)
+            cardBg:addChild(iconNode, 2)
+        end
+
+        local nameLbl = ui.newLabel({
+            text = string.format("%s  (Lv.%d | Bậc %d | Phẩm %d)", hName, lv, step, qVal),
+            font = "Arial",
+            size = 15,
+            color = isKept and cc.c3b(255, 220, 120) or cc.c3b(245, 250, 255),
+            x = 82,
+            y = 43,
+            dimensions = cc.size(315, 22),
+            align = ui.TEXT_ALIGN_LEFT,
+            valign = ui.TEXT_ALIGN_CENTER,
+        })
+        if nameLbl then
+            nameLbl:setAnchorPoint(0, 0.5)
+            cardBg:addChild(nameLbl, 2)
+        end
+
+        local stateLbl = ui.newLabel({
+            text = isKept and "ĐÃ CHỪA LẠI (Bấm để bỏ chừa)" or "SẼ CHUYỂN HÓA (Bấm để chừa lại)",
+            font = "Arial",
+            size = 14,
+            color = isKept and cc.c3b(255, 195, 95) or cc.c3b(135, 235, 165),
+            x = 82,
+            y = 19,
+            dimensions = cc.size(320, 20),
+            align = ui.TEXT_ALIGN_LEFT,
+            valign = ui.TEXT_ALIGN_CENTER,
+        })
+        if stateLbl then
+            stateLbl:setAnchorPoint(0, 0.5)
+            cardBg:addChild(stateLbl, 2)
+        end
+
+        local tagBtn = ui.newButton({
+            normalImage = "c_7.png",
+            text = isKept and "Giữ lại" or "Chừa",
+            fontSize = 16,
+            needOutLine = true,
+            scale = 0.72,
+            position = cc.p(listW - 58, (rowH - 6) * 0.5),
+            clickAction = function() toggleKeep() end,
+        })
+        if tagBtn then
+            tagBtn:setTitleColor(isKept and cc.c3b(255, 215, 100) or cc.c3b(255, 145, 145))
+            cardBg:addChild(tagBtn, 3)
+        end
+
+        pcall(function() Bot.quickRefineListView:pushBackCustomItem(row) end)
+    end
+end
+
+function Bot.runQuickHeroRefine()
+    if Bot.quickRefineBusy then return end
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() then
+        Bot.log("Chuyển hóa nhanh: HttpRequest chưa sẵn sàng hoặc chưa đăng nhập")
+        return
+    end
+
+    local candidates = getQuickRefineCandidateHeroes(Bot.quickRefineQualityFilter, Bot.quickRefineMaxStep)
+    local formationSet = refineFormationHeroIdSet()
+    local idList = {}
+    local refinedHeroes = {}
+
+    for _, h in ipairs(candidates) do
+        local hKey = tostring(h.Id)
+        if not isHeroInFormationDirect(h, formationSet) and not Bot.quickRefineKeepIds[hKey] then
+            idList[#idList + 1] = h.Id
+            refinedHeroes[#refinedHeroes + 1] = h
+        end
+    end
+
+    if #idList == 0 then
+        Bot.log("Chuyển hóa nhanh: không có tướng nào đủ điều kiện để chuyển hóa")
+        if ui and ui.showFlashView then
+            ui.showFlashView({ text = "Không có tướng nào cần chuyển hóa" })
+        end
+        return
+    end
+
+    local expectedRewards = calculateExpectedRefineRewards(refinedHeroes)
+    Bot.quickRefineBusy = true
+    Bot.refreshQuickRefineUi()
+    Bot.log("Chuyển hóa nhanh: bắt đầu chuyển hóa %d tướng (%s)",
+        #idList, formatExpectedRewardsText(expectedRewards))
+
+    local batchSize = 20
+    local totalSuccess = 0
+    local cursor = 1
+
+    local function sendNextBatch()
+        if cursor > #idList then
+            Bot.quickRefineBusy = false
+            Bot.log("Chuyển hóa nhanh hoàn tất: đã chuyển hóa %d tướng", totalSuccess)
+            Bot.refreshQuickRefineUi()
+            local scene = runningScene()
+            if scene and totalSuccess > 0 then
+                pcall(function()
+                    local msg = require("Common.MessageBoxLayer").new({
+                        bgImage = "c_43.png",
+                        title = "Chuyển Hóa Nhanh Hoàn Tất",
+                        content = string.format("Đã chuyển hóa %d tướng.\nCác tướng trong đội hình và tướng bạn chọn đã được giữ nguyên.", totalSuccess),
+                        middleBtnTitle = "Đóng",
+                    })
+                    scene:addChild(msg, 1000)
+                end)
+            end
+            return
+        end
+
+        local batch = {}
+        local countInBatch = 0
+        while cursor <= #idList and countInBatch < batchSize do
+            batch[#batch + 1] = idList[cursor]
+            cursor = cursor + 1
+            countInBatch = countInBatch + 1
+        end
+
+        local ok, err = pcall(HttpRequest, "Hero", "HeroRefine", { batch }, function(res)
+            if res and res.Status == 0 then
+                totalSuccess = totalSuccess + #batch
+                pcall(function()
+                    if type(ShowRewardGoods) == "function" and res.Value and res.Value.BaseGetGameResourceList then
+                        ShowRewardGoods(res.Value.BaseGetGameResourceList)
+                    end
+                end)
+                Bot.delay(0.2, sendNextBatch)
+            else
+                Bot.quickRefineBusy = false
+                Bot.log("Chuyển hóa nhanh lỗi lô (Status=%s), đã chuyển hóa %d tướng",
+                    tostring(res and res.Status), totalSuccess)
+                Bot.refreshQuickRefineUi()
+            end
+        end)
+
+        if not ok then
+            Bot.quickRefineBusy = false
+            Bot.log("Chuyển hóa nhanh lỗi gửi yêu cầu: %s", tostring(err))
+            Bot.refreshQuickRefineUi()
+        end
+    end
+
+    sendNextBatch()
+end
+
+function Bot.openQuickHeroRefinePanel()
+    Bot.ensureRoot()
+    if not Bot.root or tolua.isnull(Bot.root) then return end
+    Bot.closeQuickRefinePanel()
+
+    local W, H = 600, 665
+    local dim = cc.LayerColor:create(cc.c4b(0, 0, 0, 175))
+    dim:setAnchorPoint(0, 0)
+    dim:setPosition(0, 0)
+    pcall(function() dim:setContentSize(cc.Director:getInstance():getWinSize()) end)
+    dim:setTouchEnabled(true)
+    pcall(function() dim:registerScriptTouchHandler(function() return true end) end)
+    Bot.root:addChild(dim, 235)
+
+    local bg = ccui.Layout:create()
+    bg:setAnchorPoint(0, 0)
+    bg:setContentSize(cc.size(W, H))
+    bg:setPosition((display.width - W) * 0.5, (display.height - H) * 0.5)
+    pcall(function()
+        bg:setBackGroundImage("c_43.png", ccui.TextureResType.localType)
+        bg:setBackGroundImageScale9Enabled(true)
+        if needScale9List and needScale9List["c_43.png"] then
+            bg:setBackGroundImageCapInsets(needScale9List["c_43.png"].capRect)
+        end
+    end)
+    dim:addChild(bg, 1)
+
+    local title = ui.newLabel({
+        text = "CHUYỂN HÓA NHANH TƯỚNG",
+        font = _FONT_TITLE or _FONT_DEFAULT,
+        size = 26,
+        color = ColorList and ColorList.ccGold or cc.c3b(255, 220, 120),
+        needOutLine = true,
+        x = W * 0.5,
+        y = H - 34,
+    })
+    if title then bg:addChild(title, 2) end
+
+    local close = ui.newButton({
+        normalImage = "c_15.png",
+        position = cc.p(W - 36, H - 34),
+        scale = 0.8,
+        clickAction = function() pcall(Bot.closeQuickRefinePanel) end,
+    })
+    if close then bg:addChild(close, 3) end
+
+    Bot.quickRefineSummaryLabel = ui.newLabel({
+        text = "",
+        font = "Arial",
+        size = 15,
+        color = cc.c3b(255, 235, 150),
+        x = W * 0.5,
+        y = H - 66,
+        dimensions = cc.size(W - 50, 22),
+        align = ui.TEXT_ALIGN_CENTER,
+    })
+    if Bot.quickRefineSummaryLabel then bg:addChild(Bot.quickRefineSummaryLabel, 2) end
+
+    local rewardStrip = ccui.ScrollView:create()
+    rewardStrip:setDirection(ccui.ScrollViewDir.horizontal)
+    rewardStrip:setBounceEnabled(true)
+    rewardStrip:setScrollBarEnabled(false)
+    rewardStrip:setContentSize(cc.size(540, 46))
+    rewardStrip:setInnerContainerSize(cc.size(540, 46))
+    rewardStrip:setPosition(30, H - 116)
+    pcall(function()
+        rewardStrip:setBackGroundColorType(ccui.LayoutBackGroundColorType.solid)
+        rewardStrip:setBackGroundColor(cc.c3b(16, 26, 44))
+        rewardStrip:setBackGroundColorOpacity(210)
+    end)
+    bg:addChild(rewardStrip, 2)
+    Bot.quickRefineRewardStrip = rewardStrip
+
+    local rowBtnY = H - 146
+    Bot.quickRefineFilterBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Phẩm",
+        fontSize = 14,
+        needOutLine = true,
+        scale = 0.65,
+        position = cc.p(W * 0.16, rowBtnY),
+        clickAction = function()
+            if Bot.quickRefineBusy then return end
+            cycleQuickRefineQualityFilter()
+            Bot.refreshQuickRefineUi()
+        end,
+    })
+    if Bot.quickRefineFilterBtn then bg:addChild(Bot.quickRefineFilterBtn, 2) end
+
+    Bot.quickRefineStepBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Bậc",
+        fontSize = 14,
+        needOutLine = true,
+        scale = 0.65,
+        position = cc.p(W * 0.39, rowBtnY),
+        clickAction = function()
+            if Bot.quickRefineBusy then return end
+            cycleQuickRefineStepFilter()
+            Bot.refreshQuickRefineUi()
+        end,
+    })
+    if Bot.quickRefineStepBtn then bg:addChild(Bot.quickRefineStepBtn, 2) end
+
+    local clearKeepBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Bỏ chừa",
+        fontSize = 14,
+        needOutLine = true,
+        scale = 0.65,
+        position = cc.p(W * 0.62, rowBtnY),
+        clickAction = function()
+            if Bot.quickRefineBusy then return end
+            Bot.quickRefineKeepIds = {}
+            Bot.refreshQuickRefineUi()
+        end,
+    })
+    if clearKeepBtn then bg:addChild(clearKeepBtn, 2) end
+
+    Bot.quickRefineRunBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "Chuyển hóa",
+        fontSize = 14,
+        needOutLine = true,
+        scale = 0.65,
+        position = cc.p(W * 0.85, rowBtnY),
+        clickAction = function() Bot.runQuickHeroRefine() end,
+    })
+    if Bot.quickRefineRunBtn then bg:addChild(Bot.quickRefineRunBtn, 2) end
+
+    local lv = ccui.ListView:create()
+    lv:setDirection(ccui.ScrollViewDir.vertical)
+    lv:setBounceEnabled(true)
+    lv:setContentSize(cc.size(540, 440))
+    lv:setPosition(30, 24)
+    bg:addChild(lv, 2)
+    Bot.quickRefineListView = lv
+
+    Bot.quickRefinePanel = dim
+    Bot.refreshQuickRefineUi()
+end
+
+
+-- ============================================================
 -- Auto Daily (claim credits + boxes, optional complete-all)
 -- ============================================================
 function Bot.finishDaily(okMsg)
@@ -5646,10 +7379,12 @@ local function getPanelPages()
                     end
                     Bot.openRebirthHeroSelector()
                 end,
-          
-           
-         
-        },
+            
+            },
+            {
+    text = "Shop Cao Cấp / SVIP",
+    onClick = function() Bot.openMysteryShopPanel("senior") end,
+},
         },
         {
             {
@@ -5691,6 +7426,10 @@ local function getPanelPages()
                     end
                 end,
             },
+            {
+    text = "Chuyển hóa nhanh",
+    onClick = function() Bot.openQuickHeroRefinePanel() end,
+},
         },
     }
 end
