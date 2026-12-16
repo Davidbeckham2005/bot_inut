@@ -67,6 +67,7 @@ local DEFAULT_CONFIG = {
     autoInterval = 60,
     completeAll = false,
     autoRewards = true,
+    auctionTargets = { 6 },
     autoRewardInterval = 600,
     autoArena = false,
     autoArenaInterval = 900,
@@ -816,7 +817,16 @@ local function auctionBidMultiplierTitle()
     return string.format("Mức tăng: X%d%s", multiplier, stepText)
 end
 
-local function stopAuctionAutomation(reason)
+local function stopAuctionAutomation(reason, keepRetry)
+    -- Nếu đang mở bảng và lỗi chỉ là lỗi mạng/đọc dữ liệu tạm thời -> không tắt autoAuction
+    if keepRetry and Bot.auctionPanel and not tolua.isnull(Bot.auctionPanel) then
+        Bot.auctionLastError = tostring(reason) .. " (đang thử lại...)"
+        Bot.auctionEntered = false
+        Bot.auctionNextPoll = Bot.now() + 2
+        pcall(Bot.updateAuctionPanel)
+        return
+    end
+
     Bot.config.autoAuction = false
     Bot.auctionDisplayOnly = false
     Bot.auctionManualBidGoodsID = nil
@@ -839,6 +849,8 @@ local function stopAuctionAutomation(reason)
             end
         end)
         if not ok then Bot.log("Lỗi thoát phiên đấu giá: %s", tostring(err)) end
+    else
+        Bot.auctionEntered = false
     end
 end
 
@@ -868,16 +880,20 @@ local function refreshAuctionInfo()
                 return
             end
             if not (response and response.Status == 0) then
-                Bot.log("GetInAuction trả về Status %s; tiếp tục lấy dữ liệu đấu giá",
+                Bot.log("GetInAuction trả về Status %s; thử lấy dữ liệu sau 0.3s",
                     tostring(response and response.Status))
             end
             Bot.auctionEntered = true
             Bot.auctionNextPoll = Bot.now()
-            Bot.pollAuction()
+            Bot.delay(0.3, function()
+                if Bot.config.autoAuction or Bot.auctionDisplayOnly then
+                    Bot.pollAuction()
+                end
+            end)
         end)
         if not ok then
             Bot.auctionBusy = false
-            stopAuctionAutomation("lỗi GetInAuction: " .. tostring(err))
+            stopAuctionAutomation("lỗi GetInAuction: " .. tostring(err), true)
         end
         return
     end
@@ -887,7 +903,7 @@ local function refreshAuctionInfo()
         Bot.auctionBusy = false
         if not Bot.config.autoAuction and not Bot.auctionDisplayOnly then return end
         if not (response and response.Status == 0 and response.Value) then
-            stopAuctionAutomation("không đọc được dữ liệu phiên đấu giá")
+            stopAuctionAutomation("không đọc được dữ liệu phiên đấu giá", true)
             return
         end
 
@@ -895,13 +911,15 @@ local function refreshAuctionInfo()
         local endTime = tonumber(value.AuctionEndTime)
         local currentTime = tonumber(NetworkResData:getCurrentTime())
         if not endTime or not currentTime then
-            stopAuctionAutomation("dữ liệu thời gian phiên đấu giá không hợp lệ")
+            stopAuctionAutomation("dữ liệu thời gian phiên đấu giá không hợp lệ", true)
             return
         end
         if endTime <= currentTime then
-            stopAuctionAutomation("phiên đấu giá đã kết thúc")
+            stopAuctionAutomation("phiên đấu giá đã kết thúc", false)
             return
         end
+
+        Bot.auctionLastError = nil
         Bot.auctionEndAtLocal = Bot.now() + (endTime - currentTime)
         Bot.auctionNextPoll = Bot.now()
             + auctionPollInterval(Bot.auctionEndAtLocal - Bot.now())
@@ -909,7 +927,7 @@ local function refreshAuctionInfo()
         local config = Bot.config
         local auctionInfo = value.AuctionInfo
         if type(auctionInfo) ~= "table" then
-            stopAuctionAutomation("danh sách đấu giá không hợp lệ")
+            stopAuctionAutomation("danh sách đấu giá không hợp lệ", true)
             return
         end
 
@@ -925,7 +943,7 @@ local function refreshAuctionInfo()
         local ladder = tonumber(AuctionConfig and AuctionConfig.items
             and AuctionConfig.items[1] and AuctionConfig.items[1].biddingLadder)
         if not exchangePro or exchangePro <= 0 or not ladder or ladder <= 0 then
-            stopAuctionAutomation("cấu hình tỷ lệ hoặc bước giá không hợp lệ")
+            stopAuctionAutomation("cấu hình tỷ lệ hoặc bước giá không hợp lệ", false)
             return
         end
 
@@ -997,7 +1015,7 @@ local function refreshAuctionInfo()
                 config.auctionPendingBidGoodsID = 0
                 config.auctionPendingBidPrice = 0
                 if not persistAuctionState() then
-                    stopAuctionAutomation("không lưu được ngân sách phiên mới")
+                    stopAuctionAutomation("không lưu được ngân sách phiên mới", false)
                     return
                 end
             elseif Bot.auctionBudgetWarningEndTime ~= endTime then
@@ -1018,28 +1036,76 @@ local function refreshAuctionInfo()
             config.auctionPendingBidGoodsID = 0
             config.auctionPendingBidPrice = 0
             if not persistAuctionState() then
-                stopAuctionAutomation("không lưu được kết quả giá đang chờ")
+                stopAuctionAutomation("không lưu được kết quả giá đang chờ", false)
                 return
             end
         end
 
         local player = Bot.playerInfo()
         if not player then
-            stopAuctionAutomation("chưa đăng nhập")
+            stopAuctionAutomation("chưa đăng nhập", true)
             return
         end
         local playerName = tostring(player.PlayerName or "")
         local playerID = tonumber(player.PlayerId)
         local spent = math.max(0, math.floor(tonumber(config.auctionSpentDiamonds) or 0))
 
-        for _, goodsID in ipairs({ 6, 12 }) do
+        -- =========================================================================
+        -- RÀNG BUỘC BACKEND: Chỉ được đấu giá 1 vật phẩm duy nhất tại 1 thời điểm
+        -- =========================================================================
+        local lockedGoodsID = nil
+        for _, checkID in ipairs({ 6, 12 }) do
+            local checkInfo = byID[checkID]
+            if checkInfo then
+                local cLeaderName = tostring(checkInfo.PlayerName or "")
+                local cLeaderID = tonumber(checkInfo.PlayerId)
+                local isLeadingThis = (playerID and cLeaderID and playerID == cLeaderID)
+                    or (playerName ~= "" and cLeaderName == playerName)
+                if isLeadingThis then
+                    lockedGoodsID = checkID
+                    break
+                end
+            end
+        end
+
+        -- Nếu chưa ai dẫn nhưng phiên này đã đặt giá cho 1 món thì khóa theo món đó
+        if not lockedGoodsID and tonumber(config.auctionBudgetEndTime) == endTime then
+            if (tonumber(config.auctionLastVitBidPrice) or 0) > 0 then
+                lockedGoodsID = 6
+            elseif (tonumber(config.auctionLastStaBidPrice) or 0) > 0 then
+                lockedGoodsID = 12
+            end
+        end
+
+        local targetOrder = { 6, 12 }
+        if type(config.auctionTargets) == "table" and #config.auctionTargets > 0 then
+            targetOrder = {}
+            for _, tid in ipairs(config.auctionTargets) do
+                tid = tonumber(tid)
+                if tid == 6 or tid == 12 then
+                    targetOrder[#targetOrder + 1] = tid
+                end
+            end
+            if #targetOrder == 0 then targetOrder = { 6, 12 } end
+        end
+
+        for _, goodsID in ipairs(targetOrder) do
             local info = byID[goodsID]
             local target, basePrice = getAuctionTargetData(goodsID)
-            if info and target and basePrice and auctionTargetSelected(goodsID) then
+            local manualBid = manualGoodsID == goodsID
+
+            -- Nếu đã khóa 1 món khác (do đang dẫn giá hoặc đã bid trong phiên) thì chặn món còn lại
+            if lockedGoodsID and lockedGoodsID ~= goodsID then
+                if manualBid then
+                    local lockedLabel = AUCTION_TARGETS[lockedGoodsID] and AUCTION_TARGETS[lockedGoodsID].label or tostring(lockedGoodsID)
+                    Bot.auctionManualBidGoodsID = nil
+                    Bot.auctionManualStatus = "Backend chỉ nhận 1 món: bạn đang giữ " .. lockedLabel
+                    pcall(Bot.updateAuctionPanel)
+                end
+            elseif info and target and basePrice and (manualBid or auctionTargetSelected(goodsID)) then
                 local currentPrice = auctionResourceTotal(info, exchangePro)
                 local leaderName = tostring(info.PlayerName or "")
                 local leaderID = tonumber(info.PlayerId)
-                local manualBid = manualGoodsID == goodsID
                 local isLeader = (playerID and leaderID and playerID == leaderID)
                     or (playerName ~= "" and leaderName == playerName)
                 local finalWindow = auctionFinalBuyWindow()
@@ -1050,7 +1116,6 @@ local function refreshAuctionInfo()
                     and secondsRemaining ~= nil
                     and secondsRemaining > 0
                     and secondsRemaining <= finalWindow
-                -- Bước vào vùng tranh đấu và người dùng chưa dẫn đầu -> tự mua trước, rồi tiếp tục tranh đấu nếu chưa dẫn đầu
                 local shouldAutoBid = (not manualBid)
                     and Bot.config.autoAuction
                     and (not isLeader)
@@ -1072,9 +1137,6 @@ local function refreshAuctionInfo()
                             local targetPrice = bid.targetPrice
                             local tokenBid = bid.tokenBid
                             local diamondCost = bid.diamondCost
-                            local targetPrice = bid.targetPrice
-                            local tokenBid = bid.tokenBid
-                            local diamondCost = bid.diamondCost
                             if diamondCost > MAX_AUCTION_DIAMOND_PER_ITEM then
                                 Bot.log("Bỏ qua %s: số KC cần trả (%d KC) vượt giới hạn %d KC",
                                     target.label, diamondCost, MAX_AUCTION_DIAMOND_PER_ITEM)
@@ -1092,6 +1154,7 @@ local function refreshAuctionInfo()
                                 local oldSpent = tonumber(config.auctionSpentDiamonds) or 0
                                 local oldPendingID = tonumber(config.auctionPendingBidGoodsID) or 0
                                 local oldPendingPrice = tonumber(config.auctionPendingBidPrice) or 0
+                                config.auctionBudgetEndTime = endTime
                                 config.auctionSpentDiamonds = spent + diamondCost
                                 config.auctionPendingBidGoodsID = goodsID
                                 config.auctionPendingBidPrice = targetPrice
@@ -1099,7 +1162,7 @@ local function refreshAuctionInfo()
                                     config.auctionSpentDiamonds = oldSpent
                                     config.auctionPendingBidGoodsID = oldPendingID
                                     config.auctionPendingBidPrice = oldPendingPrice
-                                    stopAuctionAutomation("không thể dự trữ KC trước khi ra giá")
+                                    stopAuctionAutomation("không thể dự trữ KC trước khi ra giá", false)
                                     return
                                 end
 
@@ -1121,14 +1184,13 @@ local function refreshAuctionInfo()
                                             config.auctionPendingBidGoodsID = 0
                                             config.auctionPendingBidPrice = 0
                                             if not persistAuctionState() then
-                                                stopAuctionAutomation("không lưu được giá đã gửi")
+                                                stopAuctionAutomation("không lưu được giá đã gửi", false)
                                                 return
                                             end
                                             Bot.log("Đã ra giá %s (%s X%d): %d Xu + %d KC",
                                                 target.label,
                                                 isInitialAutoBuy and "mua mở đầu" or "tranh đấu",
                                                 multiplier, tokenBid, diamondCost)
-                                            -- Sau khi tự mua mở đầu xong trong vùng tranh đấu, tiếp tục poll nhanh để tranh đấu nếu bị vượt
                                             if isInitialAutoBuy and inFinalWindow then
                                                 Bot.auctionNextPoll = Bot.now()
                                                 Bot.delay(0.25, function()
@@ -1146,7 +1208,7 @@ local function refreshAuctionInfo()
                                                 config.auctionSpentDiamonds = oldSpent
                                             end
                                             if not persistAuctionState() then
-                                                stopAuctionAutomation("không lưu được trạng thái sau khi giá bị từ chối")
+                                                stopAuctionAutomation("không lưu được trạng thái sau khi giá bị từ chối", false)
                                                 return
                                             end
                                             if retryAfterOutbid then
@@ -1159,13 +1221,13 @@ local function refreshAuctionInfo()
                                             end
                                             Bot.log("Ra giá %s thất bại (Status %s)",
                                                 target.label, tostring(bidStatus))
-                                            stopAuctionAutomation("API từ chối giá (Status " .. tostring(bidStatus) .. ")")
+                                            stopAuctionAutomation("API từ chối giá (Status " .. tostring(bidStatus) .. ")", false)
                                         end
                                     end)
                                 if not bidOK then
                                     Bot.auctionBusy = false
                                     Bot.log("Lỗi gửi giá %s: %s", target.label, tostring(bidErr))
-                                    stopAuctionAutomation("lỗi gửi giá")
+                                    stopAuctionAutomation("lỗi gửi giá", true)
                                 end
                                 return
                             end
@@ -1188,7 +1250,7 @@ local function refreshAuctionInfo()
     end)
     if not ok then
         Bot.auctionBusy = false
-        stopAuctionAutomation("lỗi GetAuctionInfo: " .. tostring(err))
+        stopAuctionAutomation("lỗi GetAuctionInfo: " .. tostring(err), true)
     end
 end
 
@@ -1276,7 +1338,15 @@ function Bot.setAuctionFinalBuyWindow(value)
     if Bot.config.autoAuction then pcall(Bot.pollAuction) end
     return true
 end
-
+function Bot.cycleAuctionTarget()
+    local cur = (type(Bot.config.auctionTargets) == "table" and tonumber(Bot.config.auctionTargets[1])) or 6
+    local nxt = (cur == 6) and 12 or 6
+    Bot.config.auctionTargets = { nxt }
+    Bot.saveConfig()
+    pcall(Bot.refreshAuctionPanelButtons)
+    local label = AUCTION_TARGETS[nxt] and AUCTION_TARGETS[nxt].label or tostring(nxt)
+    Bot.log("Mục tiêu tự chốt đấu giá: %s", label)
+end
 function Bot.cycleAuctionBidMultiplier()
     local current = auctionBidMultiplier()
     local nextIndex = 1
@@ -1331,6 +1401,311 @@ local function runningScene()
     if ok then return s end
 end
 
+-- ============================================================
+-- Auto Tìm Bảo Vật Xanh (Chỉ dùng TreasureLootForOneKey, thống kê Ngựa Sắt, Sách Sắt, Level & EXP)
+-- ============================================================
+Bot.grabGreenBusy = false
+Bot.grabGreenState = nil
+
+local function formatExpK(val)
+    local num = tonumber(val) or 0
+    if num >= 1000 then
+        return string.format("%.1fk", num / 1000)
+    end
+    return tostring(math.floor(num))
+end
+
+local function getGreenBaseTreasures()
+    require("Config.TreasureModel")
+    require("Config.TreasureDebrisModel")
+    require("Config.QualityModel")
+
+    local books, horses = {}, {}
+    for _, t in pairs((TreasureModel and TreasureModel.items) or {}) do
+        local qCfg = QualityModel and QualityModel.items and QualityModel.items[t.quality]
+        local colorLv = qCfg and tonumber(qCfg.colorLV) or 99
+        if t.ifBase and colorLv <= 2 and type(t.debrisModelIds) == "table" and #t.debrisModelIds > 0 then
+            if tonumber(t.typeID) == ResourcetypeSub.eBook then
+                books[#books + 1] = t
+            elseif tonumber(t.typeID) == ResourcetypeSub.eHorse then
+                horses[#horses + 1] = t
+            end
+        end
+    end
+
+    table.sort(books, function(a, b) return (tonumber(a.ID) or 0) < (tonumber(b.ID) or 0) end)
+    table.sort(horses, function(a, b) return (tonumber(a.ID) or 0) < (tonumber(b.ID) or 0) end)
+
+    local result = {}
+    for i = 1, math.min(2, #books) do result[#result + 1] = books[i] end
+    for i = 1, math.min(2, #horses) do result[#result + 1] = horses[i] end
+    return result
+end
+
+-- Bóc tách kết quả từ response của TreasureLootForOneKey (EXP, Ngựa Sắt, Sách Sắt)
+local function accumulateGrabOneKeyRewards(state, val)
+    if type(val) ~= "table" then return end
+
+    -- 1. Cộng dồn EXP từ BaseGameResource
+    for _, baseRes in ipairs(val.BaseGameResource or {}) do
+        for _, attr in ipairs(baseRes.PlayerAttr or {}) do
+            if tonumber(attr.ResourceTypeSub) == ResourcetypeSub.eEXP then
+                state.totalExp = (state.totalExp or 0) + (tonumber(attr.Num) or 0)
+            end
+        end
+        for _, tr in ipairs(baseRes.Treasure or {}) do
+            local mId = tonumber(tr.TreasureModelId or tr.ModelId)
+            local tCfg = mId and TreasureModel and TreasureModel.items and TreasureModel.items[mId]
+            if tCfg then
+                if tonumber(tCfg.typeID) == ResourcetypeSub.eHorse then
+                    state.ironHorseCount = (state.ironHorseCount or 0) + 1
+                elseif tonumber(tCfg.typeID) == ResourcetypeSub.eBook then
+                    state.ironBookCount = (state.ironBookCount or 0) + 1
+                end
+            end
+        end
+    end
+
+    -- 2. Đếm Ngựa Sắt / Sách Sắt nhận được từ phần thưởng lật bài ChoiceGameResource
+    for _, item in ipairs(val.ChoiceGameResource or {}) do
+        local rType = tonumber(item.ResourceTypeSub)
+        local mId = tonumber(item.ModelId)
+        local num = tonumber(item.Num) or 1
+
+        if rType == ResourcetypeSub.eHorse then
+            state.ironHorseCount = (state.ironHorseCount or 0) + num
+        elseif rType == ResourcetypeSub.eBook then
+            state.ironBookCount = (state.ironBookCount or 0) + num
+        elseif rType == ResourcetypeSub.eTreasure and mId then
+            local tCfg = TreasureModel and TreasureModel.items and TreasureModel.items[mId]
+            if tCfg then
+                if tonumber(tCfg.typeID) == ResourcetypeSub.eHorse then
+                    state.ironHorseCount = (state.ironHorseCount or 0) + num
+                elseif tonumber(tCfg.typeID) == ResourcetypeSub.eBook then
+                    state.ironBookCount = (state.ironBookCount or 0) + num
+                end
+            end
+        end
+    end
+end
+
+local function updateGrabGreenButtonLabel()
+    if Bot.grabGreenBtn and not tolua.isnull(Bot.grabGreenBtn) then
+        if Bot.grabGreenBusy then
+            Bot.grabGreenBtn:setTitleText("Dừng Cày EXP (BV)")
+            Bot.grabGreenBtn:setTitleColor(cc.c3b(255, 145, 145))
+        else
+            Bot.grabGreenBtn:setTitleText("Cày EXP BV Xanh")
+            Bot.grabGreenBtn:setTitleColor(cc.c3b(120, 255, 120))
+        end
+    end
+end
+
+local function finishGrabGreenAuto(state, reason)
+    if Bot.grabGreenState ~= state then return end
+    Bot.grabGreenState = nil
+    Bot.grabGreenBusy = false
+    if state then state.active = false end
+    pcall(Bot.refreshPanelButtons)
+    pcall(updateGrabGreenButtonLabel)
+
+    local player = Bot.playerInfo()
+    local endLv = tonumber(player and player.Lv) or (state and state.startLv) or 0
+    local startLv = (state and state.startLv) or endLv
+    local levelUps = math.max(0, endLv - startLv)
+    local expStr = formatExpK(state and state.totalExp or 0)
+    local horseCount = tonumber(state and state.ironHorseCount) or 0
+    local bookCount = tonumber(state and state.ironBookCount) or 0
+    local lootCount = tonumber(state and state.lootCount) or 0
+
+    Bot.log("Cày EXP BV Xanh: dừng - %s | Lượt tìm: %d | Ngựa sắt: %d | Sách sắt: %d | EXP: %s | Tăng: +%d Lv (%d -> %d)",
+        tostring(reason or "hoàn tất"),
+        lootCount,
+        horseCount,
+        bookCount,
+        expStr,
+        levelUps,
+        startLv,
+        endLv)
+
+    local scene = runningScene()
+    if scene and state then
+        pcall(function()
+            local contentStr = string.format(
+                "Tổng lượt tự tìm: %d lượt\n" ..
+                "Ngựa sắt thu được: %d\n" ..
+                "Sách sắt thu được: %d\n" ..
+                "Tổng EXP nhận được: %s\n" ..
+                "Tổng Level lên được: +%d Lv (Lv.%d -> Lv.%d)\n" ..
+                "Trạng thái dừng: %s",
+                lootCount,
+                horseCount,
+                bookCount,
+                expStr,
+                levelUps,
+                startLv,
+                endLv,
+                tostring(reason)
+            )
+            local message = require("Common.MessageBoxLayer").new({
+                bgImage = "c_43.png",
+                title = "Kết Quả Cày EXP Bảo Vật Xanh",
+                content = contentStr,
+                middleBtnTitle = "Đóng",
+            })
+            scene:addChild(message, 1000)
+        end)
+    end
+end
+
+function Bot.stopAutoGrabGreen(reason)
+    if not Bot.grabGreenState and not Bot.grabGreenBusy then return end
+    finishGrabGreenAuto(Bot.grabGreenState, reason or "người dùng yêu cầu dừng")
+end
+
+local function waitForGrabGreenReq(state, reqId, label)
+    state.pendingReqId = reqId
+    Bot.delay(25, function()
+        if Bot.grabGreenState == state and state.active and state.pendingReqId == reqId then
+            finishGrabGreenAuto(state, "quá thời gian chờ " .. label)
+        end
+    end)
+end
+
+local function runGrabGreenStep(state)
+    if Bot.grabGreenState ~= state or not state.active then return end
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() then
+        finishGrabGreenAuto(state, "HttpRequest chưa sẵn sàng hoặc chưa đăng nhập")
+        return
+    end
+    if Bot.inGuide() then
+        Bot.delay(1.0, function() runGrabGreenStep(state) end)
+        return
+    end
+
+    require("Config.StaConfig")
+    local perStaCost = tonumber(StaConfig and StaConfig.items and StaConfig.items[1] and StaConfig.items[1].perUseNum) or 2
+    local player = Bot.playerInfo()
+    local curSta = tonumber(player and player.STA) or 0
+
+    if curSta < perStaCost then
+        finishGrabGreenAuto(state, string.format("đã dùng hết Tinh Lực STA (còn %d/%d)", curSta, perStaCost))
+        return
+    end
+    if type(checkBagSpace) == "function" and checkBagSpace() == false then
+        finishGrabGreenAuto(state, "túi đồ đã đầy")
+        return
+    end
+
+    local totalTreasures = #state.treasures
+    if state.consecutiveFails >= totalTreasures then
+        finishGrabGreenAuto(state, "cả 4 bảo vật xanh đều đã đủ mảnh trong túi hoặc không thể tìm tiếp")
+        return
+    end
+
+    local idx = (state.nextIndex % totalTreasures) + 1
+    local targetTreasure = state.treasures[idx]
+
+    state.requestSerial = (state.requestSerial or 0) + 1
+    local reqOneKeyId = state.requestSerial
+    waitForGrabGreenReq(state, reqOneKeyId, "hàm tự động tìm bảo vật")
+
+    local sent, err = pcall(HttpRequest, "TreasureLoot", "TreasureLootForOneKey", { targetTreasure.ID }, function(res)
+        if Bot.grabGreenState ~= state or not state.active or state.pendingReqId ~= reqOneKeyId then return end
+        state.pendingReqId = nil
+
+        if res and res.Status == 0 and type(res.Value) == "table" then
+            local runs = tonumber(res.Value.TotalLootCount)
+                or (res.Value.ChoiceGameResource and #res.Value.ChoiceGameResource)
+                or 0
+
+            accumulateGrabOneKeyRewards(state, res.Value)
+
+            if runs > 0 then
+                state.consecutiveFails = 0
+                state.lootCount = (state.lootCount or 0) + runs
+                local curLv = tonumber(Bot.playerInfo() and Bot.playerInfo().Lv) or state.startLv
+                Bot.log("Cày EXP BV Xanh [%s]: +%d lượt | Ngựa sắt: %d | Sách sắt: %d | EXP: %s | Lv: %d (+%d)",
+                    tostring(targetTreasure.name),
+                    runs,
+                    state.ironHorseCount,
+                    state.ironBookCount,
+                    formatExpK(state.totalExp),
+                    curLv,
+                    math.max(0, curLv - state.startLv))
+            else
+                state.consecutiveFails = state.consecutiveFails + 1
+            end
+
+            state.nextIndex = state.nextIndex + 1
+            Bot.delay(0.25, function() runGrabGreenStep(state) end)
+        else
+            state.consecutiveFails = state.consecutiveFails + 1
+            state.nextIndex = state.nextIndex + 1
+            Bot.log("Cày EXP BV Xanh [%s]: bỏ qua (Status=%s), chuyển bảo vật kế tiếp...",
+                tostring(targetTreasure.name), tostring(res and res.Status))
+            Bot.delay(0.2, function() runGrabGreenStep(state) end)
+        end
+    end)
+
+    if not sent then
+        finishGrabGreenAuto(state, "gửi TreasureLootForOneKey lỗi: " .. tostring(err))
+    end
+end
+
+function Bot.startAutoGrabGreen()
+    if Bot.grabGreenBusy or Bot.grabGreenState then
+        Bot.stopAutoGrabGreen("người dùng yêu cầu dừng")
+        return
+    end
+    if Bot.dailyBusy or Bot.rewardBusy or Bot.arenaBusy or Bot.xzyyAuto
+        or Bot.fragmentSweepBusy or Bot.normalSweepBusy or Bot.battleBusy
+        or Bot.exploreBusy or Bot.lightenStarBusy or Bot.rebirthBusy then
+        Bot.log("Đang có tác vụ khác, không thể bắt đầu Cày EXP BV Xanh")
+        return
+    end
+    if type(HttpRequest) ~= "function" or not Bot.playerInfo() or Bot.inGuide() then
+        Bot.log("Cày EXP BV Xanh: HttpRequest chưa sẵn sàng hoặc chưa đăng nhập")
+        return
+    end
+
+    local isOpen, retInfo = NetworkResData:modulePlayerIsOpen(ModuleSub.eOneKeyChallengeGrab)
+    if not isOpen then
+        Bot.log("Cày EXP BV Xanh: chưa mở khóa tính năng Tự Động Tìm (%s)", tostring(retInfo and retInfo.openMessage))
+        return
+    end
+
+    local treasures = getGreenBaseTreasures()
+    if #treasures == 0 then
+        Bot.log("Cày EXP BV Xanh: không tìm thấy 4 bảo vật xanh cơ bản")
+        return
+    end
+
+    local player = Bot.playerInfo()
+    local startLv = tonumber(player and player.Lv) or 0
+    local names = {}
+    for _, t in ipairs(treasures) do names[#names + 1] = tostring(t.name) end
+
+    local state = {
+        active = true,
+        treasures = treasures,
+        nextIndex = 0,
+        consecutiveFails = 0,
+        lootCount = 0,
+        ironHorseCount = 0,
+        ironBookCount = 0,
+        totalExp = 0,
+        startLv = startLv,
+        requestSerial = 0,
+    }
+    Bot.grabGreenState = state
+    Bot.grabGreenBusy = true
+    pcall(Bot.refreshPanelButtons)
+    pcall(updateGrabGreenButtonLabel)
+
+    Bot.log("Cày EXP BV Xanh: bắt đầu tại Lv.%d, tự tìm [%s] tới khi hết STA...", startLv, table.concat(names, ", "))
+    runGrabGreenStep(state)
+end
 -- ============================================================
 -- Auto Daily (claim credits + boxes, optional complete-all)
 -- ============================================================
@@ -4658,7 +5033,13 @@ end
 function Bot.refreshAuctionPanelButtons()
     if Bot.auctionBidMultiplierBtn and not tolua.isnull(Bot.auctionBidMultiplierBtn) then
         Bot.auctionBidMultiplierBtn:setTitleText(auctionBidMultiplierTitle())
-        Bot.auctionBidMultiplierBtn:setTitleColor(cc.c3b(0, 220, 0)) -- Chữ đen
+        Bot.auctionBidMultiplierBtn:setTitleColor(cc.c3b(0, 220, 0))
+    end
+    if Bot.auctionTargetBtn and not tolua.isnull(Bot.auctionTargetBtn) then
+        local cur = (type(Bot.config.auctionTargets) == "table" and tonumber(Bot.config.auctionTargets[1])) or 6
+        local label = AUCTION_TARGETS[cur] and AUCTION_TARGETS[cur].label or "Thuốc Thể Lực"
+        Bot.auctionTargetBtn:setTitleText("Auto chốt: " .. label)
+        Bot.auctionTargetBtn:setTitleColor(cc.c3b(255, 225, 115))
     end
 end
 
@@ -4681,8 +5062,8 @@ function Bot.closeAuctionPanel()
     Bot.auctionBidMultiplierBtn = nil
     Bot.auctionVitBidBtn = nil
     Bot.auctionStaBidBtn = nil
-    if Bot.config and Bot.config.autoAuction then
-        stopAuctionAutomation("đã tắt theo yêu cầu")
+    if (Bot.config and Bot.config.autoAuction) or Bot.auctionEntered then
+        stopAuctionAutomation("đã tắt theo yêu cầu", false)
     end
 end
 
@@ -4840,19 +5221,39 @@ function Bot.openAuctionPanel()
     if not Bot.root or tolua.isnull(Bot.root) then return end
     if Bot.auctionPanel and not tolua.isnull(Bot.auctionPanel) then return end
 
-    local W, H = 600, 400
+    local winSize = cc.Director:getInstance():getWinSize()
+    local screenW = (winSize and winSize.width) or display.width
+    local screenH = (winSize and winSize.height) or display.height
+    local safeTop = (Adapter and Adapter.SafeTop) or screenH
+    local safeBottom = (Adapter and Adapter.SafeBottom) or 0
+    local safeLeft = (Adapter and Adapter.SafeLeft) or 0
+    local safeRight = (Adapter and Adapter.SafeRight) or screenW
+
+    local vMargin = 32
+    local hMargin = 24
+    local availW = math.max(320, (safeRight - safeLeft) - hMargin * 2)
+    local availH = math.max(460, (safeTop - safeBottom) - vMargin * 2)
+
+    local W = math.min(600, availW)
+    local H = math.min(610, availH)
+    local sx = W / 600
+    local sy = H / 610
+
     local dim = cc.LayerColor:create(cc.c4b(0, 0, 0, 170))
     dim:setAnchorPoint(0, 0)
     dim:setPosition(0, 0)
-    pcall(function() dim:setContentSize(cc.Director:getInstance():getWinSize()) end)
+    pcall(function() dim:setContentSize(winSize) end)
     dim:setTouchEnabled(true)
     pcall(function() dim:registerScriptTouchHandler(function() return true end) end)
     Bot.root:addChild(dim, 220)
 
+    local centerX = (safeLeft + safeRight) * 0.5
+    local centerY = (safeBottom + safeTop) * 0.5
+
     local bg = ccui.Layout:create()
     bg:setAnchorPoint(0, 0)
     bg:setContentSize(cc.size(W, H))
-    bg:setPosition((display.width - W) / 2, (display.height - H) / 2)
+    bg:setPosition(centerX - W * 0.5, centerY - H * 0.5)
     pcall(function()
         bg:setBackGroundImage("c_43.png", ccui.TextureResType.localType)
         bg:setBackGroundImageScale9Enabled(true)
@@ -4865,26 +5266,27 @@ function Bot.openAuctionPanel()
     local title = ui.newLabel({
         text = "CHỐT QUÀ ĐẤU GIÁ",
         font = _FONT_TITLE or _FONT_DEFAULT,
-        size = 30,
+        size = math.max(22, math.floor(30 * math.min(sx, sy))),
         color = ColorList and ColorList.ccGold or cc.c3b(255, 220, 120),
         needOutLine = true,
         x = W / 2,
-        y = H - 42,
+        y = H - 42 * sy,
     })
     if title then bg:addChild(title, 2) end
 
     local close = ui.newButton({
         normalImage = "c_15.png",
-        position = cc.p(W - 40, H - 40),
-        scale = 0.8,
+        position = cc.p(W - 40 * sx, H - 40 * sy),
+        scale = 0.8 * math.min(sx, sy),
         clickAction = function() pcall(Bot.closeAuctionPanel) end,
     })
     if close then bg:addChild(close, 3) end
 
+    local cardH = math.max(48, math.floor(58 * sy))
     local function addPriceCard(y)
         local card = ccui.Layout:create()
         card:setAnchorPoint(0.5, 0.5)
-        card:setContentSize(cc.size(W - 80, 58))
+        card:setContentSize(cc.size(W - 80 * sx, cardH))
         card:setPosition(W / 2, y)
         pcall(function()
             card:setBackGroundColorType(ccui.LayoutBackGroundColorType.solid)
@@ -4898,8 +5300,8 @@ function Bot.openAuctionPanel()
             size = 16,
             color = cc.c3b(225, 235, 255),
             x = W / 2,
-            y = y + 13,
-            dimensions = cc.size(W - 100, 24),
+            y = y + 13 * sy,
+            dimensions = cc.size(W - 100 * sx, 24),
             align = ui.TEXT_ALIGN_CENTER,
         })
         local buyerLabel = ui.newLabel({
@@ -4908,38 +5310,41 @@ function Bot.openAuctionPanel()
             size = 16,
             color = cc.c3b(190, 205, 225),
             x = W / 2,
-            y = y - 13,
-            dimensions = cc.size(W - 100, 20),
+            y = y - 13 * sy,
+            dimensions = cc.size(W - 100 * sx, 20),
             align = ui.TEXT_ALIGN_CENTER,
         })
         return priceLabel, buyerLabel
     end
 
-    Bot.auctionVitPriceLabel, Bot.auctionVitBuyerLabel = addPriceCard(485)
+    Bot.auctionVitPriceLabel, Bot.auctionVitBuyerLabel = addPriceCard(495 * sy)
     if Bot.auctionVitPriceLabel then bg:addChild(Bot.auctionVitPriceLabel, 2) end
     if Bot.auctionVitBuyerLabel then bg:addChild(Bot.auctionVitBuyerLabel, 2) end
-    Bot.auctionStaPriceLabel, Bot.auctionStaBuyerLabel = addPriceCard(340)
+
+    Bot.auctionStaPriceLabel, Bot.auctionStaBuyerLabel = addPriceCard(350 * sy)
     if Bot.auctionStaPriceLabel then bg:addChild(Bot.auctionStaPriceLabel, 2) end
     if Bot.auctionStaBuyerLabel then bg:addChild(Bot.auctionStaBuyerLabel, 2) end
+
     Bot.auctionTimeLabel = ui.newLabel({
         text = "Thời gian còn lại: —",
         font = "Arial",
-        size = 28,
+        size = math.max(20, math.floor(28 * math.min(sx, sy))),
         color = cc.c3b(0, 220, 0),
         x = W / 2,
-        y = 210,
-        dimensions = cc.size(W - 50, 40),
+        y = 220 * sy,
+        dimensions = cc.size(W - 50 * sx, 40),
         align = ui.TEXT_ALIGN_CENTER,
     })
     if Bot.auctionTimeLabel then bg:addChild(Bot.auctionTimeLabel, 2) end
+
     Bot.auctionStatusLabel = ui.newLabel({
         text = "Mở bảng để cập nhật giá và thời gian",
         font = "Arial",
         size = 14,
         color = cc.c3b(0, 0, 0),
         x = W / 2,
-        y = 175,
-        dimensions = cc.size(W - 50, 24),
+        y = 182 * sy,
+        dimensions = cc.size(W - 50 * sx, 24),
         align = ui.TEXT_ALIGN_CENTER,
     })
     if Bot.auctionStatusLabel then bg:addChild(Bot.auctionStatusLabel, 2) end
@@ -4951,43 +5356,62 @@ function Bot.openAuctionPanel()
             fontSize = 21,
             needOutLine = true,
             position = cc.p(W / 2, y),
+            scale = math.min(1, math.min(sx, sy)),
             clickAction = function() pcall(callback) end,
         })
         if button then bg:addChild(button, 2) end
         return button
     end
+
     Bot.auctionVitBidBtn = addAuctionButton("Chốt ngay: Thuốc Thể Lực",
-        function() Bot.requestAuctionImmediateBid(6) end, 420)
+        function() Bot.requestAuctionImmediateBid(6) end, 425 * sy)
     Bot.auctionStaBidBtn = addAuctionButton("Chốt ngay: Thuốc Hoạt Lực",
-        function() Bot.requestAuctionImmediateBid(12) end, 275)
-  Bot.auctionBidMultiplierBtn = ui.newButton({
+        function() Bot.requestAuctionImmediateBid(12) end, 280 * sy)
+
+    Bot.auctionTargetBtn = ui.newButton({
         normalImage = "c_7.png",
         text = "",
-        fontSize = 18, -- Giảm cỡ chữ từ 21 xuống 18 cho thanh thoát
+        fontSize = 16,
         needOutLine = true,
-        size = cc.size(340, 48), -- Kéo rộng chiều ngang nút cho cân đối với khung
-        position = cc.p(W / 2, 120),
+        size = cc.size(255 * sx, math.max(38, 48 * sy)),
+        position = cc.p(W * 0.28, 125 * sy),
+        clickAction = function() pcall(Bot.cycleAuctionTarget) end,
+    })
+    if Bot.auctionTargetBtn then
+        bg:addChild(Bot.auctionTargetBtn, 2)
+    end
+
+    Bot.auctionBidMultiplierBtn = ui.newButton({
+        normalImage = "c_7.png",
+        text = "",
+        fontSize = 16,
+        needOutLine = true,
+        size = cc.size(255 * sx, math.max(38, 48 * sy)),
+        position = cc.p(W * 0.72, 125 * sy),
         clickAction = function() pcall(Bot.cycleAuctionBidMultiplier) end,
     })
     if Bot.auctionBidMultiplierBtn then
         bg:addChild(Bot.auctionBidMultiplierBtn, 2)
     end
+
+    local rowY = 55 * sy
     local finalBuyLabel = ui.newLabel({
         text = "Tự chốt (giây, 0=tắt):",
         font = "Arial",
         size = 15,
         color = cc.c3b(225, 235, 255),
-        x = 170,
-        y = 50,
-        dimensions = cc.size(190, 32),
+        x = 170 * sx,
+        y = rowY,
+        dimensions = cc.size(190 * sx, 32),
         align = ui.TEXT_ALIGN_CENTER,
     })
     if finalBuyLabel then bg:addChild(finalBuyLabel, 2) end
+
     Bot.auctionFinalBuyInput = ui.newEditBox({
         image = "c_71.png",
-        size = cc.size(100, 44),
-        x = 310,
-        y = 50,
+        size = cc.size(100 * sx, math.max(36, 44 * sy)),
+        x = 310 * sx,
+        y = rowY,
         fontSize = 22,
         fontColor = cc.c3b(0, 0, 0),
         placeHolder = "giây",
@@ -5003,13 +5427,14 @@ function Bot.openAuctionPanel()
         end
         bg:addChild(Bot.auctionFinalBuyInput, 2)
     end
+
     Bot.auctionFinalBuyApplyBtn = ui.newButton({
         normalImage = "c_7.png",
         text = "Áp dụng",
         fontSize = 18,
         needOutLine = true,
-        size = cc.size(130, 48),
-        position = cc.p(455, 50),
+        size = cc.size(130 * sx, math.max(38, 48 * sy)),
+        position = cc.p(455 * sx, rowY),
         clickAction = function()
             if Bot.auctionFinalBuyInput then
                 Bot.setAuctionFinalBuyWindow(Bot.auctionFinalBuyInput:getText())
@@ -5027,8 +5452,7 @@ function Bot.openAuctionPanel()
     Bot.updateAuctionPanel()
     Bot.setAuctionAutomation(true)
 end
-
-
+    
 Bot.panelPage = 1
 
 local function getPanelPages()
@@ -5090,6 +5514,22 @@ local function getPanelPages()
                     if Bot.config.autoArena then Bot.runArenaBatch("bật tự động") end
                 end,
             },
+            
+            {
+                bind = function(btn)
+                    Bot.grabGreenBtn = btn
+                    btn:setTitleText(Bot.grabGreenBusy and "Dừng Cày EXP (BV)" or "Cày EXP BV Xanh")
+                    btn:setTitleColor(Bot.grabGreenBusy and cc.c3b(255, 145, 145) or cc.c3b(120, 255, 120))
+                end,
+                onClick = function()
+                    if Bot.grabGreenBusy then
+                        Bot.stopAutoGrabGreen("người dùng yêu cầu dừng")
+                    else
+                        Bot.startAutoGrabGreen()
+                    end
+                end,
+            
+        },
         },
         {
             {

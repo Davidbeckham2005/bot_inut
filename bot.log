@@ -4611,3 +4611,2047 @@ stack traceback:
 [01:28:37] [HTTP#4] <- TreasureLootProtect.GetTreasureLootProtectInfo Status=0 Value={"EndTime":0}
 [01:28:42] [HTTP#5] -> TreasureLoot.TreasureLootForOneKey [14020501]
 [01:28:42] [HTTP#5] <- TreasureLoot.TreasureLootForOneKey Status=0 Value={"LastTreasureModelId":15040103,"BaseGameResource":[{"PlayerAttr":[{"Num":20000,"ResourceTypeSub":1112},{"Num":1200,"ResourceTypeSub":1101}]}],"TotalLootCount":6,"LootInfo":{"4":15040102,"6":15040103,"2":15040101},"ChoiceGameResource":[{"Nu...(444)
+[01:31:54] [HTTP#6] -> Player.AvatarInfo {}
+[01:31:54] [HTTP#6] <- Player.AvatarInfo Status=0 Value={"FAP":19003394,"PlayerId":"001000000000382","SvipState":0,"MarqueeInterval":60,"BossCoin":0,"GuildName":"Khuyển Dạ Xoa S1","Merit":0,"HeroEXP":5521581,"HeadImageId":12013003,"IsNewPlayer":0,"UpRedStep":0,"ZBCoin":0,"STANextRecoverTime"...(1598)
+[01:31:54] [HTTP#7] -> TreasureLootProtect.GetTreasureLootProtectInfo {}
+[01:31:54] [HTTP#8] -> TreasureLootProtect.GetTreasureLootProtectInfo {}
+[01:31:54] [HTTP#8] <- TreasureLootProtect.GetTreasureLootProtectInfo Status=0 Value={"EndTime":0}
+[01:31:54] [HTTP#7] <- TreasureLootProtect.GetTreasureLootProtectInfo Status=0 Value={"EndTime":0}
+[01:31:55] [HTTP#9] -> Player.AvatarInfo {}
+[01:31:55] [HTTP#9] <- Player.AvatarInfo Status=0 Value={"FAP":19003394,"PlayerId":"001000000000382","SvipState":0,"MarqueeInterval":60,"BossCoin":0,"GuildName":"Khuyển Dạ Xoa S1","Merit":0,"HeroEXP":5521581,"HeadImageId":12013003,"IsNewPlayer":0,"UpRedStep":0,"ZBCoin":0,"STANextRecoverTime"...(1598)
+[01:31:56] [HTTP#10] -> TreasureLoot.TreasureLootForOneKey [14020501]
+[01:31:56] [HTTP#10] <- TreasureLoot.TreasureLootForOneKey Status=0 Value={"LastTreasureModelId":15040103,"BaseGameResource":[{"PlayerAttr":[{"Num":20000,"ResourceTypeSub":1112},{"Num":1200,"ResourceTypeSub":1101}]}],"TotalLootCount":4,"LootInfo":{"4":15040103,"3":15040102,"2":15040101},"ChoiceGameResource":[{"Nu...(443)
+[01:31:59] [HTTP#11] -> TreasureDebris.TreasureDebrisCompose [14020501]
+[01:32:00] [HTTP#11] <- TreasureDebris.TreasureDebrisCompose Status=0 Value={"TreasureInfo":[{"Lv":0,"Step":0,"Id":"31332480","EXP":0,"Num":26,"TreasureModelId":14020501}],"IsTreasureDebrisNotEnough":1,"BaseGetGameResourceList":[{"Treasure":[{"Lv":0,"Step":0,"Id":"31332480","EXP":0,"Num":26,"TreasureModelId":140205...(247)
+[01:33:53] [HTTP#12] -> Enemy.GetEnemyList {}
+[01:33:54] [HTTP#12] <- Enemy.GetEnemyList Status=0 Value={}
+[01:33:56] [HTTP#13] -> Explore.GetInfo nil
+[01:33:56] [HTTP#13] <- Explore.GetInfo Status=0 Value={"ResetNum":0,"MaxResetNum":5,"RecoverTime":1797359962,"RemainNum":0,"RewardModelId":2,"DropTextId":9,"DrawnNums":"","MaxNum":119,"DailyNum":17}
+[01:33:57] [HTTP#14] -> Enemy.GetEnemyList {}
+[01:33:57] [HTTP#14] <- Enemy.GetEnemyList Status=0 Value={}
+[01:33:58] [HTTP#15] -> Battle.GetBattleInfo [1,1]
+[01:33:58] [HTTP#15] <- Battle.GetBattleInfo Status=0 Value={"ChapterList":[{"StarCount":5,"IfDrawBoxA":true,"IfPass":true,"IfDrawBoxC":false,"CanDrawRoadBoxB":0,"IfDrawBoxB":false,"ChapterModelId":11,"CanDrawRoadBoxA":2,"CanDrawRoadBoxC":0},{"StarCount":7,"IfDrawBoxA":true,"IfPass":true,"IfDrawBoxC...(17147)
+[01:33:58] [HTTP#16] -> Battle.GetNodeList [113]
+[01:33:58] [HTTP#17] -> Battle.GetNodeList [113]
+[01:33:58] [HTTP#17] <- Battle.GetNodeList Status=0 Value=[{"NodeModelId":11311,"FightCount":1,"ResetFightCount":0,"ResetFightTime":0,"StarCount":1,"Flag":2,"FightTime":0},{"NodeModelId":11312,"FightCount":0,"ResetFightCount":0,"ResetFightTime":0,"StarCount":0,"Flag":1,"FightTime":0}]
+[01:33:58] [HTTP#16] <- Battle.GetNodeList Status=0 Value=[{"NodeModelId":11311,"FightCount":1,"ResetFightCount":0,"ResetFightTime":0,"StarCount":1,"Flag":2,"FightTime":0},{"NodeModelId":11312,"FightCount":0,"ResetFightCount":0,"ResetFightTime":0,"StarCount":0,"Flag":1,"FightTime":0}]
+[01:34:01] [HTTP#18] -> Battle.GetNodeList [112]
+[01:34:01] [HTTP#18] <- Battle.GetNodeList Status=0 Value=[{"NodeModelId":11211,"FightCount":3,"ResetFightCount":0,"ResetFightTime":0,"StarCount":3,"Flag":2,"FightTime":0},{"NodeModelId":11212,"FightCount":3,"ResetFightCount":0,"ResetFightTime":0,"StarCount":3,"Flag":2,"FightTime":0},{"NodeModelId...(1131)
+[01:34:02] [HTTP#19] -> Explore.GetInfo nil
+[01:34:02] [HTTP#19] <- Explore.GetInfo Status=0 Value={"ResetNum":0,"MaxResetNum":5,"RecoverTime":1797359962,"RemainNum":0,"RewardModelId":2,"DropTextId":9,"DrawnNums":"","MaxNum":119,"DailyNum":17}
+[01:34:05] [HTTP#20] -> Enemy.GetEnemyList {}
+[01:34:05] [HTTP#20] <- Enemy.GetEnemyList Status=0 Value={}
+[01:34:17] [HTTP#21] -> Enemy.GetEnemyList {}
+[01:34:17] [HTTP#21] <- Enemy.GetEnemyList Status=0 Value={}
+[01:34:18] [HTTP#22] -> Gddh.SignupInfo {}
+[01:34:18] [HTTP#22] <- Gddh.SignupInfo Status=0 Value={"EndRewardDate":1797532459,"SeasonId":1,"IsFirst":0,"State":1,"IsSignUp":1,"IsJoin":1,"EndDate":1797446059,"EndTime":1797964459,"Rank":1,"Signup":1,"BeginDate":1797356059,"StartTime":1797359659,"InitBeginDate":1797352459}
+[01:34:19] [HTTP#23] -> PVP.GetPVPInfo {}
+[01:34:19] [HTTP#23] <- PVP.GetPVPInfo Status=0 Value={"PVPShopInfo":[{"NeedPVPCoin":100,"Id":1,"BuyTotalNum":1,"GoodsModelId":16050001,"LastBuyDay":20803,"ModelId":16050001,"TotalMaxNum":0,"Price":100,"BuyNum":0,"TypeId":1605,"Num":10,"NeedStep":1,"PerMaxNum":40,"ResourceTypeSub":1605,"Count"...(32392)
+[01:34:21] [HTTP#24] -> ShopGoods.GetShopGoodsInfo [16030008]
+[01:34:21] [HTTP#24] <- ShopGoods.GetShopGoodsInfo Status=0 Value=[{"InitPrice":150,"IfDynamicPrice":false,"Num":0,"GoodsModelId":16030008,"MaxNum":20,"SellTypeId":1111,"CurrPrice":150,"DynamicPrice":[{"Num":1,"OldPrice":150,"NewPrice":150}],"NeedLv":1}]
+[01:34:22] [HTTP#25] -> Goods.GoodsUse ["40223381",16030008,1]
+[01:34:22] [HTTP#25] <- Goods.GoodsUse Status=0 Value={"RequestedCount":1,"BaseGetGameResourceList":[{"PlayerAttr":[{"Num":10,"ResourceTypeSub":1103}]}],"UsedCount":1}
+[01:34:24] [HTTP#26] -> PVP.PVPFightForOneKey {}
+[01:34:24] [HTTP#26] <- PVP.PVPFightForOneKey Status=0 Value={"PVPShopInfo":[{"NeedPVPCoin":100,"Id":1,"BuyTotalNum":1,"GoodsModelId":16050001,"LastBuyDay":20803,"ModelId":16050001,"TotalMaxNum":0,"Price":100,"BuyNum":0,"TypeId":1605,"Num":10,"NeedStep":1,"PerMaxNum":40,"ResourceTypeSub":1605,"Count"...(32699)
+[01:34:26] [HTTP#27] -> ShopGoods.GetShopGoodsInfo [16030008]
+[01:34:26] [HTTP#27] <- ShopGoods.GetShopGoodsInfo Status=0 Value=[{"InitPrice":150,"IfDynamicPrice":false,"Num":0,"GoodsModelId":16030008,"MaxNum":20,"SellTypeId":1111,"CurrPrice":150,"DynamicPrice":[{"Num":1,"OldPrice":150,"NewPrice":150}],"NeedLv":1}]
+[01:34:27] [HTTP#28] -> Goods.GoodsUse ["40223381",16030008,1]
+[01:34:27] [HTTP#28] <- Goods.GoodsUse Status=0 Value={"RequestedCount":1,"BaseGetGameResourceList":[{"PlayerAttr":[{"Num":10,"ResourceTypeSub":1103}]}],"UsedCount":1}
+[01:34:28] [HTTP#29] -> PVP.PVPFight ["001000000000377",8]
+[01:34:28] [HTTP#29] <- PVP.PVPFight Status=0 Value={"PVPShopInfo":[{"NeedPVPCoin":100,"Id":1,"BuyTotalNum":1,"GoodsModelId":16050001,"LastBuyDay":20803,"ModelId":16050001,"TotalMaxNum":0,"Price":100,"BuyNum":0,"TypeId":1605,"Num":10,"NeedStep":1,"PerMaxNum":40,"ResourceTypeSub":1605,"Count"...(55518)
+[01:35:37] [HTTP#30] -> PVP.PVPFightSync ["001000000000377",8,0,"7b84a6a3-c241-4465-8f23-9629dffa8f90"]
+[01:35:37] [HTTP#30] <- PVP.PVPFightSync Status=0 Value={"PVPShopInfo":[{"NeedPVPCoin":100,"Id":1,"BuyTotalNum":1,"GoodsModelId":16050001,"LastBuyDay":20803,"ModelId":16050001,"TotalMaxNum":0,"Price":100,"BuyNum":0,"TypeId":1605,"Num":10,"NeedStep":1,"PerMaxNum":40,"ResourceTypeSub":1605,"Count"...(32444)
+[01:35:46] [HTTP#31] -> PVP.PVPFight ["001000000000380",1]
+[01:35:46] [HTTP#31] <- PVP.PVPFight Status=0 Value={"PVPShopInfo":[{"NeedPVPCoin":100,"Id":1,"BuyTotalNum":1,"GoodsModelId":16050001,"LastBuyDay":20803,"ModelId":16050001,"TotalMaxNum":0,"Price":100,"BuyNum":0,"TypeId":1605,"Num":10,"NeedStep":1,"PerMaxNum":40,"ResourceTypeSub":1605,"Count"...(56078)
+[01:36:10] [HTTP#32] -> Enemy.GetEnemyList {}
+[01:36:10] [HTTP#32] <- Enemy.GetEnemyList Status=0 Value={}
+[01:36:13] [HTTP#33] -> Enemy.GetEnemyList {}
+[01:36:13] [HTTP#33] <- Enemy.GetEnemyList Status=0 Value={}
+[01:37:55] [HTTP#34] -> Player.AvatarInfo {}
+[01:37:55] [HTTP#34] <- Player.AvatarInfo Status=0 Value={"FAP":19003394,"PlayerId":"001000000000382","SvipState":0,"MarqueeInterval":60,"BossCoin":0,"GuildName":"Khuyển Dạ Xoa S1","Merit":0,"HeroEXP":5522581,"HeadImageId":12013003,"IsNewPlayer":0,"UpRedStep":0,"ZBCoin":0,"STANextRecoverTime"...(1598)
+[01:38:54] Mở bảng điều khiển
+[01:40:56] [HTTP#35] -> Player.AvatarInfo {}
+[01:40:57] [HTTP#35] <- Player.AvatarInfo Status=0 Value={"FAP":19003394,"PlayerId":"001000000000382","SvipState":0,"MarqueeInterval":60,"BossCoin":0,"GuildName":"Khuyển Dạ Xoa S1","Merit":0,"HeroEXP":5522581,"HeadImageId":12013003,"IsNewPlayer":0,"UpRedStep":0,"ZBCoin":0,"STANextRecoverTime"...(1598)
+[01:41:23] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[01:41:32] Mở bảng điều khiển
+[01:41:33] Cày EXP BV Xanh: bắt đầu tự tìm [Sách Kaede, Sách Chiến Quốc, Ngựa Xương, Báo Đốm] bằng TreasureLootForOneKey tới khi hết STA...
+[01:41:33] Cày EXP BV Xanh [Sách Kaede]: tự tìm 3 lượt (Tổng: 3 lượt | STA còn: 0)
+[01:41:33] Cày EXP BV Xanh: dừng - đã dùng hết Tinh Lực STA (còn 0/2) (tổng đã tự tìm 3 lượt)
+[01:43:45] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[01:43:58] Mở bảng điều khiển
+[01:44:01] Cày EXP BV Xanh: bắt đầu tại Lv.58, tự tìm [Sách Kaede, Sách Chiến Quốc, Ngựa Xương, Báo Đốm] tới khi hết STA...
+[01:44:01] Cày EXP BV Xanh [Sách Kaede]: +6 lượt | Ngựa sắt: 0 | Sách sắt: 2 | EXP: 1.5k | Lv: 58 (+0)
+[01:44:01] Cày EXP BV Xanh [Sách Chiến Quốc]: +6 lượt | Ngựa sắt: 0 | Sách sắt: 3 | EXP: 3.0k | Lv: 58 (+0)
+[01:44:01] Cày EXP BV Xanh [Ngựa Xương]: +6 lượt | Ngựa sắt: 2 | Sách sắt: 3 | EXP: 4.2k | Lv: 58 (+0)
+[01:44:02] Cày EXP BV Xanh [Báo Đốm]: +9 lượt | Ngựa sắt: 2 | Sách sắt: 3 | EXP: 6.0k | Lv: 58 (+0)
+[01:44:02] Cày EXP BV Xanh [Sách Kaede]: +4 lượt | Ngựa sắt: 2 | Sách sắt: 5 | EXP: 7.2k | Lv: 58 (+0)
+[01:44:02] Cày EXP BV Xanh [Sách Chiến Quốc]: +5 lượt | Ngựa sắt: 2 | Sách sắt: 5 | EXP: 8.7k | Lv: 58 (+0)
+[01:44:03] Cày EXP BV Xanh [Ngựa Xương]: +4 lượt | Ngựa sắt: 3 | Sách sắt: 5 | EXP: 9.9k | Lv: 58 (+0)
+[01:44:03] Cày EXP BV Xanh [Báo Đốm]: +7 lượt | Ngựa sắt: 4 | Sách sắt: 5 | EXP: 12.0k | Lv: 58 (+0)
+[01:44:03] Cày EXP BV Xanh [Sách Kaede]: +5 lượt | Ngựa sắt: 4 | Sách sắt: 7 | EXP: 13.5k | Lv: 58 (+0)
+[01:44:04] Cày EXP BV Xanh [Sách Chiến Quốc]: +8 lượt | Ngựa sắt: 4 | Sách sắt: 7 | EXP: 15.0k | Lv: 58 (+0)
+[01:44:04] Cày EXP BV Xanh [Ngựa Xương]: +10 lượt | Ngựa sắt: 5 | Sách sắt: 7 | EXP: 16.8k | Lv: 58 (+0)
+[01:44:04] Cày EXP BV Xanh [Báo Đốm]: +5 lượt | Ngựa sắt: 5 | Sách sắt: 7 | EXP: 18.0k | Lv: 58 (+0)
+[01:44:05] Cày EXP BV Xanh [Sách Kaede]: +11 lượt | Ngựa sắt: 5 | Sách sắt: 8 | EXP: 20.1k | Lv: 58 (+0)
+[01:44:06] Cày EXP BV Xanh [Sách Chiến Quốc]: +4 lượt | Ngựa sắt: 5 | Sách sắt: 9 | EXP: 21.3k | Lv: 58 (+0)
+[01:44:06] Cày EXP BV Xanh [Ngựa Xương]: +8 lượt | Ngựa sắt: 6 | Sách sắt: 9 | EXP: 23.1k | Lv: 58 (+0)
+[01:44:06] Cày EXP BV Xanh [Báo Đốm]: +7 lượt | Ngựa sắt: 7 | Sách sắt: 9 | EXP: 24.6k | Lv: 58 (+0)
+[01:44:06] Cày EXP BV Xanh: dừng - đã dùng hết Tinh Lực STA (còn 1/2) | Lượt tìm: 105 | Ngựa sắt: 7 | Sách sắt: 9 | EXP: 24.6k | Tăng: +0 Lv (58 -> 58)
+[01:44:15] Auto đấu giá dừng: không đọc được dữ liệu phiên đấu giá
+[01:44:37] Mở bảng điều khiển
+[01:45:25] Mở bảng điều khiển
+[01:45:27] Cày EXP BV Xanh: bắt đầu tại Lv.58, tự tìm [Sách Kaede, Sách Chiến Quốc, Ngựa Xương, Báo Đốm] tới khi hết STA...
+[01:45:27] Cày EXP BV Xanh [Sách Kaede]: +6 lượt | Ngựa sắt: 0 | Sách sắt: 2 | EXP: 1.5k | Lv: 58 (+0)
+[01:45:27] Cày EXP BV Xanh [Sách Chiến Quốc]: +6 lượt | Ngựa sắt: 0 | Sách sắt: 5 | EXP: 3.3k | Lv: 58 (+0)
+[01:45:28] Cày EXP BV Xanh [Ngựa Xương]: +4 lượt | Ngựa sắt: 1 | Sách sắt: 5 | EXP: 4.5k | Lv: 58 (+0)
+[01:45:28] Cày EXP BV Xanh [Báo Đốm]: +8 lượt | Ngựa sắt: 2 | Sách sắt: 5 | EXP: 6.3k | Lv: 58 (+0)
+[01:45:28] Cày EXP BV Xanh [Sách Kaede]: +4 lượt | Ngựa sắt: 2 | Sách sắt: 5 | EXP: 7.5k | Lv: 58 (+0)
+[01:45:29] Cày EXP BV Xanh [Sách Chiến Quốc]: +4 lượt | Ngựa sắt: 2 | Sách sắt: 5 | EXP: 8.7k | Lv: 58 (+0)
+[01:45:29] Cày EXP BV Xanh [Ngựa Xương]: +8 lượt | Ngựa sắt: 3 | Sách sắt: 5 | EXP: 9.9k | Lv: 58 (+0)
+[01:45:29] Cày EXP BV Xanh [Báo Đốm]: +7 lượt | Ngựa sắt: 4 | Sách sắt: 5 | EXP: 11.4k | Lv: 58 (+0)
+[01:45:30] Cày EXP BV Xanh [Sách Kaede]: +5 lượt | Ngựa sắt: 4 | Sách sắt: 6 | EXP: 12.6k | Lv: 58 (+0)
+[01:45:30] Cày EXP BV Xanh [Sách Chiến Quốc]: +5 lượt | Ngựa sắt: 4 | Sách sắt: 6 | EXP: 13.8k | Lv: 58 (+0)
+[01:45:30] Cày EXP BV Xanh [Ngựa Xương]: +5 lượt | Ngựa sắt: 5 | Sách sắt: 6 | EXP: 15.0k | Lv: 58 (+0)
+[01:45:31] Cày EXP BV Xanh [Báo Đốm]: +5 lượt | Ngựa sắt: 6 | Sách sắt: 6 | EXP: 16.5k | Lv: 58 (+0)
+[01:45:31] Cày EXP BV Xanh [Sách Kaede]: +4 lượt | Ngựa sắt: 6 | Sách sắt: 7 | EXP: 17.7k | Lv: 58 (+0)
+[01:45:31] Cày EXP BV Xanh [Sách Chiến Quốc]: +6 lượt | Ngựa sắt: 6 | Sách sắt: 8 | EXP: 19.5k | Lv: 58 (+0)
+[01:45:32] Cày EXP BV Xanh [Ngựa Xương]: +8 lượt | Ngựa sắt: 9 | Sách sắt: 8 | EXP: 21.6k | Lv: 58 (+0)
+[01:45:32] Cày EXP BV Xanh [Báo Đốm]: +6 lượt | Ngựa sắt: 9 | Sách sắt: 8 | EXP: 22.8k | Lv: 58 (+0)
+[01:45:32] Cày EXP BV Xanh [Sách Kaede]: +7 lượt | Ngựa sắt: 9 | Sách sắt: 10 | EXP: 24.6k | Lv: 58 (+0)
+[01:45:33] Cày EXP BV Xanh [Sách Chiến Quốc]: +6 lượt | Ngựa sắt: 9 | Sách sắt: 11 | EXP: 25.8k | Lv: 58 (+0)
+[01:45:33] Cày EXP BV Xanh [Ngựa Xương]: +1 lượt | Ngựa sắt: 10 | Sách sắt: 11 | EXP: 26.1k | Lv: 58 (+0)
+[01:45:33] Cày EXP BV Xanh: dừng - đã dùng hết Tinh Lực STA (còn 1/2) | Lượt tìm: 105 | Ngựa sắt: 10 | Sách sắt: 11 | EXP: 26.1k | Tăng: +0 Lv (58 -> 58)
+[01:46:40] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[01:46:40] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:348: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[01:47:26] Mở bảng điều khiển
+[01:47:27] Cày EXP BV Xanh: bắt đầu tại Lv.58, tự tìm [Sách Kaede, Sách Chiến Quốc, Ngựa Xương, Báo Đốm] tới khi hết STA...
+[01:47:27] Cày EXP BV Xanh [Sách Kaede]: +5 lượt | Ngựa sắt: 0 | Sách sắt: 1 | EXP: 1.5k | Lv: 58 (+0)
+[01:47:27] Cày EXP BV Xanh [Sách Chiến Quốc]: +5 lượt | Ngựa sắt: 0 | Sách sắt: 3 | EXP: 3.0k | Lv: 58 (+0)
+[01:47:27] Cày EXP BV Xanh [Ngựa Xương]: +10 lượt | Ngựa sắt: 1 | Sách sắt: 3 | EXP: 5.1k | Lv: 58 (+0)
+[01:47:28] Cày EXP BV Xanh [Báo Đốm]: +4 lượt | Ngựa sắt: 2 | Sách sắt: 3 | EXP: 6.3k | Lv: 58 (+0)
+[01:47:28] Cày EXP BV Xanh [Sách Kaede]: +7 lượt | Ngựa sắt: 2 | Sách sắt: 5 | EXP: 8.1k | Lv: 58 (+0)
+[01:47:28] Cày EXP BV Xanh [Sách Chiến Quốc]: +4 lượt | Ngựa sắt: 2 | Sách sắt: 6 | EXP: 9.3k | Lv: 58 (+0)
+[01:47:29] Cày EXP BV Xanh: dừng - đã dùng hết Tinh Lực STA (còn 1/2) | Lượt tìm: 35 | Ngựa sắt: 2 | Sách sắt: 6 | EXP: 9.3k | Tăng: +0 Lv (58 -> 58)
+[01:47:46] Mở bảng điều khiển
+[01:48:03] Mở bảng điều khiển
+[07:16:47] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[07:17:30] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[07:18:00] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[07:18:28] Mở bảng điều khiển
+[07:18:39] Auto đấu giá: BẬT
+[07:18:39] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[07:18:48] Auto đấu giá dừng: đã tắt theo yêu cầu
+[07:18:51] Auto đấu giá: BẬT
+[07:19:31] Auto đấu giá dừng: đã tắt theo yêu cầu
+[07:19:51] Mở bảng điều khiển
+[07:20:01] Tầm ngọc nhanh: bắt đầu kiểm tra thông tin...
+[07:20:02] Tầm ngọc nhanh: đã chạy 5 lượt...
+[07:20:04] Tầm ngọc nhanh: đã chạy 10 lượt...
+[07:20:06] Tầm ngọc nhanh: đã chạy 15 lượt...
+[07:20:08] Tầm ngọc nhanh: đã chạy 20 lượt...
+[07:20:09] Tầm ngọc nhanh: dừng - hết lượt hoặc hết Hoạt Lực (Status=-1) (đã tầm ngọc 23 lượt)
+[07:22:41] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[07:22:50] Mở bảng điều khiển
+[07:22:57] Mở bảng điều khiển
+[07:23:08] Auto đấu giá: BẬT
+[07:23:08] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[07:23:11] Auto đấu giá dừng: đã tắt theo yêu cầu
+[07:32:58] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[07:33:06] Mở bảng điều khiển
+[07:33:25] Tự chốt cuối phiên: trong 1860 giây cuối
+[07:33:30] Tự chốt cuối phiên: trong 1860 giây cuối
+[07:33:41] Auto đấu giá: BẬT
+[07:33:41] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[07:33:41] Đã ra giá Thuốc Thể Lực (mua mở đầu X1): 0 Xu + 330 KC
+[07:33:41] Đã ra giá Thuốc Hoạt Lực (mua mở đầu X1): 0 Xu + 220 KC
+[07:34:03] Auto đấu giá: đang bật sẵn từ cấu hình (chạy ngầm)
+[07:34:03] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[07:34:03] Auto đấu giá đang chờ đăng nhập
+[07:34:18] Auto đấu giá đang chờ đăng nhập
+[07:34:33] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[07:34:33] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 360 KC
+[07:34:33] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 390 KC
+[07:34:34] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 240 KC
+[07:34:34] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 260 KC
+[07:34:34] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 420 KC
+[07:34:34] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 450 KC
+[07:34:35] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 280 KC
+[07:34:35] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 480 KC
+[07:34:35] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 300 KC
+[07:34:35] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 320 KC
+[07:34:35] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 510 KC
+[07:34:36] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 340 KC
+[07:34:36] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 540 KC
+[07:34:36] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 570 KC
+[07:34:36] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 360 KC
+[07:34:37] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 380 KC
+[07:34:37] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 600 KC
+[07:34:37] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 630 KC
+[07:34:37] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 400 KC
+[07:34:38] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 420 KC
+[07:34:38] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 660 KC
+[07:34:38] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 690 KC
+[07:34:38] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 440 KC
+[07:34:39] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 460 KC
+[07:34:39] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 720 KC
+[07:34:39] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 750 KC
+[07:34:39] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 480 KC
+[07:34:40] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 500 KC
+[07:34:40] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 780 KC
+[07:34:40] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 810 KC
+[07:34:40] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 520 KC
+[07:34:41] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 540 KC
+[07:34:41] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 840 KC
+[07:34:41] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 870 KC
+[07:34:41] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 560 KC
+[07:34:42] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 900 KC
+[07:34:42] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 580 KC
+[07:34:43] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 600 KC
+[07:34:43] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 930 KC
+[07:34:43] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 620 KC
+[07:34:43] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 960 KC
+[07:34:44] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 640 KC
+[07:34:44] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 990 KC
+[07:34:44] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 660 KC
+[07:34:44] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1020 KC
+[07:34:45] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 680 KC
+[07:34:55] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1050 KC
+[07:34:55] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 700 KC
+[07:34:55] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1080 KC
+[07:34:56] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1110 KC
+[07:34:56] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1140 KC
+[07:34:56] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1170 KC
+[07:34:56] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1200 KC
+[07:34:57] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1230 KC
+[07:34:57] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 720 KC
+[07:34:57] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 740 KC
+[07:34:57] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1260 KC
+[07:34:58] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1290 KC
+[07:34:58] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1320 KC
+[07:34:58] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1350 KC
+[07:34:58] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1380 KC
+[07:34:59] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1410 KC
+[07:34:59] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1440 KC
+[07:34:59] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1470 KC
+[07:34:59] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1500 KC
+[07:35:00] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1530 KC
+[07:35:00] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1560 KC
+[07:35:00] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1590 KC
+[07:35:00] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1620 KC
+[07:35:01] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1650 KC
+[07:35:01] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1680 KC
+[07:35:01] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1710 KC
+[07:35:01] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1740 KC
+[07:35:02] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1770 KC
+[07:35:02] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:02] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 760 KC
+[07:35:02] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 780 KC
+[07:35:02] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:02] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:03] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:03] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:03] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:03] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:04] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:04] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:04] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:04] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:05] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:05] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:05] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:05] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:06] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:06] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:06] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:06] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:07] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:07] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:07] Mở bảng điều khiển
+[07:35:07] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:07] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:08] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:08] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:08] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:08] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:09] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:09] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:09] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:09] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:10] Bỏ qua Thuốc Thể Lực: không đủ KC
+[07:35:10] Bỏ qua Thuốc Hoạt Lực: không đủ KC
+[07:35:10] Auto đấu giá dừng: đã tắt theo yêu cầu
+[07:35:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:35:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:03] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:03] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:05] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:10] Mở bảng điều khiển
+[07:36:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:11] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:11] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:14] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:14] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:15] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:15] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:16] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:16] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:17] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:17] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:18] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:18] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:19] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:19] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:20] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:20] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:21] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:21] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:22] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:22] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:23] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:23] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:24] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:24] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:25] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:25] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:26] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:26] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:27] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:27] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:28] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:28] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:29] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:29] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:36:32] Tự chốt cuối phiên: trong 100 giây cuối
+[07:36:49] Mở bảng điều khiển
+[07:36:56] Mở bảng điều khiển
+[07:37:00] Nhiệm vụ ngày: bắt đầu (complete-all)
+[07:37:00] NV: 1 credit, 0 box, complete=true
+[07:37:00] OneKeyAllDone -> 0
+[07:37:00] Nhiệm vụ ngày: bắt đầu (claim-after-complete)
+[07:37:00] NV: 0 credit, 5 box, complete=false
+[07:37:01] Box 30 -> 0
+[07:37:01] Box 80 -> 0
+[07:37:01] Tự động NV: BẬT
+[07:37:01] Box 130 -> 0
+[07:37:01] Box 170 -> 0
+[07:37:01] Box 220 -> 0
+[07:37:01] Nhiệm vụ ngày: xong
+[07:37:01] Quét quà miễn phí: bắt đầu (quét thủ công)
+[07:37:02] Điểm danh liên tục 5: nhận thành công
+[07:37:02] Mốc đăng nhập KC 5: nhận thành công
+[07:37:02] Điểm danh tháng 16: nhận thành công
+[07:37:03] Phúc lợi VIP: nhận thành công
+[07:37:03] Quét quà miễn phí: hoàn tất
+[07:37:04] Auto Ngộ đạo: bắt đầu chạy đến khi hết sao...
+[07:37:04] Ngộ đạo lượt 1 (LightenStar): còn 185 sao
+[07:37:05] Ngộ đạo lượt 2 (LightenStar): còn 182 sao
+[07:37:05] Ngộ đạo lượt 3 (LightenStar): còn 179 sao
+[07:37:05] Ngộ đạo lượt 4 (LightenStar): còn 176 sao
+[07:37:06] Ngộ đạo lượt 5 (LightenStar): còn 173 sao
+[07:37:06] Ngộ đạo lượt 6 (LightenStar): còn 170 sao
+[07:37:06] Ngộ đạo lượt 7 (LightenStar): còn 167 sao
+[07:37:07] Ngộ đạo lượt 8 (LightenStar): còn 164 sao
+[07:37:07] Ngộ đạo lượt 9 (LightenStar): còn 161 sao
+[07:37:07] Tầm ngọc nhanh: bắt đầu kiểm tra thông tin...
+[07:37:08] Ngộ đạo lượt 10 (LightenStar): còn 158 sao
+[07:37:08] Ngộ đạo lượt 11 (LightenStar): còn 155 sao
+[07:37:08] Ngộ đạo lượt 12 (LightenStar): còn 152 sao
+[07:37:09] Ngộ đạo lượt 13 (LightenStar): còn 149 sao
+[07:37:09] Tầm ngọc nhanh: đã chạy 5 lượt...
+[07:37:09] Ngộ đạo lượt 14 (LightenStar): còn 146 sao
+[07:37:10] Ngộ đạo lượt 15 (LightenStar): còn 143 sao
+[07:37:10] Ngộ đạo lượt 16 (LightenStar): còn 140 sao
+[07:37:11] Ngộ đạo lượt 17 (LightenStar): còn 137 sao
+[07:37:11] Tầm ngọc nhanh: đã chạy 10 lượt...
+[07:37:11] Ngộ đạo lượt 18 (LightenStar): còn 134 sao
+[07:37:12] Ngộ đạo lượt 19 (LightenStar): còn 131 sao
+[07:37:12] Ngộ đạo lượt 20 (LightenStar): còn 128 sao
+[07:37:12] Ngộ đạo lượt 21 (LightenStar): còn 125 sao
+[07:37:13] Ngộ đạo lượt 22 (LightenStar): còn 122 sao
+[07:37:13] Tầm ngọc nhanh: đã chạy 15 lượt...
+[07:37:13] Ngộ đạo lượt 23 (LightenStar): còn 119 sao
+[07:37:14] Ngộ đạo lượt 24 (LightenStar): còn 116 sao
+[07:37:14] Ngộ đạo lượt 25 (LightenStar): còn 113 sao
+[07:37:14] Ngộ đạo lượt 26 (LightenStar): còn 110 sao
+[07:37:15] Ngộ đạo lượt 27 (LightenStar): còn 107 sao
+[07:37:15] Tầm ngọc nhanh: đã chạy 20 lượt...
+[07:37:15] Ngộ đạo lượt 28 (LightenStar): còn 104 sao
+[07:37:15] Ngộ đạo lượt 29 (LightenStar): còn 101 sao
+[07:37:16] Ngộ đạo lượt 30 (LightenStar): còn 98 sao
+[07:37:16] Ngộ đạo lượt 31 (LightenStar): còn 95 sao
+[07:37:17] Ngộ đạo lượt 32 (LightenStar): còn 92 sao
+[07:37:17] Tầm ngọc nhanh: đã chạy 25 lượt...
+[07:37:17] Ngộ đạo lượt 33 (LightenStar): còn 89 sao
+[07:37:17] Ngộ đạo lượt 34 (LightenStar): còn 86 sao
+[07:37:18] Ngộ đạo lượt 35 (LightenStar): còn 83 sao
+[07:37:18] Tầm ngọc nhanh: dừng - hết lượt hoặc hết Hoạt Lực (Status=-1) (đã tầm ngọc 27 lượt)
+[07:37:18] Ngộ đạo lượt 36 (LightenStar): còn 80 sao
+[07:37:19] Ngộ đạo lượt 37 (LightenStar): còn 77 sao
+[07:37:19] Ngộ đạo lượt 38 (LightenStar): còn 74 sao
+[07:37:19] Ngộ đạo lượt 39 (LightenStar): còn 71 sao
+[07:37:20] Ngộ đạo lượt 40 (LightenStar): còn 68 sao
+[07:37:20] Ngộ đạo lượt 41 (LightenStar): còn 65 sao
+[07:37:20] Ngộ đạo lượt 42 (LightenStar): còn 62 sao
+[07:37:21] Ngộ đạo lượt 43 (LightenStar): còn 59 sao
+[07:37:21] Ngộ đạo lượt 44 (LightenStar): còn 56 sao
+[07:37:22] Ngộ đạo lượt 45 (LightenStar): còn 53 sao
+[07:37:22] Ngộ đạo lượt 46 (LightenStar): còn 50 sao
+[07:37:22] Ngộ đạo lượt 47 (LightenStar): còn 47 sao
+[07:37:23] Ngộ đạo lượt 48 (LightenStar): còn 44 sao
+[07:37:23] Ngộ đạo lượt 49 (LightenStar): còn 41 sao
+[07:37:23] Ngộ đạo lượt 50 (LightenStar): còn 38 sao
+[07:37:24] Ngộ đạo lượt 51 (LightenStar): còn 35 sao
+[07:37:24] Ngộ đạo lượt 52 (LightenStar): còn 32 sao
+[07:37:24] Ngộ đạo lượt 53 (LightenStar): còn 29 sao
+[07:37:25] Ngộ đạo lượt 54 (LightenStar): còn 26 sao
+[07:37:25] Ngộ đạo lượt 55 (LightenStar): còn 23 sao
+[07:37:25] Ngộ đạo lượt 56 (LightenStar): còn 20 sao
+[07:37:26] Ngộ đạo lượt 57 (LightenStar): còn 17 sao
+[07:37:26] Ngộ đạo lượt 58 (LightenStar): còn 14 sao
+[07:37:26] Mở bảng điều khiển
+[07:37:26] Ngộ đạo lượt 59 (LightenStar): còn 11 sao
+[07:37:27] Ngộ đạo lượt 60 (LightenStar): còn 8 sao
+[07:37:27] Ngộ đạo lượt 61 (LightenStar): còn 5 sao
+[07:37:28] Ngộ đạo lượt 62 (LightenStar): còn 2 sao
+[07:37:28] Auto Ngộ đạo: dừng - không đủ sao cho lượt kế (còn 2, cần 3) (đã chạy 62 lượt)
+[07:38:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:38:01] NV: 0 credit, 0 box, complete=false
+[07:38:01] Nhiệm vụ ngày: xong
+[07:39:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:39:01] NV: 0 credit, 0 box, complete=false
+[07:39:01] Nhiệm vụ ngày: xong
+[07:40:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:40:01] NV: 0 credit, 0 box, complete=false
+[07:40:01] Nhiệm vụ ngày: xong
+[07:41:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:41:01] NV: 0 credit, 0 box, complete=false
+[07:41:01] Nhiệm vụ ngày: xong
+[07:42:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:42:01] NV: 0 credit, 0 box, complete=false
+[07:42:01] Nhiệm vụ ngày: xong
+[07:43:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:43:01] NV: 0 credit, 0 box, complete=false
+[07:43:01] Nhiệm vụ ngày: xong
+[07:44:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:44:01] NV: 0 credit, 0 box, complete=false
+[07:44:01] Nhiệm vụ ngày: xong
+[07:45:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:45:01] NV: 0 credit, 0 box, complete=false
+[07:45:01] Nhiệm vụ ngày: xong
+[07:46:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:46:01] NV: 0 credit, 0 box, complete=false
+[07:46:01] Nhiệm vụ ngày: xong
+[07:46:50] Mở bảng điều khiển
+[07:46:56] Auto đấu giá dừng: đã tắt theo yêu cầu
+[07:47:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:47:01] NV: 0 credit, 0 box, complete=false
+[07:47:01] Nhiệm vụ ngày: xong
+[07:47:20] Tự chốt cuối phiên: trong 1000 giây cuối
+[07:48:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:48:01] NV: 0 credit, 0 box, complete=false
+[07:48:01] Nhiệm vụ ngày: xong
+[07:49:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:49:01] NV: 0 credit, 0 box, complete=false
+[07:49:01] Nhiệm vụ ngày: xong
+[07:50:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:50:01] NV: 0 credit, 0 box, complete=false
+[07:50:01] Nhiệm vụ ngày: xong
+[07:51:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:51:01] NV: 0 credit, 0 box, complete=false
+[07:51:01] Nhiệm vụ ngày: xong
+[07:52:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:52:01] NV: 0 credit, 0 box, complete=false
+[07:52:01] Nhiệm vụ ngày: xong
+[07:53:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:53:01] NV: 0 credit, 0 box, complete=false
+[07:53:01] Nhiệm vụ ngày: xong
+[07:54:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:54:01] NV: 0 credit, 0 box, complete=false
+[07:54:01] Nhiệm vụ ngày: xong
+[07:55:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:55:01] NV: 0 credit, 0 box, complete=false
+[07:55:01] Nhiệm vụ ngày: xong
+[07:55:39] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[07:56:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:56:01] NV: 0 credit, 0 box, complete=false
+[07:56:01] Nhiệm vụ ngày: xong
+[07:56:27] Mở bảng điều khiển
+[07:56:31] Auto đấu giá: BẬT
+[07:56:31] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[07:56:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:32] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 820 KC
+[07:56:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:56:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:57:01] NV: 0 credit, 0 box, complete=false
+[07:57:01] Nhiệm vụ ngày: xong
+[07:57:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:03] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:05] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:05] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:11] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:11] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:14] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:14] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:15] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:15] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:16] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:16] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:17] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:17] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:18] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:18] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:19] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:19] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:20] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:20] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:21] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:21] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:22] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:22] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:23] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:23] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:24] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:24] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:25] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:25] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:26] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:26] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:27] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:27] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:28] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:29] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:29] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:29] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:57:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:58:01] NV: 0 credit, 0 box, complete=false
+[07:58:01] Nhiệm vụ ngày: xong
+[07:58:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:03] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:03] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:05] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:05] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:11] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:11] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:14] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:14] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:15] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:15] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:16] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:16] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:17] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:17] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:18] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:18] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:19] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:19] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:20] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:20] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:21] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:21] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:22] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:22] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:23] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:23] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:24] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:24] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:25] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:25] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:26] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:26] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:27] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:27] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:28] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:28] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:29] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:29] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:58:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:01] Nhiệm vụ ngày: bắt đầu (auto)
+[07:59:01] NV: 0 credit, 0 box, complete=false
+[07:59:01] Nhiệm vụ ngày: xong
+[07:59:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:03] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:03] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:05] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:05] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:11] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:14] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:14] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:15] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:15] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:16] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:16] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:17] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:17] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:18] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:18] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:19] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:19] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:20] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:20] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:21] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:21] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:22] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:22] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:23] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:23] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:24] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:24] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:25] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:25] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:26] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:26] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:27] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:27] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:28] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:28] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:29] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:29] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:30] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:31] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:32] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:33] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:34] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:35] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[07:59:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:00] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:00:01] NV: 0 credit, 0 box, complete=false
+[08:00:01] Nhiệm vụ ngày: xong
+[08:00:01] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:02] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:03] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:04] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:05] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:05] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:06] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:07] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:08] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:09] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:10] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:11] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:11] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:12] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:13] Bỏ qua Thuốc Thể Lực: số KC cần trả (2040 KC) vượt giới hạn 2000 KC
+[08:00:14] Tự chốt cuối phiên: trong 20 giây cuối
+[08:00:14] Tự chốt cuối phiên: trong 20 giây cuối
+[08:00:16] Auto đấu giá dừng: đã tắt theo yêu cầu
+[08:01:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:01:01] NV: 0 credit, 0 box, complete=false
+[08:01:01] Nhiệm vụ ngày: xong
+[08:02:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:02:01] NV: 0 credit, 0 box, complete=false
+[08:02:01] Nhiệm vụ ngày: xong
+[08:03:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:03:01] NV: 0 credit, 0 box, complete=false
+[08:03:01] Nhiệm vụ ngày: xong
+[08:04:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:04:01] NV: 0 credit, 0 box, complete=false
+[08:04:01] Nhiệm vụ ngày: xong
+[08:05:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:05:01] NV: 0 credit, 0 box, complete=false
+[08:05:01] Nhiệm vụ ngày: xong
+[08:06:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:06:01] NV: 0 credit, 0 box, complete=false
+[08:06:01] Nhiệm vụ ngày: xong
+[08:07:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:07:01] NV: 0 credit, 0 box, complete=false
+[08:07:01] Nhiệm vụ ngày: xong
+[08:08:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:08:01] NV: 0 credit, 0 box, complete=false
+[08:08:01] Nhiệm vụ ngày: xong
+[08:09:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:09:01] NV: 0 credit, 0 box, complete=false
+[08:09:01] Nhiệm vụ ngày: xong
+[08:10:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:10:01] NV: 0 credit, 0 box, complete=false
+[08:10:01] Nhiệm vụ ngày: xong
+[08:11:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:11:01] NV: 0 credit, 0 box, complete=false
+[08:11:01] Nhiệm vụ ngày: xong
+[08:11:01] Mở bảng điều khiển
+[08:11:03] Auto đấu giá: BẬT
+[08:11:04] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[08:11:18] Tự chốt cuối phiên: trong 3500 giây cuối
+[08:11:19] Đã ra giá Thuốc Thể Lực (mua mở đầu X1): 0 Xu + 330 KC
+[08:11:19] Đã ra giá Thuốc Hoạt Lực (mua mở đầu X1): 0 Xu + 220 KC
+[08:11:31] Tự chốt cuối phiên: trong 20 giây cuối
+[08:11:32] Auto đấu giá dừng: đã tắt theo yêu cầu
+[08:12:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:12:01] NV: 0 credit, 0 box, complete=false
+[08:12:01] Nhiệm vụ ngày: xong
+[08:13:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:13:01] NV: 0 credit, 0 box, complete=false
+[08:13:01] Nhiệm vụ ngày: xong
+[08:13:27] Mở bảng điều khiển
+[08:13:29] Debug HTTP: BẬT (chi tiết ghi vào bot.log)
+[08:13:31] [HTTP#1] -> TimedInfo.GetUseTotalInfo nil
+[08:13:31] [HTTP#1] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:13:32] [HTTP#2] -> TimedInfo.GetChargeTotalInfo [4402]
+[08:13:32] [HTTP#2] <- TimedInfo.GetChargeTotalInfo Status=0 Value={"ChargeTotalReward":0,"RewardList":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":1200000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1...(9015)
+[08:13:48] [HTTP#3] -> TimedInfo.GetChargeSingleInfo [4401]
+[08:13:48] [HTTP#3] <- TimedInfo.GetChargeSingleInfo Status=0 Value={"HLHKSingleRecharge":1797613199,"ChargeSingleDrawNums":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":5,"ResourceTypeSub":1606,"ModelId":16060035},{"Count":1,"ResourceTypeSub":1602,"ModelId":16020058},{"Count":...(7173)
+[08:13:49] [HTTP#4] -> TimedMoneyTree.GetInfo [4432]
+[08:13:49] [HTTP#4] <- TimedMoneyTree.GetInfo Status=0 Value={"Num":0,"Relation":[{"Use":"1111,0,50"},{"Use":"1111,0,75"},{"Use":"1111,0,100"},{"Use":"1111,0,125"},{"Use":"1111,0,150"}],"EndTime":1797613199,"BuyCount":0,"ShowRewards":[{"Reward":[{"Count":1,"ResourceTypeSub":1602,"ModelId":16020049}]}...(1056)
+[08:13:52] [HTTP#5] -> TimedInfo.GetUseTotalInfo nil
+[08:13:52] [HTTP#5] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:14:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:14:01] NV: 0 credit, 0 box, complete=false
+[08:14:01] Nhiệm vụ ngày: xong
+[08:14:08] Mở bảng điều khiển
+[08:14:12] Nhiệm vụ ngày: bắt đầu (manual)
+[08:14:12] [HTTP#6] -> DailyTaskInfo.GetDaliyTaskInfo nil
+[08:14:13] [HTTP#6] <- DailyTaskInfo.GetDaliyTaskInfo Status=0 Value={"RPlayerLv":59,"RewardInfo":[{"ResourceList":[{"Num":75,"ResourceTypeSub":1111},{"Num":5,"GoodsModelId":16050011,"ModelId":16050011,"Count":5,"ResourceTypeSub":1605},{"Num":11440,"Count":11440,"ResourceTypeSub":1101}],"Status":2,"NeedCredi...(6589)
+[08:14:13] NV: 0 credit, 0 box, complete=false
+[08:14:13] Nhiệm vụ ngày: xong
+[08:14:31] [HTTP#7] -> TimedInfo.GetChargeSingleInfo [4401]
+[08:14:31] [HTTP#7] <- TimedInfo.GetChargeSingleInfo Status=0 Value={"HLHKSingleRecharge":1797613199,"ChargeSingleDrawNums":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":5,"ResourceTypeSub":1606,"ModelId":16060035},{"Count":1,"ResourceTypeSub":1602,"ModelId":16020058},{"Count":...(7173)
+[08:14:32] [HTTP#8] -> TimedInfo.GetUseTotalInfo nil
+[08:14:32] [HTTP#8] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:15:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:15:01] NV: 0 credit, 0 box, complete=false
+[08:15:01] Nhiệm vụ ngày: xong
+[08:16:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:16:01] NV: 0 credit, 0 box, complete=false
+[08:16:01] Nhiệm vụ ngày: xong
+[08:17:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:17:01] NV: 0 credit, 0 box, complete=false
+[08:17:01] Nhiệm vụ ngày: xong
+[08:17:41] [HTTP#9] -> TimedInfo.GetChargeTotalInfo [4402]
+[08:17:41] [HTTP#9] <- TimedInfo.GetChargeTotalInfo Status=0 Value={"ChargeTotalReward":0,"RewardList":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":1200000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1...(9015)
+[08:17:41] [HTTP#10] -> TimedInfo.GetUseTotalInfo nil
+[08:17:41] [HTTP#10] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:17:50] [HTTP#11] -> TimedInfo.GetChargeTotalInfo [4402]
+[08:17:50] [HTTP#11] <- TimedInfo.GetChargeTotalInfo Status=0 Value={"ChargeTotalReward":0,"RewardList":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":1200000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1...(9015)
+[08:17:52] [HTTP#12] -> TimedInfo.GetUseTotalInfo nil
+[08:17:52] [HTTP#12] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:18:01] Nhiệm vụ ngày: bắt đầu (auto)
+[08:18:01] NV: 0 credit, 0 box, complete=false
+[08:18:01] Nhiệm vụ ngày: xong
+[08:18:28] [HTTP#13] -> Player.AvatarInfo {}
+[08:18:28] [HTTP#13] <- Player.AvatarInfo Status=0 Value={"PetEXP":14548,"VipEXP":0,"AppErrorLevel":0,"HeadImageId":12013003,"StarCount":2,"HeroCoin":43361,"GuildId":"guild-default-s1","RedBagFund":0,"HasDrawSuccessReward":0,"XYCurCount":677,"Diamond":423890,"ActivityName":"","VITMaxNum":200,"Mer...(1600)
+[08:18:35] [HTTP#14] -> Player.AvatarInfo {}
+[08:18:35] [HTTP#14] <- Player.AvatarInfo Status=0 Value={"PetEXP":14548,"VipEXP":0,"AppErrorLevel":0,"HeadImageId":12013003,"StarCount":2,"HeroCoin":43361,"GuildId":"guild-default-s1","RedBagFund":0,"HasDrawSuccessReward":0,"XYCurCount":677,"Diamond":423890,"ActivityName":"","VITMaxNum":200,"Mer...(1600)
+[08:19:30] [HTTP#15] -> TimedInfo.GetChargeSingleInfo [4401]
+[08:19:30] [HTTP#15] <- TimedInfo.GetChargeSingleInfo Status=0 Value={"HLHKSingleRecharge":1797613199,"ChargeSingleDrawNums":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":5,"ResourceTypeSub":1606,"ModelId":16060035},{"Count":1,"ResourceTypeSub":1602,"ModelId":16020058},{"Count":...(7173)
+[08:19:31] [HTTP#16] -> TimedInfo.GetUseTotalInfo nil
+[08:19:31] [HTTP#16] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:21:55] [HTTP#17] -> Player.AvatarInfo {}
+[08:21:55] [HTTP#17] <- Player.AvatarInfo Status=0 Value={"PetEXP":14548,"VipEXP":0,"AppErrorLevel":0,"HeadImageId":12013003,"StarCount":2,"HeroCoin":43361,"GuildId":"guild-default-s1","RedBagFund":0,"HasDrawSuccessReward":0,"XYCurCount":677,"Diamond":423890,"ActivityName":"","VITMaxNum":200,"Mer...(1600)
+[08:21:56] [HTTP#18] -> TimedInfo.GetChargeSingleInfo [4401]
+[08:21:56] [HTTP#18] <- TimedInfo.GetChargeSingleInfo Status=0 Value={"HLHKSingleRecharge":1797613199,"ChargeSingleDrawNums":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":5,"ResourceTypeSub":1606,"ModelId":16060035},{"Count":1,"ResourceTypeSub":1602,"ModelId":16020058},{"Count":...(7173)
+[08:21:57] [HTTP#19] -> TimedInfo.GetUseTotalInfo nil
+[08:21:57] [HTTP#19] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:22:06] [HTTP#20] -> TimedInfo.GetChargeSingleInfo [4401]
+[08:22:06] [HTTP#20] <- TimedInfo.GetChargeSingleInfo Status=0 Value={"HLHKSingleRecharge":1797613199,"ChargeSingleDrawNums":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":5,"ResourceTypeSub":1606,"ModelId":16060035},{"Count":1,"ResourceTypeSub":1602,"ModelId":16020058},{"Count":...(7173)
+[08:22:07] [HTTP#21] -> TimedMoneyTree.GetInfo [4432]
+[08:22:07] [HTTP#21] <- TimedMoneyTree.GetInfo Status=0 Value={"Num":0,"Relation":[{"Use":"1111,0,50"},{"Use":"1111,0,75"},{"Use":"1111,0,100"},{"Use":"1111,0,125"},{"Use":"1111,0,150"}],"EndTime":1797613199,"BuyCount":0,"ShowRewards":[{"Reward":[{"Count":1,"ResourceTypeSub":1602,"ModelId":16020049}]}...(1056)
+[08:22:07] [HTTP#22] -> TimedInfo.GetUseTotalInfo nil
+[08:22:07] [HTTP#22] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:22:08] [HTTP#23] -> TimedInfo.GetChargeSingleInfo [4401]
+[08:22:08] [HTTP#23] <- TimedInfo.GetChargeSingleInfo Status=0 Value={"HLHKSingleRecharge":1797613199,"ChargeSingleDrawNums":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":5,"ResourceTypeSub":1606,"ModelId":16060035},{"Count":1,"ResourceTypeSub":1602,"ModelId":16020058},{"Count":...(7173)
+[08:22:12] [HTTP#24] -> TimedInfo.GetChargeTotalInfo [4402]
+[08:22:12] [HTTP#24] <- TimedInfo.GetChargeTotalInfo Status=0 Value={"ChargeTotalReward":0,"RewardList":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":1200000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1...(9015)
+[08:22:13] [HTTP#25] -> TimedInfo.GetUseTotalInfo nil
+[08:22:13] [HTTP#25] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:22:14] [HTTP#26] -> TimedInfo.GetChargeSingleInfo [4401]
+[08:22:14] [HTTP#26] <- TimedInfo.GetChargeSingleInfo Status=0 Value={"HLHKSingleRecharge":1797613199,"ChargeSingleDrawNums":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":5,"ResourceTypeSub":1606,"ModelId":16060035},{"Count":1,"ResourceTypeSub":1602,"ModelId":16020058},{"Count":...(7173)
+[08:22:15] [HTTP#27] -> Enemy.GetEnemyList {}
+[08:22:15] [HTTP#27] <- Enemy.GetEnemyList Status=0 Value={}
+[08:22:16] [HTTP#28] -> Reward.Rewars {}
+[08:22:16] [HTTP#28] <- Reward.Rewars Status=0 Value=[{"SendTime":1797383671,"Id":"883973836710001","Content":"Bạn đã bị Muno vượt giá vật phẩm #12. Toàn bộ chi phí đấu giá đã được hoàn trả!","ResourceList":[{"Count":220,"Num":220,"ResourceTypeSub":1111,"ModelId...(584)
+[08:22:19] [HTTP#29] -> Reward.DrawGiftBags [["883973836710001","883973836670001"]]
+[08:22:19] [HTTP#29] <- Reward.DrawGiftBags Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"Count":220,"Num":220,"ResourceTypeSub":1111,"ModelId":0},{"Count":330,"Num":330,"ResourceTypeSub":1111,"ModelId":0}]}]}
+[08:22:21] [HTTP#30] -> TimedInfo.GetChargeTotalInfo [4402]
+[08:22:21] [HTTP#30] <- TimedInfo.GetChargeTotalInfo Status=0 Value={"ChargeTotalReward":0,"RewardList":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":1200000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1...(9015)
+[08:22:21] [HTTP#31] -> TimedInfo.GetChargeSingleInfo [4401]
+[08:22:21] [HTTP#31] <- TimedInfo.GetChargeSingleInfo Status=0 Value={"HLHKSingleRecharge":1797613199,"ChargeSingleDrawNums":[{"ResourceList":[{"Count":340,"ResourceTypeSub":1111,"ModelId":0},{"Count":5,"ResourceTypeSub":1606,"ModelId":16060035},{"Count":1,"ResourceTypeSub":1602,"ModelId":16020058},{"Count":...(7173)
+[08:22:22] [HTTP#32] -> TimedInfo.GetUseTotalInfo nil
+[08:22:22] [HTTP#32] <- TimedInfo.GetUseTotalInfo Status=0 Value={"UseTotalReward":1185738,"HLHKUse":1797613199,"UseCycle":0,"UseTotalDrawNums":[{"ResourceList":[{"Count":1000000,"ResourceTypeSub":1112,"ModelId":0},{"Count":5,"ResourceTypeSub":1602,"ModelId":16020029},{"Count":2,"ResourceTypeSub":1602,"M...(3635)
+[08:22:22] [HTTP#33] -> TimedMoneyTree.GetInfo [4432]
+[08:22:22] [HTTP#33] <- TimedMoneyTree.GetInfo Status=0 Value={"Num":0,"Relation":[{"Use":"1111,0,50"},{"Use":"1111,0,75"},{"Use":"1111,0,100"},{"Use":"1111,0,125"},{"Use":"1111,0,150"}],"EndTime":1797613199,"BuyCount":0,"ShowRewards":[{"Reward":[{"Count":1,"ResourceTypeSub":1602,"ModelId":16020049}]}...(1056)
+[08:22:25] [HTTP#34] -> Enemy.GetEnemyList {}
+[08:22:25] [HTTP#34] <- Enemy.GetEnemyList Status=0 Value={}
+[08:22:27] [HTTP#35] -> ShopGoods.ShopGoodsList {}
+[08:22:27] [HTTP#35] <- ShopGoods.ShopGoodsList Status=0 Value=[{"Num":20,"PurchaseDay":"2026-12-16","CurrPrice":150,"GoodsModelId":16030006,"InitPrice":150,"SellTypeId":1111,"MaxNum":20,"NeedLv":1,"IfDynamicPrice":false},{"Num":0,"PurchaseDay":"2026-12-12","CurrPrice":150,"GoodsModelId":16030008,"Init...(959)
+[08:22:28] [HTTP#36] -> ShopGift.ShopGiftList {}
+[08:22:28] [HTTP#36] <- ShopGift.ShopGiftList Status=0 Value=[{"Num":1,"CurrPrice":54,"InitPrice":540,"Id":0,"SellTypeId":1111,"MaxNum":1,"GoodsModelId":16010001},{"Num":1,"CurrPrice":174,"InitPrice":1740,"Id":1,"SellTypeId":1111,"MaxNum":1,"GoodsModelId":16010002},{"Num":1,"CurrPrice":294,"InitPrice...(2225)
+[08:22:29] [HTTP#37] -> ShopGoods.ShopGoodsList {}
+[08:22:29] [HTTP#37] <- ShopGoods.ShopGoodsList Status=0 Value=[{"Num":20,"PurchaseDay":"2026-12-16","CurrPrice":150,"GoodsModelId":16030006,"InitPrice":150,"SellTypeId":1111,"MaxNum":20,"NeedLv":1,"IfDynamicPrice":false},{"Num":0,"PurchaseDay":"2026-12-12","CurrPrice":150,"GoodsModelId":16030008,"Init...(959)
+[08:22:35] [HTTP#38] -> ShopGift.ShopGiftList {}
+[08:22:35] [HTTP#38] <- ShopGift.ShopGiftList Status=0 Value=[{"Num":1,"CurrPrice":54,"InitPrice":540,"Id":0,"SellTypeId":1111,"MaxNum":1,"GoodsModelId":16010001},{"Num":1,"CurrPrice":174,"InitPrice":1740,"Id":1,"SellTypeId":1111,"MaxNum":1,"GoodsModelId":16010002},{"Num":1,"CurrPrice":294,"InitPrice...(2225)
+[08:22:36] [HTTP#39] -> Enemy.GetEnemyList {}
+[08:22:36] [HTTP#39] <- Enemy.GetEnemyList Status=0 Value={}
+[08:22:36] [HTTP#40] -> ShopGoods.ShopGoodsList {}
+[08:22:36] [HTTP#40] <- ShopGoods.ShopGoodsList Status=0 Value=[{"Num":20,"PurchaseDay":"2026-12-16","CurrPrice":150,"GoodsModelId":16030006,"InitPrice":150,"SellTypeId":1111,"MaxNum":20,"NeedLv":1,"IfDynamicPrice":false},{"Num":0,"PurchaseDay":"2026-12-12","CurrPrice":150,"GoodsModelId":16030008,"Init...(959)
+[08:22:38] [HTTP#41] -> Enemy.GetEnemyList {}
+[08:22:39] [HTTP#41] <- Enemy.GetEnemyList Status=0 Value={}
+[08:22:39] [HTTP#42] -> MysteryShop.GetInfo {}
+[08:22:39] [HTTP#43] -> MysteryShop.GetInfo {}
+[08:22:39] [HTTP#42] <- MysteryShop.GetInfo Status=0 Value={"FreeCount":2,"Revision":61,"LastFreshDate":1797391360,"MysteryShopGoodsList":[{"SellResourceTypeSub":1605,"Id":61001,"BuyNum":150,"SellNum":100,"SellGoodsModelId":16050001,"BuyResourceTypeSub":1116,"BuyGoodsModelId":0,"IsSell":0,"BuyCount...(1438)
+[08:22:39] [HTTP#44] -> MysteryShop.GetInfo {}
+[08:22:39] [HTTP#44] <- MysteryShop.GetInfo Status=0 Value={"FreeCount":2,"Revision":61,"LastFreshDate":1797391360,"MysteryShopGoodsList":[{"SellResourceTypeSub":1605,"Id":61001,"BuyNum":150,"SellNum":100,"SellGoodsModelId":16050001,"BuyResourceTypeSub":1116,"BuyGoodsModelId":0,"IsSell":0,"BuyCount...(1438)
+[08:22:39] [HTTP#43] <- MysteryShop.GetInfo Status=0 Value={"FreeCount":2,"Revision":61,"LastFreshDate":1797391360,"MysteryShopGoodsList":[{"SellResourceTypeSub":1605,"Id":61001,"BuyNum":150,"SellNum":100,"SellGoodsModelId":16050001,"BuyResourceTypeSub":1116,"BuyGoodsModelId":0,"IsSell":0,"BuyCount...(1438)
+[08:24:28] [HTTP#45] -> Player.AvatarInfo {}
+[08:24:28] [HTTP#45] <- Player.AvatarInfo Status=0 Value={"PetEXP":14548,"VipEXP":0,"AppErrorLevel":0,"HeadImageId":12013003,"StarCount":2,"HeroCoin":43361,"GuildId":"guild-default-s1","RedBagFund":0,"HasDrawSuccessReward":0,"XYCurCount":677,"Diamond":424440,"ActivityName":"","VITMaxNum":200,"Mer...(1600)
+[08:27:42] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[08:28:05] Mở bảng điều khiển
+[08:28:14] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 70)
+[08:28:16] Quét mảnh: ải 1115, 5 lượt; thể lực dự kiến còn 45
+[08:28:17] Quét mảnh: ải 1217, 5 lượt; thể lực dự kiến còn 20
+[08:28:17] Quét mảnh: ải 1318, 4 lượt; thể lực dự kiến còn 0
+[08:28:17] Quét mảnh: dừng - hết thể lực (đã quét 14 lượt)
+[08:28:29] Mở bảng điều khiển
+[08:28:31] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 275)
+[08:28:33] Quét mảnh: ải 1318, 1 lượt; thể lực dự kiến còn 270
+[08:28:33] Quét mảnh: ải 1419, 5 lượt; thể lực dự kiến còn 245
+[08:28:33] Quét mảnh: ải 1520, 5 lượt; thể lực dự kiến còn 220
+[08:28:34] Quét mảnh: ải 1620, 5 lượt; thể lực dự kiến còn 195
+[08:28:34] Quét mảnh: ải 1720, 5 lượt; thể lực dự kiến còn 170
+[08:28:34] Quét mảnh: ải 1820, 5 lượt; thể lực dự kiến còn 145
+[08:28:34] Quét mảnh: ải 1920, 5 lượt; thể lực dự kiến còn 120
+[08:28:35] Quét mảnh: ải 2020, 5 lượt; thể lực dự kiến còn 95
+[08:28:35] Quét mảnh: ải 2120, 5 lượt; thể lực dự kiến còn 70
+[08:28:35] Quét mảnh: ải 2220, 5 lượt; thể lực dự kiến còn 45
+[08:28:35] Quét mảnh: ải 2320, 5 lượt; thể lực dự kiến còn 20
+[08:28:36] Quét mảnh: ải 2420, 4 lượt; thể lực dự kiến còn 0
+[08:28:36] Quét mảnh: dừng - hết thể lực (đã quét 55 lượt)
+[08:29:04] Mở bảng điều khiển
+[08:29:18] Auto đấu giá: BẬT
+[08:29:19] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[08:29:28] Tự chốt cuối phiên: trong 2300 giây cuối
+[08:30:40] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 390 KC
+[08:30:40] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 260 KC
+[08:30:47] Tự chốt cuối phiên: trong 23 giây cuối
+[09:08:37] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 450 KC
+[09:08:37] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 320 KC
+[09:08:57] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 510 KC
+[09:09:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[10:08:37] Đã ra giá Thuốc Thể Lực (mua mở đầu X1): 0 Xu + 330 KC
+[10:08:37] Đã ra giá Thuốc Hoạt Lực (mua mở đầu X1): 0 Xu + 220 KC
+[10:09:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[11:08:37] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 360 KC
+[11:08:37] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 260 KC
+[11:09:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[12:08:37] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 360 KC
+[12:08:37] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 240 KC
+[12:09:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[13:08:37] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 360 KC
+[13:08:37] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 240 KC
+[13:08:47] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 420 KC
+[13:08:50] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 300 KC
+[13:08:58] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 540 KC
+[13:09:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[14:08:37] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1230 KC
+[14:08:37] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 260 KC
+[14:08:54] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 320 KC
+[14:08:58] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 1320 KC
+[14:09:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[15:08:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:36] Đã ra giá Thuốc Hoạt Lực (mua mở đầu X1): 0 Xu + 220 KC
+[15:08:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:37] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:38] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:39] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:40] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:41] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:42] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:43] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:44] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:45] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:46] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:47] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:48] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:49] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:50] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:51] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:52] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:53] Đã ra giá Thuốc Hoạt Lực (tranh đấu X1): 0 Xu + 280 KC
+[15:08:53] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:54] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:55] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:56] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:57] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2160 KC) vượt giới hạn 2000 KC
+[15:08:58] Bỏ qua Thuốc Thể Lực: số KC cần trả (2220 KC) vượt giới hạn 2000 KC
+[15:08:59] Bỏ qua Thuốc Thể Lực: số KC cần trả (2220 KC) vượt giới hạn 2000 KC
+[15:09:00] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[16:08:36] Bỏ qua Thuốc Thể Lực: số KC cần trả (2190 KC) vượt giới hạn 2000 KC
+[16:08:36] Ra giá Thuốc Hoạt Lực thất bại (Status -1)
+[16:08:36] Auto đấu giá dừng: API từ chối giá (Status -1)
+[16:34:03] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[16:35:30] Mở bảng điều khiển
+[16:35:36] Mở bảng điều khiển
+[16:35:41] Debug HTTP: BẬT (chi tiết ghi vào bot.log)
+[16:35:56] [HTTP#1] -> TimedInfo.GetChargeTotalInfo [4402]
+[16:35:56] [HTTP#1] <- TimedInfo.GetChargeTotalInfo Status=0 Value={"ChargeTotalReward":0,"RewardList":[{"Id":20000,"Status":0,"ResourceList":[{"ModelId":0,"Count":340,"ResourceTypeSub":1111},{"ModelId":0,"Count":1200000,"ResourceTypeSub":1112},{"ModelId":16020029,"Count":5,"ResourceTypeSub":1602},{"ModelI...(9015)
+[16:35:57] [HTTP#2] -> Enemy.GetEnemyList {}
+[16:35:57] [HTTP#2] <- Enemy.GetEnemyList Status=0 Value={}
+[16:35:58] [HTTP#3] -> Auction.GetInAuction {}
+[16:35:58] [HTTP#3] <- Auction.GetInAuction Status=0 Value={"IsInAuction":1,"AuctionEndTime":1797416061,"AuctionList":[{"BidderId":"","CurrPrice":500,"BidDiamondNum":0,"ResourceTypeSub":1605,"PlayerName":"","BidGoodsNum":0,"EndTime":1797416061,"GoodsModelId":16050001,"BidderName":"","StepPrice":50,...(4387)
+[16:35:58] [HTTP#4] -> Auction.GetAuctionInfo {}
+[16:35:58] [HTTP#5] -> Auction.GetAuctionInfo {}
+[16:35:58] [HTTP#5] <- Auction.GetAuctionInfo Status=0 Value={"IsOpen":1,"AuctionEndTime":1797416061,"EndTime":1797416061,"AuctionList":[{"BidderId":"","CurrPrice":500,"BidDiamondNum":0,"ResourceTypeSub":1605,"PlayerName":"","BidGoodsNum":0,"EndTime":1797416061,"GoodsModelId":16050001,"BidderName":""...(4403)
+[16:35:58] [HTTP#4] <- Auction.GetAuctionInfo Status=0 Value={"IsOpen":1,"AuctionEndTime":1797416061,"EndTime":1797416061,"AuctionList":[{"BidderId":"","CurrPrice":500,"BidDiamondNum":0,"ResourceTypeSub":1605,"PlayerName":"","BidGoodsNum":0,"EndTime":1797416061,"GoodsModelId":16050001,"BidderName":""...(4403)
+[16:36:02] [HTTP#6] -> Auction.Auction [6,0,330]
+[16:36:02] [HTTP#6] <- Auction.Auction Status=0 Value={"AuctionEndTime":1797416061,"AuctionList":[{"BidderId":"","CurrPrice":500,"BidDiamondNum":0,"ResourceTypeSub":1605,"PlayerName":"","BidGoodsNum":0,"EndTime":1797416061,"GoodsModelId":16050001,"BidderName":"","StepPrice":50,"Num":1000,"Id":...(3033)
+[16:36:06] [HTTP#7] -> Auction.Auction [12,0,220]
+[16:36:06] [HTTP#7] <- Auction.Auction Status=-1 Value={}
+[16:46:22] [HTTP#8] -> Player.AvatarInfo {}
+[16:46:23] [HTTP#8] <- Player.AvatarInfo Status=0 Value={"PvpCoin":63659,"AppErrorLevel":0,"GDDHCoin":0,"StarId":946,"PlayerId":"001000000000382","PVPCoin":63659,"MarqueeInterval":60,"IsDefaultName":0,"UpRedStep":0,"VipEXP":0,"SvipState":0,"GodDomainGlory":8580,"STANextRecoverTime":1797415284,"C...(1592)
+[16:46:23] [HTTP#9] -> Player.AvatarInfo {}
+[16:46:23] [HTTP#9] <- Player.AvatarInfo Status=0 Value={"PvpCoin":63659,"AppErrorLevel":0,"GDDHCoin":0,"StarId":946,"PlayerId":"001000000000382","PVPCoin":63659,"MarqueeInterval":60,"IsDefaultName":0,"UpRedStep":0,"VipEXP":0,"SvipState":0,"GodDomainGlory":8580,"STANextRecoverTime":1797415285,"C...(1592)
+[16:46:24] [HTTP#10] -> Auction.ExitAuction {}
+[16:46:24] [HTTP#10] <- Auction.ExitAuction Status=0 Value={"IsInAuction":0}
+[16:46:31] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[16:46:45] Mở bảng điều khiển
+[16:46:53] Auto đấu giá: BẬT
+[16:46:53] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[16:46:56] Mục tiêu tự chốt đấu giá: Thuốc Hoạt Lực
+[16:46:58] Mục tiêu tự chốt đấu giá: Thuốc Thể Lực
+[16:46:59] Mục tiêu tự chốt đấu giá: Thuốc Hoạt Lực
+[16:46:59] Mục tiêu tự chốt đấu giá: Thuốc Thể Lực
+[16:47:00] Mục tiêu tự chốt đấu giá: Thuốc Hoạt Lực
+[16:47:14] Tự chốt cuối phiên: trong 1630 giây cuối
+[16:47:34] Auto đấu giá dừng: đã tắt theo yêu cầu
+[16:47:39] Mở bảng điều khiển
+[16:47:41] Auto đấu giá: BẬT
+[16:47:56] Mục tiêu tự chốt đấu giá: Thuốc Thể Lực
+[16:48:10] Mục tiêu tự chốt đấu giá: Thuốc Hoạt Lực
+[16:48:29] Auto đấu giá dừng: đã tắt theo yêu cầu
+[16:48:41] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[16:50:48] Mở bảng điều khiển
+[16:50:54] Auto đấu giá: BẬT
+[16:50:55] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[16:50:55] Ra giá Thuốc Hoạt Lực thất bại (Status -1)
+[16:50:55] Auto đấu giá dừng: API từ chối giá (Status -1)
+[16:51:02] Mở bảng điều khiển
+[16:52:14] Mở bảng điều khiển
+[16:52:33] Mở bảng điều khiển
+[16:52:37] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [kana] (sẽ dừng khi tới lúc tăng bậc)...
+[16:52:37] Auto Chuyển Sinh: dừng - [kana] [kana] đã hết lượt quét tất cả ải rơi vật phẩm ID 27010101 (đã quét 0 lượt)
+[16:52:54] Mở bảng điều khiển
+[16:54:50] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[16:54:50] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[16:55:25] Mở bảng điều khiển
+[16:55:26] Mở bảng điều khiển
+[16:55:32] Quét quà miễn phí: bắt đầu (quét thủ công)
+[16:55:34] Thưởng thành tựu table: 000001F14AF25560: nhận thành công
+[16:55:34] Thưởng thành tựu table: 000001F14AF26120: nhận thành công
+[16:55:34] Thưởng thành tựu table: 000001F14AF25820: nhận thành công
+[16:55:34] Thưởng thành tựu table: 000001F14AF25220: nhận thành công
+[16:55:35] Thưởng thành tựu table: 000001F14AF25360: nhận thành công
+[16:55:35] Thưởng thành tựu table: 000001F14AF253E0: nhận thành công
+[16:55:35] Thưởng thành tựu table: 000001F14AF25460: nhận thành công
+[16:55:35] Thưởng thành tựu table: 000001F14AF266E0: nhận thành công
+[16:55:36] Thưởng thành tựu table: 000001F14AF261E0: nhận thành công
+[16:55:36] Thưởng thành tựu table: 000001F14AF26AE0: nhận thành công
+[16:55:36] Thưởng thành tựu table: 000001F14AF26EA0: nhận thành công
+[16:55:36] Quét quà miễn phí: hoàn tất
+[16:55:43] Mở bảng điều khiển
+[16:55:44] Quét quà miễn phí: bắt đầu (quét thủ công)
+[16:55:45] Quét quà miễn phí: hoàn tất
+[16:55:47] Nhiệm vụ ngày: bắt đầu (complete-all)
+[16:55:47] NV: 0 credit, 0 box, complete=false
+[16:55:47] Nhiệm vụ ngày: xong
+[16:55:48] Nhiệm vụ ngày: bắt đầu (manual)
+[16:55:49] NV: 0 credit, 0 box, complete=false
+[16:55:49] Nhiệm vụ ngày: xong
+[16:55:51] Cày EXP BV Xanh: bắt đầu tại Lv.59, tự tìm [Sách Kaede, Sách Chiến Quốc, Ngựa Xương, Báo Đốm] tới khi hết STA...
+[16:55:51] Cày EXP BV Xanh [Sách Kaede]: +6 lượt | Ngựa sắt: 0 | Sách sắt: 1 | EXP: 1.8k | Lv: 59 (+0)
+[16:55:52] Cày EXP BV Xanh [Sách Chiến Quốc]: +6 lượt | Ngựa sắt: 0 | Sách sắt: 3 | EXP: 3.6k | Lv: 59 (+0)
+[16:55:52] Cày EXP BV Xanh [Ngựa Xương]: +2 lượt | Ngựa sắt: 1 | Sách sắt: 3 | EXP: 4.2k | Lv: 59 (+0)
+[16:55:52] Cày EXP BV Xanh: dừng - đã dùng hết Tinh Lực STA (còn 1/2) | Lượt tìm: 14 | Ngựa sắt: 1 | Sách sắt: 3 | EXP: 4.2k | Tăng: +0 Lv (59 -> 59)
+[16:57:07] Mở bảng điều khiển
+[16:57:15] Tầm ngọc nhanh: bắt đầu kiểm tra thông tin...
+[16:57:16] Tầm ngọc nhanh: đã chạy 5 lượt...
+[16:57:18] Tầm ngọc nhanh: đã chạy 10 lượt...
+[16:57:20] Tầm ngọc nhanh: đã chạy 15 lượt...
+[16:57:22] Tầm ngọc nhanh: đã chạy 20 lượt...
+[16:57:23] Tầm ngọc nhanh: đã chạy 25 lượt...
+[16:57:25] Tầm ngọc nhanh: đã chạy 30 lượt...
+[16:57:27] Tầm ngọc nhanh: đã chạy 35 lượt...
+[16:57:28] Tầm ngọc nhanh: dừng - hết lượt hoặc hết Hoạt Lực (Status=-1) (đã tầm ngọc 36 lượt)
+[16:57:37] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 609)
+[16:57:39] Quét mảnh: ải 2420, 1 lượt; thể lực dự kiến còn 604
+[16:57:39] Quét mảnh: ải 2520, 5 lượt; thể lực dự kiến còn 579
+[16:57:40] Quét mảnh: ải 2620, 5 lượt; thể lực dự kiến còn 554
+[16:57:40] Quét mảnh: ải 2720, 5 lượt; thể lực dự kiến còn 529
+[16:57:40] Quét mảnh: ải 2820, 5 lượt; thể lực dự kiến còn 504
+[16:57:40] Quét mảnh: ải 2920, 5 lượt; thể lực dự kiến còn 479
+[16:57:41] Quét mảnh: ải 3020, 5 lượt; thể lực dự kiến còn 454
+[16:57:41] Quét mảnh: ải 3120, 5 lượt; thể lực dự kiến còn 429
+[16:57:41] Quét mảnh: ải 3220, 5 lượt; thể lực dự kiến còn 404
+[16:57:41] Quét mảnh: ải 3320, 5 lượt; thể lực dự kiến còn 379
+[16:57:42] Quét mảnh: ải 3420, 5 lượt; thể lực dự kiến còn 354
+[16:57:42] Quét mảnh: ải 3520, 5 lượt; thể lực dự kiến còn 329
+[16:57:42] Quét mảnh: ải 3620, 5 lượt; thể lực dự kiến còn 304
+[16:57:42] Quét mảnh: ải 3720, 5 lượt; thể lực dự kiến còn 279
+[16:57:43] Quét mảnh: ải 3820, 5 lượt; thể lực dự kiến còn 254
+[16:57:43] Quét mảnh: ải 3920, 5 lượt; thể lực dự kiến còn 229
+[16:57:43] Quét mảnh: ải 4020, 5 lượt; thể lực dự kiến còn 204
+[16:57:43] Quét mảnh: ải 4120, 5 lượt; thể lực dự kiến còn 179
+[16:57:44] Quét mảnh: ải 4220, 5 lượt; thể lực dự kiến còn 154
+[16:57:44] Quét mảnh: ải 4320, 5 lượt; thể lực dự kiến còn 129
+[16:57:44] Quét mảnh: ải 4420, 5 lượt; thể lực dự kiến còn 104
+[16:57:44] Quét mảnh: ải 4520, 5 lượt; thể lực dự kiến còn 79
+[16:57:45] Quét mảnh: ải 4620, 5 lượt; thể lực dự kiến còn 54
+[16:57:45] Quét mảnh: ải 4720, 5 lượt; thể lực dự kiến còn 29
+[16:57:45] Quét mảnh: ải 4820, 5 lượt; thể lực dự kiến còn 4
+[16:57:45] Quét mảnh: dừng - hết thể lực (đã quét 121 lượt)
+[16:58:06] Mở bảng điều khiển
+[16:58:10] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 529)
+[16:58:10] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[16:58:10] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[16:58:12] Quét mảnh: ải 4920, 5 lượt; thể lực dự kiến còn 504
+[16:58:12] Quét mảnh: ải 5020, 5 lượt; thể lực dự kiến còn 479
+[16:58:12] Quét mảnh: ải 5120, 5 lượt; thể lực dự kiến còn 454
+[16:58:12] Quét mảnh: ải 5220, 5 lượt; thể lực dự kiến còn 429
+[16:58:13] Quét mảnh: ải 5320, 5 lượt; thể lực dự kiến còn 404
+[16:58:13] Quét mảnh: ải 5420, 5 lượt; thể lực dự kiến còn 379
+[16:58:13] Quét mảnh: ải 5520, 5 lượt; thể lực dự kiến còn 354
+[16:58:13] Quét mảnh: ải 5620, 5 lượt; thể lực dự kiến còn 329
+[16:58:14] Quét mảnh: ải 5720, 5 lượt; thể lực dự kiến còn 304
+[16:58:14] Quét mảnh: ải 5820, 5 lượt; thể lực dự kiến còn 279
+[16:58:14] Quét mảnh: ải 5920, 5 lượt; thể lực dự kiến còn 254
+[16:58:14] Quét mảnh: ải 6020, 5 lượt; thể lực dự kiến còn 229
+[16:58:15] Quét mảnh: ải 6120, 5 lượt; thể lực dự kiến còn 204
+[16:58:15] Quét mảnh: ải 6220, 5 lượt; thể lực dự kiến còn 179
+[16:58:15] Quét mảnh: ải 6320, 5 lượt; thể lực dự kiến còn 154
+[16:58:15] Quét mảnh: ải 6420, 5 lượt; thể lực dự kiến còn 129
+[16:58:16] Quét mảnh: ải 6520, 5 lượt; thể lực dự kiến còn 104
+[16:58:16] Quét mảnh: ải 6620, 5 lượt; thể lực dự kiến còn 79
+[16:58:16] Quét mảnh: ải 6720, 5 lượt; thể lực dự kiến còn 54
+[16:58:16] Quét mảnh: ải 6820, 5 lượt; thể lực dự kiến còn 29
+[16:58:17] Quét mảnh: ải 6920, 5 lượt; thể lực dự kiến còn 4
+[16:58:17] Quét mảnh: dừng - hết thể lực (đã quét 105 lượt)
+[16:58:32] Mở bảng điều khiển
+[16:58:34] Quét mảnh: bắt đầu (chỉ vé liên chiến, thể lực dự kiến 279)
+[16:58:34] [LUA-ERR] ...haNative/ota_overlay/src_override/native_boot_compat.lua:114: invalid arguments in function 'lua_ax_base_Node_setVisible'
+[16:58:34] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	[C]: in upvalue 'orig'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:114: in method 'setVisible'
+	src/Adventure/BattleLayer.lua:2272: in function 'Adventure.BattleLayer.updateRedDot'
+	src/Adventure/BattleLayer.lua:2219: in function 'Adventure.BattleLayer.updateLayer'
+	src/Adventure/BattleLayer.lua:2414: in function 'Adventure.BattleLayer.requestNodeList'
+	src/Adventure/BattleLayer.lua:2006: in function 'Adventure.BattleLayer.requestGetBattleInfo'
+	src/Adventure/BattleLayer.lua:174: in function 'Adventure.BattleLayer.onEnterTransitionFini
+[16:58:36] Quét mảnh: ải 7020, 5 lượt; thể lực dự kiến còn 254
+[16:58:36] Quét mảnh: ải 7120, 5 lượt; thể lực dự kiến còn 229
+[16:58:36] Quét mảnh: ải 7220, 5 lượt; thể lực dự kiến còn 204
+[16:58:37] Quét mảnh: ải 7320, 5 lượt; thể lực dự kiến còn 179
+[16:58:37] Quét mảnh: ải 7420, 5 lượt; thể lực dự kiến còn 154
+[16:58:37] Quét mảnh: ải 7520, 5 lượt; thể lực dự kiến còn 129
+[16:58:38] Quét mảnh: ải 7620, 5 lượt; thể lực dự kiến còn 104
+[16:58:38] Quét mảnh: ải 7720, 5 lượt; thể lực dự kiến còn 79
+[16:58:38] Quét mảnh: ải 7820, 5 lượt; thể lực dự kiến còn 54
+[16:58:38] Quét mảnh: ải 7920, 5 lượt; thể lực dự kiến còn 29
+[16:58:39] Quét mảnh: ải 8020, 5 lượt; thể lực dự kiến còn 4
+[16:58:39] Quét mảnh: dừng - hết thể lực (đã quét 55 lượt)
+[17:00:24] Mở bảng điều khiển
+[17:00:27] Cày EXP BV Xanh: bắt đầu tại Lv.59, tự tìm [Sách Kaede, Sách Chiến Quốc, Ngựa Xương, Báo Đốm] tới khi hết STA...
+[17:00:27] Cày EXP BV Xanh [Sách Kaede]: +5 lượt | Ngựa sắt: 0 | Sách sắt: 0 | EXP: 1.5k | Lv: 59 (+0)
+[17:00:28] Cày EXP BV Xanh [Sách Chiến Quốc]: +9 lượt | Ngựa sắt: 0 | Sách sắt: 2 | EXP: 4.2k | Lv: 59 (+0)
+[17:00:28] Cày EXP BV Xanh [Ngựa Xương]: +3 lượt | Ngựa sắt: 2 | Sách sắt: 2 | EXP: 5.1k | Lv: 59 (+0)
+[17:00:28] Cày EXP BV Xanh [Báo Đốm]: +6 lượt | Ngựa sắt: 2 | Sách sắt: 2 | EXP: 6.9k | Lv: 59 (+0)
+[17:00:29] Cày EXP BV Xanh [Sách Kaede]: +3 lượt | Ngựa sắt: 2 | Sách sắt: 3 | EXP: 7.8k | Lv: 59 (+0)
+[17:00:29] Cày EXP BV Xanh [Sách Chiến Quốc]: +4 lượt | Ngựa sắt: 2 | Sách sắt: 6 | EXP: 9.0k | Lv: 59 (+0)
+[17:00:29] Cày EXP BV Xanh [Ngựa Xương]: +3 lượt | Ngựa sắt: 2 | Sách sắt: 6 | EXP: 9.9k | Lv: 59 (+0)
+[17:00:30] Cày EXP BV Xanh [Báo Đốm]: +3 lượt | Ngựa sắt: 3 | Sách sắt: 6 | EXP: 10.8k | Lv: 59 (+0)
+[17:00:30] Cày EXP BV Xanh [Sách Kaede]: +4 lượt | Ngựa sắt: 3 | Sách sắt: 8 | EXP: 12.0k | Lv: 59 (+0)
+[17:00:31] Cày EXP BV Xanh [Sách Chiến Quốc]: +6 lượt | Ngựa sắt: 3 | Sách sắt: 8 | EXP: 13.8k | Lv: 59 (+0)
+[17:00:31] Cày EXP BV Xanh [Ngựa Xương]: +7 lượt | Ngựa sắt: 6 | Sách sắt: 8 | EXP: 15.9k | Lv: 59 (+0)
+[17:00:31] Cày EXP BV Xanh [Báo Đốm]: +6 lượt | Ngựa sắt: 9 | Sách sắt: 8 | EXP: 17.7k | Lv: 59 (+0)
+[17:00:32] Cày EXP BV Xanh [Sách Kaede]: +6 lượt | Ngựa sắt: 9 | Sách sắt: 8 | EXP: 19.5k | Lv: 59 (+0)
+[17:00:32] Cày EXP BV Xanh [Sách Chiến Quốc]: +4 lượt | Ngựa sắt: 9 | Sách sắt: 9 | EXP: 20.7k | Lv: 59 (+0)
+[17:00:32] Cày EXP BV Xanh [Ngựa Xương]: +5 lượt | Ngựa sắt: 10 | Sách sắt: 9 | EXP: 22.2k | Lv: 59 (+0)
+[17:00:33] Cày EXP BV Xanh [Báo Đốm]: +6 lượt | Ngựa sắt: 10 | Sách sắt: 9 | EXP: 24.0k | Lv: 59 (+0)
+[17:00:33] Cày EXP BV Xanh [Sách Kaede]: +6 lượt | Ngựa sắt: 10 | Sách sắt: 11 | EXP: 25.8k | Lv: 59 (+0)
+[17:00:34] Cày EXP BV Xanh [Sách Chiến Quốc]: +5 lượt | Ngựa sắt: 10 | Sách sắt: 11 | EXP: 27.3k | Lv: 59 (+0)
+[17:00:34] Cày EXP BV Xanh [Ngựa Xương]: +4 lượt | Ngựa sắt: 11 | Sách sắt: 11 | EXP: 28.5k | Lv: 59 (+0)
+[17:00:34] Cày EXP BV Xanh [Báo Đốm]: +5 lượt | Ngựa sắt: 11 | Sách sắt: 11 | EXP: 30.0k | Lv: 59 (+0)
+[17:00:35] Cày EXP BV Xanh [Sách Kaede]: +6 lượt | Ngựa sắt: 11 | Sách sắt: 16 | EXP: 31.8k | Lv: 59 (+0)
+[17:00:35] Cày EXP BV Xanh [Sách Chiến Quốc]: +6 lượt | Ngựa sắt: 11 | Sách sắt: 18 | EXP: 33.6k | Lv: 59 (+0)
+[17:00:35] Cày EXP BV Xanh [Ngựa Xương]: +7 lượt | Ngựa sắt: 13 | Sách sắt: 18 | EXP: 35.7k | Lv: 59 (+0)
+[17:00:36] Cày EXP BV Xanh [Báo Đốm]: +7 lượt | Ngựa sắt: 13 | Sách sắt: 18 | EXP: 37.8k | Lv: 59 (+0)
+[17:00:36] Cày EXP BV Xanh [Sách Kaede]: +6 lượt | Ngựa sắt: 13 | Sách sắt: 20 | EXP: 39.6k | Lv: 59 (+0)
+[17:00:36] Cày EXP BV Xanh: dừng - đã dùng hết Tinh Lực STA (còn 1/2) | Lượt tìm: 132 | Ngựa sắt: 13 | Sách sắt: 20 | EXP: 39.6k | Tăng: +0 Lv (59 -> 59)
+[17:03:10] Mở bảng điều khiển
+[17:03:37] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[17:03:37] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[17:03:38] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[17:03:38] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[17:03:39] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[17:03:39] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[17:03:40] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[17:03:40] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[17:03:40] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[17:03:40] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[17:03:41] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[17:03:41] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[17:03:42] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[17:03:42] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:316: in function 'Common.TabView.reloadPage'
+	src/Formation/PlayerFormationLayer.lua:4687: in function 'Formation.PlayerFormationLayer.refreshOnSelItemChanged'
+	src/Formation/PlayerFormationLayer.lua:1046: in field '
+[17:04:13] Mở bảng điều khiển
+[17:04:24] Mở bảng điều khiển
+[17:04:24] Đã chọn gói test: VIP 1 (ID=16010002, Giá=174 KC)
+[17:04:25] Đã chọn gói test: VIP 2 (ID=16010003, Giá=294 KC)
+[17:04:25] Đã chọn gói test: VIP 3 (ID=16010004, Giá=594 KC)
+[17:04:25] Đã chọn gói test: VIP 4 (ID=16010005, Giá=894 KC)
+[17:04:25] Đã chọn gói test: VIP 5 (ID=16010006, Giá=1494 KC)
+[17:04:27] [TEST-VIP] Gửi lệnh mua lại gói VIP 5: GoodsModelId=16010006 (Giá=1494 KC)
+[17:04:27] [TEST-VIP] Kết quả VIP 5 (16010006) -> Status=0 | Value={"BuyGiftRecord":{"GoodsModelId":16010006}}
+[17:04:35] Mở bảng điều khiển
+[17:04:40] [TEST-VIP] Gửi lệnh mua lại gói VIP 5: GoodsModelId=16010006 (Giá=1494 KC)
+[17:04:40] [TEST-VIP] Kết quả VIP 5 (16010006) -> Status=-1 | Value={}
+[17:04:42] Đã chọn gói test: VIP 6 (ID=16010007, Giá=2064 KC)
+[17:04:43] Đã chọn gói test: VIP 7 (ID=16010008, Giá=2664 KC)
+[17:04:43] Đã chọn gói test: VIP 8 (ID=16010009, Giá=5664 KC)
+[17:04:43] Đã chọn gói test: VIP 9 (ID=16010010, Giá=7464 KC)
+[17:04:44] Đã chọn gói test: VIP 10 (ID=16010011, Giá=9864 KC)
+[17:04:44] Đã chọn gói test: VIP 11 (ID=16010012, Giá=11964 KC)
+[17:04:44] Đã chọn gói test: VIP 12 (ID=16010013, Giá=16764 KC)
+[17:04:44] Đã chọn gói test: VIP 13 (ID=16010014, Giá=17364 KC)
+[17:04:44] Đã chọn gói test: VIP 14 (ID=16010015, Giá=17964 KC)
+[17:04:44] Đã chọn gói test: VIP 15 (ID=16010016, Giá=19464 KC)
+[17:04:45] Đã chọn gói test: VIP 16 (ID=16010017, Giá=20964 KC)
+[17:04:45] Đã chọn gói test: VIP 17 (ID=16010018, Giá=22464 KC)
+[17:04:45] Đã chọn gói test: VIP 18 (ID=16010019, Giá=23964 KC)
+[17:04:46] Đã chọn gói test: VIP 19 (ID=16010020, Giá=26664 KC)
+[17:04:46] Đã chọn gói test: VIP 20 (ID=16010021, Giá=29664 KC)
+[17:04:46] Đã chọn gói test: VIP 0 (ID=16010001, Giá=54 KC)
+[17:04:46] Đã chọn gói test: VIP 1 (ID=16010002, Giá=174 KC)
+[17:04:47] Đã chọn gói test: VIP 2 (ID=16010003, Giá=294 KC)
+[17:04:47] [TEST-VIP] Gửi lệnh mua lại gói VIP 2: GoodsModelId=16010003 (Giá=294 KC)
+[17:04:47] [TEST-VIP] Kết quả VIP 2 (16010003) -> Status=-1 | Value={}
+[17:04:48] [TEST-VIP] Gửi lệnh mua lại gói VIP 2: GoodsModelId=16010003 (Giá=294 KC)
+[17:04:48] [TEST-VIP] Kết quả VIP 2 (16010003) -> Status=-1 | Value={}
+[17:04:49] [TEST-VIP] Gửi lệnh mua lại gói VIP 2: GoodsModelId=16010003 (Giá=294 KC)
+[17:04:49] [TEST-VIP] Kết quả VIP 2 (16010003) -> Status=-1 | Value={}
+[17:04:51] Đã chọn gói test: VIP 3 (ID=16010004, Giá=594 KC)
+[17:04:51] [TEST-VIP] Gửi lệnh mua lại gói VIP 3: GoodsModelId=16010004 (Giá=594 KC)
+[17:04:51] [TEST-VIP] Kết quả VIP 3 (16010004) -> Status=0 | Value={"BuyGiftRecord":{"GoodsModelId":16010004}}
+[17:04:52] [TEST-VIP] Gửi lệnh mua lại gói VIP 3: GoodsModelId=16010004 (Giá=594 KC)
+[17:04:52] [TEST-VIP] Kết quả VIP 3 (16010004) -> Status=-1 | Value={}
+[17:04:52] [TEST-VIP] Gửi lệnh mua lại gói VIP 3: GoodsModelId=16010004 (Giá=594 KC)
+[17:04:52] [TEST-VIP] Gửi lệnh mua lại gói VIP 3: GoodsModelId=16010004 (Giá=594 KC)
+[17:04:52] [TEST-VIP] Kết quả VIP 3 (16010004) -> Status=-1 | Value={}
+[17:04:52] [TEST-VIP] Gửi lệnh mua lại gói VIP 3: GoodsModelId=16010004 (Giá=594 KC)
+[17:04:52] [TEST-VIP] Kết quả VIP 3 (16010004) -> Status=-1 | Value={}
+[17:04:52] [TEST-VIP] Kết quả VIP 3 (16010004) -> Status=-1 | Value={}
+[17:04:53] [TEST-VIP] Gửi lệnh mua lại gói VIP 3: GoodsModelId=16010004 (Giá=594 KC)
+[17:04:53] [TEST-VIP] Kết quả VIP 3 (16010004) -> Status=-1 | Value={}
+[17:05:36] Mở bảng điều khiển
+[17:05:38] Đã chọn gói test: VIP 4 (ID=16010005, Giá=894 KC)
+[17:05:40] [TEST-VIP] Gửi lệnh mua lại gói VIP 4: GoodsModelId=16010005 (Giá=894 KC)
+[17:05:40] [TEST-VIP] Kết quả VIP 4 (16010005) -> Status=0 | Value={"BuyGiftRecord":{"GoodsModelId":16010005}}
+[17:11:00] Mở bảng điều khiển
+[17:11:13] Auto đấu giá: BẬT
+[17:11:17] Mục tiêu tự chốt đấu giá: Thuốc Thể Lực
+[17:11:18] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 420 KC
+[17:11:25] Tự chốt cuối phiên: trong 10 giây cuối
+[17:13:48] Tự chốt cuối phiên: trong 20 giây cuối
+[17:13:49] Tự chốt cuối phiên: trong 20 giây cuối
+[17:14:01] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 540 KC
+[17:14:19] Đã ra giá Thuốc Thể Lực (tranh đấu X1): 0 Xu + 600 KC
+[17:14:21] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[17:16:57] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[17:16:57] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[17:17:06] Mở bảng điều khiển
+[17:17:53] Mở bảng điều khiển
+[17:18:00] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:18:00] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:18:00] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010603
+[17:18:01] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:18:01] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:18:16] Mở bảng điều khiển
+[17:18:18] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:18:18] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:18:35] Mở bảng điều khiển
+[17:18:37] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:18:37] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:18:37] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010604
+[17:18:38] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:18:38] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:18:51] Mở bảng điều khiển
+[17:19:02] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:19:02] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:19:02] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010602
+[17:19:03] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:19:03] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:19:03] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:19:11] Mở bảng điều khiển
+[17:19:13] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:19:14] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:19:14] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010602
+[17:19:14] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:19:14] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010603
+[17:19:15] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:19:15] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:19:15] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:19:29] Mở bảng điều khiển
+[17:19:30] Mở bảng điều khiển
+[17:19:33] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:19:33] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:19:33] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:19:33] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010603
+[17:19:34] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:19:34] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010604
+[17:19:34] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:19:34] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:19:46] Mở bảng điều khiển
+[17:19:48] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:19:48] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:19:49] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010602
+[17:19:49] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:19:49] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010604
+[17:19:49] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:19:50] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:20:00] Mở bảng điều khiển
+[17:20:02] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:20:02] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:20:02] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010601
+[17:20:03] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:20:03] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010602
+[17:20:03] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:20:04] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010603
+[17:20:04] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:20:04] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:20:04] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:20:15] Mở bảng điều khiển
+[17:20:16] Mở bảng điều khiển
+[17:20:19] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:20:19] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:20:19] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010601
+[17:20:20] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:20:20] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010602
+[17:20:20] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:20:20] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010603
+[17:20:21] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:20:21] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010604
+[17:20:21] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:20:22] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:20:37] Mở bảng điều khiển
+[17:20:42] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:20:42] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:20:42] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010601
+[17:20:42] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:20:43] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010602
+[17:20:43] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:20:43] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010603
+[17:20:44] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:20:44] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010604
+[17:20:45] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:20:45] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:21:11] Mở bảng điều khiển
+[17:21:13] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Takemaru] (sẽ dừng khi tới lúc tăng bậc)...
+[17:21:13] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:21:14] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010601
+[17:21:14] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010302
+[17:21:14] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010602
+[17:21:15] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:21:15] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010603
+[17:21:15] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010304
+[17:21:15] Chuyển Sinh [Takemaru]: đã ghép nguyên liệu ID 27010604
+[17:21:16] Chuyển Sinh [Takemaru]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:21:16] Auto Chuyển Sinh: dừng - [Takemaru] đã kích hoạt đủ 4 ô cho [Takemaru] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:21:39] Mở bảng điều khiển
+[17:21:41] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Naraku] (sẽ dừng khi tới lúc tăng bậc)...
+[17:21:41] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010302
+[17:21:42] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010304
+[17:21:42] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010604
+[17:21:42] Chuyển Sinh [Naraku]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:21:43] Auto Chuyển Sinh: dừng - [Naraku] đã kích hoạt đủ 4 ô cho [Naraku] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:21:52] Mở bảng điều khiển
+[17:21:54] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Naraku] (sẽ dừng khi tới lúc tăng bậc)...
+[17:21:54] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010302
+[17:21:55] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010601
+[17:21:55] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010302
+[17:21:55] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010303
+[17:21:55] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010602
+[17:21:56] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010303
+[17:21:56] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010304
+[17:21:56] Chuyển Sinh [Naraku]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:21:57] Auto Chuyển Sinh: dừng - [Naraku] đã kích hoạt đủ 4 ô cho [Naraku] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:22:04] Mở bảng điều khiển
+[17:22:07] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [Naraku] (sẽ dừng khi tới lúc tăng bậc)...
+[17:22:07] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010302
+[17:22:07] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010303
+[17:22:08] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010602
+[17:22:08] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010303
+[17:22:08] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010304
+[17:22:09] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010603
+[17:22:09] Chuyển Sinh [Naraku]: đã ghép nguyên liệu ID 27010304
+[17:22:09] Chuyển Sinh [Naraku]: đã kích hoạt đủ 4 ô nguyên liệu!
+[17:22:09] Auto Chuyển Sinh: dừng - [Naraku] đã kích hoạt đủ 4 ô cho [Naraku] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[17:23:39] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[17:23:39] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:06:12] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[20:06:29] Mở bảng điều khiển
+[20:06:32] Quét quà miễn phí: bắt đầu (quét thủ công)
+[20:06:33] Quét quà miễn phí: hoàn tất
+[20:06:42] Tầm ngọc nhanh: bắt đầu kiểm tra thông tin...
+[20:06:44] Tầm ngọc nhanh: đã chạy 5 lượt...
+[20:06:45] Tầm ngọc nhanh: dừng - hết lượt hoặc hết Hoạt Lực (Status=-1) (đã tầm ngọc 7 lượt)
+[20:07:01] Mở bảng điều khiển
+[20:07:04] Auto Ngộ đạo: bắt đầu chạy đến khi hết sao...
+[20:07:04] Ngộ đạo lượt 1 (LightenStar): còn 29 sao
+[20:07:04] Ngộ đạo lượt 2 (LightenStar): còn 26 sao
+[20:07:05] Ngộ đạo lượt 3 (LightenStar): còn 23 sao
+[20:07:05] Ngộ đạo lượt 4 (LightenStar): còn 20 sao
+[20:07:06] Ngộ đạo lượt 5 (LightenStar): còn 17 sao
+[20:07:06] Ngộ đạo lượt 6 (LightenStar): còn 14 sao
+[20:07:07] Ngộ đạo lượt 7 (LightenStar): còn 11 sao
+[20:07:07] Ngộ đạo lượt 8 (LightenStar): còn 8 sao
+[20:07:08] Ngộ đạo lượt 9 (LightenStar): còn 5 sao
+[20:07:08] Mở bảng điều khiển
+[20:07:08] Ngộ đạo lượt 10 (LightenStar): còn 2 sao
+[20:07:08] Auto Ngộ đạo: dừng - không đủ sao cho lượt kế (còn 2, cần 3) (đã chạy 10 lượt)
+[20:08:36] Mở bảng điều khiển
+[20:08:48] Mở bảng điều khiển
+[20:08:54] Auto Chuyển Sinh: bắt đầu quét nguyên liệu cho [M10] (sẽ dừng khi tới lúc tăng bậc)...
+[20:08:54] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:54] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:55] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010601
+[20:08:55] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010601
+[20:08:55] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:55] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:56] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:56] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:56] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:57] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27011001
+[20:08:57] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:57] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:58] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010303
+[20:08:58] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010303
+[20:08:58] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010602
+[20:08:59] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010602
+[20:08:59] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:59] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:08:59] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:09:00] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:09:00] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010302
+[20:09:00] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010303
+[20:09:01] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010303
+[20:09:01] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010303
+[20:09:01] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010303
+[20:09:02] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010303
+[20:09:02] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27011002
+[20:09:02] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010303
+[20:09:03] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010304
+[20:09:03] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010603
+[20:09:03] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010304
+[20:09:04] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010301
+[20:09:04] Chuyển Sinh [M10]: đã ghép nguyên liệu ID 27010604
+[20:09:04] Chuyển Sinh [M10]: đã kích hoạt đủ 4 ô nguyên liệu!
+[20:09:04] Auto Chuyển Sinh: dừng - [M10] đã kích hoạt đủ 4 ô cho [M10] — tới lúc tăng bậc, dừng lại để bạn tự đột phá! (đã quét 0 lượt)
+[20:09:28] [LUA-ERR] src/Common/CommonFunc.lua:4169: attempt to index a nil value (local 'tempModel')
+[20:09:28] [TRACE] 
+stack traceback:
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:349: in function '__G__TRACKBACK__'
+	src/Common/CommonFunc.lua:4169: in function 'calcZhenJueXiLianAttr'
+	src/Formation/PlayerFormationLayer.lua:3780: in local 'createZhenJueInfo'
+	src/Formation/PlayerFormationLayer.lua:4259: in function 'Formation.PlayerFormationLayer.createZhenjue'
+	src/Formation/PlayerFormationLayer.lua:1487: in field '_cellHandler'
+	src/Common/TabView.lua:305: in function 'Common.TabView.switchPage'
+	src/Common/TabView.lua:155: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[20:25:40] Bot v1.5.1 đã nạp. Nhấn nút BOT ở góc trên-trái để mở.
+[20:26:12] Mở bảng điều khiển
+[20:26:17] Auto đấu giá: BẬT
+[20:26:18] Thời điểm đấu giá đổi nhưng giá cũ còn tồn tại; giữ nguyên khoản KC đã ghi nhận
+[20:26:29] Tự chốt cuối phiên: trong 20 giây cuối
+[20:30:06] Auto đấu giá dừng: đã tắt theo yêu cầu
+[20:30:08] Debug HTTP: BẬT (chi tiết ghi vào bot.log)
+[20:30:10] [HTTP#1] -> Auction.ExitAuction {}
+[20:30:10] [HTTP#1] <- Auction.ExitAuction Status=0 Value={"IsInAuction":0}
+[20:30:12] [HTTP#2] -> MysteryShop.GetInfo {}
+[20:30:12] [HTTP#3] -> MysteryShop.GetInfo {}
+[20:30:12] [HTTP#2] <- MysteryShop.GetInfo Status=0 Value={"RefreshMysteryShopMaxNum":8,"GoldCount":0,"MysteryShopGoodsList":[{"IsSell":1,"Id":67001,"SellNum":100,"BuyGoodsModelId":0,"BuyCount":1,"SellGoodsModelId":16050001,"SellResourceTypeSub":1605,"BuyResourceTypeSub":1116,"BuyNum":150},{"IsSel...(1438)
+[20:30:12] [HTTP#4] -> MysteryShop.GetInfo {}
+[20:30:12] [HTTP#4] <- MysteryShop.GetInfo Status=0 Value={"RefreshMysteryShopMaxNum":8,"GoldCount":0,"MysteryShopGoodsList":[{"IsSell":1,"Id":67001,"SellNum":100,"BuyGoodsModelId":0,"BuyCount":1,"SellGoodsModelId":16050001,"SellResourceTypeSub":1605,"BuyResourceTypeSub":1116,"BuyNum":150},{"IsSel...(1438)
+[20:30:12] [HTTP#3] <- MysteryShop.GetInfo Status=0 Value={"RefreshMysteryShopMaxNum":8,"GoldCount":0,"MysteryShopGoodsList":[{"IsSell":1,"Id":67001,"SellNum":100,"BuyGoodsModelId":0,"BuyCount":1,"SellGoodsModelId":16050001,"SellResourceTypeSub":1605,"BuyResourceTypeSub":1116,"BuyNum":150},{"IsSel...(1438)
+[20:30:27] [HTTP#5] -> MysteryShop.RefreshtGoodsList [3]
+[20:30:27] [HTTP#5] <- MysteryShop.RefreshtGoodsList Status=0 Value={"RefreshMysteryShopMaxNum":8,"GoldCount":0,"MysteryShopGoodsList":[{"IsSell":0,"Id":68001,"SellNum":100,"BuyGoodsModelId":0,"BuyCount":0,"SellGoodsModelId":16050001,"SellResourceTypeSub":1605,"BuyResourceTypeSub":1116,"BuyNum":150},{"IsSel...(1438)
+[20:30:34] [HTTP#6] -> MysteryShop.MysteryShopBuyGoods [68001]
+[20:30:34] [HTTP#6] <- MysteryShop.MysteryShopBuyGoods Status=0 Value={"BaseGetGameResourceList":[{"Goods":[{"GoodsModelId":16050001,"Count":100,"ResourceTypeSub":1605,"ModelId":16050001,"Num":100}]}],"MysteryShopGoodsList":[{"IsSell":1,"Id":68001,"SellNum":100,"BuyGoodsModelId":0,"BuyCount":1,"SellGoodsModel...(1470)
+[20:31:09] [HTTP#7] -> Enemy.GetEnemyList {}
+[20:31:09] [HTTP#7] <- Enemy.GetEnemyList Status=0 Value={}
+[20:31:24] [HTTP#8] -> Auction.GetInAuction {}
+[20:31:24] [HTTP#8] <- Auction.GetInAuction Status=0 Value={"AuctionInfo":[{"BidderId":"","BidderName":"","GoodsModelId":16050001,"BidDiamondNum":0,"AuctionId":1,"AuctionUseResouce":[{"ResourcetypeSub":1605,"ModelId":16050078,"Count":500}],"BidGoodsNum":0,"CurrPrice":500,"PlayerId":"","Id":"auction...(4453)
+[20:31:24] [HTTP#9] -> Auction.GetAuctionInfo {}
+[20:31:24] [HTTP#10] -> Auction.GetAuctionInfo {}
+[20:31:24] [HTTP#10] <- Auction.GetAuctionInfo Status=0 Value={"EndTime":1797429493,"AuctionInfo":[{"BidderId":"","BidderName":"","GoodsModelId":16050001,"BidDiamondNum":0,"AuctionId":1,"AuctionUseResouce":[{"ResourcetypeSub":1605,"ModelId":16050078,"Count":500}],"BidGoodsNum":0,"CurrPrice":500,"Playe...(4469)
+[20:31:24] [HTTP#9] <- Auction.GetAuctionInfo Status=0 Value={"EndTime":1797429493,"AuctionInfo":[{"BidderId":"","BidderName":"","GoodsModelId":16050001,"BidDiamondNum":0,"AuctionId":1,"AuctionUseResouce":[{"ResourcetypeSub":1605,"ModelId":16050078,"Count":500}],"BidGoodsNum":0,"CurrPrice":500,"Playe...(4469)
+[20:31:29] [HTTP#11] -> Auction.ExitAuction {}
+[20:31:29] [HTTP#11] <- Auction.ExitAuction Status=0 Value={"IsInAuction":0}
+[20:31:30] [HTTP#12] -> TimedInfo.GetChargeTotalInfo [4402]
+[20:31:30] [HTTP#12] <- TimedInfo.GetChargeTotalInfo Status=0 Value={"ChargeTotalDrawNums":[{"Id":20000,"ResourceList":[{"ResourceTypeSub":1111,"ModelId":0,"Count":340},{"ResourceTypeSub":1112,"ModelId":0,"Count":1200000},{"ResourceTypeSub":1602,"ModelId":16020029,"Count":5},{"ResourceTypeSub":1602,"ModelId...(9015)
+[20:31:31] [HTTP#13] -> TimedInfo.GetUseTotalInfo nil
+[20:31:31] [HTTP#13] <- TimedInfo.GetUseTotalInfo Status=0 Value={"HLHKUse":1797613199,"UseTotalReward":1200880,"UseTotalDrawNums":[{"Id":5000,"ResourceList":[{"ResourceTypeSub":1112,"ModelId":0,"Count":1000000},{"ResourceTypeSub":1602,"ModelId":16020029,"Count":5},{"ResourceTypeSub":1602,"ModelId":16020...(3635)
+[20:31:32] [HTTP#14] -> TimedInfo.GetChargeSingleInfo [4401]
+[20:31:32] [HTTP#14] <- TimedInfo.GetChargeSingleInfo Status=0 Value={"ChargeSingleDrawNums":[{"Id":10000,"ResourceList":[{"ResourceTypeSub":1111,"ModelId":0,"Count":340},{"ResourceTypeSub":1606,"ModelId":16060035,"Count":5},{"ResourceTypeSub":1602,"ModelId":16020058,"Count":1},{"ResourceTypeSub":1605,"Model...(7173)
+[20:31:32] [HTTP#15] -> TimedMoneyTree.GetInfo [4432]
+[20:31:32] [HTTP#15] <- TimedMoneyTree.GetInfo Status=0 Value={"ShowRewards":[{"Reward":[{"ResourceTypeSub":1602,"ModelId":16020049,"Count":1}]},{"Reward":[{"ResourceTypeSub":1111,"ModelId":0,"Count":500}]},{"Reward":[{"ResourceTypeSub":1605,"ModelId":16050065,"Count":1500}]},{"Reward":[{"ResourceType...(938)
+[20:31:34] [HTTP#16] -> Enemy.GetEnemyList {}
+[20:31:34] [HTTP#16] <- Enemy.GetEnemyList Status=0 Value={}
+[20:31:50] [HTTP#17] -> Gddh.SignupInfo {}
+[20:31:50] [HTTP#17] <- Gddh.SignupInfo Status=0 Value={"IsFirst":0,"Rank":1,"EndDate":1797514311,"Signup":1,"IsJoin":1,"State":1,"SeasonId":1,"IsSignUp":1,"BeginDate":1797424311,"EndTime":1798032711,"InitBeginDate":1797420711,"StartTime":1797427911,"EndRewardDate":1797600711}
+[20:31:51] [HTTP#18] -> BddInfo.Info [1,1,1,1]
+[20:31:52] [HTTP#18] <- BddInfo.Info Status=0 Value={"BoxGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":250000,"Num":250000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":10000,"Num":10000,"ModelId":0,"ResourceTypeSub":1117},{"Num":50,"ResourceTypeSub":1111},{"...(11849)
+[20:31:52] [HTTP#19] -> Enemy.GetEnemyList {}
+[20:31:53] [HTTP#19] <- Enemy.GetEnemyList Status=0 Value={}
+[20:31:53] [HTTP#20] -> Gddh.SignupInfo {}
+[20:31:53] [HTTP#20] <- Gddh.SignupInfo Status=0 Value={"IsFirst":0,"Rank":1,"EndDate":1797514313,"Signup":1,"IsJoin":1,"State":1,"SeasonId":1,"IsSignUp":1,"BeginDate":1797424313,"EndTime":1798032713,"InitBeginDate":1797420713,"StartTime":1797427913,"EndRewardDate":1797600713}
+[20:31:54] [HTTP#21] -> GGZJ.GetGGZJInfo nil
+[20:31:54] [HTTP#21] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":0,"HeroModelId":12012025,"Lv":42,"FAP":1425254,"Formation":1},{"Step":0,"HeroModelId":12011011,"Lv":42,"FAP":1425254,"Formation":2},{"Step":0,"HeroModelId":12013014,"Lv":42,"FAP":1425254,"Formation":...(3977)
+[20:31:59] [HTTP#22] -> GGZJ.GetFightBeforeInfo nil
+[20:31:59] [HTTP#22] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":0,"HeroModelId":12012025,"Lv":42,"FAP":1425254,"Formation":1},{"Step":0,"HeroModelId":12011011,"Lv":42,"FAP":1425254,"Formation":2},{"Step":0,"HeroModelId":12013014,"Lv":42,"FAP":1425254,"Formation":...(14105)
+[20:32:09] [HTTP#23] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:32:09] [HTTP#23] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":12000,"Num":12000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":460,"Num":460,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightResu...(12640)
+[20:32:16] [HTTP#24] -> GGZJ.GetGGZJInfo nil
+[20:32:17] [HTTP#24] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":0,"HeroModelId":12013014,"Lv":44,"FAP":1593071,"Formation":1},{"Step":0,"HeroModelId":12011012,"Lv":44,"FAP":1593071,"Formation":2},{"Step":0,"HeroModelId":12012018,"Lv":44,"FAP":1593071,"Formation":...(3972)
+[20:32:21] [HTTP#25] -> GGZJ.GetFightBeforeInfo nil
+[20:32:21] [HTTP#25] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":0,"HeroModelId":12013014,"Lv":44,"FAP":1593071,"Formation":1},{"Step":0,"HeroModelId":12011012,"Lv":44,"FAP":1593071,"Formation":2},{"Step":0,"HeroModelId":12012018,"Lv":44,"FAP":1593071,"Formation":...(14173)
+[20:32:31] [HTTP#26] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:32:31] [HTTP#26] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":14000,"Num":14000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":520,"Num":520,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightResu...(12718)
+[20:32:37] [HTTP#27] -> GGZJ.GetGGZJInfo nil
+[20:32:37] [HTTP#27] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":1,"HeroModelId":12012018,"Lv":46,"FAP":1723118,"Formation":1},{"Step":1,"HeroModelId":12011013,"Lv":46,"FAP":1723118,"Formation":2},{"Step":1,"HeroModelId":12013017,"Lv":46,"FAP":1723118,"Formation":...(3976)
+[20:32:41] [HTTP#28] -> GGZJ.GetFightBeforeInfo nil
+[20:32:42] [HTTP#28] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":1,"HeroModelId":12012018,"Lv":46,"FAP":1723118,"Formation":1},{"Step":1,"HeroModelId":12011013,"Lv":46,"FAP":1723118,"Formation":2},{"Step":1,"HeroModelId":12013017,"Lv":46,"FAP":1723118,"Formation":...(14188)
+[20:32:51] [HTTP#29] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:32:51] [HTTP#29] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":16000,"Num":16000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":580,"Num":580,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightResu...(12725)
+[20:32:55] [HTTP#30] -> GGZJ.GetGGZJInfo nil
+[20:32:55] [HTTP#30] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":1,"HeroModelId":12013017,"Lv":47,"FAP":1853165,"Formation":1},{"Step":1,"HeroModelId":12011014,"Lv":47,"FAP":1853165,"Formation":2},{"Step":1,"HeroModelId":12013020,"Lv":47,"FAP":1853165,"Formation":...(3975)
+[20:33:01] [HTTP#31] -> GGZJ.GetFightBeforeInfo nil
+[20:33:01] [HTTP#31] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":1,"HeroModelId":12013017,"Lv":47,"FAP":1853165,"Formation":1},{"Step":1,"HeroModelId":12011014,"Lv":47,"FAP":1853165,"Formation":2},{"Step":1,"HeroModelId":12013020,"Lv":47,"FAP":1853165,"Formation":...(14196)
+[20:33:10] [HTTP#32] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:33:10] [HTTP#32] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":18000,"Num":18000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":640,"Num":640,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightResu...(12735)
+[20:33:15] [HTTP#33] -> GGZJ.GetGGZJInfo nil
+[20:33:15] [HTTP#33] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":1,"HeroModelId":12013020,"Lv":49,"FAP":1983211,"Formation":1},{"Step":1,"HeroModelId":12011015,"Lv":49,"FAP":1983211,"Formation":2},{"Step":1,"HeroModelId":12011029,"Lv":49,"FAP":1983211,"Formation":...(3974)
+[20:33:19] [HTTP#34] -> GGZJ.GetFightBeforeInfo nil
+[20:33:20] [HTTP#34] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":1,"HeroModelId":12013020,"Lv":49,"FAP":1983211,"Formation":1},{"Step":1,"HeroModelId":12011015,"Lv":49,"FAP":1983211,"Formation":2},{"Step":1,"HeroModelId":12011029,"Lv":49,"FAP":1983211,"Formation":...(14220)
+[20:33:29] [HTTP#35] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:33:29] [HTTP#35] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":20000,"Num":20000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":700,"Num":700,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightResu...(12761)
+[20:33:33] [HTTP#36] -> GGZJ.GetGGZJInfo nil
+[20:33:33] [HTTP#36] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":2,"HeroModelId":12011029,"Lv":50,"FAP":2113258,"Formation":1},{"Step":2,"HeroModelId":12011016,"Lv":50,"FAP":2113258,"Formation":2},{"Step":2,"HeroModelId":12011022,"Lv":50,"FAP":2113258,"Formation":...(3980)
+[20:33:38] [HTTP#37] -> GGZJ.GetFightBeforeInfo nil
+[20:33:38] [HTTP#37] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":2,"HeroModelId":12011029,"Lv":50,"FAP":2113258,"Formation":1},{"Step":2,"HeroModelId":12011016,"Lv":50,"FAP":2113258,"Formation":2},{"Step":2,"HeroModelId":12011022,"Lv":50,"FAP":2113258,"Formation":...(14222)
+[20:33:47] [HTTP#38] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:33:48] [HTTP#38] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":22000,"Num":22000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":760,"Num":760,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightResu...(12751)
+[20:33:52] [HTTP#39] -> GGZJ.GetGGZJInfo nil
+[20:33:52] [HTTP#39] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":2,"HeroModelId":12011022,"Lv":52,"FAP":2243305,"Formation":1},{"Step":2,"HeroModelId":12011017,"Lv":52,"FAP":2243305,"Formation":2},{"Step":2,"HeroModelId":12012018,"Lv":52,"FAP":2243305,"Formation":...(3974)
+[20:33:57] [HTTP#40] -> GGZJ.GetFightBeforeInfo nil
+[20:33:57] [HTTP#40] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":2,"HeroModelId":12011022,"Lv":52,"FAP":2243305,"Formation":1},{"Step":2,"HeroModelId":12011017,"Lv":52,"FAP":2243305,"Formation":2},{"Step":2,"HeroModelId":12012018,"Lv":52,"FAP":2243305,"Formation":...(14182)
+[20:34:04] [HTTP#41] -> Player.AvatarInfo {}
+[20:34:04] [HTTP#41] <- Player.AvatarInfo Status=0 Value={"LastLoginTime":1797427550,"STANextRecoverTime":1797428945,"AppErrorLevel":0,"GXCoin":0,"IsNewPlayer":0,"MonthCardExpireTime":0,"GuildName":"Khuyển Dạ Xoa S1","MarqueeInterval":60,"HeroEXP":5895164,"IsDefaultName":0,"Gold":1064905035,"...(1591)
+[20:34:06] [HTTP#42] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:34:06] [HTTP#42] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":24000,"Num":24000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":820,"Num":820,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightResu...(12723)
+[20:34:11] [HTTP#43] -> GGZJ.GetGGZJInfo nil
+[20:34:11] [HTTP#43] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":2,"HeroModelId":12012018,"Lv":53,"FAP":2373351,"Formation":1},{"Step":2,"HeroModelId":12011018,"Lv":53,"FAP":2373351,"Formation":2},{"Step":2,"HeroModelId":12013014,"Lv":53,"FAP":2373351,"Formation":...(3976)
+[20:34:15] [HTTP#44] -> GGZJ.GetFightBeforeInfo nil
+[20:34:15] [HTTP#44] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":2,"HeroModelId":12012018,"Lv":53,"FAP":2373351,"Formation":1},{"Step":2,"HeroModelId":12011018,"Lv":53,"FAP":2373351,"Formation":2},{"Step":2,"HeroModelId":12013014,"Lv":53,"FAP":2373351,"Formation":...(14210)
+[20:34:25] [HTTP#45] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:34:25] [HTTP#45] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":26000,"Num":26000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":880,"Num":880,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightResu...(12747)
+[20:34:29] [HTTP#46] -> GGZJ.GetGGZJInfo nil
+[20:34:29] [HTTP#46] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":3,"HeroModelId":12013014,"Lv":55,"FAP":2503398,"Formation":1},{"Step":3,"HeroModelId":12011019,"Lv":55,"FAP":2503398,"Formation":2},{"Step":3,"HeroModelId":12013015,"Lv":55,"FAP":2503398,"Formation":...(3974)
+[20:34:34] [HTTP#47] -> GGZJ.GetFightBeforeInfo nil
+[20:34:34] [HTTP#47] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":3,"HeroModelId":12013014,"Lv":55,"FAP":2503398,"Formation":1},{"Step":3,"HeroModelId":12011019,"Lv":55,"FAP":2503398,"Formation":2},{"Step":3,"HeroModelId":12013015,"Lv":55,"FAP":2503398,"Formation":...(14184)
+[20:34:43] [HTTP#48] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:34:43] [HTTP#48] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":28000,"Num":28000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":940,"Num":940,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightResu...(12727)
+[20:34:48] [HTTP#49] -> GGZJ.GetGGZJInfo nil
+[20:34:48] [HTTP#49] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":3,"HeroModelId":12013015,"Lv":56,"FAP":2633445,"Formation":1},{"Step":3,"HeroModelId":12011020,"Lv":56,"FAP":2633445,"Formation":2},{"Step":3,"HeroModelId":12011016,"Lv":56,"FAP":2633445,"Formation":...(3977)
+[20:34:52] [HTTP#50] -> GGZJ.GetFightBeforeInfo nil
+[20:34:52] [HTTP#50] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":3,"HeroModelId":12013015,"Lv":56,"FAP":2633445,"Formation":1},{"Step":3,"HeroModelId":12011020,"Lv":56,"FAP":2633445,"Formation":2},{"Step":3,"HeroModelId":12011016,"Lv":56,"FAP":2633445,"Formation":...(14187)
+[20:35:01] [HTTP#51] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:35:01] [HTTP#51] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":30000,"Num":30000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":1000,"Num":1000,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightRe...(12727)
+[20:35:06] [HTTP#52] -> GGZJ.GetGGZJInfo nil
+[20:35:06] [HTTP#52] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":3,"HeroModelId":12011016,"Lv":58,"FAP":2763491,"Formation":1},{"Step":3,"HeroModelId":12011021,"Lv":58,"FAP":2763491,"Formation":2},{"Step":3,"HeroModelId":12012016,"Lv":58,"FAP":2763491,"Formation":...(3981)
+[20:35:11] [HTTP#53] -> GGZJ.GetFightBeforeInfo nil
+[20:35:11] [HTTP#53] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":3,"HeroModelId":12011016,"Lv":58,"FAP":2763491,"Formation":1},{"Step":3,"HeroModelId":12011021,"Lv":58,"FAP":2763491,"Formation":2},{"Step":3,"HeroModelId":12012016,"Lv":58,"FAP":2763491,"Formation":...(14189)
+[20:35:20] [HTTP#54] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:35:20] [HTTP#54] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":32000,"Num":32000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":1060,"Num":1060,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightRe...(12721)
+[20:35:24] [HTTP#55] -> GGZJ.GetGGZJInfo nil
+[20:35:24] [HTTP#55] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":4,"HeroModelId":12012016,"Lv":59,"FAP":2893538,"Formation":1},{"Step":4,"HeroModelId":12011022,"Lv":59,"FAP":2893538,"Formation":2},{"Step":4,"HeroModelId":12013024,"Lv":59,"FAP":2893538,"Formation":...(3979)
+[20:35:29] [HTTP#56] -> GGZJ.GetFightBeforeInfo nil
+[20:35:29] [HTTP#56] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":4,"HeroModelId":12012016,"Lv":59,"FAP":2893538,"Formation":1},{"Step":4,"HeroModelId":12011022,"Lv":59,"FAP":2893538,"Formation":2},{"Step":4,"HeroModelId":12013024,"Lv":59,"FAP":2893538,"Formation":...(14175)
+[20:35:38] [HTTP#57] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:35:38] [HTTP#57] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":34000,"Num":34000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":1120,"Num":1120,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightRe...(12711)
+[20:35:42] [HTTP#58] -> GGZJ.GetGGZJInfo nil
+[20:35:42] [HTTP#58] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":4,"HeroModelId":12013024,"Lv":60,"FAP":3023585,"Formation":1},{"Step":4,"HeroModelId":12011023,"Lv":60,"FAP":3023585,"Formation":2},{"Step":4,"HeroModelId":12012026,"Lv":60,"FAP":3023585,"Formation":...(3980)
+[20:35:47] [HTTP#59] -> GGZJ.GetFightBeforeInfo nil
+[20:35:47] [HTTP#59] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":4,"HeroModelId":12013024,"Lv":60,"FAP":3023585,"Formation":1},{"Step":4,"HeroModelId":12011023,"Lv":60,"FAP":3023585,"Formation":2},{"Step":4,"HeroModelId":12012026,"Lv":60,"FAP":3023585,"Formation":...(14165)
+[20:35:56] [HTTP#60] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:35:56] [HTTP#60] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":36000,"Num":36000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":1180,"Num":1180,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightRe...(12699)
+[20:36:01] [HTTP#61] -> GGZJ.GetGGZJInfo nil
+[20:36:01] [HTTP#61] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":4,"HeroModelId":12012026,"Lv":62,"FAP":3153631,"Formation":1},{"Step":4,"HeroModelId":12011024,"Lv":62,"FAP":3153631,"Formation":2},{"Step":4,"HeroModelId":12013020,"Lv":62,"FAP":3153631,"Formation":...(3977)
+[20:36:05] [HTTP#62] -> GGZJ.GetFightBeforeInfo nil
+[20:36:05] [HTTP#62] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":4,"HeroModelId":12012026,"Lv":62,"FAP":3153631,"Formation":1},{"Step":4,"HeroModelId":12011024,"Lv":62,"FAP":3153631,"Formation":2},{"Step":4,"HeroModelId":12013020,"Lv":62,"FAP":3153631,"Formation":...(14165)
+[20:36:15] [HTTP#63] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:36:15] [HTTP#63] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":38000,"Num":38000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":1240,"Num":1240,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightRe...(12705)
+[20:36:19] [HTTP#64] -> GGZJ.GetGGZJInfo nil
+[20:36:19] [HTTP#64] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":5,"HeroModelId":12013020,"Lv":63,"FAP":3283678,"Formation":1},{"Step":5,"HeroModelId":12011025,"Lv":63,"FAP":3283678,"Formation":2},{"Step":5,"HeroModelId":12011027,"Lv":63,"FAP":3283678,"Formation":...(3976)
+[20:36:24] [HTTP#65] -> GGZJ.GetFightBeforeInfo nil
+[20:36:24] [HTTP#65] <- GGZJ.GetFightBeforeInfo Status=0 Value={"Target":[{"SlotFormationInfo":[{"Step":5,"HeroModelId":12013020,"Lv":63,"FAP":3283678,"Formation":1},{"Step":5,"HeroModelId":12011025,"Lv":63,"FAP":3283678,"Formation":2},{"Step":5,"HeroModelId":12011027,"Lv":63,"FAP":3283678,"Formation":...(14169)
+[20:36:33] [HTTP#66] -> GGZJ.Fight [true,"{\"checkData\":[[{\"afk\":true,\"step\":1}]],\"version\":\"201703230001\",\"configVersion\":\"201709301018\",\"hp\":[[{\"HP\":607051,\"PosId\":1,\"RP\":25},{\"HP\":500794,\"PosId\":2,\"RP\":25},{\"HP\":425748,\"PosId\":3,\"RP\":50},{...(582)
+[20:36:34] [HTTP#66] <- GGZJ.Fight Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":40000,"Num":40000,"ModelId":0,"ResourceTypeSub":1112},{"GoodsModelId":0,"Count":1300,"Num":1300,"ModelId":0,"ResourceTypeSub":1117}]}],"FightCount":0,"FightInfo":{"FightRe...(12722)
+[20:36:38] [HTTP#67] -> GGZJ.GetGGZJInfo nil
+[20:36:38] [HTTP#67] <- GGZJ.GetGGZJInfo Status=0 Value={"Target":[{"SlotFormationInfo":{},"PVPInterLv":0,"FAP":0,"FashionModelId":0,"HeroModelId":12010001,"Lv":0,"Name":"","NodeId":0,"ServerName":""}],"ResetCount":1,"ResetDay":20803,"Formation":[1,2,3,4,5,6,7],"_refresh_seq":0,"FightCount":0,"H...(3529)
+[20:37:24] [HTTP#68] -> GGZJ.ReceiveBoxRewards [3]
+[20:37:24] [HTTP#68] <- GGZJ.ReceiveBoxRewards Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":50,"Num":50,"ModelId":0,"ResourceTypeSub":1111},{"GoodsModelId":0,"Count":10000,"Num":10000,"ModelId":0,"ResourceTypeSub":1112}]}],"BoxProcess":3,"ReceivedBoxes":[3]}
+[20:37:25] [HTTP#69] -> GGZJ.ReceiveBoxRewards [6]
+[20:37:25] [HTTP#69] <- GGZJ.ReceiveBoxRewards Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":50,"Num":50,"ModelId":0,"ResourceTypeSub":1111},{"GoodsModelId":0,"Count":10000,"Num":10000,"ModelId":0,"ResourceTypeSub":1112}]}],"BoxProcess":6,"ReceivedBoxes":[3,6]}
+[20:37:26] [HTTP#70] -> GGZJ.ReceiveBoxRewards [9]
+[20:37:26] [HTTP#70] <- GGZJ.ReceiveBoxRewards Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":50,"Num":50,"ModelId":0,"ResourceTypeSub":1111},{"GoodsModelId":0,"Count":10000,"Num":10000,"ModelId":0,"ResourceTypeSub":1112}]}],"BoxProcess":9,"ReceivedBoxes":[3,6,9]}
+[20:37:26] [HTTP#71] -> GGZJ.ReceiveBoxRewards [12]
+[20:37:26] [HTTP#71] <- GGZJ.ReceiveBoxRewards Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":50,"Num":50,"ModelId":0,"ResourceTypeSub":1111},{"GoodsModelId":0,"Count":10000,"Num":10000,"ModelId":0,"ResourceTypeSub":1112}]}],"BoxProcess":12,"ReceivedBoxes":[3,6,9,1...(243)
+[20:37:27] [HTTP#72] -> GGZJ.ReceiveBoxRewards [15]
+[20:37:27] [HTTP#72] <- GGZJ.ReceiveBoxRewards Status=0 Value={"BaseGetGameResourceList":[{"PlayerAttr":[{"GoodsModelId":0,"Count":50,"Num":50,"ModelId":0,"ResourceTypeSub":1111},{"GoodsModelId":0,"Count":10000,"Num":10000,"ModelId":0,"ResourceTypeSub":1112}]}],"BoxProcess":15,"ReceivedBoxes":[3,6,9,1...(246)
+[20:37:29] [HTTP#73] -> Enemy.GetEnemyList {}
+[20:37:29] [HTTP#73] <- Enemy.GetEnemyList Status=0 Value={}
+[20:37:31] [HTTP#74] -> Auction.GetInAuction {}
+[20:37:31] [HTTP#74] <- Auction.GetInAuction Status=0 Value={"AuctionInfo":[{"BidderId":"","BidderName":"","GoodsModelId":16050001,"BidDiamondNum":0,"AuctionId":1,"AuctionUseResouce":[{"ResourcetypeSub":1605,"ModelId":16050078,"Count":500}],"BidGoodsNum":0,"CurrPrice":500,"PlayerId":"","Id":"auction...(4453)
+[20:37:31] [HTTP#75] -> Auction.GetAuctionInfo {}
+[20:37:31] [HTTP#76] -> Auction.GetAuctionInfo {}
+[20:37:32] [HTTP#76] <- Auction.GetAuctionInfo Status=0 Value={"EndTime":1797429493,"AuctionInfo":[{"BidderId":"","BidderName":"","GoodsModelId":16050001,"BidDiamondNum":0,"AuctionId":1,"AuctionUseResouce":[{"ResourcetypeSub":1605,"ModelId":16050078,"Count":500}],"BidGoodsNum":0,"CurrPrice":500,"Playe...(4469)
+[20:37:32] [HTTP#75] <- Auction.GetAuctionInfo Status=0 Value={"EndTime":1797429493,"AuctionInfo":[{"BidderId":"","BidderName":"","GoodsModelId":16050001,"BidDiamondNum":0,"AuctionId":1,"AuctionUseResouce":[{"ResourcetypeSub":1605,"ModelId":16050078,"Count":500}],"BidGoodsNum":0,"CurrPrice":500,"Playe...(4469)
+[20:37:34] [HTTP#77] -> Auction.ExitAuction {}
+[20:37:34] [HTTP#77] <- Auction.ExitAuction Status=0 Value={"IsInAuction":0}
+[20:37:36] [HTTP#78] -> GuildReward.Rewars {}
+[20:37:36] [HTTP#79] -> Enemy.GetEnemyList {}
+[20:37:36] [HTTP#80] -> Guild.GetGuildInfo nil
+[20:37:36] [HTTP#78] <- GuildReward.Rewars Status=0 Value={}
+[20:37:36] [HTTP#81] -> Enemy.GetEnemyList {}
+[20:37:36] [HTTP#81] <- Enemy.GetEnemyList Status=0 Value={}
+[20:37:36] [HTTP#79] <- Enemy.GetEnemyList Status=0 Value={}
+[20:37:36] [HTTP#82] -> Guild.GetGuildInfo nil
+[20:37:36] [HTTP#82] <- Guild.GetGuildInfo Status=0 Value={"GuildId":"guild-default-s1","GlobalGuildRedInfo":{"PostLack":0,"BuildingLv":0,"ApplyList":0},"MemberList":[{"Contribution":800,"IsActive":false,"PostId":34001004,"Id":"001000000000372","Post":4,"JoinTime":1797005821,"IsOnline":0,"FAP":985...(25168)
+[20:37:36] [HTTP#80] <- Guild.GetGuildInfo Status=0 Value={"GuildId":"guild-default-s1","GlobalGuildRedInfo":{"PostLack":0,"BuildingLv":0,"ApplyList":0},"MemberList":[{"Contribution":800,"IsActive":false,"PostId":34001004,"Id":"001000000000372","Post":4,"JoinTime":1797005821,"IsOnline":0,"FAP":985...(25168)
+[20:37:38] [HTTP#83] -> Guild.BuildReward [15]
+[20:37:38] [HTTP#83] <- Guild.BuildReward Status=0 Value={"Score":15,"BuildReward":[15],"BaseGetGameResourceList":[{"PlayerAttr":[{"ResourceTypeSub":1112,"ModelId":0,"Num":50000}]}]}
+[20:37:41] [HTTP#84] -> Guild.GetGuildMembers nil
+[20:37:42] [HTTP#84] <- Guild.GetGuildMembers Status=0 Value={"GuildMembersInfo":[{"Contribution":4000,"IsCanCombat":true,"OutTime":2090,"PlayerId":"001000000000380","Id":"001000000000380","FAP":30260305,"IsFriend":0,"IsActive":false,"Vip":13,"Post":4,"FashionModelId":0,"PostId":34001004,"Lv":64,"Nam...(5763)
+[20:37:45] [HTTP#85] -> Enemy.GetEnemyList {}
+[20:37:45] [HTTP#85] <- Enemy.GetEnemyList Status=0 Value={}
+[20:37:47] [HTTP#86] -> PlayerCharge.ChargeInfo nil
+[20:37:47] [HTTP#86] <- PlayerCharge.ChargeInfo Status=0 Value={"DrawNums":{},"TierPricesVnd":{"6":20000,"30":50000,"98":100000},"ChargeNum":0,"PaidVnd":0}
+[20:37:48] [HTTP#87] -> LeaderBoard.RankList [1,"server",1]
+[20:37:48] [HTTP#87] <- LeaderBoard.RankList Status=0 Value={"IsPraise":false,"TotalCount":97,"ActiveServerId":1,"ServerId":1,"Scope":"server","ServerShort":"S1","ActiveServerShort":"S1","MyRank":{"Zone":"S1 - Thiết Toái Nha","Vip":0,"IsSelf":1,"GuildName":"Khuyển Dạ Xoa S1","VIP":0,"StarId":...(37276)
+[20:37:55] [HTTP#88] -> LeaderBoard.Formation [1,10,"001000000000382","server"]
+[20:37:55] [HTTP#88] <- LeaderBoard.Formation Status=0 Value={"SkillInfos":{},"SlotInfos":[{"SlotId":1,"Warfarespirit":[{"WarfarespiritModelId":0,"Id":"00000000-0000-0000-0000-000000000000","EXP":0,"ModelId":0,"Lv":0},{"WarfarespiritModelId":0,"Id":"00000000-0000-0000-0000-000000000000","EXP":0,"Mode...(19285)

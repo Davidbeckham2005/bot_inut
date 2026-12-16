@@ -3350,3 +3350,213 @@ stack traceback:
 	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5520: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5519>
 	[C]: in function 'pcall'
 	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5572: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5572>
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[NullNodeGuard] addChild on released child
+stack traceback:
+	[C]: in function 'pcall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:68: in upvalue 'reportNullCall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:110: in method 'addChild'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4949: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4949>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4949: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4910>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5841: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5840>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5893: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5893>
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[NullNodeGuard] addChild on released self
+stack traceback:
+	[C]: in function 'pcall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:68: in upvalue 'reportNullCall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:103: in method 'addChild'
+	src/ComBattle/SkeletonAnimation.lua:107: in field 'create'
+	src/Common/Ui.lua:2710: in function 'Common.Ui.newEffect'
+	src/Home/HomeScene.lua:2731: in field 'completeListener'
+	src/Common/Ui.lua:2760: in upvalue 'fn'
+	src/Common/Ui.lua:2735: in function <src/Common/Ui.lua:2730>
+[NullNodeGuard] addChild on released child
+stack traceback:
+	[C]: in function 'pcall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:68: in upvalue 'reportNullCall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:110: in method 'addChild'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4949: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4949>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4949: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4910>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5897: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5896>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5948: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5948>
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[NullNodeGuard] removeChild on released child
+stack traceback:
+	[C]: in function 'pcall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:68: in upvalue 'reportNullCall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:110: in method 'removeChild'
+	src/Formation/PlayerFormationLayer.lua:4770: in function 'Formation.PlayerFormationLayer.removeModalLayer'
+	src/Formation/MyFormationLayer.lua:113: in function 'Formation.MyFormationLayer.choicePet'
+	(...tail calls...)
+	src/Pet/PetDetailViewLayer.lua:288: in field 'mClickAction'
+	src/Common/Ui.lua:779: in function <src/Common/Ui.lua:764>
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[NullNodeGuard] addChild on released child
+stack traceback:
+	[C]: in function 'pcall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:68: in upvalue 'reportNullCall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:110: in method 'addChild'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4980>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5960: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5959>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:6012: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:6012>
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[NullNodeGuard] addChild on released child
+stack traceback:
+	[C]: in function 'pcall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:68: in upvalue 'reportNullCall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:110: in method 'addChild'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4980>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5960: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5959>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:6012: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:6012>
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[NullNodeGuard] addChild on released child
+stack traceback:
+	[C]: in function 'pcall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:68: in upvalue 'reportNullCall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:110: in method 'addChild'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4980>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5960: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5959>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:6012: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:6012>
+[AppDelegate] bundledRoot=C:/Users/dinhh/AppData/Local/InuYasha/ overlayRoot=C:/Users/dinhh/AppData/Local/InuYashaNative/ota_overlay/
+[AppDelegate] Executing Lua entry: src_override/main.lua -> C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/main.lua
+[InuBoot] native_boot_compat.installPreInit OK
+[InuBoot] cocos.init OK
+[InuBoot] native_boot_compat.installPostInit OK
+[InuBoot] BOT loaded from C:/Users/dinhh/AppData/Local/InuYasha/Content/src_override/bot.lua start=true
+[AppDelegate] applicationDidFinishLaunching OK
+[NullNodeGuard] addChild on released child
+stack traceback:
+	[C]: in function 'pcall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:68: in upvalue 'reportNullCall'
+	...haNative/ota_overlay/src_override/native_boot_compat.lua:110: in method 'addChild'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5019: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:4980>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5960: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:5959>
+	[C]: in function 'pcall'
+	...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:6012: in function <...inhh/AppData/Local/InuYasha/Content/src_override/bot.lua:6012>
